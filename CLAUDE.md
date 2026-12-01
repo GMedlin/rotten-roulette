@@ -1,6 +1,8 @@
 # rotten-roulette
 
-Movie-night picker for Garett's Arkansas-trip crew: spin an actor, director or genre, get 3-4 films with hidden Tomatometer scores and a rule (closest to a target, freshest, most rotten), everyone makes a call, reveal picks tonight's movie. The goal is choosing a movie to watch together, not a high score.
+Movie-night picker for Garett's Arkansas-trip crew, played Price Is Right style: spin an actor, director or genre, set a target total and a films-per-guy count (or any number), then each player picks from the full filmography with scores hidden. The sum of a hand's Tomatometer scores is the bid; with Price Is Right rules on, over the target busts (if everyone busts, the smallest overage wins). The winner picks tonight's movie from their hand. The goal is choosing a movie to watch together, not a high score.
+
+Multiplayer is pass-one-phone (names kept in localStorage). A share link carries the round setup so each guy can play it on his own phone. Live rooms that every phone joins need shared state, so they need a server; not built.
 
 Static site, no server, no accounts, nothing stored. Hosted on GitHub Pages from `site/` by `.github/workflows/pages.yml` on every push to `main`.
 

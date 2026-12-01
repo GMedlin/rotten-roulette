@@ -1,23 +1,34 @@
 import {
-  buildIndex, makeChallenge, winnerOf, vetoFilm, ruleText, headline, encodeChallenge, decodeChallenge,
+  buildIndex, portfolio, kindOf, randomCategory, suggestTarget, handReady, standings,
+  ruleText, headline, encodeRound, decodeRound, MAX_PICKS,
 } from "./game.js";
 
 const $ = (id) => document.getElementById(id);
-const state = { index: null, challenge: null, call: null, revealed: false, mode: "surprise", era: "1980" };
+const PLAYERS_KEY = "rr.players";
+const state = {
+  index: null, mode: "surprise", era: "1980", cat: null, picks: 5,
+  players: loadPlayers(), round: null, turn: 0, hands: [], hand: [], films: [],
+};
 
-const CALLED_IT = ["Called it. Your pick, your popcorn.", "Called it. Insufferable for the rest of the night.", "Nailed it. Take a victory lap to the fridge."];
-const MISSED_IT = ["Wrong. You're buying the next round.", "Missed. You're on snack duty.", "Wrong. Hand over the remote and sit down."];
-const NO_CALL = ["The Tomatometer has spoken. No arguments.", "Settled. No 45 minutes of scrolling tonight."];
-const pickLine = (lines) => lines[Math.floor(Math.random() * lines.length)];
+const BUST_LINES = ["BUST. Sit down.", "BUST. Bob Barker is disappointed.", "BUST. Too greedy."];
+const WIN_LINES = ["Pick tonight's movie from your hand.", "The remote is yours. Pick from your hand.", "Winner's choice. Pick from your hand."];
+const line = (lines) => lines[Math.floor(Math.random() * lines.length)];
 
-function toast(msg) {
-  const t = $("toast");
-  t.textContent = msg;
-  t.hidden = false;
-  clearTimeout(toast.timer);
-  toast.timer = setTimeout(() => { t.hidden = true; }, 2200);
+function loadPlayers() {
+  try {
+    const p = JSON.parse(localStorage.getItem(PLAYERS_KEY));
+    if (Array.isArray(p) && p.every((x) => typeof x === "string")) return p.slice(0, 12);
+  } catch { /* first visit */ }
+  return [];
 }
+const savePlayers = () => localStorage.setItem(PLAYERS_KEY, JSON.stringify(state.players));
 
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
 function icon(id) {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   svg.setAttribute("viewBox", "0 0 64 64");
@@ -27,141 +38,269 @@ function icon(id) {
   svg.append(use);
   return svg;
 }
+function toast(msg) {
+  const t = $("toast");
+  t.textContent = msg;
+  t.hidden = false;
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => { t.hidden = true; }, 2200);
+}
+function show(id) {
+  for (const s of ["setup", "turn", "handoff", "reveal"]) $(s).hidden = s !== id;
+  window.scrollTo({ top: 0 });
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-function el(tag, cls, text) {
-  const e = document.createElement(tag);
-  if (cls) e.className = cls;
-  if (text != null) e.textContent = text;
-  return e;
+// ---------- setup ----------
+
+function readRound() {
+  const target = Number($("target").value);
+  return {
+    kind: state.cat?.kind, value: state.cat?.value, era: state.era,
+    target: Number.isInteger(target) ? target : 0,
+    picks: $("any").checked ? "any" : state.picks,
+    priceIsRight: $("pir").checked,
+  };
 }
 
-function showChallenge(c, { fromLink = false } = {}) {
-  state.challenge = c;
-  state.call = null;
-  state.revealed = false;
-  history.replaceState(null, "", `?${encodeChallenge(c)}`);
-  const hl = headline(c);
-  $("hl-label").textContent = hl.label;
-  $("hl-value").textContent = hl.value;
-  $("rule").textContent = ruleText(c);
-  $("hint").textContent = fromLink
-    ? "One of the guys sent this. Tap the one you think wins, then reveal."
-    : "Tap the one you think wins. Veto anything nobody will watch.";
-  $("setup").hidden = true;
-  $("board").hidden = false;
-  $("actions").hidden = false;
-  $("verdict").hidden = true;
-  renderFilms();
-  window.scrollTo({ top: 0, behavior: "smooth" });
+function renderSetup() {
+  const c = state.cat;
+  if (c) {
+    const hl = headline({ ...c, era: state.era });
+    $("cat-label").textContent = hl.label;
+    $("cat-value").textContent = hl.value;
+    const n = portfolio(state.index, c.kind, c.value, state.era).length;
+    $("cat-count").textContent = `${n} film${n === 1 ? "" : "s"} to pick from`;
+  }
+  $("picks").textContent = $("any").checked ? "Any" : String(state.picks);
+  $("picks-down").disabled = $("any").checked || state.picks <= 1;
+  $("picks-up").disabled = $("any").checked || state.picks >= MAX_PICKS;
+  const players = $("players");
+  players.replaceChildren();
+  for (const [i, name] of state.players.entries()) {
+    const chip = el("button", "chip on", `${name}  x`);
+    chip.setAttribute("aria-label", `Remove ${name}`);
+    chip.addEventListener("click", () => { state.players.splice(i, 1); savePlayers(); renderSetup(); });
+    players.append(chip);
+  }
+  if (!state.players.length) players.append(el("span", "sub", "Just you for now. Add the crew to pass the phone."));
+  const r = readRound();
+  $("rule-preview").textContent = r.target > 0 ? ruleText(r) : "Set a target total.";
 }
 
-function renderFilms() {
-  const list = $("films");
+function rollCategory() {
+  const typed = $("name").value.trim();
+  if (typed) {
+    const kind = kindOf(state.index, typed);
+    if (!kind) return showError(`No films found for "${typed}". Pick a name from the list.`);
+    if (portfolio(state.index, kind, typed, state.era).length === 0) {
+      return showError(`${typed} has nothing from ${state.era} on. Try "Any era".`);
+    }
+    state.cat = { kind, value: typed };
+  } else {
+    state.cat = randomCategory(state.index, { mode: state.mode, era: state.era });
+  }
+  hideError();
+  renderSetup();
+}
+
+function rollTarget() {
+  $("target").value = String(suggestTarget({ picks: $("any").checked ? "any" : state.picks }));
+  renderSetup();
+}
+
+function addPlayer() {
+  const name = $("new-player").value.trim().slice(0, 20);
+  if (!name) return;
+  if (state.players.includes(name)) return toast(`${name} is already in.`);
+  if (state.players.length >= 12) return toast("Twelve guys max.");
+  state.players.push(name);
+  savePlayers();
+  $("new-player").value = "";
+  renderSetup();
+}
+
+function showError(msg) { $("error").textContent = msg; $("error").hidden = false; }
+function hideError() { $("error").hidden = true; }
+
+function start() {
+  const r = readRound();
+  if (!r.kind) return showError("Spin a lineup first.");
+  if (r.target < 1 || r.target > 1000) return showError("Target total has to be between 1 and 1000.");
+  const films = portfolio(state.index, r.kind, r.value, r.era);
+  if (r.picks !== "any" && films.length < r.picks) {
+    return showError(`Only ${films.length} films in this lineup. Lower the films per guy.`);
+  }
+  hideError();
+  state.round = r;
+  state.films = films;
+  state.turn = 0;
+  state.hands = [];
+  history.replaceState(null, "", `?${encodeRound(r)}`);
+  beginTurn();
+}
+
+// ---------- turns ----------
+
+const playerNames = () => (state.players.length ? state.players : ["You"]);
+
+function setTicket(prefix, r) {
+  const hl = headline(r);
+  $(`${prefix}-label`).textContent = hl.label;
+  $(`${prefix}-value`).textContent = hl.value;
+  $(`${prefix}-rule`).textContent = ruleText(r);
+}
+
+function beginTurn() {
+  const name = playerNames()[state.turn];
+  state.hand = [];
+  setTicket("t", state.round);
+  $("t-player").textContent = playerNames().length > 1 ? `${name}, you're up` : "Make your picks";
+  $("search").value = "";
+  renderCatalog();
+  show("turn");
+}
+
+function renderCatalog() {
+  const q = $("search").value.trim().toLowerCase();
+  const list = $("catalog");
   list.replaceChildren();
-  const winner = state.revealed ? winnerOf(state.challenge, state.index) : null;
-  for (const id of state.challenge.films) {
-    const f = state.index.byId.get(id);
-    const li = el("li", "film");
-    li.dataset.id = id;
-    if (state.call === id) li.classList.add("called");
-    if (winner && winner.id === id) li.classList.add("winner");
-    const meter = el("div", "meter");
-    meter.append(icon("tomato"), el("span", "pct", "?"));
+  for (const f of state.films) {
+    if (q && !f.title.toLowerCase().includes(q)) continue;
+    const picked = state.hand.includes(f.id);
+    const li = el("li", picked ? "pickable picked" : "pickable");
+    const box = el("span", "box", picked ? "IN" : "");
     const body = el("div", "body");
     body.append(el("h3", null, f.title));
     const who = f.directors.length ? ` · ${f.directors.slice(0, 2).join(", ")}` : "";
     body.append(el("p", "meta", `${f.year}${who}`));
-    if (state.call === id) body.append(el("p", "badge", "Your call"));
-    li.append(meter, body);
-    if (!state.revealed) {
-      const veto = el("button", "veto", "Veto");
-      veto.addEventListener("click", (ev) => { ev.stopPropagation(); doVeto(id); });
-      li.append(veto);
-      li.addEventListener("click", () => {
-        state.call = state.call === id ? null : id;
-        renderFilms();
-      });
-    } else {
-      setScore(meter, f.score, false);
-    }
+    li.append(box, body);
+    li.addEventListener("click", () => toggle(f.id));
     list.append(li);
   }
+  if (!list.children.length) list.append(el("li", "sub", "Nothing matches."));
+  const r = state.round;
+  const n = state.hand.length;
+  $("tray-count").textContent = r.picks === "any" ? `${n} picked` : `${n} / ${r.picks} picked`;
+  $("lock").disabled = !handReady(state.hand, r.picks);
 }
 
-function setScore(meter, score, animate) {
-  const fresh = score >= 60;
-  meter.replaceChildren(icon(fresh ? "tomato" : "splat"), el("span", "pct", animate ? "0%" : `${score}%`));
-  meter.classList.add("shown", fresh ? "fresh" : "rotten");
-  if (!animate) return Promise.resolve();
-  const pct = meter.querySelector(".pct");
-  return new Promise((resolve) => {
-    const start = performance.now();
-    const dur = 900;
-    const step = (now) => {
-      const k = Math.min(1, (now - start) / dur);
-      pct.textContent = `${Math.round(score * (1 - (1 - k) ** 3))}%`;
-      if (k < 1) requestAnimationFrame(step); else resolve();
-    };
-    requestAnimationFrame(step);
-  });
+function toggle(id) {
+  const r = state.round;
+  const i = state.hand.indexOf(id);
+  if (i >= 0) state.hand.splice(i, 1);
+  else if (r.picks !== "any" && state.hand.length >= r.picks) return toast(`That's ${r.picks}. Drop one to swap.`);
+  else state.hand.push(id);
+  renderCatalog();
 }
 
-async function reveal() {
-  if (state.revealed) return;
-  state.revealed = true;
-  $("actions").hidden = true;
-  const cards = [...$("films").children];
-  for (const li of cards) {
-    li.querySelector(".veto")?.remove();
-    li.classList.add("locked");
+function lockIn() {
+  const names = playerNames();
+  if (state.turn >= names.length || !handReady(state.hand, state.round.picks)) return;
+  state.hands.push({ name: names[state.turn], hand: [...state.hand] });
+  state.hand = [];
+  $("lock").disabled = true;
+  state.turn += 1;
+  if (state.turn < names.length) {
+    $("h-next").textContent = names[state.turn];
+    $("ready").textContent = `I'm ${names[state.turn]}. Show me.`;
+    show("handoff");
+  } else {
+    runReveal();
   }
-  for (const li of cards) {
-    const f = state.index.byId.get(li.dataset.id);
-    li.classList.add("flip");
-    await setScore(li.querySelector(".meter"), f.score, true);
-    if (state.challenge.rule === "closest") {
-      const off = Math.abs(f.score - state.challenge.target);
-      li.querySelector(".body").append(el("p", "off", off === 0 ? "Dead on." : `${off} off`));
+}
+
+// ---------- reveal ----------
+
+async function runReveal() {
+  const r = state.round;
+  setTicket("r", r);
+  const result = standings(state.index, r, state.hands);
+  const byName = new Map(result.rows.map((row) => [row.name, row]));
+  const list = $("hands");
+  list.replaceChildren();
+  $("verdict").hidden = true;
+  show("reveal");
+  // Reveal in the order people played, then re-sort into standings.
+  for (const h of state.hands) {
+    const row = byName.get(h.name);
+    const card = el("li", "hand");
+    const head = el("div", "hand-head");
+    const total = el("span", "total", "0");
+    head.append(el("strong", null, h.name), total);
+    const films = el("ul", "hand-films");
+    card.append(head, films);
+    list.append(card);
+    card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    let sum = 0;
+    for (const id of h.hand) {
+      const f = state.index.byId.get(id);
+      sum += f.score;
+      const li = el("li", "hf");
+      li.append(icon(f.score >= 60 ? "tomato" : "splat"), el("span", "hf-title", `${f.title} (${f.year})`),
+        el("span", f.score >= 60 ? "hf-score fresh" : "hf-score rotten", `${f.score}`));
+      films.append(li);
+      total.textContent = `${sum} / ${r.target}`;
+      await sleep(state.hands.length > 3 ? 220 : 380);
     }
-    await new Promise((r) => setTimeout(r, 350));
+    const tag = row.bust ? el("span", "stamp bust", line(BUST_LINES))
+      : el("span", "stamp", row.off === 0 ? "Dead on." : row.diff < 0 ? `${row.off} under` : `${row.off} over`);
+    card.append(tag);
+    if (row.bust) card.classList.add("busted");
+    await sleep(450);
   }
-  const w = winnerOf(state.challenge, state.index);
-  cards.find((li) => li.dataset.id === w.id).classList.add("winner");
-  $("v-title").textContent = `${w.title} (${w.year})`;
-  $("v-call").textContent = state.call == null ? pickLine(NO_CALL) : state.call === w.id ? pickLine(CALLED_IT) : pickLine(MISSED_IT);
-  const q = encodeURIComponent(`${w.title} ${w.year}`);
-  $("v-watch").href = `https://www.justwatch.com/us/search?q=${encodeURIComponent(w.title)}`;
-  $("v-rt").href = `https://www.rottentomatoes.com/search?search=${q}`;
+  // Final standings order
+  const cards = [...list.children];
+  const order = result.rows.map((row) => state.hands.findIndex((h) => h.name === row.name));
+  list.replaceChildren(...order.map((i) => cards[i]));
+  for (const card of list.children) {
+    const name = card.querySelector("strong").textContent;
+    if (result.winners.includes(name)) card.classList.add("winner");
+  }
+  showVerdict(result);
+}
+
+function showVerdict(result) {
+  const solo = state.hands.length === 1;
+  const winners = result.winners;
+  $("w-label").textContent = solo ? "Your total" : winners.length > 1 ? "Dead heat" : "Winner";
+  const row = result.rows[0];
+  if (solo) {
+    $("w-name").textContent = row.bust ? "Bust" : row.off === 0 ? "Dead on" : `${row.off} ${row.diff < 0 ? "under" : "over"}`;
+  } else {
+    $("w-name").textContent = winners.join(" & ");
+  }
+  $("w-line").textContent = (result.allBust && !solo ? "Everybody busted, so the smallest bust takes it. " : "")
+    + (winners.length > 1 ? "Tied. Either of you picks from your hand." : line(WIN_LINES));
+  const choose = $("w-choose");
+  choose.replaceChildren();
+  const ids = [...new Set(result.rows.filter((r) => winners.includes(r.name)).flatMap((r) => r.hand))];
+  for (const id of ids) {
+    const f = state.index.byId.get(id);
+    const b = el("button", "ghost pickfilm", `${f.title} (${f.year})`);
+    b.addEventListener("click", () => chooseFeature(f, b));
+    choose.append(b);
+  }
+  $("w-links").hidden = true;
   $("verdict").hidden = false;
   $("verdict").scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 
-function doVeto(id) {
-  const next = vetoFilm(state.challenge, state.index, id);
-  if (!next) { toast("Nothing left in the pool. Spin again."); return; }
-  if (state.call === id) state.call = null;
-  state.challenge = next;
-  history.replaceState(null, "", `?${encodeChallenge(next)}`);
-  renderFilms();
-  toast("Vetoed. Fresh one off the shelf.");
+function chooseFeature(f, button) {
+  for (const b of $("w-choose").children) b.classList.toggle("on", b === button);
+  $("w-title").textContent = `Tonight's feature: ${f.title} (${f.year})`;
+  $("w-watch").href = `https://www.justwatch.com/us/search?q=${encodeURIComponent(f.title)}`;
+  $("w-rt").href = `https://www.rottentomatoes.com/search?search=${encodeURIComponent(`${f.title} ${f.year}`)}`;
+  $("w-links").hidden = false;
 }
 
-function spin() {
-  const name = $("name").value.trim();
-  const c = makeChallenge(state.index, { mode: state.mode, era: state.era, name });
-  if (c.error) {
-    $("error").textContent = c.error;
-    $("error").hidden = false;
-    return;
-  }
-  $("error").hidden = true;
-  showChallenge(c);
-}
+// ---------- share ----------
 
 async function share() {
-  const url = `${location.origin}${location.pathname}?${encodeChallenge(state.challenge)}`;
-  const hl = headline(state.challenge);
-  const text = `Movie night: ${hl.value}. ${ruleText(state.challenge)} Make your call.`;
+  const r = readRound();
+  if (!r.kind || r.target < 1) return showError("Spin a lineup and set a target first.");
+  const url = `${location.origin}${location.pathname}?${encodeRound(r)}`;
+  const text = `Rotten Roulette: ${headline(r).value}. ${ruleText(r)}`;
   if (navigator.share) {
     try { await navigator.share({ title: "Rotten Roulette", text, url }); } catch { /* cancelled */ }
     return;
@@ -170,46 +309,68 @@ async function share() {
   toast("Link copied. Paste it in the group text.");
 }
 
-function backToSetup() {
-  history.replaceState(null, "", location.pathname);
-  $("board").hidden = true;
-  $("setup").hidden = false;
-  window.scrollTo({ top: 0, behavior: "smooth" });
-}
+// ---------- wiring ----------
 
-function wireChips() {
-  for (const group of document.querySelectorAll(".chips")) {
+function wire() {
+  for (const group of document.querySelectorAll(".chips[data-group]")) {
     group.addEventListener("click", (ev) => {
       const b = ev.target.closest(".chip");
       if (!b) return;
       for (const c of group.children) c.classList.toggle("on", c === b);
       state[group.dataset.group] = b.dataset.v;
+      if (group.dataset.group === "mode") { $("name").value = ""; rollCategory(); }
+      else renderSetup();
     });
   }
+  $("roll-cat").addEventListener("click", rollCategory);
+  $("name").addEventListener("change", () => { if ($("name").value.trim()) rollCategory(); });
+  $("name").addEventListener("keydown", (ev) => { if (ev.key === "Enter") rollCategory(); });
+  $("roll-target").addEventListener("click", rollTarget);
+  $("target").addEventListener("input", renderSetup);
+  $("picks-down").addEventListener("click", () => { state.picks = Math.max(1, state.picks - 1); renderSetup(); });
+  $("picks-up").addEventListener("click", () => { state.picks = Math.min(MAX_PICKS, state.picks + 1); renderSetup(); });
+  $("any").addEventListener("change", renderSetup);
+  $("pir").addEventListener("change", renderSetup);
+  $("add-player").addEventListener("click", addPlayer);
+  $("new-player").addEventListener("keydown", (ev) => { if (ev.key === "Enter") addPlayer(); });
+  $("start").addEventListener("click", start);
+  $("share").addEventListener("click", share);
+  $("search").addEventListener("input", renderCatalog);
+  $("lock").addEventListener("click", lockIn);
+  $("ready").addEventListener("click", beginTurn);
+  $("again").addEventListener("click", () => {
+    history.replaceState(null, "", location.pathname);
+    $("from-link").hidden = true;
+    renderSetup();
+    show("setup");
+  });
+}
+
+function applyRound(r) {
+  state.cat = { kind: r.kind, value: r.value };
+  state.era = r.era;
+  for (const c of document.querySelectorAll('[data-group="era"] .chip')) c.classList.toggle("on", c.dataset.v === r.era);
+  $("target").value = String(r.target);
+  $("any").checked = r.picks === "any";
+  if (r.picks !== "any") state.picks = r.picks;
+  $("pir").checked = r.priceIsRight;
+  $("from-link").hidden = false;
 }
 
 async function main() {
-  wireChips();
-  $("spin").addEventListener("click", spin);
-  $("respin").addEventListener("click", spin);
-  $("again").addEventListener("click", backToSetup);
-  $("reveal").addEventListener("click", reveal);
-  $("share").addEventListener("click", share);
-  $("name").addEventListener("keydown", (ev) => { if (ev.key === "Enter") spin(); });
-
+  wire();
   const data = await (await fetch("movies.json")).json();
   state.index = buildIndex(data.films, data.fame);
   $("built").textContent = data.built;
   const dl = $("names");
   for (const n of state.index.names) dl.append(new Option(n));
-  $("spin").disabled = false;
-  $("spin").textContent = "Spin";
-
-  const shared = location.search ? decodeChallenge(location.search.slice(1), state.index) : null;
-  if (shared) showChallenge(shared, { fromLink: true });
+  const shared = location.search ? decodeRound(location.search.slice(1), state.index) : null;
+  if (shared) applyRound(shared);
+  else { rollCategory(); rollTarget(); }
+  $("roll-cat").disabled = false;
+  $("start").disabled = false;
+  $("start").textContent = "Start the round";
+  renderSetup();
 }
 
-main().catch((err) => {
-  $("error").textContent = `Couldn't load the movie list: ${err.message}`;
-  $("error").hidden = false;
-});
+main().catch((err) => showError(`Couldn't load the movie list: ${err.message}`));

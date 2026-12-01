@@ -1,12 +1,17 @@
 // Pure game logic: no DOM. Imported by app.js and by tests/game.test.mjs.
+//
+// A round: a category (actor, director or genre), a target SUM of Tomatometer
+// scores, a pick count (exact number or "any"), and Price Is Right rules
+// (over the target busts). Every player picks from the full portfolio.
 
 export const GUY_GENRES = [
   "Action", "War", "Western", "Heist", "Crime", "Martial Arts", "Buddy Movie", "Spy",
   "Sports", "Boxing", "Gangster", "Disaster", "Sci-Fi", "Comedy", "Superhero",
   "Post-Apocalyptic", "Zombie", "Monster", "Horror", "Action Thriller", "Crime Thriller",
 ];
-
 export const ERAS = { any: 0, "1980": 1980, "1990": 1990, "2000": 2000 };
+export const MAX_PICKS = 10;
+const GENRE_PORTFOLIO = 150; // genres have hundreds of films; keep the recognizable ones
 
 export function rngFrom(seed) {
   // mulberry32
@@ -19,7 +24,7 @@ export function rngFrom(seed) {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
-
+const newSeed = () => Math.floor(Math.random() * 2 ** 32);
 const pick = (rng, list) => list[Math.floor(rng() * list.length)];
 
 function weightedPick(rng, items, weight) {
@@ -46,9 +51,8 @@ export function buildIndex(films, fame = {}) {
   };
   const actors = tally("cast");
   const directors = tally("directors");
-  // Marquee pools: the names a group of guys will actually recognize. Blend the
-  // person's own fame with how well-known their films are, so neither a cameo-heavy
-  // celebrity nor a prolific character actor tops the list.
+  // Marquee pools: the person's own fame times how well-known their films are, so
+  // neither a cameo-heavy celebrity nor a prolific character actor tops the list.
   const top = (m, minFilms, n) => [...m.values()].filter((e) => e.films >= minFilms)
     .sort((a, b) => b.fame * b.reach - a.fame * a.reach).slice(0, n);
   return {
@@ -56,131 +60,110 @@ export function buildIndex(films, fame = {}) {
     byId,
     actors,
     directors,
-    marqueeActors: top(actors, 8, 250),
-    marqueeDirectors: top(directors, 5, 120),
+    marqueeActors: top(actors, 10, 250),
+    marqueeDirectors: top(directors, 7, 120),
     names: [...top(actors, 6, 3000), ...top(directors, 4, 800)].map((e) => e.name),
   };
 }
 
-export function poolFor(index, kind, value, era = 0) {
-  const minYear = ERAS[era] ?? era;
-  return index.films.filter((f) => {
+export function portfolio(index, kind, value, era = "any") {
+  const minYear = ERAS[era] ?? 0;
+  let list = index.films.filter((f) => {
     if (f.year < minYear) return false;
     if (kind === "actor") return f.cast.includes(value);
     if (kind === "director") return f.directors.includes(value);
-    if (kind === "genre") return f.genres.includes(value) && f.links >= 30;
+    if (kind === "genre") return f.genres.includes(value);
     return false;
   });
+  if (kind === "genre") list = list.sort((a, b) => b.links - a.links).slice(0, GENRE_PORTFOLIO);
+  return list.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
 }
 
-function chooseFilms(rng, pool, count) {
-  // Lean toward the well-known films, but leave room for a deep cut.
-  const ranked = [...pool].sort((a, b) => b.links - a.links).slice(0, Math.max(count * 4, 12));
-  const chosen = [];
-  const scores = new Set();
-  let guard = 0;
-  while (chosen.length < count && guard++ < 500) {
-    const f = weightedPick(rng, ranked.filter((x) => !chosen.includes(x)), (x) => Math.sqrt(x.links));
-    if (!f) break;
-    // Distinct scores so there is always one clear winner.
-    if (scores.has(f.score) && guard < 400) continue;
-    chosen.push(f);
-    scores.add(f.score);
-  }
-  return chosen;
+export function kindOf(index, name) {
+  if (index.actors.has(name)) return "actor";
+  if (index.directors.has(name)) return "director";
+  if (GUY_GENRES.includes(name)) return "genre";
+  return null;
 }
 
-function chooseRule(rng) {
-  const r = rng();
-  if (r < 0.6) return { rule: "closest", target: 40 + 5 * Math.floor(rng() * 12) }; // 40..95
-  if (r < 0.85) return { rule: "highest" };
-  return { rule: "lowest" };
-}
-
-export function makeChallenge(index, { seed, mode = "surprise", era = "1980", name = "" } = {}) {
-  const rng = rngFrom(seed ?? Math.floor(Math.random() * 2 ** 32));
-  for (let attempt = 0; attempt < 40; attempt++) {
-    let kind;
+export function randomCategory(index, { mode = "surprise", era = "1980", seed = newSeed() } = {}) {
+  const rng = rngFrom(seed);
+  for (let i = 0; i < 50; i++) {
+    const kind = mode === "surprise" ? pick(rng, ["actor", "actor", "director", "genre"]) : mode;
     let value;
-    if (name) {
-      kind = index.actors.has(name) ? "actor" : index.directors.has(name) ? "director" : null;
-      if (!kind) return { error: `No films found for "${name}".` };
-      value = name;
-    } else {
-      kind = mode === "surprise" ? pick(rng, ["actor", "actor", "director", "genre"]) : mode;
-      if (kind === "actor") value = weightedPick(rng, index.marqueeActors, (e) => Math.sqrt(e.fame)).name;
-      else if (kind === "director") value = weightedPick(rng, index.marqueeDirectors, (e) => Math.sqrt(e.fame)).name;
-      else value = pick(rng, GUY_GENRES);
-    }
-    const pool = poolFor(index, kind, value, era);
-    const rule = chooseRule(rng);
-    const count = kind === "genre" ? 4 : 3;
-    if (pool.length < count) {
-      if (name && era !== "any") return makeChallenge(index, { seed, era: "any", name });
-      if (name) return { error: `${name} needs at least ${count} films with a Tomatometer score.` };
-      continue;
-    }
-    const films = chooseFilms(rng, pool, count);
-    if (films.length < count) continue;
-    return { kind, value, era, ...rule, films: films.map((f) => f.id) };
+    if (kind === "actor") value = weightedPick(rng, index.marqueeActors, (e) => Math.sqrt(e.fame)).name;
+    else if (kind === "director") value = weightedPick(rng, index.marqueeDirectors, (e) => Math.sqrt(e.fame)).name;
+    else value = pick(rng, GUY_GENRES);
+    if (portfolio(index, kind, value, era).length >= 8) return { kind, value };
   }
-  return { error: "Couldn't build a challenge. Spin again." };
+  return null;
 }
 
-export function winnerOf(challenge, index) {
-  const films = challenge.films.map((id) => index.byId.get(id));
-  const key = (f) => {
-    if (challenge.rule === "highest") return -f.score;
-    if (challenge.rule === "lowest") return f.score;
-    // closest: distance first, the fresher film breaks a tie
-    return Math.abs(f.score - challenge.target) * 1000 - f.score;
-  };
-  return films.reduce((best, f) => (key(f) < key(best) ? f : best));
+// A target that is reachable but takes some thought: picks x a per-film average
+// somewhere between "pretty rotten" and "pretty fresh", rounded to 5.
+export function suggestTarget({ picks, seed = newSeed() }) {
+  const rng = rngFrom(seed);
+  const n = picks === "any" ? 2 + Math.floor(rng() * 4) : picks;
+  const perFilm = 30 + rng() * 50;
+  return Math.max(5, Math.round((n * perFilm) / 5) * 5);
 }
 
-export function vetoFilm(challenge, index, filmId, seed) {
-  const rng = rngFrom(seed ?? Math.floor(Math.random() * 2 ** 32));
-  const inUse = new Set(challenge.films);
-  const scores = new Set(challenge.films.filter((id) => id !== filmId).map((id) => index.byId.get(id).score));
-  const pool = poolFor(index, challenge.kind, challenge.value, challenge.era)
-    .filter((f) => !inUse.has(f.id) && !scores.has(f.score));
-  if (!pool.length) return null;
-  const [replacement] = chooseFilms(rng, pool, 1);
-  return { ...challenge, films: challenge.films.map((id) => (id === filmId ? replacement.id : id)) };
+export function validPickCount(picks) {
+  return picks === "any" || (Number.isInteger(picks) && picks >= 1 && picks <= MAX_PICKS);
 }
 
-export function ruleText(c) {
-  if (c.rule === "closest") return `Closest to ${c.target}% gets the remote.`;
-  if (c.rule === "highest") return "Freshest tomato wins.";
-  return "Most rotten wins. It's bad movie night, boys.";
+export function handReady(hand, picks) {
+  return picks === "any" ? hand.length >= 1 : hand.length === picks;
 }
 
-export function headline(c) {
-  const era = c.era && c.era !== "any" ? ` (${c.era}+)` : "";
-  if (c.kind === "actor") return { label: "Starring", value: c.value };
-  if (c.kind === "director") return { label: "Directed by", value: c.value };
-  return { label: "Genre", value: `${c.value}${era}` };
+export function scoreHand(index, hand, target, priceIsRight) {
+  const sum = hand.reduce((s, id) => s + index.byId.get(id).score, 0);
+  const diff = sum - target;
+  return { sum, diff, off: Math.abs(diff), bust: priceIsRight && diff > 0 };
 }
 
-// Share links carry the exact films, so a veto before sharing sticks.
-export function encodeChallenge(c) {
-  const p = new URLSearchParams({ k: c.kind, v: c.value, r: c.rule, e: c.era, f: c.films.join(",") });
-  if (c.rule === "closest") p.set("t", String(c.target));
-  return p.toString();
+// players: [{ name, hand: [ids] }]. Returns rows best-first; `winners` share the top spot.
+export function standings(index, round, players) {
+  const rows = players.map((p) => ({ ...p, ...scoreHand(index, p.hand, round.target, round.priceIsRight) }));
+  const allBust = rows.every((r) => r.bust);
+  // Price Is Right: survivors beat busts. If everyone busted, the smallest overage wins.
+  const key = (r) => (r.bust && !allBust ? 1e6 : 0) + r.off;
+  rows.sort((a, b) => key(a) - key(b));
+  const best = key(rows[0]);
+  return { rows, winners: rows.filter((r) => key(r) === best).map((r) => r.name), allBust };
 }
 
-export function decodeChallenge(query, index) {
+export function ruleText(round) {
+  const count = round.picks === "any" ? "as many films as you want" : `exactly ${round.picks} film${round.picks === 1 ? "" : "s"}`;
+  const how = round.priceIsRight ? "without going over" : "closest wins, over or under";
+  return `Pick ${count}. Their scores add up to ${round.target}, ${how}.`;
+}
+
+export function headline(round) {
+  const era = round.era && round.era !== "any" ? ` (${round.era}+)` : "";
+  if (round.kind === "actor") return { label: "Starring", value: round.value };
+  if (round.kind === "director") return { label: "Directed by", value: round.value };
+  return { label: "Genre", value: `${round.value}${era}` };
+}
+
+// Share links carry the round setup; each guy picks on his own phone.
+export function encodeRound(r) {
+  return new URLSearchParams({
+    k: r.kind, v: r.value, e: r.era, t: String(r.target), n: String(r.picks), p: r.priceIsRight ? "1" : "0",
+  }).toString();
+}
+
+export function decodeRound(query, index) {
   const p = new URLSearchParams(query);
-  const films = (p.get("f") || "").split(",").filter((id) => index.byId.has(id));
-  const rule = p.get("r");
   const kind = p.get("k");
-  if (films.length < 2 || !["closest", "highest", "lowest"].includes(rule)) return null;
-  if (!["actor", "director", "genre"].includes(kind)) return null;
-  const c = { kind, value: p.get("v") || "", rule, era: p.get("e") || "any", films };
-  if (rule === "closest") {
-    const t = Number(p.get("t"));
-    if (!Number.isInteger(t) || t < 0 || t > 100) return null;
-    c.target = t;
-  }
-  return c;
+  const value = p.get("v") || "";
+  const era = p.get("e") || "any";
+  const target = Number(p.get("t"));
+  const n = p.get("n");
+  const picks = n === "any" ? "any" : Number(n);
+  if (!["actor", "director", "genre"].includes(kind) || !(era in ERAS)) return null;
+  if (!Number.isInteger(target) || target < 1 || target > MAX_PICKS * 100) return null;
+  if (!validPickCount(picks)) return null;
+  if (portfolio(index, kind, value, era).length === 0) return null;
+  return { kind, value, era, target, picks, priceIsRight: p.get("p") !== "0" };
 }

@@ -22,20 +22,33 @@
     <svg class="tomato" viewBox="0 0 64 64" aria-hidden="true"><use href="#tomato"/></svg>
     <div>
       <h1>Rotten Roulette</h1>
-      <p class="tag">Stop scrolling. Let the Tomatometer pick the movie.</p>
+      <p class="tag">Add up the Tomatometer. Don't go over. Winner picks the movie.</p>
     </div>
   </header>
 
+  <!-- Setup -->
   <section id="setup" class="panel">
+    <p id="from-link" class="hint" hidden>One of the guys sent this round. Add your names and start.</p>
     <div class="field">
-      <span class="label">Spin on</span>
+      <span class="label">The lineup</span>
+      <div class="category">
+        <div>
+          <span id="cat-label" class="sub">Rolling...</span>
+          <strong id="cat-value">&nbsp;</strong>
+          <span id="cat-count" class="sub"></span>
+        </div>
+        <button id="roll-cat" class="ghost small" disabled>Spin</button>
+      </div>
       <div class="chips" data-group="mode">
         <button class="chip on" data-v="surprise">Surprise me</button>
         <button class="chip" data-v="actor">Actor</button>
         <button class="chip" data-v="director">Director</button>
         <button class="chip" data-v="genre">Genre</button>
       </div>
+      <input id="name" list="names" placeholder="Or name your guy: Brad Pitt, Michael Mann..." autocomplete="off" autocapitalize="words">
+      <datalist id="names"></datalist>
     </div>
+
     <div class="field">
       <span class="label">Nothing older than</span>
       <div class="chips" data-group="era">
@@ -45,41 +58,88 @@
         <button class="chip" data-v="2000">2000</button>
       </div>
     </div>
-    <div class="field">
-      <label class="label" for="name">Or call your guy</label>
-      <input id="name" list="names" placeholder="Brad Pitt, Michael Mann..." autocomplete="off" autocapitalize="words">
-      <datalist id="names"></datalist>
+
+    <div class="two">
+      <div class="field">
+        <label class="label" for="target">Target total</label>
+        <div class="stepper">
+          <input id="target" type="number" inputmode="numeric" min="1" max="1000" value="250">
+          <button id="roll-target" class="ghost small" aria-label="Random target">Dice</button>
+        </div>
+      </div>
+      <div class="field">
+        <span class="label">Films per guy</span>
+        <div class="stepper">
+          <button id="picks-down" class="ghost small" aria-label="Fewer">-</button>
+          <span id="picks" class="count">5</span>
+          <button id="picks-up" class="ghost small" aria-label="More">+</button>
+        </div>
+      </div>
     </div>
-    <button id="spin" class="big" disabled>Loading the reels...</button>
+
+    <div class="field toggles">
+      <label class="toggle"><input id="any" type="checkbox"><span>Any number of films</span></label>
+      <label class="toggle"><input id="pir" type="checkbox" checked><span>Price Is Right rules (over = bust)</span></label>
+    </div>
+
+    <div class="field">
+      <span class="label">Who's playing (pass the phone)</span>
+      <div id="players" class="chips"></div>
+      <div class="stepper add">
+        <input id="new-player" placeholder="Add a name" autocomplete="off" autocapitalize="words">
+        <button id="add-player" class="ghost small">Add</button>
+      </div>
+    </div>
+
+    <p id="rule-preview" class="rule-preview"></p>
+    <button id="start" class="big" disabled>Loading the reels...</button>
+    <button id="share" class="ghost wide">Send this round to the crew</button>
     <p id="error" class="error" hidden></p>
   </section>
 
-  <section id="board" hidden>
+  <!-- A player's turn -->
+  <section id="turn" hidden>
     <div class="ticket">
-      <span id="hl-label" class="label"></span>
-      <h2 id="hl-value"></h2>
-      <p id="rule" class="rule"></p>
+      <span id="t-label" class="label"></span>
+      <h2 id="t-value"></h2>
+      <p id="t-rule" class="rule"></p>
     </div>
-    <p id="hint" class="hint">Tap the one you think wins. Veto anything nobody will watch.</p>
-    <ol id="films" class="films"></ol>
-    <div id="actions" class="actions">
-      <button id="reveal" class="big">Reveal the scores</button>
-      <div class="row">
-        <button id="share" class="ghost">Send to the crew</button>
-        <button id="respin" class="ghost">Spin again</button>
-      </div>
+    <h3 id="t-player" class="player-up"></h3>
+    <input id="search" type="search" placeholder="Search the filmography" autocomplete="off">
+    <ul id="catalog" class="catalog"></ul>
+    <div class="tray">
+      <span id="tray-count"></span>
+      <button id="lock" class="big slim" disabled>Lock it in</button>
     </div>
+  </section>
+
+  <!-- Hand-off between players -->
+  <section id="handoff" class="panel center" hidden>
+    <span class="label">No peeking</span>
+    <h2 id="h-next" class="huge"></h2>
+    <p class="hint">Hand the phone over. Picks so far stay hidden.</p>
+    <button id="ready" class="big"></button>
+  </section>
+
+  <!-- Reveal -->
+  <section id="reveal" hidden>
+    <div class="ticket">
+      <span id="r-label" class="label"></span>
+      <h2 id="r-value"></h2>
+      <p id="r-rule" class="rule"></p>
+    </div>
+    <ol id="hands" class="hands"></ol>
     <div id="verdict" class="verdict" hidden>
-      <span class="label">Tonight's feature</span>
-      <h2 id="v-title"></h2>
-      <p id="v-call"></p>
-      <div class="row">
-        <a id="v-watch" class="big link" target="_blank" rel="noopener">Where to stream it</a>
+      <span class="label" id="w-label"></span>
+      <h2 id="w-name"></h2>
+      <p id="w-line"></p>
+      <div id="w-choose" class="choose"></div>
+      <div id="w-links" hidden>
+        <h3 id="w-title" class="feature"></h3>
+        <div class="row"><a id="w-watch" class="big link" target="_blank" rel="noopener">Where to stream it</a></div>
+        <div class="row"><a id="w-rt" class="ghost link" target="_blank" rel="noopener">Rotten Tomatoes page</a></div>
       </div>
-      <div class="row">
-        <a id="v-rt" class="ghost link" target="_blank" rel="noopener">Rotten Tomatoes page</a>
-        <button id="again" class="ghost">New spin</button>
-      </div>
+      <div class="row"><button id="again" class="ghost">New round</button></div>
     </div>
   </section>
 

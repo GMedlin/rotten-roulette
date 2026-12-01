@@ -2,7 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
-  buildIndex, makeChallenge, winnerOf, vetoFilm, encodeChallenge, decodeChallenge, ruleText,
+  buildIndex, portfolio, randomCategory, suggestTarget, handReady, scoreHand, standings,
+  ruleText, encodeRound, decodeRound, kindOf,
 } from "../site/game.js";
 
 const tiny = [
@@ -10,63 +11,87 @@ const tiny = [
   { id: "Q2", title: "B", year: 2001, score: 74, links: 90, cast: ["Brad Pitt"], directors: ["D1"], genres: ["Action"] },
   { id: "Q3", title: "C", year: 2004, score: 53, links: 80, cast: ["Brad Pitt"], directors: ["D2"], genres: ["War"] },
   { id: "Q4", title: "D", year: 1970, score: 90, links: 70, cast: ["Brad Pitt"], directors: ["D2"], genres: ["War"] },
+  { id: "Q5", title: "E", year: 1985, score: 12, links: 60, cast: ["Brad Pitt"], directors: ["D2"], genres: ["War"] },
 ];
 const index = buildIndex(tiny);
+const round = { kind: "actor", value: "Brad Pitt", era: "any", target: 150, picks: 2, priceIsRight: true };
 
-test("closest rule picks the nearest score", () => {
-  const c = { kind: "actor", value: "Brad Pitt", rule: "closest", target: 75, films: ["Q1", "Q2", "Q3"] };
-  assert.equal(winnerOf(c, index).id, "Q2");
+test("portfolio is the whole filmography, oldest first, era-filtered", () => {
+  assert.deepEqual(portfolio(index, "actor", "Brad Pitt", "any").map((f) => f.id), ["Q4", "Q5", "Q1", "Q2", "Q3"]);
+  assert.deepEqual(portfolio(index, "actor", "Brad Pitt", "1980").map((f) => f.id), ["Q5", "Q1", "Q2", "Q3"]);
+  assert.equal(kindOf(index, "Brad Pitt"), "actor");
+  assert.equal(kindOf(index, "War"), "genre");
+  assert.equal(kindOf(index, "Nobody"), null);
 });
 
-test("closest tie goes to the fresher film", () => {
-  const c = { kind: "actor", value: "Brad Pitt", rule: "closest", target: 85, films: ["Q1", "Q4"] };
-  assert.equal(winnerOf(c, index).id, "Q1"); // 81 is 4 away, 90 is 5 away
-  const exact = { kind: "actor", value: "Brad Pitt", rule: "closest", target: 67, films: ["Q1", "Q3"] };
-  assert.equal(winnerOf(exact, index).id, "Q1"); // 81 and 53 both 14 away -> fresher wins
+test("hand scores by sum; over the target busts under Price Is Right", () => {
+  assert.deepEqual(scoreHand(index, ["Q1", "Q2"], 150, true), { sum: 155, diff: 5, off: 5, bust: true });
+  assert.deepEqual(scoreHand(index, ["Q1", "Q2"], 150, false), { sum: 155, diff: 5, off: 5, bust: false });
+  assert.deepEqual(scoreHand(index, ["Q1", "Q3"], 150, true), { sum: 134, diff: -16, off: 16, bust: false });
 });
 
-test("highest and lowest", () => {
-  const films = ["Q1", "Q2", "Q3"];
-  assert.equal(winnerOf({ rule: "highest", films }, index).id, "Q1");
-  assert.equal(winnerOf({ rule: "lowest", films }, index).id, "Q3");
+test("Price Is Right: a survivor beats a closer bust", () => {
+  const s = standings(index, round, [
+    { name: "Mike", hand: ["Q1", "Q2"] }, // 155, 5 over: bust
+    { name: "Dave", hand: ["Q1", "Q3"] }, // 134, 16 under
+  ]);
+  assert.deepEqual(s.winners, ["Dave"]);
+  assert.equal(s.rows[0].name, "Dave");
 });
 
-test("named challenge respects era and has distinct films", () => {
-  const c = makeChallenge(index, { seed: 7, name: "Brad Pitt", era: "1980" });
-  assert.equal(c.kind, "actor");
-  assert.equal(c.films.length, 3);
-  assert.equal(new Set(c.films).size, 3);
-  assert.ok(!c.films.includes("Q4"), "1970 film excluded by 1980+ era");
+test("rules off: closest either way wins", () => {
+  const s = standings(index, { ...round, priceIsRight: false }, [
+    { name: "Mike", hand: ["Q1", "Q2"] },
+    { name: "Dave", hand: ["Q1", "Q3"] },
+  ]);
+  assert.deepEqual(s.winners, ["Mike"]);
 });
 
-test("unknown name returns an error, not a crash", () => {
-  assert.match(makeChallenge(index, { seed: 1, name: "Nobody" }).error, /No films/);
+test("everyone busts: smallest overage wins", () => {
+  const s = standings(index, { ...round, target: 100 }, [
+    { name: "Mike", hand: ["Q1", "Q2"] }, // 155
+    { name: "Dave", hand: ["Q1", "Q3"] }, // 134
+  ]);
+  assert.equal(s.allBust, true);
+  assert.deepEqual(s.winners, ["Dave"]);
 });
 
-test("share link round-trips", () => {
-  const c = { kind: "actor", value: "Brad Pitt", rule: "closest", target: 75, era: "1980", films: ["Q1", "Q2", "Q3"] };
-  assert.deepEqual(decodeChallenge(encodeChallenge(c), index), c);
+test("ties share the win", () => {
+  const s = standings(index, round, [{ name: "A", hand: ["Q1", "Q3"] }, { name: "B", hand: ["Q3", "Q1"] }]);
+  assert.deepEqual(s.winners, ["A", "B"]);
 });
 
-test("tampered share links are rejected", () => {
-  assert.equal(decodeChallenge("k=actor&r=closest&t=500&f=Q1,Q2", index), null);
-  assert.equal(decodeChallenge("k=actor&r=drop&f=Q1,Q2", index), null);
-  assert.equal(decodeChallenge("k=actor&r=highest&f=Q99", index), null);
+test("exact pick count vs any", () => {
+  assert.equal(handReady(["Q1"], 2), false);
+  assert.equal(handReady(["Q1", "Q2"], 2), true);
+  assert.equal(handReady([], "any"), false);
+  assert.equal(handReady(["Q1", "Q2", "Q3"], "any"), true);
 });
 
-test("veto swaps one film for an unused one", () => {
-  const c = { kind: "actor", value: "Brad Pitt", rule: "highest", era: "any", films: ["Q1", "Q2", "Q3"] };
-  const v = vetoFilm(c, index, "Q2", 3);
-  assert.deepEqual(v.films.slice(0, 1), ["Q1"]);
-  assert.equal(v.films[1], "Q4");
-  assert.equal(vetoFilm({ ...c, era: "1980" }, index, "Q2", 3), null, "no replacement left");
+test("suggested targets scale with the pick count", () => {
+  for (let seed = 1; seed < 200; seed++) {
+    const t = suggestTarget({ picks: 5, seed });
+    assert.ok(t >= 150 && t <= 400 && t % 5 === 0, `5 picks -> ${t}`);
+    const a = suggestTarget({ picks: "any", seed });
+    assert.ok(a >= 60 && a <= 400, `any -> ${a}`);
+  }
 });
 
 test("rule text", () => {
-  assert.equal(ruleText({ rule: "closest", target: 75 }), "Closest to 75% gets the remote.");
+  assert.equal(ruleText({ picks: 5, target: 50, priceIsRight: true }), "Pick exactly 5 films. Their scores add up to 50, without going over.");
+  assert.equal(ruleText({ picks: "any", target: 80, priceIsRight: false }), "Pick as many films as you want. Their scores add up to 80, closest wins, over or under.");
 });
 
-test("real dataset: 200 random spins all produce valid challenges", () => {
+test("share link round-trips and rejects tampering", () => {
+  assert.deepEqual(decodeRound(encodeRound(round), index), round);
+  const any = { ...round, picks: "any", priceIsRight: false };
+  assert.deepEqual(decodeRound(encodeRound(any), index), any);
+  assert.equal(decodeRound("k=actor&v=Brad+Pitt&e=any&t=150&n=99&p=1", index), null);
+  assert.equal(decodeRound("k=actor&v=Brad+Pitt&e=any&t=-5&n=2&p=1", index), null);
+  assert.equal(decodeRound("k=actor&v=Nobody&e=any&t=150&n=2&p=1", index), null);
+});
+
+test("real dataset: random categories always have a real portfolio", () => {
   const data = JSON.parse(readFileSync(new URL("../site/movies.json", import.meta.url)));
   const real = buildIndex(data.films, data.fame);
   const marquee = real.marqueeActors.slice(0, 40).map((e) => e.name);
@@ -74,14 +99,11 @@ test("real dataset: 200 random spins all produce valid challenges", () => {
   assert.ok(!marquee.includes("James Remar"), "character actors are not marquee");
   for (let seed = 1; seed <= 200; seed++) {
     for (const mode of ["surprise", "actor", "director", "genre"]) {
-      const c = makeChallenge(real, { seed, mode, era: "1980" });
-      assert.ok(!c.error, `seed ${seed} ${mode}: ${c.error}`);
-      const films = c.films.map((id) => real.byId.get(id));
-      assert.ok(films.every((f) => f.year >= 1980));
-      assert.equal(new Set(films.map((f) => f.score)).size, films.length, "distinct scores");
-      assert.ok(winnerOf(c, real));
+      const c = randomCategory(real, { seed, mode, era: "1980" });
+      assert.ok(c, `seed ${seed} ${mode}`);
+      const films = portfolio(real, c.kind, c.value, "1980");
+      assert.ok(films.length >= 8 && films.every((f) => f.year >= 1980));
     }
   }
-  const bp = makeChallenge(real, { seed: 42, name: "Brad Pitt" });
-  assert.equal(bp.kind, "actor");
+  assert.ok(portfolio(real, "actor", "Brad Pitt", "any").length >= 40, "full Brad Pitt filmography");
 });
