@@ -293,3 +293,4 @@ input::placeholder { color: #6f6352; }
   z-index: 10;
 }
 @media (prefers-reduced-motion: reduce) { .hf { animation: none; } }
+.ver { color: var(--muted); font-size: 12px; }
