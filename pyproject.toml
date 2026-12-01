@@ -1,0 +1,9 @@
+[project]
+name = "rotten-roulette"
+version = "0.1.0"
+description = "Movie-night picker for the crew, decided by Tomatometer"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.uv]
+package = false

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14110f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rotten Roulette">
+<title>Rotten Roulette</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header class="masthead">
+    <svg class="tomato" viewBox="0 0 64 64" aria-hidden="true"><use href="#tomato"/></svg>
+    <div>
+      <h1>Rotten Roulette</h1>
+      <p class="tag">Stop scrolling. Let the Tomatometer pick the movie.</p>
+    </div>
+  </header>
+
+  <section id="setup" class="panel">
+    <div class="field">
+      <span class="label">Spin on</span>
+      <div class="chips" data-group="mode">
+        <button class="chip on" data-v="surprise">Surprise me</button>
+        <button class="chip" data-v="actor">Actor</button>
+        <button class="chip" data-v="director">Director</button>
+        <button class="chip" data-v="genre">Genre</button>
+      </div>
+    </div>
+    <div class="field">
+      <span class="label">Nothing older than</span>
+      <div class="chips" data-group="era">
+        <button class="chip" data-v="any">Any era</button>
+        <button class="chip on" data-v="1980">1980</button>
+        <button class="chip" data-v="1990">1990</button>
+        <button class="chip" data-v="2000">2000</button>
+      </div>
+    </div>
+    <div class="field">
+      <label class="label" for="name">Or call your guy</label>
+      <input id="name" list="names" placeholder="Brad Pitt, Michael Mann..." autocomplete="off" autocapitalize="words">
+      <datalist id="names"></datalist>
+    </div>
+    <button id="spin" class="big" disabled>Loading the reels...</button>
+    <p id="error" class="error" hidden></p>
+  </section>
+
+  <section id="board" hidden>
+    <div class="ticket">
+      <span id="hl-label" class="label"></span>
+      <h2 id="hl-value"></h2>
+      <p id="rule" class="rule"></p>
+    </div>
+    <p id="hint" class="hint">Tap the one you think wins. Veto anything nobody will watch.</p>
+    <ol id="films" class="films"></ol>
+    <div id="actions" class="actions">
+      <button id="reveal" class="big">Reveal the scores</button>
+      <div class="row">
+        <button id="share" class="ghost">Send to the crew</button>
+        <button id="respin" class="ghost">Spin again</button>
+      </div>
+    </div>
+    <div id="verdict" class="verdict" hidden>
+      <span class="label">Tonight's feature</span>
+      <h2 id="v-title"></h2>
+      <p id="v-call"></p>
+      <div class="row">
+        <a id="v-watch" class="big link" target="_blank" rel="noopener">Where to stream it</a>
+      </div>
+      <div class="row">
+        <a id="v-rt" class="ghost link" target="_blank" rel="noopener">Rotten Tomatoes page</a>
+        <button id="again" class="ghost">New spin</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">Tomatometer scores from Rotten Tomatoes via Wikidata, snapshot <span id="built"></span>. Not affiliated with Rotten Tomatoes.</footer>
+</main>
+
+<div id="toast" class="toast" hidden></div>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="tomato" viewBox="0 0 64 64">
+    <circle cx="32" cy="36" r="24" fill="#e0362c"/>
+    <ellipse cx="23" cy="28" rx="6" ry="4" fill="#ff7a5c" opacity=".55"/>
+    <path d="M32 14 l-10 -4 6 8 -10 2 11 2 -3 8 6 -7 6 7 -3 -8 11 -2 -10 -2 6 -8z" fill="#4f9a3a"/>
+  </symbol>
+  <symbol id="splat" viewBox="0 0 64 64">
+    <path d="M32 8c4 9 9 4 12 1-1 8 5 11 13 9-6 6-3 11 3 16-8 1-9 6-6 14-7-4-11 0-14 8-3-8-8-11-15-6 2-8-1-12-10-13 7-4 7-10 1-16 8 2 12-1 11-9 3 4 7 6 5-4z" fill="#6aa33f"/>
+    <circle cx="27" cy="31" r="3" fill="#3f6b22"/><circle cx="38" cy="38" r="2" fill="#3f6b22"/>
+  </symbol>
+</svg>
+<script type="module" src="app.js"></script>
+</body>
+</html>
