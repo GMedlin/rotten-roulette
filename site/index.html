@@ -45,8 +45,10 @@
         <button class="chip" data-v="director">Director</button>
         <button class="chip" data-v="genre">Genre</button>
       </div>
-      <input id="name" list="names" placeholder="Or name your guy: Brad Pitt, Michael Mann..." autocomplete="off" autocapitalize="words">
-      <datalist id="names"></datalist>
+      <div class="search-wrap">
+        <input id="name" type="search" placeholder="Or search: Brad Pitt, Miyazaki, Western..." autocomplete="off" autocorrect="off" autocapitalize="words" enterkeyhint="search">
+        <ul id="suggest" class="suggest" hidden></ul>
+      </div>
     </div>
 
     <div class="field">
@@ -143,7 +145,7 @@
     </div>
   </section>
 
-  <footer class="foot">Tomatometer scores from Rotten Tomatoes via Wikidata, snapshot <span id="built"></span>. Not affiliated with Rotten Tomatoes.<br><strong class="ver">Version 2: Price Is Right</strong></footer>
+  <footer class="foot">Tomatometer scores from Rotten Tomatoes via Wikidata, snapshot <span id="built"></span>. Not affiliated with Rotten Tomatoes.<br><strong class="ver">Version 3: Search + animation</strong></footer>
 </main>
 
 <div id="toast" class="toast" hidden></div>

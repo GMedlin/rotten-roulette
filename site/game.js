@@ -86,6 +86,33 @@ export function kindOf(index, name) {
   return null;
 }
 
+export const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+// Autocomplete over actors, directors and genres. Every typed word must start a word
+// in the name ("miyaz", "hayao miy", "de niro"), accents ignored; best-known first.
+export function searchNames(index, query, limit = 8) {
+  const words = fold(query).split(/\s+/).filter(Boolean);
+  if (!words.length) return [];
+  const matches = (name) => {
+    const parts = fold(name).split(/[\s.\-']+/);
+    return words.every((w) => parts.some((p) => p.startsWith(w)));
+  };
+  const out = [];
+  for (const g of GUY_GENRES) if (matches(g)) out.push({ name: g, kind: "genre", rank: Infinity });
+  for (const [kind, m] of [["actor", index.actors], ["director", index.directors]]) {
+    for (const e of m.values()) {
+      if (e.films >= 3 && matches(e.name)) out.push({ name: e.name, kind, films: e.films, rank: e.fame * e.reach });
+    }
+  }
+  // Someone who acts and directs appears once, under whichever role has more films.
+  const best = new Map();
+  for (const o of out) {
+    const prev = best.get(o.name);
+    if (!prev || (o.films ?? 0) > (prev.films ?? 0)) best.set(o.name, o);
+  }
+  return [...best.values()].sort((a, b) => b.rank - a.rank).slice(0, limit);
+}
+
 export function randomCategory(index, { mode = "surprise", era = "1980", seed = newSeed() } = {}) {
   const rng = rngFrom(seed);
   for (let i = 0; i < 50; i++) {

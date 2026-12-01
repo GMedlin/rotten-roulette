@@ -28,8 +28,10 @@ BATCH = 300
 # Split by popularity band: one big query gets cut off by the endpoint's timeout
 # without an error, so the CSV just ends early.
 SCORE_QUERY = """
-SELECT ?film ?score ?rank ?when ?links WHERE {
-  ?film wdt:P31 wd:Q11424; wikibase:sitelinks ?links .
+SELECT DISTINCT ?film ?score ?rank ?when ?links WHERE {
+  # film, animated film, anime film, animated feature film: animation is not tagged plain "film"
+  VALUES ?type { wd:Q11424 wd:Q202866 wd:Q20650540 wd:Q29168811 }
+  ?film wdt:P31 ?type; wikibase:sitelinks ?links .
   FILTER(?links >= %d && ?links < %d)
   ?film p:P444 ?st . ?st ps:P444 ?score ; pq:P447 wd:Q105584 ; pq:P459 wd:Q108403393 ; wikibase:rank ?rank .
   OPTIONAL { ?st pq:P585 ?when }

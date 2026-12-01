@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   buildIndex, portfolio, randomCategory, suggestTarget, handReady, scoreHand, standings,
-  ruleText, encodeRound, decodeRound, kindOf,
+  ruleText, encodeRound, decodeRound, kindOf, searchNames,
 } from "../site/game.js";
 
 const tiny = [
@@ -106,4 +106,18 @@ test("real dataset: random categories always have a real portfolio", () => {
     }
   }
   assert.ok(portfolio(real, "actor", "Brad Pitt", "any").length >= 40, "full Brad Pitt filmography");
+});
+
+test("name search: partial, accent-blind, real people and genres", () => {
+  const data = JSON.parse(readFileSync(new URL("../site/movies.json", import.meta.url)));
+  const real = buildIndex(data.films, data.fame);
+  const first = (q) => searchNames(real, q)[0];
+  assert.deepEqual([first("miyaz").name, first("miyaz").kind], ["Hayao Miyazaki", "director"]);
+  assert.equal(first("hayao").name, "Hayao Miyazaki");
+  assert.equal(first("de niro").name, "Robert De Niro");
+  assert.equal(first("almodovar").name, "Pedro Almodóvar");
+  assert.equal(first("brad pi").name, "Brad Pitt");
+  assert.equal(first("west").kind, "genre");
+  assert.deepEqual(searchNames(real, "zzqx"), []);
+  assert.ok(portfolio(real, "director", "Hayao Miyazaki", "any").some((f) => f.title === "Spirited Away"), "animated films are in");
 });

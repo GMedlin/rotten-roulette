@@ -1,5 +1,5 @@
 import {
-  buildIndex, portfolio, kindOf, randomCategory, suggestTarget, handReady, standings,
+  buildIndex, portfolio, searchNames, fold, randomCategory, suggestTarget, handReady, standings,
   ruleText, headline, encodeRound, decodeRound, MAX_PICKS,
 } from "./game.js";
 
@@ -89,19 +89,54 @@ function renderSetup() {
 }
 
 function rollCategory() {
-  const typed = $("name").value.trim();
-  if (typed) {
-    const kind = kindOf(state.index, typed);
-    if (!kind) return showError(`No films found for "${typed}". Pick a name from the list.`);
-    if (portfolio(state.index, kind, typed, state.era).length === 0) {
-      return showError(`${typed} has nothing from ${state.era} on. Try "Any era".`);
-    }
-    state.cat = { kind, value: typed };
-  } else {
-    state.cat = randomCategory(state.index, { mode: state.mode, era: state.era });
-  }
+  $("name").value = "";
+  hideSuggest();
+  state.cat = randomCategory(state.index, { mode: state.mode, era: state.era });
   hideError();
   renderSetup();
+}
+
+// ---------- name search ----------
+
+function setEra(era) {
+  state.era = era;
+  for (const c of document.querySelectorAll('[data-group="era"] .chip')) c.classList.toggle("on", c.dataset.v === era);
+}
+
+function chooseName(hit) {
+  $("name").value = hit.name;
+  hideSuggest();
+  $("name").blur();
+  // A name with nothing in the chosen era (Miyazaki before 1980, say) opens up to any era.
+  if (portfolio(state.index, hit.kind, hit.name, state.era).length === 0) {
+    setEra("any");
+    toast("Opened it up to any era.");
+  }
+  state.cat = { kind: hit.kind, value: hit.name };
+  hideError();
+  renderSetup();
+}
+
+function hideSuggest() { $("suggest").hidden = true; }
+
+function renderSuggest() {
+  const q = $("name").value.trim();
+  const list = $("suggest");
+  list.replaceChildren();
+  if (q.length < 2) return hideSuggest();
+  const hits = searchNames(state.index, q);
+  if (!hits.length) {
+    list.append(el("li", "none", "No actor, director or genre by that name."));
+  }
+  for (const hit of hits) {
+    const li = el("li", "hit");
+    li.append(el("span", "hit-name", hit.name),
+      el("span", "hit-kind", hit.kind === "genre" ? "Genre" : `${hit.kind === "actor" ? "Actor" : "Director"} · ${hit.films} films`));
+    // pointerdown beats the input's blur, so the tap lands before the list hides
+    li.addEventListener("pointerdown", (ev) => { ev.preventDefault(); chooseName(hit); });
+    list.append(li);
+  }
+  list.hidden = false;
 }
 
 function rollTarget() {
@@ -162,11 +197,11 @@ function beginTurn() {
 }
 
 function renderCatalog() {
-  const q = $("search").value.trim().toLowerCase();
+  const q = fold($("search").value.trim());
   const list = $("catalog");
   list.replaceChildren();
   for (const f of state.films) {
-    if (q && !f.title.toLowerCase().includes(q)) continue;
+    if (q && !fold(f.title).includes(q)) continue;
     const picked = state.hand.includes(f.id);
     const li = el("li", picked ? "pickable picked" : "pickable");
     const box = el("span", "box", picked ? "IN" : "");
@@ -318,13 +353,19 @@ function wire() {
       if (!b) return;
       for (const c of group.children) c.classList.toggle("on", c === b);
       state[group.dataset.group] = b.dataset.v;
-      if (group.dataset.group === "mode") { $("name").value = ""; rollCategory(); }
+      if (group.dataset.group === "mode") rollCategory();
       else renderSetup();
     });
   }
   $("roll-cat").addEventListener("click", rollCategory);
-  $("name").addEventListener("change", () => { if ($("name").value.trim()) rollCategory(); });
-  $("name").addEventListener("keydown", (ev) => { if (ev.key === "Enter") rollCategory(); });
+  $("name").addEventListener("input", renderSuggest);
+  $("name").addEventListener("focus", renderSuggest);
+  $("name").addEventListener("blur", () => setTimeout(hideSuggest, 150));
+  $("name").addEventListener("keydown", (ev) => {
+    if (ev.key !== "Enter") return;
+    const [first] = searchNames(state.index, $("name").value.trim(), 1);
+    if (first) chooseName(first);
+  });
   $("roll-target").addEventListener("click", rollTarget);
   $("target").addEventListener("input", renderSetup);
   $("picks-down").addEventListener("click", () => { state.picks = Math.max(1, state.picks - 1); renderSetup(); });
@@ -362,8 +403,6 @@ async function main() {
   const data = await (await fetch("movies.json")).json();
   state.index = buildIndex(data.films, data.fame);
   $("built").textContent = data.built;
-  const dl = $("names");
-  for (const n of state.index.names) dl.append(new Option(n));
   const shared = location.search ? decodeRound(location.search.slice(1), state.index) : null;
   if (shared) applyRound(shared);
   else { rollCategory(); rollTarget(); }
