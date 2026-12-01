@@ -6,7 +6,7 @@ Static site, no server, no accounts, nothing stored. Hosted on GitHub Pages from
 
 - Data: `python3 build/fetch_movies.py` rebuilds `site/movies.json` from Wikidata (Rotten Tomatoes Tomatometer, method Q108403393). Stdlib only; raw results cache in `build/cache/` (gitignored, delete it to refresh).
 - Logic: `site/game.js` is pure (no DOM); `site/app.js` is the UI.
-- Test: `node --test tests/` (also runs in the deploy workflow).
+- Test: `node --test tests/*.test.mjs` (also runs in the deploy workflow).
 - Local: `cd site && python3 -m http.server 8765 --bind 127.0.0.1`.
 
 Rules:
