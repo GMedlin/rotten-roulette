@@ -4,6 +4,16 @@ Movie-night picker for Garett's Arkansas-trip crew, played Price Is Right style:
 
 Multiplayer is pass-one-phone (names kept in localStorage). A share link carries the round setup so each player can play it on their own phone. Live rooms that every phone joins need shared state, so they need a server; not built.
 
+## Game variants
+
+Each game is its own page under `site/` with its own JS, CSS, data file, build script and test file, linked from the `.games` nav. A variant may import from `site/game.js` but never changes it or another variant's files. Sports pages carry no league or team logos and state they are not affiliated with the league.
+
+<!-- SALARY-BULLET: the NBA salary session replaces this comment with its one-line bullet -->
+- Movies: `index.html`, `app.js`, `game.js`, `movies.json`.
+<!-- FANTASY-BULLET: the NBA fantasy session replaces this comment with its one-line bullet -->
+
+## Site
+
 Static site, no server, no accounts, nothing stored. Hosted on GitHub Pages from `site/` by `.github/workflows/pages.yml` on every push to `main`.
 
 - Data: `python3 build/fetch_movies.py` rebuilds `site/movies.json` from Wikidata (Rotten Tomatoes Tomatometer, method Q108403393). Stdlib only; raw results cache in `build/cache/` (gitignored, delete it to refresh).

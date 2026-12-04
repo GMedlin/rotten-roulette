@@ -47,6 +47,20 @@ h1 {
 }
 .tag { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
 
+/* Game switcher: hidden until a second game page exists */
+.games { display: flex; gap: 8px; margin: -6px 0 16px; flex-wrap: wrap; }
+.games:not(:has(a + a)) { display: none; }
+.games a {
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  color: var(--cream);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 14px;
+  text-decoration: none;
+}
+.games a.on { background: var(--red); border-color: var(--red); color: #fff; font-weight: 800; }
+
 .panel, .ticket, .verdict {
   background: var(--panel);
   border: 1px solid var(--line);
