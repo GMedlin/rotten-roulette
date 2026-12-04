@@ -15,7 +15,10 @@ Registry: rotten-roulette/version-1
 ## NBA Salary variant (worktree session nba-salary)
 
 Brief: `docs/briefs/nba-salary.md`
-Status: launched 2026-12-03
+Status: live 2026-12-03 at https://gmedlin.github.io/rotten-roulette/salary.html (NBA Salaries version 1).
+Data: Basketball-Reference team-season pages, 1990-91 to 2025-26 (1,128 pages, cached in `build/cache/nba/`); 956-1,203 players per decade, at least 169 at each position, 0.27 MB. The 1980s are out (3 of ~500 rostered players had a salary in 1980-81 and 1981-82). Spot checks match: Jordan $33.14M 1997-98, Ewing $20.5M 1997-98, Garnett $28M 2003-04, Kobe $30.45M 2013-14, Curry $59.6M and LeBron $52.6M 2025-26. Basketball-Reference blocks past 20 requests a minute; the build runs at one page every 4.5s and stops on the first 429.
+Checked: 21 tests (8 salary); a 2-player, 2-round match played at 390px on real data (setup from a share link, search and position filter, swap toast, reveal, bust, all-bust round, final scoreboard, reload mid-match), no console errors.
+Dice target: 5 x a salary between the decade's 70th and 95th percentile (the brief's 30th-80th gave $2-15M in the 1990s, five bench contracts).
 
 ## NBA Fantasy variant (worktree session nba-fantasy)
 

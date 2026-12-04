@@ -8,7 +8,7 @@ Multiplayer is pass-one-phone (names kept in localStorage). A share link carries
 
 Each game is its own page under `site/` with its own JS, CSS, data file, build script and test file, linked from the `.games` nav. A variant may import from `site/game.js` but never changes it or another variant's files. Sports pages carry no league or team logos and state they are not affiliated with the league.
 
-<!-- SALARY-BULLET: the NBA salary session replaces this comment with its one-line bullet -->
+- NBA Salaries: `salary.html`, `salary.js`, `salary-game.js`, `salary.css`, `nba-salaries.json`; build with `python3 build/fetch_nba_salaries.py` (Basketball-Reference team pages, cached in `build/cache/nba/`, about an hour cold at 19 requests a minute); tests in `tests/salary.test.mjs`.
 - Movies: `index.html`, `app.js`, `game.js`, `movies.json`.
 - NBA Fantasy: `fantasy.html`, `fantasy.js` (UI), `fantasy-game.js` (pure logic), `fantasy.css`, `nba-stats.json`; data from Basketball-Reference via `python3 build/fetch_nba_stats.py` (polite 15 a minute, cached in `build/cache/bref/`); tests in `tests/fantasy.test.mjs`.
 
