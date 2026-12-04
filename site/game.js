@@ -4,7 +4,7 @@
 // scores, a pick count (exact number or "any"), and Price Is Right rules
 // (over the target busts). Every player picks from the full portfolio.
 
-export const GUY_GENRES = [
+export const GENRES = [
   "Action", "War", "Western", "Heist", "Crime", "Martial Arts", "Buddy Movie", "Spy",
   "Sports", "Boxing", "Gangster", "Disaster", "Sci-Fi", "Comedy", "Superhero",
   "Post-Apocalyptic", "Zombie", "Monster", "Horror", "Action Thriller", "Crime Thriller",
@@ -82,7 +82,7 @@ export function portfolio(index, kind, value, era = "any") {
 export function kindOf(index, name) {
   if (index.actors.has(name)) return "actor";
   if (index.directors.has(name)) return "director";
-  if (GUY_GENRES.includes(name)) return "genre";
+  if (GENRES.includes(name)) return "genre";
   return null;
 }
 
@@ -98,7 +98,7 @@ export function searchNames(index, query, limit = 8) {
     return words.every((w) => parts.some((p) => p.startsWith(w)));
   };
   const out = [];
-  for (const g of GUY_GENRES) if (matches(g)) out.push({ name: g, kind: "genre", rank: Infinity });
+  for (const g of GENRES) if (matches(g)) out.push({ name: g, kind: "genre", rank: Infinity });
   for (const [kind, m] of [["actor", index.actors], ["director", index.directors]]) {
     for (const e of m.values()) {
       if (e.films >= 3 && matches(e.name)) out.push({ name: e.name, kind, films: e.films, rank: e.fame * e.reach });
@@ -120,7 +120,7 @@ export function randomCategory(index, { mode = "surprise", era = "1980", seed = 
     let value;
     if (kind === "actor") value = weightedPick(rng, index.marqueeActors, (e) => Math.sqrt(e.fame)).name;
     else if (kind === "director") value = weightedPick(rng, index.marqueeDirectors, (e) => Math.sqrt(e.fame)).name;
-    else value = pick(rng, GUY_GENRES);
+    else value = pick(rng, GENRES);
     if (portfolio(index, kind, value, era).length >= 8) return { kind, value };
   }
   return null;
@@ -160,6 +160,53 @@ export function standings(index, round, players) {
   return { rows, winners: rows.filter((r) => key(r) === best).map((r) => r.name), allBust };
 }
 
+// ---------- matches: several rounds, running score ----------
+// Round winner gets 1 point; landing dead on the target (no bust) earns a bonus point.
+// `hands` keeps every film each player played so the champion picks from all of them.
+
+export const MAX_ROUNDS = 10;
+
+export function newMatch(rounds) {
+  return { rounds, played: 0, scores: {}, hands: {} };
+}
+
+export function roundPoints(result) {
+  const pts = {};
+  for (const r of result.rows) {
+    if (!result.winners.includes(r.name)) continue;
+    pts[r.name] = 1 + (r.off === 0 && !r.bust ? 1 : 0);
+  }
+  return pts;
+}
+
+export function recordRound(match, result) {
+  const scores = { ...match.scores };
+  const hands = { ...match.hands };
+  for (const r of result.rows) {
+    scores[r.name] = scores[r.name] ?? 0;
+    hands[r.name] = [...new Set([...(hands[r.name] || []), ...r.hand])];
+  }
+  const pts = roundPoints(result);
+  for (const [name, p] of Object.entries(pts)) scores[name] += p;
+  return { ...match, played: match.played + 1, scores, hands, last: pts };
+}
+
+export const matchOver = (match) => match.played >= match.rounds;
+
+// Best-first [{ name, points }], and the names sharing the top score.
+export function matchTable(match) {
+  const table = Object.entries(match.scores).map(([name, points]) => ({ name, points }))
+    .sort((a, b) => b.points - a.points || a.name.localeCompare(b.name));
+  const top = table.length ? table[0].points : 0;
+  return { table, leaders: table.filter((r) => r.points === top).map((r) => r.name) };
+}
+
+export function validMatch(m) {
+  return !!m && Number.isInteger(m.rounds) && m.rounds >= 2 && m.rounds <= MAX_ROUNDS
+    && Number.isInteger(m.played) && m.played >= 0 && m.played < m.rounds
+    && m.scores && typeof m.scores === "object" && m.hands && typeof m.hands === "object";
+}
+
 export function ruleText(round) {
   const count = round.picks === "any" ? "as many films as you want" : `exactly ${round.picks} film${round.picks === 1 ? "" : "s"}`;
   const how = round.priceIsRight ? "without going over" : "closest wins, over or under";
@@ -173,7 +220,7 @@ export function headline(round) {
   return { label: "Genre", value: `${round.value}${era}` };
 }
 
-// Share links carry the round setup; each guy picks on his own phone.
+// Share links carry the round setup; each player picks on their own phone.
 export function encodeRound(r) {
   return new URLSearchParams({
     k: r.kind, v: r.value, e: r.era, t: String(r.target), n: String(r.picks), p: r.priceIsRight ? "1" : "0",

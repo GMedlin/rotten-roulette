@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import {
   buildIndex, portfolio, randomCategory, suggestTarget, handReady, scoreHand, standings,
   ruleText, encodeRound, decodeRound, kindOf, searchNames,
+  newMatch, roundPoints, recordRound, matchOver, matchTable, validMatch,
 } from "../site/game.js";
 
 const tiny = [
@@ -120,4 +121,30 @@ test("name search: partial, accent-blind, real people and genres", () => {
   assert.equal(first("west").kind, "genre");
   assert.deepEqual(searchNames(real, "zzqx"), []);
   assert.ok(portfolio(real, "director", "Hayao Miyazaki", "any").some((f) => f.title === "Spirited Away"), "animated films are in");
+});
+
+test("match: winner gets 1, dead on gets 2, ties both score, champion picks from all hands", () => {
+  const r = { ...round, target: 155 };
+  // Ann hits 155 dead on; Bo is under.
+  const res1 = standings(index, r, [{ name: "Ann", hand: ["Q1", "Q2"] }, { name: "Bo", hand: ["Q1", "Q3"] }]);
+  assert.deepEqual(roundPoints(res1), { Ann: 2 });
+  let m = recordRound(newMatch(3), res1);
+  assert.deepEqual(m.scores, { Ann: 2, Bo: 0 });
+  assert.equal(matchOver(m), false);
+  assert.ok(validMatch(m));
+  // Tie: both play the same hand, under the target.
+  const res2 = standings(index, { ...round, target: 200 }, [{ name: "Ann", hand: ["Q3", "Q5"] }, { name: "Bo", hand: ["Q3", "Q5"] }]);
+  assert.deepEqual(roundPoints(res2), { Ann: 1, Bo: 1 });
+  m = recordRound(m, res2);
+  // Everyone busts: smallest bust still takes the round's point.
+  const res3 = standings(index, { ...round, target: 100 }, [{ name: "Ann", hand: ["Q1", "Q2"] }, { name: "Bo", hand: ["Q1", "Q3"] }]);
+  assert.deepEqual(roundPoints(res3), { Bo: 1 });
+  m = recordRound(m, res3);
+  assert.equal(matchOver(m), true);
+  assert.equal(validMatch(m), false); // a finished match is not resumed
+  assert.deepEqual(matchTable(m).table, [{ name: "Ann", points: 3 }, { name: "Bo", points: 2 }]);
+  assert.deepEqual(matchTable(m).leaders, ["Ann"]);
+  assert.deepEqual(m.hands.Ann.sort(), ["Q1", "Q2", "Q3", "Q5"]);
+  assert.equal(validMatch({ rounds: 1, played: 0, scores: {}, hands: {} }), false);
+  assert.equal(validMatch(null), false);
 });

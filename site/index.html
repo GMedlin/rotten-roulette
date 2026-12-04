@@ -28,7 +28,14 @@
 
   <!-- Setup -->
   <section id="setup" class="panel">
-    <p id="from-link" class="hint" hidden>One of the guys sent this round. Add your names and start.</p>
+    <p id="from-link" class="hint" hidden>Someone in the crew sent this round. Add your names and start.</p>
+    <div id="match-card" class="match-card" hidden>
+      <div class="match-head">
+        <span id="m-label" class="label"></span>
+        <button id="end-match" class="ghost small">End match</button>
+      </div>
+      <ol id="m-board" class="scoreboard"></ol>
+    </div>
     <div class="field">
       <span class="label">The lineup</span>
       <div class="category">
@@ -70,13 +77,23 @@
         </div>
       </div>
       <div class="field">
-        <span class="label">Films per guy</span>
+        <span class="label">Films per player</span>
         <div class="stepper">
           <button id="picks-down" class="ghost small" aria-label="Fewer">-</button>
           <span id="picks" class="count">5</span>
           <button id="picks-up" class="ghost small" aria-label="More">+</button>
         </div>
       </div>
+    </div>
+
+    <div id="rounds-field" class="field">
+      <span class="label">Rounds</span>
+      <div class="stepper rounds">
+        <button id="rounds-down" class="ghost small" aria-label="Fewer rounds">-</button>
+        <span id="rounds" class="count">1</span>
+        <button id="rounds-up" class="ghost small" aria-label="More rounds">+</button>
+      </div>
+      <p id="rounds-note" class="sub"></p>
     </div>
 
     <div class="field toggles">
@@ -135,6 +152,7 @@
       <span class="label" id="w-label"></span>
       <h2 id="w-name"></h2>
       <p id="w-line"></p>
+      <ol id="w-board" class="scoreboard" hidden></ol>
       <div id="w-choose" class="choose"></div>
       <div id="w-links" hidden>
         <h3 id="w-title" class="feature"></h3>
@@ -145,7 +163,7 @@
     </div>
   </section>
 
-  <footer class="foot">Tomatometer scores from Rotten Tomatoes via Wikidata, snapshot <span id="built"></span>. Not affiliated with Rotten Tomatoes.<br><strong class="ver">Version 3: Search + animation</strong></footer>
+  <footer class="foot">Tomatometer scores from Rotten Tomatoes via Wikidata, snapshot <span id="built"></span>. Not affiliated with Rotten Tomatoes.<br><strong class="ver">Version 4: Matches + scoreboard</strong></footer>
 </main>
 
 <div id="toast" class="toast" hidden></div>

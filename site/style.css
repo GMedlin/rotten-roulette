@@ -314,3 +314,31 @@ input::placeholder { color: #6f6352; }
 .hit-name { font-weight: 800; }
 .hit-kind { color: var(--muted); font-size: 12px; white-space: nowrap; }
 .suggest .none { padding: 11px 10px; color: var(--muted); }
+
+/* Match scoreboard */
+.stepper.rounds { max-width: 50%; }
+#rounds-note { margin: 6px 0 0; }
+.match-card {
+  border: 2px dashed var(--gold);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  background: linear-gradient(180deg, #2a1d14, var(--panel));
+}
+.match-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.match-head .label { margin: 0; }
+.scoreboard { list-style: none; padding: 0; margin: 10px 0 4px; display: grid; gap: 6px; text-align: left; }
+.scoreboard li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel-2);
+}
+.scoreboard li.lead { border-color: var(--gold); }
+.sb-name { flex: 1; font-weight: 800; overflow-wrap: anywhere; }
+.sb-gain { color: var(--green); font-weight: 800; font-size: 14px; }
+.sb-pts { font-family: var(--display); font-size: 26px; line-height: 1; min-width: 2ch; text-align: right; color: var(--gold); }
+#w-board { margin-bottom: 14px; }

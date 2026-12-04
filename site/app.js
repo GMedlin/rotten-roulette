@@ -1,13 +1,15 @@
 import {
   buildIndex, portfolio, searchNames, fold, randomCategory, suggestTarget, handReady, standings,
   ruleText, headline, encodeRound, decodeRound, MAX_PICKS,
+  MAX_ROUNDS, newMatch, recordRound, matchOver, matchTable, validMatch,
 } from "./game.js";
 
 const $ = (id) => document.getElementById(id);
 const PLAYERS_KEY = "rr.players";
+const MATCH_KEY = "rr.match";
 const state = {
-  index: null, mode: "surprise", era: "1980", cat: null, picks: 5,
-  players: loadPlayers(), round: null, turn: 0, hands: [], hand: [], films: [],
+  index: null, mode: "surprise", era: "1980", cat: null, picks: 5, rounds: 1,
+  players: loadPlayers(), match: loadMatch(), round: null, turn: 0, hands: [], hand: [], films: [],
 };
 
 const BUST_LINES = ["BUST. Sit down.", "BUST. Bob Barker is disappointed.", "BUST. Too greedy."];
@@ -22,6 +24,37 @@ function loadPlayers() {
   return [];
 }
 const savePlayers = () => localStorage.setItem(PLAYERS_KEY, JSON.stringify(state.players));
+
+// A match survives a reload (phones drop background tabs mid-night).
+function loadMatch() {
+  try {
+    const m = JSON.parse(localStorage.getItem(MATCH_KEY));
+    if (validMatch(m)) return m;
+  } catch { /* none saved */ }
+  return null;
+}
+function saveMatch() {
+  try {
+    if (state.match && !matchOver(state.match)) localStorage.setItem(MATCH_KEY, JSON.stringify(state.match));
+    else localStorage.removeItem(MATCH_KEY);
+  } catch { /* storage blocked: the match just won't survive a reload */ }
+}
+const roundOf = (m) => `Round ${m.played + 1} of ${m.rounds}`;
+
+function renderBoard(list, match, pts = {}) {
+  list.replaceChildren();
+  const { table, leaders } = matchTable(match);
+  const names = new Set(table.map((r) => r.name));
+  for (const name of state.players) if (!names.has(name)) table.push({ name, points: 0 });
+  for (const r of table) {
+    const li = el("li", leaders.includes(r.name) && r.points > 0 ? "lead" : null);
+    li.append(el("span", "sb-name", r.name));
+    if (pts[r.name]) li.append(el("span", "sb-gain", `+${pts[r.name]}`));
+    li.append(el("span", "sb-pts", String(r.points)));
+    list.append(li);
+  }
+  if (!table.length) list.append(el("li", "sub", "No points yet."));
+}
 
 function el(tag, cls, text) {
   const e = document.createElement(tag);
@@ -75,6 +108,17 @@ function renderSetup() {
   $("picks").textContent = $("any").checked ? "Any" : String(state.picks);
   $("picks-down").disabled = $("any").checked || state.picks <= 1;
   $("picks-up").disabled = $("any").checked || state.picks >= MAX_PICKS;
+  const m = state.match;
+  $("match-card").hidden = !m;
+  $("rounds-field").hidden = !!m;
+  if (m) {
+    $("m-label").textContent = `Match: ${roundOf(m)}`;
+    renderBoard($("m-board"), m);
+  }
+  $("rounds").textContent = String(state.rounds);
+  $("rounds-down").disabled = state.rounds <= 1;
+  $("rounds-up").disabled = state.rounds >= MAX_ROUNDS;
+  $("rounds-note").textContent = state.rounds === 1 ? "One and done." : "Round wins are 1 point, dead on is 2. Most points picks the movie.";
   const players = $("players");
   players.replaceChildren();
   for (const [i, name] of state.players.entries()) {
@@ -86,6 +130,7 @@ function renderSetup() {
   if (!state.players.length) players.append(el("span", "sub", "Just you for now. Add the crew to pass the phone."));
   const r = readRound();
   $("rule-preview").textContent = r.target > 0 ? ruleText(r) : "Set a target total.";
+  $("start").textContent = m ? `Start ${roundOf(m).toLowerCase()}` : state.rounds > 1 ? `Start the match (${state.rounds} rounds)` : "Start the round";
 }
 
 function rollCategory() {
@@ -148,7 +193,7 @@ function addPlayer() {
   const name = $("new-player").value.trim().slice(0, 20);
   if (!name) return;
   if (state.players.includes(name)) return toast(`${name} is already in.`);
-  if (state.players.length >= 12) return toast("Twelve guys max.");
+  if (state.players.length >= 12) return toast("Twelve players max.");
   state.players.push(name);
   savePlayers();
   $("new-player").value = "";
@@ -164,9 +209,11 @@ function start() {
   if (r.target < 1 || r.target > 1000) return showError("Target total has to be between 1 and 1000.");
   const films = portfolio(state.index, r.kind, r.value, r.era);
   if (r.picks !== "any" && films.length < r.picks) {
-    return showError(`Only ${films.length} films in this lineup. Lower the films per guy.`);
+    return showError(`Only ${films.length} films in this lineup. Lower the films per player.`);
   }
   hideError();
+  if (!state.match && state.rounds > 1) state.match = newMatch(state.rounds);
+  saveMatch();
   state.round = r;
   state.films = films;
   state.turn = 0;
@@ -181,7 +228,7 @@ const playerNames = () => (state.players.length ? state.players : ["You"]);
 
 function setTicket(prefix, r) {
   const hl = headline(r);
-  $(`${prefix}-label`).textContent = hl.label;
+  $(`${prefix}-label`).textContent = state.match ? `${roundOf(state.match)} · ${hl.label}` : hl.label;
   $(`${prefix}-value`).textContent = hl.value;
   $(`${prefix}-rule`).textContent = ruleText(r);
 }
@@ -298,6 +345,7 @@ async function runReveal() {
 function showVerdict(result) {
   const solo = state.hands.length === 1;
   const winners = result.winners;
+  if (state.match) return showMatchVerdict(result, solo);
   $("w-label").textContent = solo ? "Your total" : winners.length > 1 ? "Dead heat" : "Winner";
   const row = result.rows[0];
   if (solo) {
@@ -307,15 +355,52 @@ function showVerdict(result) {
   }
   $("w-line").textContent = (result.allBust && !solo ? "Everybody busted, so the smallest bust takes it. " : "")
     + (winners.length > 1 ? "Tied. Either of you picks from your hand." : line(WIN_LINES));
+  $("w-board").hidden = true;
+  $("again").textContent = "New round";
+  offerFilms([...new Set(result.rows.filter((r) => winners.includes(r.name)).flatMap((r) => r.hand))]);
+  finishVerdict();
+}
+
+function showMatchVerdict(result, solo) {
+  const m = recordRound(state.match, result);
+  state.match = m;
+  saveMatch();
+  const over = matchOver(m);
+  const { leaders } = matchTable(m);
+  const bustNote = result.allBust && !solo ? "Everybody busted, so the smallest bust takes it. " : "";
+  const gained = Object.entries(m.last).map(([n, p]) => `${n} +${p}`).join(", ");
+  renderBoard($("w-board"), m, m.last);
+  $("w-board").hidden = false;
+  if (!over) {
+    $("w-label").textContent = `Round ${m.played} of ${m.rounds}: ${result.winners.length > 1 ? "dead heat" : "winner"}`;
+    $("w-name").textContent = result.winners.join(" & ");
+    $("w-line").textContent = `${bustNote}${gained}.`;
+    $("again").textContent = `Next round (${m.played + 1} of ${m.rounds})`;
+    offerFilms([]);
+  } else {
+    $("w-label").textContent = leaders.length > 1 ? "Match tied" : "Match champion";
+    $("w-name").textContent = leaders.join(" & ");
+    $("w-line").textContent = `${bustNote}Last round: ${gained}. `
+      + (leaders.length > 1 ? "Tied on points. Either of you picks from any film you played tonight." : "Pick tonight's movie from any film you played tonight.");
+    $("again").textContent = "New match";
+    offerFilms([...new Set(leaders.flatMap((n) => m.hands[n] || []))]);
+  }
+  finishVerdict();
+}
+
+function offerFilms(ids) {
   const choose = $("w-choose");
   choose.replaceChildren();
-  const ids = [...new Set(result.rows.filter((r) => winners.includes(r.name)).flatMap((r) => r.hand))];
+  choose.hidden = !ids.length;
   for (const id of ids) {
     const f = state.index.byId.get(id);
     const b = el("button", "ghost pickfilm", `${f.title} (${f.year})`);
     b.addEventListener("click", () => chooseFeature(f, b));
     choose.append(b);
   }
+}
+
+function finishVerdict() {
   $("w-links").hidden = true;
   $("verdict").hidden = false;
   $("verdict").scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -372,6 +457,9 @@ function wire() {
   $("picks-up").addEventListener("click", () => { state.picks = Math.min(MAX_PICKS, state.picks + 1); renderSetup(); });
   $("any").addEventListener("change", renderSetup);
   $("pir").addEventListener("change", renderSetup);
+  $("rounds-down").addEventListener("click", () => { state.rounds = Math.max(1, state.rounds - 1); renderSetup(); });
+  $("rounds-up").addEventListener("click", () => { state.rounds = Math.min(MAX_ROUNDS, state.rounds + 1); renderSetup(); });
+  $("end-match").addEventListener("click", () => { state.match = null; saveMatch(); toast("Match ended."); renderSetup(); });
   $("add-player").addEventListener("click", addPlayer);
   $("new-player").addEventListener("keydown", (ev) => { if (ev.key === "Enter") addPlayer(); });
   $("start").addEventListener("click", start);
@@ -382,6 +470,8 @@ function wire() {
   $("again").addEventListener("click", () => {
     history.replaceState(null, "", location.pathname);
     $("from-link").hidden = true;
+    if (state.match && matchOver(state.match)) state.match = null;
+    else if (state.match) { rollCategory(); rollTarget(); } // fresh lineup each match round
     renderSetup();
     show("setup");
   });
@@ -408,7 +498,6 @@ async function main() {
   else { rollCategory(); rollTarget(); }
   $("roll-cat").disabled = false;
   $("start").disabled = false;
-  $("start").textContent = "Start the round";
   renderSetup();
 }
 
