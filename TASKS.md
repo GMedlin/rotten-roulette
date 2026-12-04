@@ -20,7 +20,8 @@ Status: launched 2026-12-03
 ## NBA Fantasy variant (worktree session nba-fantasy)
 
 Brief: `docs/briefs/nba-fantasy.md`
-Status: in progress 2026-12-03. Page, logic, tests and a 2-player 2-round match at 390px work on 1950s data. Basketball-Reference rate-limited the fetch at 1957-58 (Retry-After 57 min); the build resumes at 15 requests a minute after the cool-down, then the spin reserve gets tuned to the full data before push.
+Status: live 2026-12-03 at https://gmedlin.github.io/rotten-roulette/fantasy.html (pending deploy check). Data: Basketball-Reference tables via the sumitrodatta/bball-reference-datasets CSVs (scraping B-Ref directly hit its hour-long rate-limit lock), 1950-51 to 2025-26, 8,777 player lines in 220 team-decades, 170 spinnable. Cap $100/$120/$150 (default $120), price = PRA + PRA^2/100, $14 held back per open slot so every spin has a legal pick (no-dead-end test: 25k+ drafts, all fill orders). 9 fantasy tests; a 2-player 2-round match played headless at 390px with no console errors.
+Open: the same person can land twice in a lineup as two different team-decade lines at two positions (allowed to keep the no-dead-end guarantee; rare). Wilt's 1960s lines ($93-$126) never fit any cap.
 
 ## Later (feedback-driven)
 

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14110f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Fantasy Draft">
+<title>Fantasy Draft - Rotten Roulette</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fantasy.css">
+</head>
+<body>
+<main id="app">
+  <header class="masthead">
+    <svg class="ball" viewBox="0 0 64 64" aria-hidden="true">
+      <circle cx="32" cy="32" r="26" fill="#e07a2c"/>
+      <path d="M6 32h52M32 6v52M13 13c9 8 9 30 0 38M51 13c-9 8-9 30 0 38" fill="none" stroke="#2a1608" stroke-width="2.5"/>
+    </svg>
+    <div>
+      <h1>Fantasy Draft</h1>
+      <p class="tag">Spin a team and a decade. Draft five under the cap. Simulate 82 games.</p>
+    </div>
+  </header>
+
+  <nav class="games" aria-label="Games">
+    <a href="./">Movies</a>
+    <a href="fantasy.html" class="on" aria-current="page">NBA Fantasy</a>
+  </nav>
+
+  <!-- Setup -->
+  <section id="setup" class="panel">
+    <p id="from-link" class="hint" hidden>Someone in the crew sent this draft. Same spins, same order. Add your names and start.</p>
+    <div id="match-card" class="match-card" hidden>
+      <div class="match-head">
+        <span id="m-label" class="label"></span>
+        <button id="end-match" class="ghost small">End match</button>
+      </div>
+      <ol id="m-board" class="scoreboard"></ol>
+    </div>
+
+    <div class="field">
+      <span class="label">Salary cap</span>
+      <div class="chips" data-group="budget">
+        <button class="chip" data-v="100">$100</button>
+        <button class="chip on" data-v="120">$120</button>
+        <button class="chip" data-v="150">$150</button>
+      </div>
+      <p class="sub">Prices come from each player's points + rebounds + assists per game with that team in that decade. Five stars never fit.</p>
+    </div>
+
+    <div class="field">
+      <span class="label">Respins per player</span>
+      <div class="chips" data-group="respins">
+        <button class="chip" data-v="0">None</button>
+        <button class="chip on" data-v="1">1</button>
+        <button class="chip" data-v="2">2</button>
+      </div>
+      <p class="sub">A respin skips to the next spin in the shared queue, so everyone still faces the same teams in the same order.</p>
+    </div>
+
+    <div id="rounds-field" class="field">
+      <span class="label">Rounds</span>
+      <div class="stepper rounds">
+        <button id="rounds-down" class="ghost small" aria-label="Fewer rounds">-</button>
+        <span id="rounds" class="count">1</span>
+        <button id="rounds-up" class="ghost small" aria-label="More rounds">+</button>
+      </div>
+      <p id="rounds-note" class="sub"></p>
+    </div>
+
+    <div class="field">
+      <span class="label">Who's playing (pass the phone)</span>
+      <div id="players" class="chips"></div>
+      <div class="stepper add">
+        <input id="new-player" placeholder="Add a name" autocomplete="off" autocapitalize="words">
+        <button id="add-player" class="ghost small">Add</button>
+      </div>
+    </div>
+
+    <p id="rule-preview" class="rule-preview"></p>
+    <button id="start" class="big" disabled>Loading the rosters...</button>
+    <button id="share" class="ghost wide">Send this draft to the crew</button>
+    <p id="error" class="error" hidden></p>
+  </section>
+
+  <!-- A player's draft -->
+  <section id="draft" hidden>
+    <div class="ticket">
+      <span id="d-label" class="label"></span>
+      <h2 id="d-player"></h2>
+      <p id="d-rule" class="rule"></p>
+    </div>
+    <ol id="slots" class="slots"></ol>
+    <div id="spin" class="spin">
+      <span id="spin-label" class="label"></span>
+      <strong id="spin-team"></strong>
+      <span id="spin-note" class="sub"></span>
+    </div>
+    <ul id="roster" class="catalog roster"></ul>
+    <div class="tray">
+      <span id="cap-left"></span>
+      <button id="respin" class="ghost small">Respin</button>
+      <button id="pick" class="big slim" disabled>Pick one</button>
+    </div>
+  </section>
+
+  <!-- Hand-off between players -->
+  <section id="handoff" class="panel center" hidden>
+    <span class="label">No peeking</span>
+    <h2 id="h-next" class="huge"></h2>
+    <p class="hint">Hand the phone over. Lineups so far stay hidden.</p>
+    <button id="ready" class="big"></button>
+  </section>
+
+  <!-- Reveal -->
+  <section id="reveal" hidden>
+    <div class="ticket">
+      <span id="r-label" class="label"></span>
+      <h2>82-game season</h2>
+      <p class="rule">Season points + rebounds + assists. Highest total wins.</p>
+    </div>
+    <ol id="hands" class="hands"></ol>
+    <div id="verdict" class="verdict" hidden>
+      <span class="label" id="w-label"></span>
+      <h2 id="w-name"></h2>
+      <p id="w-line"></p>
+      <ol id="w-board" class="scoreboard" hidden></ol>
+      <div class="row"><button id="again" class="ghost">New round</button></div>
+    </div>
+  </section>
+
+  <footer class="foot">Stats from Basketball-Reference, seasons <span id="seasons"></span>, snapshot <span id="built"></span>. Seasons are simulated from real per-game averages. Not affiliated with the NBA or any team.<br><strong class="ver">NBA Fantasy version 1</strong></footer>
+</main>
+
+<div id="toast" class="toast" hidden></div>
+<script type="module" src="fantasy.js"></script>
+</body>
+</html>

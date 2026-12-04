@@ -1,0 +1,65 @@
+/* NBA Fantasy Draft: layered on style.css */
+.masthead .ball { width: 56px; height: 56px; flex: none; filter: drop-shadow(0 3px 0 #000); }
+.chip:disabled { opacity: .5; }
+
+/* Lineup slots */
+.slots { list-style: none; padding: 0; margin: 14px 0 12px; display: grid; gap: 6px; }
+.slot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 10px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  background: #120f0d;
+  min-height: 46px;
+}
+.slot.filled { border-style: solid; border-color: var(--gold); background: var(--panel-2); }
+.slot-pos {
+  flex: none;
+  width: 34px;
+  font-family: var(--display);
+  font-size: 20px;
+  letter-spacing: 1px;
+  color: var(--gold);
+}
+.slot-body { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.2; }
+.slot-body strong { font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.slot-body .sub { font-size: 12px; }
+.slot-price { font-family: var(--display); font-size: 22px; }
+
+/* The spin */
+.spin {
+  text-align: center;
+  border: 2px dashed var(--gold);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: linear-gradient(180deg, #2a1d14, var(--panel));
+}
+.spin .label { margin-bottom: 2px; }
+.spin strong {
+  display: block;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 1;
+  margin: 2px 0 6px;
+}
+.spin.rolling strong { color: var(--muted); }
+.spin .sub { display: block; }
+
+/* Roster */
+.roster .box { width: 40px; font-size: 15px; }
+.price { font-family: var(--display); font-size: 26px; color: var(--gold); flex: none; }
+.pickable.off { opacity: .45; }
+.pickable.off:active { transform: none; }
+.tray #cap-left { font-family: var(--display); font-size: 24px; letter-spacing: 1px; white-space: nowrap; }
+.tray .ghost.small { padding: 12px 10px; }
+
+/* Season reveal */
+.season .sim { flex-wrap: wrap; row-gap: 0; }
+.season .hf-title { flex: 1 1 100%; overflow-wrap: anywhere; }
+.season .hf-title .sub { font-size: 12px; }
+.sim-line { flex: 1; color: var(--muted); font-size: 13px; }
+.season .hf-score { color: var(--cream); }
+.season .sim + .sim { border-top: 1px solid var(--line); padding-top: 4px; }

@@ -10,7 +10,7 @@ Each game is its own page under `site/` with its own JS, CSS, data file, build s
 
 <!-- SALARY-BULLET: the NBA salary session replaces this comment with its one-line bullet -->
 - Movies: `index.html`, `app.js`, `game.js`, `movies.json`.
-<!-- FANTASY-BULLET: the NBA fantasy session replaces this comment with its one-line bullet -->
+- NBA Fantasy: `fantasy.html`, `fantasy.js` (UI), `fantasy-game.js` (pure logic), `fantasy.css`, `nba-stats.json`; data from Basketball-Reference via `python3 build/fetch_nba_stats.py` (polite 15 a minute, cached in `build/cache/bref/`); tests in `tests/fantasy.test.mjs`.
 
 ## Site
 
