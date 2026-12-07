@@ -136,7 +136,7 @@ function start() {
   state.queue = spinQueue(state.pool, state.round.seed);
   state.turn = 0;
   state.entries = [];
-  history.replaceState(null, "", `?${encodeSetup({ ...s, rounds: state.match ? state.match.rounds : state.rounds })}`);
+  history.replaceState(null, "", state.match ? location.pathname : `?${encodeSetup(s)}`);
   beginTurn();
 }
 
