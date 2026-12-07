@@ -3,6 +3,7 @@
 ## Now
 
 Goal: land the two NBA variants (Salary, Fantasy) that came out of the crew's feedback, then play them with the crew.
+Hub name (Garett, 2026-12-07): **Code Monkey Arcade**, a joke on the crew using him as their AI game-making monkey. Home-screen label "Code Monkey" on every page, monkey-with-headset icon; the movie game keeps the name Rotten Roulette, page titles read "<game> - Code Monkey Arcade". Repo and URL unchanged. New variants follow the same title and label pattern.
 The crew has played the movie game and given feedback (Garett, 2026-12-03); versions 2-4 and the NBA variants are that feedback.
 Live 2026-12-01 at https://gmedlin.github.io/rotten-roulette/ (public repo GMedlin/rotten-roulette, Garett approved public): 11,253 films (documentaries excluded), 10 tests passing in CI before each deploy. Shared link, call, reveal and spins on all three modes checked headless at 390px against the live site.
 Version 2 (2026-12-01, Garett's feedback): sum-based Price Is Right rounds replace the 3-film spin. Full filmography to pick from, exact target total plus a dice roll, films per guy 1-10 or "any", Price Is Right toggle, pass-the-phone players, winner picks the movie from their hand. 11 tests; three-player and shared-link rounds played headless at 390px.
