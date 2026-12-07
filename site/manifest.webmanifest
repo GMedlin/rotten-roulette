@@ -1,6 +1,6 @@
 {
-  "name": "Rotten Roulette",
-  "short_name": "Roulette",
+  "name": "Code Monkey Arcade",
+  "short_name": "Code Monkey",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#14110f",
