@@ -10,7 +10,7 @@ Version 2 (2026-12-01, Garett's feedback): sum-based Price Is Right rounds repla
 Version 3 (2026-12-01, Garett: "Hayao Miyazaki didn't work"): the fetch only took Wikidata items typed plain "film", so every animated and anime film was missing; now 11,764 films incl. Miyazaki and Pixar. Name box is a custom autocomplete (partial, accent-blind, any word; iOS ignores datalist). Footer shows the version so a home-screen copy can be checked.
 Version 4 (2026-12-03, Garett): gender-neutral wording ("films per player") and Rounds 1-10 for a match with a scoreboard (round win 1 point, dead on 2), saved across reloads; the champion picks from every film they played. 13 tests; a 2-player 2-round match played in the browser.
 NBA variants (2026-12-03): two background sessions, each in its own worktree, briefs in `docs/briefs/`. Each updates only its own section below.
-Both NBA variants landed (checked 2026-12-08): main 89f56f0 deployed green, salary.html and fantasy.html return 200 with Code Monkey Arcade titles, every page's switcher links all three games, 33 tests pass locally. Worktrees `.claude/worktrees/nba-{fantasy,salary}` are merged and clean; removal was left for Garett (`git worktree remove` on each).
+Both NBA variants landed (checked 2026-12-08): main 89f56f0 deployed green, salary.html and fantasy.html return 200 with Code Monkey Arcade titles, every page's switcher links all three games, 33 tests pass locally. The nba-fantasy and nba-salary worktrees are removed (branches kept).
 Next action: Garett plays NBA Salaries and NBA Fantasy with the crew from the game switcher at https://gmedlin.github.io/rotten-roulette/ and brings back their feedback.
 Waiting: crew game night (Garett)
 Registry: rotten-roulette/version-1
