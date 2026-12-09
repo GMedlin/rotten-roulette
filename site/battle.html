@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14110f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Code Monkey">
+<title>Battle Sim - Code Monkey Arcade</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="battle.css">
+</head>
+<body>
+<main id="app">
+  <header class="masthead">
+    <svg class="bolt" viewBox="0 0 64 64" aria-hidden="true"><use href="#bolt"/></svg>
+    <div>
+      <h1>Battle Sim</h1>
+      <p class="tag">Draft a squad. The sim settles the argument.</p>
+    </div>
+  </header>
+
+  <nav class="games" aria-label="Games">
+    <a href="./">Movies</a>
+    <a href="salary.html">NBA Salaries</a>
+    <a href="fantasy.html">NBA Fantasy</a>
+    <a href="battle.html" class="on" aria-current="page">Battle Sim</a>
+  </nav>
+
+  <!-- Setup -->
+  <section id="setup" class="panel">
+    <div id="match-card" class="match-card" hidden>
+      <div class="match-head">
+        <span id="m-label" class="label"></span>
+        <button id="end-match" class="ghost small">End match</button>
+      </div>
+      <ol id="m-board" class="scoreboard"></ol>
+    </div>
+
+    <div class="field">
+      <span class="label">Mode</span>
+      <div id="modes" class="chips">
+        <button class="chip on" data-mode="crew">Crew Battle</button>
+        <button class="chip" data-mode="quick">Quick Fight</button>
+      </div>
+    </div>
+
+    <div id="crew-setup">
+      <div class="field">
+        <span class="label">Who's fighting (pass the phone)</span>
+        <div id="players" class="chips"></div>
+        <div class="stepper add">
+          <input id="new-player" placeholder="Add a name" autocomplete="off" autocapitalize="words">
+          <button id="add-player" class="ghost small">Add</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="label">Squad size</span>
+        <div class="stepper rounds">
+          <button id="squad-down" class="ghost small" aria-label="Smaller squads">-</button>
+          <span id="squad" class="count">3</span>
+          <button id="squad-up" class="ghost small" aria-label="Bigger squads">+</button>
+        </div>
+        <p class="sub">Fighters go in draft order. Win a bout and you stay on with what HP you have left, plus a little back.</p>
+      </div>
+
+      <div id="rounds-field" class="field">
+        <span class="label">Rounds</span>
+        <div class="stepper rounds">
+          <button id="rounds-down" class="ghost small" aria-label="Fewer rounds">-</button>
+          <span id="rounds" class="count">1</span>
+          <button id="rounds-up" class="ghost small" aria-label="More rounds">+</button>
+        </div>
+        <p id="rounds-note" class="sub"></p>
+      </div>
+
+      <p id="rule-preview" class="rule-preview"></p>
+      <button id="start" class="big" disabled>Loading the roster...</button>
+    </div>
+
+    <div id="quick-setup" hidden>
+      <div class="field">
+        <span class="label">Fighter 1</span>
+        <div class="search-wrap">
+          <input id="qa" type="search" placeholder="Search a character" autocomplete="off" autocorrect="off">
+          <div id="qa-suggest" class="suggest" hidden></div>
+        </div>
+        <div id="qa-card"></div>
+      </div>
+      <div class="field">
+        <span class="label">Fighter 2</span>
+        <div class="search-wrap">
+          <input id="qb" type="search" placeholder="Search a character" autocomplete="off" autocorrect="off">
+          <div id="qb-suggest" class="suggest" hidden></div>
+        </div>
+        <div id="qb-card"></div>
+      </div>
+      <div class="row two">
+        <button id="q-random" class="ghost">Random pair</button>
+        <button id="q-fight" class="big slim" disabled>Fight</button>
+      </div>
+    </div>
+    <p id="error" class="error" hidden></p>
+  </section>
+
+  <!-- Draft -->
+  <section id="draft" hidden>
+    <div class="ticket">
+      <span id="d-label" class="label"></span>
+      <h2 id="d-player"></h2>
+      <p id="d-rule" class="rule"></p>
+    </div>
+    <details class="bracket-peek" open>
+      <summary class="label">The bracket</summary>
+      <ol id="d-bracket" class="bracket"></ol>
+    </details>
+    <ol id="d-squads" class="squads"></ol>
+    <ul id="d-pool" class="pool"></ul>
+  </section>
+
+  <!-- Fight -->
+  <section id="fight" hidden>
+    <div class="ticket">
+      <span id="f-label" class="label"></span>
+      <h2 id="f-title"></h2>
+    </div>
+    <div class="arena">
+      <div class="corner" id="c0">
+        <span class="c-team"></span>
+        <strong class="c-name"></strong>
+        <div class="hpbar"><i></i></div>
+        <span class="c-hp"></span>
+        <span class="c-left"></span>
+      </div>
+      <span class="vs">VS</span>
+      <div class="corner" id="c1">
+        <span class="c-team"></span>
+        <strong class="c-name"></strong>
+        <div class="hpbar"><i></i></div>
+        <span class="c-hp"></span>
+        <span class="c-left"></span>
+      </div>
+    </div>
+    <ol id="f-log" class="log"></ol>
+    <p id="f-odds" class="odds" hidden></p>
+    <div id="f-controls" class="row two">
+      <button id="skip" class="ghost">Skip to the KO</button>
+      <button id="sim-rest" class="ghost">Sim the rest</button>
+    </div>
+    <button id="next" class="big" hidden></button>
+    <div id="verdict" class="verdict" hidden>
+      <span class="label" id="w-label"></span>
+      <h2 id="w-name"></h2>
+      <p id="w-line"></p>
+      <ol id="w-recap" class="recap"></ol>
+      <ol id="w-board" class="scoreboard" hidden></ol>
+      <div class="row two">
+        <button id="again" class="ghost">New round</button>
+        <button id="send" class="ghost">Send the results</button>
+      </div>
+      <button id="back" class="ghost wide">Back to setup</button>
+    </div>
+  </section>
+
+  <footer class="foot">Fan-made. Character names belong to their owners; not affiliated with any game publisher. <span id="roster-note"></span><br><strong class="ver">Battle Sim version 1</strong></footer>
+</main>
+
+<div id="toast" class="toast" hidden></div>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="bolt" viewBox="0 0 64 64">
+    <circle cx="32" cy="32" r="28" fill="#e0362c"/>
+    <path d="M36 8 18 36h12l-4 20 20-30H34z" fill="#e8b33d" stroke="#3a1a08" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+<script type="module" src="battle.js"></script>
+</body>
+</html>

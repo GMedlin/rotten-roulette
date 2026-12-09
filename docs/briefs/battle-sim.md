@@ -24,7 +24,7 @@ One record:
 
 ```json
 {"id": "kratos", "name": "Kratos", "from": "God of War",
- "stats": {"power": 10, "speed": 6, "toughness": 9, "skill": 8, "special": 8},
+ "stats": [10, 6, 9, 8, 8],
  "tags": ["brawler", "blade", "godlike"],
  "beats": ["godlike", "beast", "giant"], "weak": ["stealth"],
  "strength": "Kills gods for a living.", "weakness": "Charges in; can be outplayed by patience.",
@@ -33,7 +33,7 @@ One record:
 
 - `id`: stable slug; share links carry ids, so an id is never renamed once shipped (a removed id makes old links fail validation cleanly).
 - `from`: the game series as plain text, so the crew can place an obscure pick. Text only.
-- `stats`: five integers 1-10. Power (damage), Speed (initiative and dodging), Toughness (HP and damage reduction), Skill (accuracy and crits), Special (how often and how hard the signature move lands).
+- `stats`: five integers 1-10, in this order (an array in the JSON, named in code). Power (damage), Speed (initiative and dodging), Toughness (HP and damage reduction), Skill (accuracy and crits), Special (how often and how hard the signature move lands).
 - `tags`: 1-4 from a fixed vocabulary of about 20: fire, ice, water, electric, magic, holy, dark, undead, tech, robot, gun, blade, brawler, flying, giant, tiny, beast, stealth, psychic, godlike, speedster, ranged.
 - `beats` / `weak`: tags from the same vocabulary. They are the matchup tags: what this fighter counters and what counters it.
 - `strength` / `weakness`: one short authored line each, shown on the card and quoted in the fight log when a matchup tag fires.
@@ -46,7 +46,7 @@ Card shows name, from, the five stats as small bars, tags, strength and weakness
 Pure function `fight(a, b, seed, hpA, hpB)` returns `{ winner, loser, log, hp: [a, b], exchanges }`; same inputs, same fight, on every phone. `hpA`/`hpB` are optional starting HP (crew-battle carry-over); omitted means full.
 
 Deterministic matchup math (revised after the advisor measured the first draft at 62% of pairs 90/10 or worse):
-- `edge(a, b)` = count of `a.beats` in `b.tags` minus count of `a.weak` in `b.tags`, clamped -2..+2. Damage multiplier from a literal table `{-2: 0.83, -1: 0.91, 0: 1, 1: 1.1, 2: 1.21}` (no `Math.pow`, so engines agree bit for bit).
+- `edge(a, b)` = count of `a.beats` in `b.tags` minus count of `a.weak` in `b.tags`, clamped -2..+2. Damage multiplier from a literal table `{-2: 0.76, -1: 0.87, 0: 1, 1: 1.15, 2: 1.32}` (built: the 1.1 table put +1 edge at 59%, too weak for the strengths-and-weaknesses ask; this one gives 61% one-way and about 70% for a two-way counter) (no `Math.pow`, so engines agree bit for bit).
 - HP = 50 + 4 x toughness. Damage taken x (1 - 0.025 x toughness).
 - Hit chance = clamp(0.6 + 0.04 x (attacker skill - defender speed), 0.25, 0.95).
 - Signature move chance per attack = 0.10 + 0.02 x special; never misses; 1.5 + special/10 times normal (the flatter 0.08/1.4 version put +3 special at 59%, under the band).
