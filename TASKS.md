@@ -29,13 +29,20 @@ Brief: `docs/briefs/nba-fantasy.md`
 Status: live 2026-12-03 at https://gmedlin.github.io/rotten-roulette/fantasy.html, deploy green and a full 2-player 2-round match played on the live page at 390px. Data: Basketball-Reference tables via the sumitrodatta/bball-reference-datasets CSVs (scraping B-Ref directly hit its hour-long rate-limit lock), 1950-51 to 2025-26, 8,777 player lines in 220 team-decades, 170 spinnable. Cap $100/$120/$150 (default $120), price = PRA + PRA^2/100, $14 held back per open slot so every spin has a legal pick (no-dead-end test: 25k+ drafts, all fill orders). 9 fantasy tests; a 2-player 2-round match played headless at 390px with no console errors.
 Open: the same person can land twice in a lineup as two different team-decade lines at two positions (allowed to keep the no-dead-end guarantee; rare). Wilt's 1960s lines ($93-$126) never fit any cap.
 
+## Battle Sim variant (worktree session battle-sim)
+
+Brief: `docs/briefs/battle-sim.md` (two fable-advisor passes before any code: the first draft's math made 62% of matchups 90/10 or worse; retuned, now 13%).
+Status: built 2026-12-09, deploy check below. 119 hand-authored fighters (8 joke picks), five stats, 22 matchup tags. Crew Battle: bracket shown first, snake draft on one phone, relay crew battles (winner stays on, +20% HP), champion 1 point or 2 if flawless, draft order rotates each round. Quick Fight: any two fighters, odds shown after. Links carry `v=1` plus seed, so a quick fight or a whole round replays exactly; older-version links say so.
+Checked: 49 tests (16 battle: tuning bands at 4,000 seeds, roster balance, golden fights, bracket 2-8, link tampering); a quick fight and a 3-player 2-round match played headless at 390px (draft, bye, skip and sim-the-rest, reload mid-match, results-link replay, stale link), no console errors, no horizontal scroll.
+Stated exception to "touch only your own files": one nav line in index/salary/fantasy.html and one CLAUDE.md bullet, since the variant rule requires the switcher link. The score variant's session adds its own link to battle.html if it lands second.
+
 ## Later (feedback-driven)
 
 - Salary game: add NFL, MLB, NHL once the NBA version has been played (Garett chose NBA first, 2026-12-03).
 - Match tiebreaker: a tied match offers the union of the tied players' films (20 buttons for 2 players x 5 films x 2 rounds).
 
 - [NEEDS PLAN] Video game variant, own session (Garett, 2026-12-09): Rotten Roulette rules with games instead of films. Spin a developer, publisher, franchise, platform or genre; the bid is the sum of hidden critic scores. First planning step: pick the score source. Lead to verify: Wikidata review score (P444) qualified by Metacritic or OpenCritic, which would reuse the `build/fetch_movies.py` pattern (stdlib, cached, split queries); fall back to OpenCritic's API only if Wikidata coverage is thin. Check coverage counts per platform and decade before committing. Own page, JS, CSS, data file, build script and tests per the variant rules; no Metacritic or OpenCritic branding, footer disclaims affiliation.
-- [NEEDS PLAN] Video game battle simulator, own session (Garett, 2026-12-09): pick fighters from video game characters, the sim says who wins and loses from their powers, strengths and weaknesses. No public dataset holds character powers, so planning starts with: how the roster and stat cards get made (hand-curated roster of about 50-150 characters with authored attributes, strengths, weaknesses and matchup tags), the battle model (deterministic matchup math plus a seeded dice roll so a share link replays the same fight), and how it plays as a crew game (bracket, draft, or bet on the winner). Names and text only: no character art, logos or game branding.
+- ~~Video game battle simulator~~ DONE 2026-12-09: see the Battle Sim variant section.
 - [NEEDS PLAN] Live rooms: every phone joins the same game and sees everyone's hands at reveal (Garett asked for this or pass-the-phone; pass-the-phone shipped first). Needs shared state, so a small backend or hosted store, which changes the "no server" safety story.
 - "Seen it" list so the pick is something the group hasn't watched.
 - Streaming-service filter (needs a JustWatch-style source).

@@ -11,6 +11,7 @@ Each game is its own page under `site/` with its own JS, CSS, data file, build s
 - NBA Salaries: `salary.html`, `salary.js`, `salary-game.js`, `salary.css`, `nba-salaries.json`; build with `python3 build/fetch_nba_salaries.py` (Basketball-Reference team pages, cached in `build/cache/nba/`, one page every 4.5s, about 85 minutes cold; stops on the first 429); tests in `tests/salary.test.mjs`.
 - Movies: `index.html`, `app.js`, `game.js`, `movies.json`.
 - NBA Fantasy: `fantasy.html`, `fantasy.js` (UI), `fantasy-game.js` (pure logic), `fantasy.css`, `nba-stats.json`; data from Basketball-Reference via `python3 build/fetch_nba_stats.py` (polite 15 a minute, cached in `build/cache/bref/`); tests in `tests/fantasy.test.mjs`.
+- Battle Sim: `battle.html`, `battle.js` (UI), `battle-game.js` (pure logic, every random call takes an explicit seed), `battle.css`, `battle-roster.json` (hand-authored, no build script; ids never renamed); bump `SIM_VERSION` when a card or formula changes (golden fights in `tests/battle.test.mjs` fail until you do); brief `docs/briefs/battle-sim.md`.
 
 ## Site
 
