@@ -40,11 +40,11 @@ Decision: Wikidata, stdlib build in the `build/fetch_movies.py` pattern. Score =
 
 ## Files
 
-Mine alone: `site/games.html`, `site/games.js` (UI, adapted from `site/app.js`), `site/games-game.js` (pure logic, no DOM), `site/games.css` (loaded after `style.css`), `site/video-games.json`, `build/fetch_video_games.py`, `tests/games.test.mjs`.
+Mine alone: `site/videogames.html`, `site/videogames.js` (UI, adapted from `site/app.js`), `site/videogames-game.js` (pure logic, no DOM), `site/videogames.css` (loaded after `style.css`), `site/videogames.json`, `build/fetch_video_games.py`, `tests/videogames.test.mjs`. (Not `games.*`: that reads as the `.games` nav's files, and the page URL goes into share links.)
 
 Shared files, one line each, because the CLAUDE.md variant rules require every game in the `.games` nav:
 
-- `site/index.html`, `site/salary.html`, `site/fantasy.html`: add `<a href="games.html">Video Games</a>` as the last link of the `.games` nav. `games.html` carries the full nav.
+- `site/index.html`, `site/salary.html`, `site/fantasy.html`: add `<a href="videogames.html">Video Games</a>` as the last link of the `.games` nav. `videogames.html` carries the full nav. If `battle.html` is on main at merge time, add its link too, then grep that every page carries the same link set.
 - `CLAUDE.md`: one "Video Games:" bullet under Game variants naming my files and the build command.
 - `TASKS.md`: only my own `## Video game variant` section, plus marking the backlog row done.
 
@@ -70,5 +70,20 @@ Index and catalog per kind; era filter; the platform and genre cap; spin always 
 
 1. `node --test tests/*.test.mjs` passes.
 2. Serve `site/` locally, play a 2-player, 2-round match headless at 390px on real data (spin, search, share link load, picks, handoff, reveal, bust, scoreboard, champion pick). No console errors, screenshots checked at full scale.
-3. Rebase on `origin/main`, re-run tests, `git push origin HEAD:main`, wait for "Deploy site" to go green, smoke-check `https://gmedlin.github.io/rotten-roulette/games.html` (200, title, data loads).
+3. Rebase on `origin/main`, re-run tests, `git push origin HEAD:main`, wait for "Deploy site" to go green, smoke-check `https://gmedlin.github.io/rotten-roulette/videogames.html` (200, title, data loads).
 4. Update my TASKS.md section and report.
+
+## Advisor review (fable-advisor, 2026-12-09): proceed with changes, all adopted
+
+These override the sections above where they differ.
+
+1. **Recognisable spins.** Only games with 5+ sitelinks count toward marquee qualification (developers and franchises 8+, publishers 10+). Every scored game stays in the JSON and in search. Developer, publisher and franchise catalogs show the 60 best-known games (sitelinks), platform and genre 150.
+2. **Dice target is reachable by construction.** Target = the sum of a seeded random hand of `picks` games drawn from the catalog's 40 best-known, rounded up to 5. Under Price Is Right some hand is always at or under it. Test: the target is at least the sum of the `picks` lowest scores in the catalog.
+3. **No silent NaN.** The loader expands the compact JSON to `{ id, title, year, score, links, devs, pubs, series, platforms, genres }` before `standings` sees it; a test runs `standings` on the loaded real-data shape and asserts finite sums and a winner.
+4. **Same name, two kinds.** Capcom, Nintendo and Square Enix are developer and publisher with different catalogs. Search keys hits on kind plus name and shows both rows ("Capcom - Developer", "Capcom - Publisher").
+5. **Build checks.** A COUNT query per sitelinks band; the build fails if the fetched rows fall short (the endpoint truncates silently). The 0-4 band splits by exact link count. Spot checks add two Metacritic-only pre-2015 games and one game with several Metacritic statements.
+6. **Platform floor 100 games**, so the thin legacy consoles (PS2 71 and below) stay out of the spin.
+7. **Merge with the battle simulator.** Shared-file edits (nav lines, CLAUDE.md bullet) go in the last commit after rebasing on `origin/main`. Leave the TASKS.md `## Now` block alone. `pages.yml` cancels in-progress runs, so watch the latest run on main, not this SHA.
+8. Files renamed to `videogames.*` (above).
+
+Deferred: a publisher alias map (Sony CE/IE, Microsoft Studios/Xbox Game Studios) until the build counts show the split; P8345 media franchise to lift series coverage.
