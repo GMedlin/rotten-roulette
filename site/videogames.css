@@ -1,0 +1,29 @@
+/* Video Game Roulette: loads after style.css. Arcade purple and cyan instead of tomato red;
+   score tiers are our own colors, never a green/yellow/red review-site band. */
+:root {
+  --red: #8f5cf7;
+  --red-dark: #6236c9;
+  --cyan: #3fd8e8;
+  --panel: #1c1828;
+  --panel-2: #262036;
+  --line: #3a3150;
+}
+body {
+  background:
+    radial-gradient(1200px 500px at 50% -200px, #2a1652 0%, transparent 70%),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.015) 0 1px, transparent 1px 4px),
+    #120f1a;
+}
+.masthead .pad { width: 56px; height: 56px; flex: none; filter: drop-shadow(0 3px 0 #000); }
+
+.hf-score { min-width: 34px; text-align: right; }
+.hf-score.hi { color: var(--cyan); }
+.hf-score.mid { color: #c9b3ff; }
+.hf-score.lo { color: #8d8899; }
+.tier {
+  width: 10px; height: 10px; flex: none; border-radius: 2px; transform: rotate(45deg);
+  background: #8d8899;
+}
+.tier.hi { background: var(--cyan); box-shadow: 0 0 6px var(--cyan); }
+.tier.mid { background: #c9b3ff; }
+.catalog .meta .plats { color: var(--muted); }
