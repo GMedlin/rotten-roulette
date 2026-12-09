@@ -36,6 +36,11 @@ Status: live 2026-12-09 at https://gmedlin.github.io/rotten-roulette/battle.html
 Checked: 49 tests (16 battle: tuning bands at 4,000 seeds, roster balance, golden fights, bracket 2-8, link tampering); a quick fight and a 3-player 2-round match played headless at 390px (draft, bye, skip and sim-the-rest, reload mid-match, results-link replay, stale link), no console errors, no horizontal scroll.
 Stated exception to "touch only your own files": one nav line in index/salary/fantasy.html and one CLAUDE.md bullet, since the variant rule requires the switcher link. The score variant's session adds its own link to battle.html if it lands second.
 
+## Video game variant (worktree session video-games)
+
+Brief: `docs/briefs/video-games.md`
+Status: planning. Score source verified 2026-12-09: Wikidata P444, OpenCritic Top Critic Average (7,836 games) with Metacritic `/100` fallback (~500), ~8,100 games, 3.7k+ each in the 2010s and 2020s, ~300 before 2010.
+
 ## Later (feedback-driven)
 
 - Salary game: add NFL, MLB, NHL once the NBA version has been played (Garett chose NBA first, 2026-12-03).
