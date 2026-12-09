@@ -13,7 +13,7 @@ NBA variants (2026-12-03): two background sessions, each in its own worktree, br
 Both NBA variants landed (checked 2026-12-08): main 89f56f0 deployed green, salary.html and fantasy.html return 200 with Code Monkey Arcade titles, every page's switcher links all three games, 33 tests pass locally. The nba-fantasy and nba-salary worktrees are removed (branches kept).
 Next action: Garett plays NBA Salaries and NBA Fantasy with the crew from the game switcher at https://gmedlin.github.io/rotten-roulette/ and brings back their feedback.
 Waiting: crew game night (Garett)
-Registry: rotten-roulette/version-1
+Parked 2026-12-09 (Garett's call). To resume after game night, add this line back: `Registry: rotten-roulette/version-1`
 
 ## NBA Salary variant (worktree session nba-salary)
 
