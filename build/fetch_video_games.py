@@ -1,10 +1,13 @@
-"""Build site/videogames.json from Wikidata critic scores for video games.
+"""Build site/videogames.json from critic scores for video games.
 
 Run: python3 build/fetch_video_games.py
-Stdlib only. Raw query results are cached in build/cache/ so a re-run is offline.
+Stdlib only. Raw query results and Wikipedia pages are cached in build/cache/ so a re-run is
+offline (a cold run takes about 10 minutes; Wikipedia rate-limits, so it goes slowly).
 
-Score per game: the OpenCritic Top Critic Average statement on P444, else the median of
-its Metacritic /100 statements. The page never names either site.
+Score per game: for games out before 2015, the Metacritic (else GameRankings) score in English
+Wikipedia's reviews box; otherwise, or when Wikipedia has none, the OpenCritic Top Critic Average
+on Wikidata P444, else its Metacritic /100 statements. Several platforms: the highest.
+The page never names any of these sites.
 """
 
 import csv
@@ -16,6 +19,7 @@ import re
 import statistics
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
@@ -87,6 +91,10 @@ PLATFORMS = {
     "Xbox": "Xbox", "Xbox 360": "Xbox 360", "Xbox One": "Xbox One", "Xbox Series X and Series S": "Xbox Series X|S",
     "Nintendo Switch": "Switch", "Nintendo Switch 2": "Switch 2", "Wii": "Wii", "Wii U": "Wii U",
     "Nintendo 3DS": "3DS", "Nintendo DS": "DS", "Nintendo GameCube": "GameCube",
+    "PlayStation": "PS1", "Nintendo 64": "N64", "Super Nintendo Entertainment System": "SNES",
+    "Nintendo Entertainment System": "NES", "Game Boy": "Game Boy", "Game Boy Color": "Game Boy",
+    "Game Boy Advance": "GBA", "Sega Genesis/Mega Drive": "Genesis", "Dreamcast": "Dreamcast",
+    "Sega Saturn": "Saturn",
     "iOS": "Mobile", "Android": "Mobile", "iPadOS": "Mobile",
 }
 MIN_PLATFORM = 100
@@ -173,7 +181,7 @@ RANK_ORDER = {"PreferredRank": 2, "NormalRank": 1, "DeprecatedRank": 0}
 
 def pick_scores(rows, mean_ties):
     """One score per game: best rank, then latest date. Ties (Metacritic, one per platform) take the
-    median: a weak handheld or Wii port (Call of Duty 4 DS 75, Wii 76) must not drag down 92-94."""
+    highest: a weak handheld or Wii port (Call of Duty 4 DS 75, Wii 76) must not drag down 94."""
     best = {}
     for row in rows:
         score = parse_score(row["score"])
@@ -187,7 +195,7 @@ def pick_scores(rows, mean_ties):
             best[game] = {"key": key, "scores": [score], "links": int(row["links"])}
         elif key == cur["key"] and mean_ties:
             cur["scores"].append(score)
-    return {g: {"score": round(statistics.median(v["scores"])), "links": v["links"], "n": len(v["scores"])}
+    return {g: {"score": round(max(v["scores"])), "links": v["links"], "n": len(v["scores"])}
             for g, v in best.items()}
 
 
@@ -202,6 +210,168 @@ def fetch_scores(source):
     return rows
 
 
+# ---------- older games: aggregate scores from English Wikipedia's reviews box ----------
+# OpenCritic began in 2015, so Wikidata barely scores anything older. English Wikipedia's
+# {{Video game reviews}} box carries MC (Metacritic) and GR (GameRankings, closed 2019) for
+# most well-known older games. Only games Wikidata leaves unscored are looked up.
+WIKI_API = "https://en.wikipedia.org/w/api.php"
+# Wikimedia's API policy asks for a contact in the User-Agent; the public repo is it.
+WIKI_AGENT = "rotten-roulette/0.2 (https://github.com/GMedlin/rotten-roulette)"
+WIKI_BEFORE = 2015
+WIKI_MIN_LINKS = 5
+WIKI_BANDS = [(5, 7), (7, 10), (10, 15), (15, 25), (25, 100000)]
+WIKI_CANDIDATES = """
+SELECT ?game ?title ?links WHERE {
+  ?game wdt:P31 wd:Q7889; wikibase:sitelinks ?links .
+  FILTER(?links >= %d && ?links < %d)
+  FILTER EXISTS { ?game wdt:P577 ?d . FILTER(YEAR(?d) < %d) }
+  ?a schema:about ?game; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?title .
+}
+"""
+WIKI_COUNT = """
+SELECT (COUNT(*) AS ?n) WHERE {
+  ?game wdt:P31 wd:Q7889; wikibase:sitelinks ?links .
+  FILTER(?links >= %d && ?links < %d)
+  FILTER EXISTS { ?game wdt:P577 ?d . FILTER(YEAR(?d) < %d) }
+  ?a schema:about ?game; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?title .
+}
+"""
+SCORE_IN_TEXT = re.compile(r"(\d{1,3}(?:\.\d+)?)\s*(?:/\s*100\b|%|(?:out\s+)?of\s+100\b)")
+# "MC = 66" or "MC = 80 (48 reviews)": a bare leading number, Metacritic only
+BARE_LEADING = re.compile(r"^\s*(\d{1,3})(?!\s*[/.\d])")
+
+
+def template_params(body):
+    """Top-level |name=value pairs of a template whose text starts just after its name;
+    stops at the template's own closing braces. Nested {{...}} and [[...]] stay intact."""
+    parts, buf, depth, i = [], [], 0, 0
+    while i < len(body):
+        two = body[i:i + 2]
+        if two in ("{{", "[["):
+            depth += 1
+            buf.append(two)
+            i += 2
+        elif two in ("}}", "]]"):
+            if depth == 0:
+                break
+            depth -= 1
+            buf.append(two)
+            i += 2
+        elif body[i] == "|" and depth == 0:
+            parts.append("".join(buf))
+            buf = []
+            i += 1
+        else:
+            buf.append(body[i])
+            i += 1
+    parts.append("".join(buf))
+    params = {}
+    for p in parts[1:]:
+        name, eq, value = p.partition("=")
+        if eq:
+            params[name.strip()] = value
+    return params
+
+
+def review_fields(wikitext):
+    """MC and GR values from every {{Video game reviews}} box on the page (an article can have a
+    contemporary box and a re-release box), refs and comments stripped. Values join with spaces."""
+    text = re.sub(r"<!--.*?-->", "", wikitext, flags=re.S)
+    text = re.sub(r"<ref[^>]*/>", "", text)
+    text = re.sub(r"<ref[^>]*>.*?</ref>", "", text, flags=re.S)
+    fields = {}
+    for m in re.finditer(r"\{\{\s*video game reviews\s*", text, re.I):
+        params = template_params(text[m.end():])
+        for name, value in params.items():
+            # MC, or per-platform columns MC_PS, GR_PC when the box has platform columns
+            key = re.match(r"(MC|GR)(?:_\w+)?$", name)
+            if key and value.strip():
+                fields[key.group(1)] = (fields.get(key.group(1), "") + " " + value).strip()
+    return fields
+
+
+def wiki_score(wikitext):
+    """(score, source): Metacritic first, else GameRankings; several platforms take the highest,
+    the headline score (Resident Evil 4: GameCube and PS2 96, a PC port 76)."""
+    fields = review_fields(wikitext)
+    for key in ("MC", "GR"):
+        raw = fields.get(key, "")
+        values = [float(v) for v in SCORE_IN_TEXT.findall(raw) if 0 <= float(v) <= 100]
+        if not values and key == "MC":
+            bare = BARE_LEADING.match(raw)
+            values = [float(bare.group(1))] if bare and int(bare.group(1)) <= 100 else []
+        if values:
+            return round(max(values)), key
+    return None, None
+
+
+def wiki_pages(titles, n, prefix="wp"):
+    """Wikitext for up to 50 article titles, keyed by the title asked for (redirects followed)."""
+    path = CACHE / f"vg-{prefix}-{n}-{hashlib.sha1('|'.join(titles).encode()).hexdigest()[:10]}.json"
+    if path.exists():
+        data = json.loads(path.read_text())
+    else:
+        params = {"action": "query", "prop": "revisions", "rvprop": "content", "rvslots": "main",
+                  "format": "json", "formatversion": "2", "redirects": "1", "titles": "|".join(titles)}
+        req = urllib.request.Request(f"{WIKI_API}?{urllib.parse.urlencode(params)}", headers={"User-Agent": WIKI_AGENT})
+        for attempt in range(8):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    data = json.load(resp)
+                break
+            except urllib.error.HTTPError as exc:  # 429: wait as long as Wikipedia asks
+                if attempt == 7:
+                    raise
+                wait = int(exc.headers.get("Retry-After") or 0) or 30 * (attempt + 1)
+                print(f"  retry wikipedia {n} in {wait}s: {exc}", file=sys.stderr)
+                time.sleep(wait)
+        CACHE.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(data))
+        time.sleep(2)
+    q = data.get("query", {})
+    hop = {x["from"]: x["to"] for x in q.get("normalized", []) + q.get("redirects", [])}
+    text = {p["title"]: p.get("revisions", [{}])[0].get("slots", {}).get("main", {}).get("content", "")
+            for p in q.get("pages", []) if not p.get("missing")}
+    out = {}
+    for t in titles:
+        final = t
+        for _ in range(3):
+            final = hop.get(final, final)
+        out[t] = text.get(final, "")
+    return out
+
+
+def fetch_wiki_scores(wikidata_scored):
+    """Wikipedia scores for every game released before 2015. Wikidata's OpenCritic score on a
+    game that old can only be a re-release's (Final Fantasy VII 81, GoldenEye 83, against 92
+    and 96 for the originals), so the caller lets these win for those games."""
+    rows = []
+    for lo, hi in WIKI_BANDS:
+        got = sparql(WIKI_CANDIDATES % (lo, hi, WIKI_BEFORE), f"wpcand-{lo}")
+        want = int(sparql(WIKI_COUNT % (lo, hi, WIKI_BEFORE), f"wpcand-count-{lo}")[0]["n"])
+        if len(got) < want:
+            sys.exit(f"wikipedia candidates band {lo}-{hi}: {len(got)} rows but COUNT says {want}; split the band")
+        rows += got
+    todo = {qid(row["game"]): (row["title"], int(row["links"])) for row in rows}
+    # Two title lists, cached separately: the unscored set was fetched first, and keeping its
+    # batches stable keeps those cache files valid.
+    fresh = sorted({t for g, (t, _) in todo.items() if g not in wikidata_scored})
+    rescore = sorted({t for g, (t, _) in todo.items() if g in wikidata_scored} - set(fresh))
+    print(f"wikipedia: {len(todo)} candidate games before {WIKI_BEFORE}, {len(fresh)} unscored on Wikidata")
+    text = {}
+    for prefix, titles in (("wp", fresh), ("wp2", rescore)):
+        for n in range(0, len(titles), 50):
+            text.update(wiki_pages(titles[n:n + 50], n // 50, prefix))
+    found = {}
+    for g, (title, links) in todo.items():
+        score, key = wiki_score(text.get(title, ""))
+        if score is not None:
+            found[g] = {"score": score, "links": links, "n": 1, "src": f"wp-{key}"}
+    by = Counter(v["src"] for v in found.values())
+    print(f"wikipedia: scored {len(found)} ({by['wp-MC']} Metacritic, {by['wp-GR']} GameRankings)")
+    return found
+
+
 def label(row):
     return (row.get("enl") or row.get("mull") or "").strip()
 
@@ -212,6 +382,11 @@ def main():
     scored = {g: {**v, "src": "mc"} for g, v in mc.items()}
     scored.update({g: {**v, "src": "oc"} for g, v in oc.items()})
     print(f"scores: OpenCritic {len(oc)}, Metacritic {len(mc)}, union {len(scored)}")
+    wiki = fetch_wiki_scores(set(scored))
+    replaced = [(g, scored[g]["score"], wiki[g]["score"]) for g in wiki if g in scored and scored[g]["score"] != wiki[g]["score"]]
+    print(f"wikipedia replaced {len(replaced)} pre-{WIKI_BEFORE} Wikidata scores; biggest moves: "
+          + ", ".join(f"{g} {a}->{b}" for g, a, b in sorted(replaced, key=lambda x: -abs(x[1] - x[2]))[:6]))
+    scored.update(wiki)
 
     ids = sorted(scored)
     batches = [ids[i:i + BATCH] for i in range(0, len(ids), BATCH)]

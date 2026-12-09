@@ -47,6 +47,13 @@ test("real data: enough spinnable names of every kind, all scores 0-100", () => 
   assert.ok(index.marquee.genre.length >= 15);
 });
 
+test("older games are in: 1,000+ before 2010 and retro platforms spin", () => {
+  assert.ok(index.games.filter((g) => g.year < 2010).length >= 1000);
+  assert.ok(index.games.filter((g) => g.year < 2000).length >= 300);
+  const plats = index.marquee.platform.map((e) => e.name);
+  for (const p of ["PS1", "PS2", "N64"]) assert.ok(plats.includes(p), p);
+});
+
 test("catalogs filter by kind and era, cap studios at 60 and platforms at 150", () => {
   const t = buildIndex(loadGames(tinyData));
   assert.deepEqual(catalog(t, "developer", "Capcom").map((g) => g.id), [5, 3, 4]);
@@ -61,7 +68,7 @@ test("catalogs filter by kind and era, cap studios at 60 and platforms at 150", 
 
 test("spins always land on a catalog of at least 8 games, in every mode and era", () => {
   for (const mode of ["surprise", ...KINDS]) {
-    for (const era of ["any", "2015", "2020"]) {
+    for (const era of ["any", "1990", "2000", "2020"]) {
       for (let seed = 1; seed <= 40; seed++) {
         const c = randomCategory(index, { mode, era, seed });
         assert.ok(c, `${mode} ${era} ${seed}`);

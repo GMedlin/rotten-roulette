@@ -27,3 +27,5 @@ body {
 .tier.hi { background: var(--cyan); box-shadow: 0 0 6px var(--cyan); }
 .tier.mid { background: #c9b3ff; }
 .catalog .meta .plats { color: var(--muted); }
+/* Five era chips on one line at 390px */
+[data-group="era"] .chip { padding-inline: 11px; }

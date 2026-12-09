@@ -21,7 +21,8 @@ const CAP = { developer: 60, publisher: 60, franchise: 60, platform: 150, genre:
 const KNOWN_LINKS = 5;
 const MARQUEE_MIN = { developer: 8, publisher: 10, franchise: 8, platform: 0, genre: 0 };
 const SURPRISE = ["developer", "developer", "publisher", "franchise", "franchise", "platform", "genre"];
-export const ERAS = { any: 0, "2010": 2010, "2015": 2015, "2020": 2020 };
+// 2015 has no chip since version 2 but stays valid so version 1 share links still open.
+export const ERAS = { any: 0, "1990": 1990, "2000": 2000, "2010": 2010, "2015": 2015, "2020": 2020 };
 export const MIN_CATALOG = 8;
 const TARGET_POOL = 40;
 
@@ -54,8 +55,9 @@ export function buildIndex(games) {
   for (const kind of KINDS) {
     const m = new Map();
     for (const g of games) for (const name of g[FIELD[kind]]) {
-      const e = m.get(name) || { name, kind, games: 0, known: 0, reach: 0 };
+      const e = m.get(name) || { name, kind, games: 0, known: 0, reach: 0, years: [] };
       e.games += 1;
+      e.years.push(g.year);
       if (g.links >= KNOWN_LINKS) e.known += 1;
       e.reach += g.links;
       m.set(name, e);
@@ -81,14 +83,16 @@ export function catalog(index, kind, value, era = "any") {
 
 export function randomCategory(index, { mode = "surprise", era = "any", seed = newSeed() } = {}) {
   const rng = rngFrom(seed);
-  for (let i = 0; i < 60; i++) {
-    const kind = mode === "surprise" ? pick(rng, SURPRISE) : mode;
-    const pool = index.marquee[kind];
-    if (!pool?.length) return null;
-    const value = weightedPick(rng, pool, (e) => Math.sqrt(e.reach)).name;
-    if (catalog(index, kind, value, era).length >= MIN_CATALOG) return { kind, value };
-  }
-  return null;
+  const minYear = ERAS[era] ?? 0;
+  // Only names that still have a full catalog in this era: most older franchises have few 2020+ games.
+  const eligible = (kind) => (index.marquee[kind] || [])
+    .filter((e) => e.years.reduce((n, y) => n + (y >= minYear), 0) >= MIN_CATALOG);
+  const kinds = mode === "surprise" ? SURPRISE.filter((k) => eligible(k).length) : [mode];
+  if (!kinds.length) return null;
+  const kind = pick(rng, kinds);
+  const pool = eligible(kind);
+  if (!pool.length) return null;
+  return { kind, value: weightedPick(rng, pool, (e) => Math.sqrt(e.reach)).name };
 }
 
 // Autocomplete over every kind. Nintendo the developer and Nintendo the publisher have

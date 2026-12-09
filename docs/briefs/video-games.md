@@ -87,3 +87,13 @@ These override the sections above where they differ.
 8. Files renamed to `videogames.*` (above).
 
 Deferred: a publisher alias map (Sony CE/IE, Microsoft Studios/Xbox Game Studios) until the build counts show the split; P8345 media franchise to lift series coverage.
+
+## Version 2: older games (Garett, 2026-12-09)
+
+OpenCritic began in 2015, so version 1 had 284 games before 2010. A 60-article sample showed half of the well-known older games carry a Metacritic or GameRankings score in English Wikipedia's `{{Video game reviews}}` box, so the build now reads that box (MediaWiki API, 50 pages a request, 2s apart, Retry-After honored) for every game released before 2015.
+
+- Wikipedia wins for pre-2015 games: Wikidata's OpenCritic score on a game that old belongs to a re-release (Final Fantasy VII 81, GoldenEye 83 against 92 and 96 for the originals).
+- Metacritic first, else GameRankings. Every box on the page and every platform column (`MC`, `MC_PS`, `GR_PC`) counts; the highest value wins, which is the headline score (Resident Evil 4: 96 on GameCube, 76 on a PC port). Wikidata multi-statement Metacritic now also takes the highest.
+- Result: 12,843 games, 1.03 MB; before 2010 4,212 (1980s 60, 1990s 1,021, 2000s 3,131). 26 platforms clear 100 games (PS1, N64, SNES, Game Boy, Genesis, Dreamcast among them; Saturn and NES do not). Spins: 239 developers, 109 publishers, 133 franchises.
+- Era chips: Any, 1990, 2000, 2010, 2020. `2015` stays valid for version 1 share links. A spin picks only from names with 8+ games in the chosen era.
+- Spot-checked against published scores: Ocarina of Time 99, Super Metroid 97, Halo 97, Resident Evil 4 96, GoldenEye 96, GTA San Andreas 95, Metal Gear Solid 94, Super Mario 64 94, Final Fantasy VII 92, Super Mario World 92, Chrono Trigger 92.

@@ -39,10 +39,10 @@ Stated exception to "touch only your own files": one nav line in index/salary/fa
 ## Video game variant (worktree session video-games)
 
 Brief: `docs/briefs/video-games.md`
-Status: live 2026-12-09 at https://gmedlin.github.io/rotten-roulette/videogames.html (Video Games version 1); main 16af40e deployed green, live page loads its data and spins headless at 390px with no errors, every page's switcher links all five games. Plan reviewed by fable-advisor before code; all 8 changes adopted (recognisable-only spins, dice target reachable by construction, kind+name search, band COUNT checks, platform floor 100, `videogames.*` filenames).
-Data: Wikidata P444, OpenCritic Top Critic Average (7,836) else median of Metacritic `/100` statements (480). 7,924 games (2,556 with 5+ sitelinks), 0.64 MB; 2010s 3,869, 2020s 3,771, before 2010 284. Spins: 75 developers, 49 publishers, 38 franchises, 13 platforms (PS2, Xbox, Wii, PSP, GameCube, DS under 100 games, dropped), 25 genres. 17 scores spot-checked against Wikidata, all match (Elden Ring 95, Tears of the Kingdom 95, Baldur's Gate 3 96, Half-Life 96, Call of Duty 4 92 after mean became median).
-Checked: 60 tests (11 video games); a 2-player 2-round match played headless at 390px (search showing Capcom developer and publisher, reveal, reload mid-match, all-bust round, champion pick and lookup link, share link and tampered link), no console errors, no horizontal scroll.
-Open: OpenCritic only began in 2015, so pre-2010 games are thin (284) and live under "Any era" only.
+Status: version 1 live 2026-12-09 at https://gmedlin.github.io/rotten-roulette/videogames.html (main 16af40e, deploy green). Version 2 (older games, Garett asked 2026-12-09) built, deploy check below. Plan reviewed by fable-advisor before code; all 8 changes adopted.
+Version 2 data: pre-2015 games score from English Wikipedia's reviews box (Metacritic, else GameRankings), the rest from Wikidata (OpenCritic Top Critic Average, else Metacritic); highest platform score wins. 12,843 games, 1.03 MB; before 2010 4,212 (was 284). 26 spinnable platforms incl. PS1, N64, SNES, Game Boy, Genesis, Dreamcast; 239 developers, 109 publishers, 133 franchises. Era chips Any/1990/2000/2010/2020. Retro spot checks match published scores (Ocarina 99, Halo 97, RE4 96, GoldenEye 96, MGS 94, FF7 92, Super Mario World 92, Chrono Trigger 92).
+Checked: 61 tests (12 video games); version 1: a 2-player 2-round match at 390px (search, reveal, reload mid-match, all-bust, champion pick, share and tampered links); version 2: a 1990+ Zelda round at 390px with classic Zeldas scored, era row on one line, no console errors, no horizontal scroll.
+Open: games before 1990 stay thin (60), since the aggregators began in the late 1990s; Saturn and NES fall under the 100-game platform floor.
 
 ## Later (feedback-driven)
 
