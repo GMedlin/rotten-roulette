@@ -12,6 +12,7 @@ Each game is its own page under `site/` with its own JS, CSS, data file, build s
 - Movies: `index.html`, `app.js`, `game.js`, `movies.json`.
 - NBA Fantasy: `fantasy.html`, `fantasy.js` (UI), `fantasy-game.js` (pure logic), `fantasy.css`, `nba-stats.json`; data from Basketball-Reference via `python3 build/fetch_nba_stats.py` (polite 15 a minute, cached in `build/cache/bref/`); tests in `tests/fantasy.test.mjs`.
 - Battle Sim: `battle.html`, `battle.js` (UI), `battle-game.js` (pure logic, every random call takes an explicit seed), `battle.css`, `battle-roster.json` (hand-authored, no build script; ids never renamed); bump `SIM_VERSION` when a card or formula changes (golden fights in `tests/battle.test.mjs` fail until you do); brief `docs/briefs/battle-sim.md`.
+- Video Games: `videogames.html`, `videogames.js` (UI), `videogames-game.js` (pure logic), `videogames.css`, `videogames.json`; critic scores from Wikidata via `python3 build/fetch_video_games.py` (OpenCritic Top Critic Average, else median Metacritic; cached in `build/cache/vg-*`; fails if a sitelinks band comes back short); tests in `tests/videogames.test.mjs`; brief `docs/briefs/video-games.md`.
 
 ## Site
 

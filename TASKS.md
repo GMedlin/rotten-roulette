@@ -39,14 +39,17 @@ Stated exception to "touch only your own files": one nav line in index/salary/fa
 ## Video game variant (worktree session video-games)
 
 Brief: `docs/briefs/video-games.md`
-Status: planning. Score source verified 2026-12-09: Wikidata P444, OpenCritic Top Critic Average (7,836 games) with Metacritic `/100` fallback (~500), ~8,100 games, 3.7k+ each in the 2010s and 2020s, ~300 before 2010.
+Status: built 2026-12-09 (Video Games version 1), deploy check below. Plan reviewed by fable-advisor before code; all 8 changes adopted (recognisable-only spins, dice target reachable by construction, kind+name search, band COUNT checks, platform floor 100, `videogames.*` filenames).
+Data: Wikidata P444, OpenCritic Top Critic Average (7,836) else median of Metacritic `/100` statements (480). 7,924 games (2,556 with 5+ sitelinks), 0.64 MB; 2010s 3,869, 2020s 3,771, before 2010 284. Spins: 75 developers, 49 publishers, 38 franchises, 13 platforms (PS2, Xbox, Wii, PSP, GameCube, DS under 100 games, dropped), 25 genres. 17 scores spot-checked against Wikidata, all match (Elden Ring 95, Tears of the Kingdom 95, Baldur's Gate 3 96, Half-Life 96, Call of Duty 4 92 after mean became median).
+Checked: 60 tests (11 video games); a 2-player 2-round match played headless at 390px (search showing Capcom developer and publisher, reveal, reload mid-match, all-bust round, champion pick and lookup link, share link and tampered link), no console errors, no horizontal scroll.
+Open: OpenCritic only began in 2015, so pre-2010 games are thin (284) and live under "Any era" only.
 
 ## Later (feedback-driven)
 
 - Salary game: add NFL, MLB, NHL once the NBA version has been played (Garett chose NBA first, 2026-12-03).
 - Match tiebreaker: a tied match offers the union of the tied players' films (20 buttons for 2 players x 5 films x 2 rounds).
 
-- [NEEDS PLAN] Video game variant, own session (Garett, 2026-12-09): Rotten Roulette rules with games instead of films. Spin a developer, publisher, franchise, platform or genre; the bid is the sum of hidden critic scores. First planning step: pick the score source. Lead to verify: Wikidata review score (P444) qualified by Metacritic or OpenCritic, which would reuse the `build/fetch_movies.py` pattern (stdlib, cached, split queries); fall back to OpenCritic's API only if Wikidata coverage is thin. Check coverage counts per platform and decade before committing. Own page, JS, CSS, data file, build script and tests per the variant rules; no Metacritic or OpenCritic branding, footer disclaims affiliation.
+- ~~Video game variant~~ DONE 2026-12-09: see the Video game variant section.
 - ~~Video game battle simulator~~ DONE 2026-12-09: see the Battle Sim variant section.
 - [NEEDS PLAN] Live rooms: every phone joins the same game and sees everyone's hands at reveal (Garett asked for this or pass-the-phone; pass-the-phone shipped first). Needs shared state, so a small backend or hosted store, which changes the "no server" safety story.
 - "Seen it" list so the pick is something the group hasn't watched.
