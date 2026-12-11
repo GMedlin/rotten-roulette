@@ -6,6 +6,12 @@ Garett, 2026-12-10: "Why is Waluigi not available?" The roster was 119 hand-pick
 
 Wikidata items that are instances of video game character (Q1569167, any subclass) with an English Wikipedia article: 2,149 items, 2,124 distinct names. Mostly real fighters (Solaire of Astora, Widowmaker, Joanna Dark, Revali, Akira Yuki); noise to drop: non-game-origin characters (Mickey Mouse, Darth Vader, Alicia Masters), web comics (Rose Lalonde), memes (Ugandan Knuckles), unlabeled items (Q116251786), duplicates (Mario appears three times). Expected after cleanup: 1,900-2,000. A language-count notability floor was tried and rejected: it drops real names (Revali, Daruk, Orisa have 1-2 languages).
 
+## As built (2026-12-10)
+
+- Sources are a union: Wikidata's video game character class with an English article (2,149) plus English Wikipedia's "Video game characters introduced in <year>" categories (1,031 articles, 1,016 matched to items). Wikidata alone missed Pikachu, Knuckles and Master Chief. Result: 2,175 candidates, 110 already on the roster (14 by a hand map in the script), 2,065 to author. Nine current fighters have no article of their own (Q*bert, Frogger, Shovel Knight, Inkling, The Knight, The Dragonborn, Alduin, Diablo, Duck Hunt Dog) and keep their cards without a qid.
+- Deep cuts is a setup toggle only: the results link already carries every squad, so a replay never needs the deal and no `d` parameter was added. The toggle stays hidden while the roster is at or under the 300 best-known.
+- Authoring: 83 slices of 25 in `build/battle-slices/`, grouped by series; 21 parallel `executor` subagents of 4 slices each, brief `docs/briefs/battle-card-authoring.md`. Each writes `build/battle-batches/NNN.json` (and `NNN.skip.json` for entries that are not real game characters). `python3 build/merge_battle_batches.py --write` merges once every slice has a batch.
+
 ## Batches
 
 ### Batch 1: candidate list (`build/fetch_battle_characters.py`)
@@ -20,9 +26,9 @@ Stdlib only, raw SPARQL results cached in `build/cache/battle-*` (gitignored), s
 
 ### Batch 2: engine and tests for a 2,000-fighter roster (SIM_VERSION 2)
 
-- `site/battle-game.js`: `SIM_VERSION = 2`. `buildRoster` keeps `fame`. `dealPool` deals from the best-known fighters by default (top 300 by `fame`) and from the whole roster when the round setup says "Deep cuts"; the setting is carried in the results link (`d=1`) so replays match. Without this a random deal of 10 from 2,000 is mostly names nobody at the table knows.
+- `site/battle-game.js`: `SIM_VERSION = 2`. `buildRoster` keeps `fame`. `dealPool` deals from the best-known fighters by default (top 300 by `fame`) and from the whole roster when the round setup says "Deep cuts". Without this a random deal of 10 from 2,000 is mostly names nobody at the table knows.
 - `site/battle.js` / `battle.html`: Deep cuts toggle on the Crew Battle setup; Quick Fight search unchanged (already by name and series); show the series under each name in draft lists.
-- `tests/battle.test.mjs`: roster bounds 50-2,500; balance test sampled (each non-joke fighter against a fixed seeded sample of 40 non-joke opponents at 60 seeds, same 8%-92% band); golden fights re-pinned with `SIM_VERSION` 2; new tests for the deal default/deep-cuts split and `d` round-tripping in links.
+- `tests/battle.test.mjs`: roster bounds 50-2,500; balance test sampled (each non-joke fighter against a fixed seeded sample of 40 non-joke opponents at 60 seeds, same 8%-92% band); golden fights re-pinned with `SIM_VERSION` 2; a new test for the deal default/deep-cuts split.
 - `build/check_battle_cards.mjs <batch.json>`: validates one batch file against the schema, the 22-tag vocabulary, 80-char text limits, id uniqueness against the roster, and the balance band against the current roster sample. This is the acceptance command for every authoring batch.
 - Acceptance: `node --test tests/*.test.mjs` green on the existing 119 plus the changes.
 

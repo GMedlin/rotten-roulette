@@ -1,0 +1,177 @@
+[
+{
+"qid": "Q142336741",
+"name": "Bobbery",
+"from": "Mario",
+"desc": "character in the Super Mario franchise",
+"fame": 1
+},
+{
+"qid": "Q2608870",
+"name": "Bowser Jr.",
+"from": "Mario",
+"desc": "fictional character from the Mario franchise by Nintendo",
+"fame": 24
+},
+{
+"qid": "Q1319187",
+"name": "Chain Chomp",
+"from": "Mario",
+"desc": "recurring enemy in the Mario series",
+"fame": 7
+},
+{
+"qid": "Q2595801",
+"name": "Fawful",
+"from": "Mario",
+"desc": "fictional character from the Mario & Luigi video game series",
+"fame": 4
+},
+{
+"qid": "Q2544531",
+"name": "Funky Kong",
+"from": "Mario",
+"desc": "fictional character from the Donkey Kong series",
+"fame": 6
+},
+{
+"qid": "Q142336736",
+"name": "Goombella",
+"from": "Mario",
+"desc": "character in the Super Mario franchise",
+"fame": 1
+},
+{
+"qid": "Q2291541",
+"name": "Koopa Troopa",
+"from": "Mario",
+"desc": "Mario franchise enemy",
+"fame": 18
+},
+{
+"qid": "Q2539479",
+"name": "Koopalings",
+"from": "Mario",
+"desc": "group of fictional characters from the Mario franchise",
+"fame": 10
+},
+{
+"qid": "Q142336737",
+"name": "Koops",
+"from": "Mario",
+"desc": "character in the Super Mario franchise",
+"fame": 1
+},
+{
+"qid": "Q3276083",
+"name": "Lakitu",
+"from": "Mario",
+"desc": "fictional character from the Super Mario franchise",
+"fame": 10
+},
+{
+"qid": "Q142336742",
+"name": "Ms. Mowz",
+"from": "Mario",
+"desc": "character in the Super Mario franchise",
+"fame": 1
+},
+{
+"qid": "Q136695685",
+"name": "mystery Goomba",
+"from": "Mario",
+"desc": "Goomba in Super Mario 64 that is impossible to kill and collect its coin",
+"fame": 1
+},
+{
+"qid": "Q3273441",
+"name": "Piranha Plant",
+"from": "Mario",
+"desc": "character of the Mario series",
+"fame": 7
+},
+{
+"qid": "Q136703615",
+"name": "Polterpup",
+"from": "Mario",
+"desc": "fictional dog from Mario",
+"fame": 1
+},
+{
+"qid": "Q1148659",
+"name": "Princess Daisy",
+"from": "Mario",
+"desc": "fictional character from the Mario franchise",
+"fame": 31
+},
+{
+"qid": "Q2208427",
+"name": "Rosalina",
+"from": "Mario",
+"desc": "fictional character from the Mario franchise",
+"fame": 21
+},
+{
+"qid": "Q1050827",
+"name": "Waluigi",
+"from": "Mario",
+"desc": "fictional video game character from the Mario franchise",
+"fame": 29
+},
+{
+"qid": "Q3759870",
+"name": "Geno",
+"from": "Mario & Luigi: Superstar Saga",
+"desc": "Super Mario RPG character",
+"fame": 3
+},
+{
+"qid": "Q1136987",
+"name": "Shadow the Hedgehog",
+"from": "Mario & Sonic at the Olympic Games",
+"desc": "fictional character from the Sonic franchise",
+"fame": 35
+},
+{
+"qid": "Q3717068",
+"name": "E-123 Omega",
+"from": "Mario & Sonic at the Olympic Winter Games",
+"desc": "Sonic the Hedgehog character",
+"fame": 7
+},
+{
+"qid": "Q71411834",
+"name": "Rabbid Peach",
+"from": "Mario + Rabbids Kingdom Battle",
+"desc": "video game character",
+"fame": 2
+},
+{
+"qid": "Q134701619",
+"name": "Cow",
+"from": "Mario Kart 64",
+"desc": "supporting character in the Mario Kart games",
+"fame": 2
+},
+{
+"qid": "Q1867621",
+"name": "Koopa Kid",
+"from": "Mario Party",
+"desc": "reoccurring Mario Party character",
+"fame": 3
+},
+{
+"qid": "Q4967146",
+"name": "Brigade",
+"from": "Marvel Nemesis: Rise of the Imperfects",
+"desc": "fictional character in the Marvel universe",
+"fame": 1
+},
+{
+"qid": "Q131694271",
+"name": "Doctor Strange",
+"from": "Marvel Rivals",
+"desc": "playable character in the 2024 video game Marvel Rivals",
+"fame": 1
+}
+]

@@ -2,7 +2,7 @@ import {
   buildRoster, fight, odds, maxHp, edge, dealPool, snakeSeat, draftOrder, firstRound, playRound, stageName,
   recordRound, newMatch, matchOver, matchTable, validMatch, search, callouts, eventLine, pct, defaultSquad,
   encodeQuick, decodeQuick, encodeResults, decodeResults, STATS, STAT_NAMES, MIN_PLAYERS, MAX_PLAYERS,
-  MAX_SQUAD, MAX_ROUNDS,
+  MAX_SQUAD, MAX_ROUNDS, FAMOUS,
 } from "./battle-game.js";
 
 const $ = (id) => document.getElementById(id);
@@ -10,7 +10,7 @@ const PLAYERS_KEY = "rr.players"; // shared with the other games so the crew's n
 const MATCH_KEY = "rr.battle.match";
 const TICK = 380;
 const state = {
-  roster: null, mode: "crew", players: loadPlayers(), squad: 3, squadTouched: false, rounds: 1, match: loadMatch(),
+  roster: null, mode: "crew", players: loadPlayers(), squad: 3, squadTouched: false, rounds: 1, deep: false, match: loadMatch(),
   seed: 0, order: [], pool: [], squads: [], pick: 0, open: null, quick: { a: null, b: null }, replay: false,
 };
 
@@ -126,6 +126,12 @@ function renderSetup() {
   $("squad").textContent = String(state.squad);
   $("squad-down").disabled = state.squad <= 1;
   $("squad-up").disabled = state.squad >= MAX_SQUAD;
+  // Until the roster outgrows the best-known set, both deals draw from everyone.
+  $("deal-field").hidden = !state.roster || state.roster.list.length <= FAMOUS;
+  for (const c of $("deal").children) c.classList.toggle("on", (c.dataset.deep === "1") === state.deep);
+  $("deal-note").textContent = state.deep
+    ? `Anyone from all ${state.roster ? state.roster.list.length.toLocaleString() : ""} fighters. Expect strangers.`
+    : `Dealt from the ${FAMOUS} best-known fighters.`;
   $("rounds").textContent = String(state.rounds);
   $("rounds-down").disabled = state.rounds <= 1;
   $("rounds-up").disabled = state.rounds >= MAX_ROUNDS;
@@ -219,7 +225,7 @@ function startCrew() {
   state.replay = false;
   state.seed = newSeed();
   state.order = draftOrder(names, state.match ? state.match.played : 0);
-  state.pool = dealPool(state.roster, names.length, state.squad, state.seed);
+  state.pool = dealPool(state.roster, names.length, state.squad, state.seed, state.deep);
   state.squads = state.order.map(() => []);
   state.pick = 0;
   state.open = null;
@@ -497,6 +503,7 @@ function again() {
 
 function wire() {
   for (const c of $("modes").children) c.addEventListener("click", () => { state.mode = c.dataset.mode; hideError(); renderSetup(); });
+  for (const c of $("deal").children) c.addEventListener("click", () => { state.deep = c.dataset.deep === "1"; renderSetup(); });
   $("add-player").addEventListener("click", addPlayer);
   $("new-player").addEventListener("keydown", (e) => { if (e.key === "Enter") addPlayer(); });
   $("squad-down").addEventListener("click", () => { state.squad--; state.squadTouched = true; renderSetup(); });

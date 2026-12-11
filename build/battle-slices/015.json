@@ -1,0 +1,177 @@
+[
+{
+"qid": "Q110233970",
+"name": "Lancer",
+"from": "Deltarune",
+"desc": "fictional character from Deltarune",
+"fame": 1
+},
+{
+"qid": "Q115678322",
+"name": "Mettaton",
+"from": "Deltarune",
+"desc": "fictional character in Undertale",
+"fame": 3
+},
+{
+"qid": "Q116453731",
+"name": "Napstablook",
+"from": "Deltarune",
+"desc": "fictional character from Undertale and Deltarune",
+"fame": 2
+},
+{
+"qid": "Q116258813",
+"name": "Noelle Holiday",
+"from": "Deltarune",
+"desc": "fictional character from Deltarune",
+"fame": 2
+},
+{
+"qid": "Q110233973",
+"name": "Ralsei",
+"from": "Deltarune",
+"desc": "fictional character from Deltarune",
+"fame": 2
+},
+{
+"qid": "Q137734585",
+"name": "Rudolph Holiday",
+"from": "Deltarune",
+"desc": "fictional character from Deltarune",
+"fame": 1
+},
+{
+"qid": "Q72769780",
+"name": "Sans (Undertale)",
+"from": "Deltarune",
+"desc": "fictional character from Undertale",
+"fame": 21
+},
+{
+"qid": "Q110233972",
+"name": "Spamton",
+"from": "Deltarune",
+"desc": "fictional character from Deltarune",
+"fame": 1
+},
+{
+"qid": "Q116258790",
+"name": "Susie",
+"from": "Deltarune",
+"desc": "fictional character from Deltarune",
+"fame": 2
+},
+{
+"qid": "Q135069444",
+"name": "Tenna",
+"from": "Deltarune",
+"desc": "main antagonist of Deltarune Chapter 3",
+"fame": 1
+},
+{
+"qid": "Q55636044",
+"name": "Toriel",
+"from": "Deltarune",
+"desc": "fictional character in Undertale and Deltarune",
+"fame": 10
+},
+{
+"qid": "Q116251786",
+"name": "Undyne",
+"from": "Deltarune",
+"desc": "fictional character in Undertale and Deltarune",
+"fame": 3
+},
+{
+"qid": "Q111165309",
+"name": "Cayde-6",
+"from": "Destiny",
+"desc": "Destiny supporting character",
+"fame": 1
+},
+{
+"qid": "Q2635751",
+"name": "Firefly",
+"from": "Detective Comics",
+"desc": "fictional character in DC Comics",
+"fame": 14
+},
+{
+"qid": "Q3001295",
+"name": "Hamilton Hill",
+"from": "Detective Comics",
+"desc": "fictional character in DC comics",
+"fame": 2
+},
+{
+"qid": "Q936072",
+"name": "Martha Wayne",
+"from": "Detective Comics",
+"desc": "fictional character, mother of Bruce Wayne (Batman)",
+"fame": 12
+},
+{
+"qid": "Q1060159",
+"name": "Thomas Wayne",
+"from": "Detective Comics",
+"desc": "fictional character, father of Bruce Wayne (Batman)",
+"fame": 12
+},
+{
+"qid": "Q608897",
+"name": "JC Denton",
+"from": "Deus Ex",
+"desc": "fictional character from Deus Ex",
+"fame": 4
+},
+{
+"qid": "Q27300001",
+"name": "Adam Jensen",
+"from": "Deus Ex: Human Revolution",
+"desc": "fictional character from Deus Ex",
+"fame": 3
+},
+{
+"qid": "Q11343205",
+"name": "Mundus",
+"from": "Devil May Cry",
+"desc": "fictitious video game character",
+"fame": 2
+},
+{
+"qid": "Q1421075",
+"name": "Vergil",
+"from": "Devil May Cry",
+"desc": "fictional character from Devil May Cry",
+"fame": 11
+},
+{
+"qid": "Q55950725",
+"name": "Lady",
+"from": "Devil May Cry 3: Dante's Awakening",
+"desc": "fictional character in the Devil May Cry video game franchise",
+"fame": 3
+},
+{
+"qid": "Q1217094",
+"name": "Nero",
+"from": "Devil May Cry 4",
+"desc": "fictional character in the Devil May Cry series",
+"fame": 5
+},
+{
+"qid": "Q24010814",
+"name": "Deckard Cain",
+"from": "Diablo",
+"desc": "fictional character in the Diablo video game series",
+"fame": 3
+},
+{
+"qid": "Q140754030",
+"name": "Lilith",
+"from": "Diablo",
+"desc": "fictional character from the Diablo franchise",
+"fame": 2
+}
+]

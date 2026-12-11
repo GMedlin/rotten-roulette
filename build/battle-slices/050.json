@@ -1,0 +1,177 @@
+[
+{
+"qid": "Q77148322",
+"name": "Leon",
+"from": "Pokémon",
+"desc": "Pokémon character",
+"fame": 2
+},
+{
+"qid": "Q30895985",
+"name": "Lillie",
+"from": "Pokémon",
+"desc": "fictional character from Pokémon Sun and Moon",
+"fame": 7
+},
+{
+"qid": "Q16575150",
+"name": "Malamar",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 5
+},
+{
+"qid": "Q2739365",
+"name": "Mawile",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 11
+},
+{
+"qid": "Q30900477",
+"name": "Maxie",
+"from": "Pokémon",
+"desc": "Pokémon character",
+"fame": 2
+},
+{
+"qid": "Q56747534",
+"name": "Meltan",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 7
+},
+{
+"qid": "Q877650",
+"name": "Meowth",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 27
+},
+{
+"qid": "Q12342580",
+"name": "Mew",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 32
+},
+{
+"qid": "Q25918172",
+"name": "Mimikyu",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 14
+},
+{
+"qid": "Q1070682",
+"name": "MissingNo.",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 30
+},
+{
+"qid": "Q1057356",
+"name": "Misty",
+"from": "Pokémon",
+"desc": "fictional character from the Pokémon series",
+"fame": 31
+},
+{
+"qid": "Q2720054",
+"name": "Mr. Mime",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 15
+},
+{
+"qid": "Q116771700",
+"name": "Nemona",
+"from": "Pokémon",
+"desc": "fictional character from Pokémon Scarlet and Violet",
+"fame": 3
+},
+{
+"qid": "Q116707789",
+"name": "Nessa",
+"from": "Pokémon",
+"desc": "fictional character from Pokémon Sword and Shield",
+"fame": 1
+},
+{
+"qid": "Q2295359",
+"name": "Ninetales",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 15
+},
+{
+"qid": "Q6498629",
+"name": "Pachirisu",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 13
+},
+{
+"qid": "Q2632395",
+"name": "Parasect",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 10
+},
+{
+"qid": "Q2485612",
+"name": "Pinsir",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 12
+},
+{
+"qid": "Q3922598",
+"name": "Professor Aurea Juniper",
+"from": "Pokémon",
+"desc": "Pokémon Professor",
+"fame": 2
+},
+{
+"qid": "Q3922587",
+"name": "Professor Birch",
+"from": "Pokémon",
+"desc": "Pokémon Professor",
+"fame": 2
+},
+{
+"qid": "Q12174503",
+"name": "Professor Elm",
+"from": "Pokémon",
+"desc": "Pokémon Professor",
+"fame": 2
+},
+{
+"qid": "Q30895964",
+"name": "Professor Kukui",
+"from": "Pokémon",
+"desc": "fictional character from the Pokémon series",
+"fame": 2
+},
+{
+"qid": "Q957692",
+"name": "Professor Oak",
+"from": "Pokémon",
+"desc": "fictional character from the Pokémon series",
+"fame": 14
+},
+{
+"qid": "Q3922596",
+"name": "Professor Rowan",
+"from": "Pokémon",
+"desc": "fictional character from Pokémon",
+"fame": 3
+},
+{
+"qid": "Q2089060",
+"name": "Psyduck",
+"from": "Pokémon",
+"desc": "Pokémon species",
+"fame": 24
+}
+]

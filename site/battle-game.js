@@ -9,7 +9,7 @@ export { rngFrom, newMatch, matchOver, matchTable, MAX_ROUNDS };
 
 // Bump whenever a stat card or a formula changes: old links then say so instead of
 // silently replaying a different winner. Golden fights in the tests enforce this.
-export const SIM_VERSION = 1;
+export const SIM_VERSION = 2;
 
 export const STATS = ["power", "speed", "toughness", "skill", "special"];
 export const STAT_NAMES = { power: "Power", speed: "Speed", toughness: "Toughness", skill: "Skill", special: "Special" };
@@ -21,6 +21,9 @@ export const MIN_PLAYERS = 2;
 export const MAX_PLAYERS = 8;
 export const MAX_SQUAD = 5;
 export const ODDS_SEEDS = 400;
+// A default deal draws from the best-known fighters: a random 10 from 2,000 is mostly names
+// nobody at the table knows. Deep cuts deals from everyone.
+export const FAMOUS = 300;
 const MAX_EXCHANGES = 20;
 const RECOVERY = 0.2; // share of max HP a fighter gets back after winning a bout
 // Literal table, not Math.pow: engines must agree bit for bit.
@@ -29,7 +32,7 @@ const EDGE_MULT = { "-2": 0.76, "-1": 0.87, 0: 1, 1: 1.15, 2: 1.32 };
 export function buildRoster(data) {
   // The JSON keeps stats as a five-number array to stay readable; cards use named stats.
   const list = data.fighters.map((f) => ({
-    ...f, joke: !!f.joke, stats: Object.fromEntries(STATS.map((k, i) => [k, f.stats[i]])),
+    ...f, joke: !!f.joke, fame: f.fame ?? 0, stats: Object.fromEntries(STATS.map((k, i) => [k, f.stats[i]])),
   }));
   return { list, byId: new Map(list.map((f) => [f.id, f])) };
 }
@@ -126,9 +129,13 @@ export function shuffle(items, seed) {
 export const poolSize = (players, squad) => Math.max(players * squad + 4, 10);
 export const defaultSquad = (players) => (players <= 4 ? 3 : 2);
 
-// The fighters on offer for a draft: a seeded deal from the roster.
-export function dealPool(roster, players, squad, seed) {
-  return shuffle(roster.list.map((f) => f.id), subSeed(seed, 1)).slice(0, Math.min(poolSize(players, squad), roster.list.length));
+// The fighters on offer for a draft: a seeded deal from the best-known fighters, or everyone.
+export function famous(roster) {
+  return roster.list.slice().sort((a, b) => b.fame - a.fame || (a.id < b.id ? -1 : 1)).slice(0, FAMOUS);
+}
+export function dealPool(roster, players, squad, seed, deep = false) {
+  const from = (deep ? roster.list : famous(roster)).map((f) => f.id);
+  return shuffle(from, subSeed(seed, 1)).slice(0, Math.min(poolSize(players, squad), from.length));
 }
 
 // ---------- draft ----------

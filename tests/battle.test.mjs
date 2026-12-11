@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   buildRoster, fight, odds, edge, maxHp, TAGS, STATS, SIM_VERSION, snakeSeat, draftOrder, firstRound,
-  crewBattle, playRound, recordRound, newMatch, dealPool, poolSize, shuffle, subSeed, parseSeed,
+  crewBattle, playRound, recordRound, newMatch, dealPool, famous, FAMOUS, poolSize, shuffle, subSeed, parseSeed,
   encodeQuick, decodeQuick, encodeResults, decodeResults, search, callouts, eventLine,
 } from "../site/battle-game.js";
 
@@ -17,12 +17,14 @@ const card = (o = {}, tags = [], beats = [], weak = []) => ({
 const REF = 4000; // reference matchups run long so band edges are not seed luck
 
 test("roster: size, schema, vocabulary, unique ids", () => {
-  assert.ok(L.length >= 50 && L.length <= 150, `roster has ${L.length}`);
+  assert.ok(L.length >= 50 && L.length <= 2500, `roster has ${L.length}`);
   assert.equal(new Set(L.map((f) => f.id)).size, L.length);
   assert.equal(new Set(L.map((f) => f.name)).size, L.length);
   for (const f of data.fighters) {
     assert.match(f.id, /^[a-z0-9_]+$/, f.id);
     assert.equal(f.stats.length, 5, f.id);
+    if (f.fame !== undefined) assert.ok(Number.isInteger(f.fame) && f.fame >= 0, `${f.id} fame`);
+    if (f.qid !== undefined) assert.match(f.qid, /^Q\d+$/, `${f.id} qid`);
     for (const s of f.stats) assert.ok(Number.isInteger(s) && s >= 1 && s <= 10, `${f.id} stat ${s}`);
     assert.ok(f.tags.length >= 1 && f.tags.length <= 4, `${f.id} tags`);
     for (const t of [...f.tags, ...f.beats, ...f.weak]) assert.ok(TAGS.includes(t), `${f.id} tag ${t}`);
@@ -44,7 +46,7 @@ test("fight is deterministic, integer HP, and the seed matters", () => {
 
 test("golden fights: if these move, bump SIM_VERSION so old links say they are stale", () => {
   const g = (x, y, s) => { const r = fight(roster.byId.get(x), roster.byId.get(y), s); return [r.winner, r.hp, r.exchanges]; };
-  assert.equal(SIM_VERSION, 1);
+  assert.equal(SIM_VERSION, 2);
   assert.deepEqual(g("kratos", "pac_man", 7), GOLDEN[0], "bump v");
   assert.deepEqual(g("link", "ganondorf", 1234), GOLDEN[1], "bump v");
   assert.deepEqual(g("pikachu", "magikarp", 99), GOLDEN[2], "bump v");
@@ -78,9 +80,12 @@ test("tuning: mirror, each stat, edge, bout length", () => {
   assert.ok(ex / n >= 3 && ex / n <= 7, `avg exchanges ${ex / n}`);
 });
 
+// Each fighter against a fixed seeded sample of the field: all pairs at 2,000 fighters is millions of fights.
+const SAMPLE = 40;
 test("roster balance: no non-joke fighter above 92% or below 8% of the field; jokes can still win", () => {
+  const field = shuffle(real, 2024).slice(0, SAMPLE + 1);
   for (const f of real) {
-    const opp = real.filter((o) => o !== f);
+    const opp = field.filter((o) => o !== f).slice(0, SAMPLE);
     const w = opp.reduce((s, o) => s + odds(f, o, undefined, undefined, 60), 0) / opp.length;
     assert.ok(w > 0.08 && w < 0.92, `${f.id} ${w}`);
   }
@@ -142,6 +147,18 @@ test("scoring: champion 1 point, flawless 2", () => {
   assert.equal(m.played, 1);
 });
 
+test("deal draws from the best-known fighters unless deep cuts", () => {
+  const big = buildRoster({ fighters: Array.from({ length: 400 }, (_, i) => ({ ...data.fighters[0], id: `f${i}`, fame: i })) });
+  const top = new Set(famous(big).map((f) => f.id));
+  assert.equal(top.size, FAMOUS);
+  assert.ok(top.has("f399") && !top.has("f0"));
+  for (let s = 1; s <= 20; s++) assert.ok(dealPool(big, 4, 3, s).every((id) => top.has(id)));
+  const deep = new Set();
+  for (let s = 1; s <= 20; s++) for (const id of dealPool(big, 4, 3, s, true)) deep.add(id);
+  assert.ok([...deep].some((id) => !top.has(id)), "deep cuts reaches past the famous set");
+  assert.deepEqual(dealPool(big, 4, 3, 9, true), dealPool(big, 4, 3, 9, true));
+});
+
 test("deal and shuffle are seeded Fisher-Yates", () => {
   assert.deepEqual(shuffle([1, 2, 3, 4, 5], 3), shuffle([1, 2, 3, 4, 5], 3));
   assert.deepEqual([...shuffle([1, 2, 3, 4, 5], 3)].sort(), [1, 2, 3, 4, 5]);
@@ -158,10 +175,10 @@ test("seed parsing rejects missing, blank, exponent, padded and oversized", () =
 test("quick fight link round-trips and rejects tampering", () => {
   const q = encodeQuick({ a: "kratos", b: "pac_man", seed: 123 });
   assert.deepEqual(decodeQuick(q, roster), { a: "kratos", b: "pac_man", seed: 123 });
-  assert.deepEqual(decodeQuick(q.replace("v=1", "v=0"), roster), { stale: true });
-  assert.equal(decodeQuick("v=1&a=kratos&b=nobody&r=1", roster), null);
-  assert.equal(decodeQuick("v=1&a=kratos&b=kratos&r=1", roster), null);
-  assert.equal(decodeQuick("v=1&a=kratos&b=link", roster), null);
+  assert.deepEqual(decodeQuick(q.replace("v=2", "v=1"), roster), { stale: true });
+  assert.equal(decodeQuick("v=2&a=kratos&b=nobody&r=1", roster), null);
+  assert.equal(decodeQuick("v=2&a=kratos&b=kratos&r=1", roster), null);
+  assert.equal(decodeQuick("v=2&a=kratos&b=link", roster), null);
 });
 
 test("results link round-trips odd names and rejects bad squads", () => {
@@ -173,7 +190,7 @@ test("results link round-trips odd names and rejects bad squads", () => {
   assert.equal(bad((p) => { p.delete("f"); p.append("f", "kratos,link"); p.append("f", "mario"); }), null);
   assert.equal(bad((p) => { p.delete("n"); p.append("n", "A"); p.append("n", "A"); }), null);
   assert.equal(bad((p) => p.set("r", "")), null);
-  assert.deepEqual(bad((p) => p.set("v", "2")), { stale: true });
+  assert.deepEqual(bad((p) => p.set("v", "1")), { stale: true });
 });
 
 test("search and text", () => {

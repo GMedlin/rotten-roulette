@@ -1,0 +1,177 @@
+[
+{
+"qid": "Q2821456",
+"name": "Abe",
+"from": "Oddworld",
+"desc": "fictional character",
+"fame": 5
+},
+{
+"qid": "Q28592386",
+"name": "Mercy",
+"from": "Overwatch",
+"desc": "fictional character in the 2016 video game Overwatch",
+"fame": 9
+},
+{
+"qid": "Q124481659",
+"name": "Vanessa Z. Schneider",
+"from": "P.N.03",
+"desc": "video game character in P.N.03",
+"fame": 2
+},
+{
+"qid": "Q5557393",
+"name": "Ghost",
+"from": "Pac-Man",
+"desc": "antagonists in the Pac-Man games",
+"fame": 4
+},
+{
+"qid": "Q124517863",
+"name": "Bobby",
+"from": "Paper Mario: The Origami King",
+"desc": "Paper Mario character",
+"fame": 1
+},
+{
+"qid": "Q142367409",
+"name": "Professor Frankly",
+"from": "Paper Mario: The Thousand-Year Door",
+"desc": "character in the Super Mario franchise",
+"fame": 1
+},
+{
+"qid": "Q142369304",
+"name": "Punio",
+"from": "Paper Mario: The Thousand-Year Door",
+"desc": "character in the Super Mario franchise",
+"fame": 1
+},
+{
+"qid": "Q142368172",
+"name": "TEC-XX",
+"from": "Paper Mario: The Thousand-Year Door",
+"desc": "character in the Super Mario franchise",
+"fame": 1
+},
+{
+"qid": "Q47170010",
+"name": "Vivian",
+"from": "Paper Mario: The Thousand-Year Door",
+"desc": "Mario franchise character",
+"fame": 7
+},
+{
+"qid": "Q1993270",
+"name": "Aya Brea",
+"from": "Parasite Eve",
+"desc": "fictional character from Parasite Eve",
+"fame": 9
+},
+{
+"qid": "Q3179649",
+"name": "Joanna Dark",
+"from": "Perfect Dark",
+"desc": "character from Perfect Dark",
+"fame": 5
+},
+{
+"qid": "Q116693479",
+"name": "Chen",
+"from": "Perfect Memento in Strict Sense",
+"desc": "fictional character from Touhou Project",
+"fame": 2
+},
+{
+"qid": "Q41558763",
+"name": "Yuuka Kazami",
+"from": "Perfect Memento in Strict Sense",
+"desc": "fictional character from Touhou Project",
+"fame": 3
+},
+{
+"qid": "Q16740095",
+"name": "Aigis",
+"from": "Persona",
+"desc": "character from Persona 3",
+"fame": 1
+},
+{
+"qid": "Q65495741",
+"name": "Ann Takamaki",
+"from": "Persona",
+"desc": "Persona 5 character",
+"fame": 4
+},
+{
+"qid": "Q16829413",
+"name": "Chie Satonaka",
+"from": "Persona",
+"desc": "fictional character from Persona 4",
+"fame": 3
+},
+{
+"qid": "Q96379734",
+"name": "Goro Akechi",
+"from": "Persona",
+"desc": "fictional character from Persona 5",
+"fame": 4
+},
+{
+"qid": "Q65194528",
+"name": "Haru Okumura",
+"from": "Persona",
+"desc": "fictional heiress of Okumura Foods in Persona 5",
+"fame": 4
+},
+{
+"qid": "Q62603901",
+"name": "Joker",
+"from": "Persona",
+"desc": "fictional character in Persona 5",
+"fame": 7
+},
+{
+"qid": "Q16852234",
+"name": "Kanji Tatsumi",
+"from": "Persona",
+"desc": "fictional character in the 2008 video game Persona 4",
+"fame": 2
+},
+{
+"qid": "Q65515918",
+"name": "Makoto Niijima",
+"from": "Persona",
+"desc": "Persona 5 character",
+"fame": 5
+},
+{
+"qid": "Q67906528",
+"name": "Mitsuru Kirijo",
+"from": "Persona",
+"desc": "fictional character in the Persona series, appearing in Persona 3",
+"fame": 3
+},
+{
+"qid": "Q72223139",
+"name": "Nanako Dojima",
+"from": "Persona",
+"desc": "character in the video game Persona 4",
+"fame": 2
+},
+{
+"qid": "Q72223181",
+"name": "Naoto Shirogane",
+"from": "Persona",
+"desc": "fictional character from Persona 4",
+"fame": 4
+},
+{
+"qid": "Q16161277",
+"name": "Protagonist",
+"from": "Persona",
+"desc": "Persona 3 video game character",
+"fame": 5
+}
+]

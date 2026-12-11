@@ -1,0 +1,177 @@
+[
+{
+"qid": "Q4354397",
+"name": "Candy Kong",
+"from": "Donkey Kong Country",
+"desc": "fictional monkey from the Donkey Kong series",
+"fame": 5
+},
+{
+"qid": "Q3207535",
+"name": "Cranky Kong",
+"from": "Donkey Kong Country",
+"desc": "fictional character from the Donkey Kong series",
+"fame": 7
+},
+{
+"qid": "Q116685435",
+"name": "Klaptrap",
+"from": "Donkey Kong Country",
+"desc": "fictional character and enemy from the Donkey Kong series",
+"fame": 1
+},
+{
+"qid": "Q11299376",
+"name": "Kritter",
+"from": "Donkey Kong Country",
+"desc": "fictional character and enemy from the Donkey Kong series",
+"fame": 2
+},
+{
+"qid": "Q2798054",
+"name": "Krusha",
+"from": "Donkey Kong Country",
+"desc": "fictional character and enemy from the Donkey Kong series",
+"fame": 2
+},
+{
+"qid": "Q116679786",
+"name": "Swanky Kong",
+"from": "Donkey Kong Country 2: Diddy's Kong Quest",
+"desc": "fictional character from the Donkey Kong series",
+"fame": 4
+},
+{
+"qid": "Q116679788",
+"name": "Wrinkly Kong",
+"from": "Donkey Kong Country 2: Diddy's Kong Quest",
+"desc": "fictional character from the Donkey Kong series",
+"fame": 5
+},
+{
+"qid": "Q21451623",
+"name": "Kiddy Kong",
+"from": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+"desc": "fictional monkey from the Donkey Kong series",
+"fame": 4
+},
+{
+"qid": "Q4219956",
+"name": "Cyberdemon",
+"from": "Doom",
+"desc": "character in the Doom series",
+"fame": 5
+},
+{
+"qid": "Q111041637",
+"name": "Marian",
+"from": "Double Dragon",
+"desc": "Video game character from River City Girls 2, River City Girls, Double Dragon IV, Double Dragon, and Double Dragon",
+"fame": 1
+},
+{
+"qid": "Q110909080",
+"name": "Komeiji Satori",
+"from": "Double Spoiler ~ Touhou Bunkachou",
+"desc": "fictional character from Touhou Project",
+"fame": 2
+},
+{
+"qid": "Q118287762",
+"name": "Nazrin",
+"from": "Double Spoiler ~ Touhou Bunkachou",
+"desc": "fictional character from Touhou Project",
+"fame": 2
+},
+{
+"qid": "Q118464719",
+"name": "Utsuho Reiuji",
+"from": "Double Spoiler ~ Touhou Bunkachou",
+"desc": "fictional character from Touhou Project",
+"fame": 2
+},
+{
+"qid": "Q141445731",
+"name": "Qunari",
+"from": "Dragon Age",
+"desc": "fictional people and culture",
+"fame": 1
+},
+{
+"qid": "Q4727253",
+"name": "Alistair",
+"from": "Dragon Age II",
+"desc": "fictional character from the Dragon Age franchise",
+"fame": 2
+},
+{
+"qid": "Q96372053",
+"name": "Anders",
+"from": "Dragon Age II",
+"desc": "fictional character in Dragon Age franchise",
+"fame": 1
+},
+{
+"qid": "Q19867550",
+"name": "Cassandra Pentaghast",
+"from": "Dragon Age II",
+"desc": "fictional character from the Dragon Age series",
+"fame": 2
+},
+{
+"qid": "Q102109813",
+"name": "Flemeth",
+"from": "Dragon Age II",
+"desc": "fictional character in the Dragon Age franchise",
+"fame": 2
+},
+{
+"qid": "Q108857472",
+"name": "Hawke",
+"from": "Dragon Age II",
+"desc": "player character in Dragon Age II",
+"fame": 1
+},
+{
+"qid": "Q140354273",
+"name": "Isabela",
+"from": "Dragon Age II",
+"desc": "fictional character in Dragon Age",
+"fame": 1
+},
+{
+"qid": "Q56324424",
+"name": "Leliana",
+"from": "Dragon Age II",
+"desc": "fictional character in Dragon Age franchise",
+"fame": 2
+},
+{
+"qid": "Q85812805",
+"name": "Varric Tethras",
+"from": "Dragon Age II",
+"desc": "fictional videogame character",
+"fame": 1
+},
+{
+"qid": "Q140669351",
+"name": "Zevran Arainai",
+"from": "Dragon Age II",
+"desc": "fictional character in the Dragon Age videogame franchise",
+"fame": 1
+},
+{
+"qid": "Q85757460",
+"name": "Dorian Pavus",
+"from": "Dragon Age: Inquisition",
+"desc": "Dragon Age character",
+"fame": 3
+},
+{
+"qid": "Q89019190",
+"name": "Krem",
+"from": "Dragon Age: Inquisition",
+"desc": "Fictional character in the Dragon Age franchise",
+"fame": 1
+}
+]

@@ -1,0 +1,177 @@
+[
+{
+"qid": "Q2479291",
+"name": "Moogle",
+"from": "Final Fantasy",
+"desc": "fictional species",
+"fame": 10
+},
+{
+"qid": "Q72223357",
+"name": "Oerba Dia Vanille",
+"from": "Final Fantasy",
+"desc": "fictional character from Final Fantasy XIII trilogy",
+"fame": 2
+},
+{
+"qid": "Q67088427",
+"name": "Oerba Yun Fang",
+"from": "Final Fantasy",
+"desc": "fictional character from the Final Fantasy XIII trilogy",
+"fame": 1
+},
+{
+"qid": "Q99348767",
+"name": "Prompto Argentum",
+"from": "Final Fantasy",
+"desc": "fictional character from Final Fantasy XV",
+"fame": 2
+},
+{
+"qid": "Q3927856",
+"name": "Quina Quen",
+"from": "Final Fantasy",
+"desc": "character from Final Fantasy IX",
+"fame": 2
+},
+{
+"qid": "Q1134269",
+"name": "Rinoa Heartilly",
+"from": "Final Fantasy",
+"desc": "fictional character from Final Fantasy VIII",
+"fame": 6
+},
+{
+"qid": "Q10746495",
+"name": "Selphie Tilmitt",
+"from": "Final Fantasy",
+"desc": "character from Final Fantasy VIII",
+"fame": 4
+},
+{
+"qid": "Q2607464",
+"name": "Squall Leonhart",
+"from": "Final Fantasy",
+"desc": "Protagonist in Final Fantasy VIII",
+"fame": 12
+},
+{
+"qid": "Q2349646",
+"name": "Tidus",
+"from": "Final Fantasy",
+"desc": "fictional character in Final Fantasy X",
+"fame": 10
+},
+{
+"qid": "Q2349973",
+"name": "Vincent Valentine",
+"from": "Final Fantasy",
+"desc": "Final Fantasy VII Character",
+"fame": 12
+},
+{
+"qid": "Q3538165",
+"name": "Vivi Ornitier",
+"from": "Final Fantasy",
+"desc": "character from Final Fantasy IX",
+"fame": 6
+},
+{
+"qid": "Q4199411",
+"name": "Yuffie Kisaragi",
+"from": "Final Fantasy",
+"desc": "character in Final Fantasy",
+"fame": 10
+},
+{
+"qid": "Q1334722",
+"name": "Yuna",
+"from": "Final Fantasy",
+"desc": "fictional character in Final Fantasy X",
+"fame": 10
+},
+{
+"qid": "Q282800",
+"name": "Zack Fair",
+"from": "Final Fantasy",
+"desc": "character in Final Fantasy",
+"fame": 12
+},
+{
+"qid": "Q1424180",
+"name": "Zidane Tribal",
+"from": "Final Fantasy",
+"desc": "character from Final Fantasy IX",
+"fame": 7
+},
+{
+"qid": "Q125535132",
+"name": "Cyan Garamonde",
+"from": "Final Fantasy VI",
+"desc": "Fictional character in Final Fantasy VI",
+"fame": 1
+},
+{
+"qid": "Q11681264",
+"name": "Edgar Roni Figaro",
+"from": "Final Fantasy VI",
+"desc": "Fictional character in Final Fantasy VI",
+"fame": 2
+},
+{
+"qid": "Q11682054",
+"name": "Gau",
+"from": "Final Fantasy VI",
+"desc": "Fictional character in Final Fantasy VI",
+"fame": 1
+},
+{
+"qid": "Q2397400",
+"name": "Kefka Palazzo",
+"from": "Final Fantasy VI",
+"desc": "fictional character from Final Fantasy VI",
+"fame": 6
+},
+{
+"qid": "Q125743874",
+"name": "Leo Christophe",
+"from": "Final Fantasy VI",
+"desc": "Fictional character in Final Fantasy VI",
+"fame": 1
+},
+{
+"qid": "Q12508386",
+"name": "Relm Arrowny",
+"from": "Final Fantasy VI",
+"desc": "Fictional character from Final Fantasy VI",
+"fame": 3
+},
+{
+"qid": "Q142106575",
+"name": "Sabin Rene Figaro",
+"from": "Final Fantasy VI",
+"desc": "Fictional character in Final Fantasy VI",
+"fame": 1
+},
+{
+"qid": "Q11703779",
+"name": "Setzer Gabbiani",
+"from": "Final Fantasy VI",
+"desc": "Fictional character in Final Fantasy VI",
+"fame": 5
+},
+{
+"qid": "Q125643527",
+"name": "Strago Magus",
+"from": "Final Fantasy VI",
+"desc": "Fictional character in Final Fantasy VI",
+"fame": 1
+},
+{
+"qid": "Q11704342",
+"name": "Terra Branford",
+"from": "Final Fantasy VI",
+"desc": "Protagonist in Final Fantasy VI",
+"fame": 7
+}
+]

@@ -3,7 +3,8 @@
 ## Now
 
 Goal: Battle Sim roster version 2: every game character with an English Wikipedia article (about 2,000), each a hand-quality card (Garett, 2026-12-10, after "why is Waluigi not available?"). Plan: `docs/briefs/battle-roster-v2.md`.
-Next action: Batch 1 of the plan: write and run `build/fetch_battle_characters.py`, commit `build/battle-candidates.json`.
+Next action: once every slice has a batch file, run `python3 build/merge_battle_batches.py --write`, then the plan's final batch.
+Waiting: 21 card-writing subagents (83 slices); engine work is committed but held from push until the roster lands.
 Also waiting: crew game night for NBA Salaries and NBA Fantasy (Garett). Earlier history (movie versions 1-4, NBA landing): `_archive/now-history.md`.
 Hub name (Garett, 2026-12-07): **Code Monkey Arcade**, a joke on the crew using him as their AI game-making monkey. Home-screen label "Code Monkey" on every page, monkey-with-headset icon; the movie game keeps the name Rotten Roulette, page titles read "<game> - Code Monkey Arcade". Repo and URL unchanged. New variants follow the same title and label pattern.
 The crew has played the movie game and given feedback (Garett, 2026-12-03); versions 2-4 and the NBA variants are that feedback.

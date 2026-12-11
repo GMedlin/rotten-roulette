@@ -1,0 +1,177 @@
+[
+{
+"qid": "Q2255369",
+"name": "Nitrus Brio",
+"from": "Crash Bandicoot",
+"desc": "character from Crash Bandicoot",
+"fame": 4
+},
+{
+"qid": "Q834252",
+"name": "Papu Papu",
+"from": "Crash Bandicoot",
+"desc": "fictional character",
+"fame": 3
+},
+{
+"qid": "Q6076317",
+"name": "Pinstripe Potoroo",
+"from": "Crash Bandicoot",
+"desc": "character from Crash Bandicoot",
+"fame": 2
+},
+{
+"qid": "Q3936383",
+"name": "Ripper Roo",
+"from": "Crash Bandicoot",
+"desc": "antagonist of Crash Bandicoot",
+"fame": 4
+},
+{
+"qid": "Q6139333",
+"name": "Tawna",
+"from": "Crash Bandicoot",
+"desc": "Crash Bandicoot",
+"fame": 2
+},
+{
+"qid": "Q2617674",
+"name": "Coco Bandicoot",
+"from": "Crash Bandicoot 2: Cortex Strikes Back",
+"desc": "character from the Crash Bandicoot franchise",
+"fame": 9
+},
+{
+"qid": "Q1188164",
+"name": "Dingodile",
+"from": "Crash Bandicoot N. Sane Trilogy",
+"desc": "antagonist of the Crash Bandicoot series",
+"fame": 9
+},
+{
+"qid": "Q2253896",
+"name": "Uka Uka",
+"from": "Crash Bandicoot N. Sane Trilogy",
+"desc": "character in Crash Bandicoot series",
+"fame": 7
+},
+{
+"qid": "Q2106410",
+"name": "Angeal Hewley",
+"from": "Crisis Core: Final Fantasy VII",
+"desc": "fictional character from Crisis Core: Final Fantasy VII",
+"fame": 6
+},
+{
+"qid": "Q2154301",
+"name": "Genesis Rhapsodos",
+"from": "Crisis Core: Final Fantasy VII",
+"desc": "character in Crisis Core: Final Fantasy VII",
+"fame": 6
+},
+{
+"qid": "Q107214941",
+"name": "Mugman",
+"from": "Cuphead",
+"desc": "Cuphead character",
+"fame": 1
+},
+{
+"qid": "Q141817118",
+"name": "Adam Smasher",
+"from": "Cyberpunk 2077",
+"desc": "fictional character from Cyberpunk series",
+"fame": 1
+},
+{
+"qid": "Q131100908",
+"name": "Johnny Silverhand",
+"from": "Cyberpunk 2077",
+"desc": "fictional character in the 2020 video game Cyberpunk 2077",
+"fame": 2
+},
+{
+"qid": "Q114067622",
+"name": "Rebecca",
+"from": "Cyberpunk 2077",
+"desc": "fictional character from Cyberpunk: Edgerunners",
+"fame": 2
+},
+{
+"qid": "Q139854680",
+"name": "V",
+"from": "Cyberpunk 2077",
+"desc": "protagonist of Cyberpunk 2077",
+"fame": 1
+},
+{
+"qid": "Q819585",
+"name": "Jaina Proudmoore",
+"from": "Cycle of Hatred",
+"desc": "character in Warcraft",
+"fame": 7
+},
+{
+"qid": "Q820088",
+"name": "Thrall",
+"from": "Cycle of Hatred",
+"desc": "fictional character from Warcraft",
+"fame": 10
+},
+{
+"qid": "Q97667530",
+"name": "Junko Enoshima",
+"from": "Danganronpa",
+"desc": "fictional character from Danganronpa",
+"fame": 5
+},
+{
+"qid": "Q133700007",
+"name": "Mukuro Ikusaba",
+"from": "Danganronpa",
+"desc": "fictional character from Danganronpa",
+"fame": 3
+},
+{
+"qid": "Q65662831",
+"name": "Chiaki Nanami",
+"from": "Danganronpa 2: Goodbye Despair",
+"desc": "fictional character from Danganronpa 2: Goodbye Despair",
+"fame": 4
+},
+{
+"qid": "Q65663126",
+"name": "Kyoko Kirigiri",
+"from": "Danganronpa 2: Goodbye Despair",
+"desc": "main character from the Danganronpa video game series",
+"fame": 4
+},
+{
+"qid": "Q22906680",
+"name": "Makoto Naegi",
+"from": "Danganronpa 2: Goodbye Despair",
+"desc": "fictional character and the main protagonist of Danganronpa: Trigger Happy Havoc",
+"fame": 4
+},
+{
+"qid": "Q105686844",
+"name": "Nagito Komaeda",
+"from": "Danganronpa 2: Goodbye Despair",
+"desc": "fictional character from Danganronpa",
+"fame": 4
+},
+{
+"qid": "Q141945056",
+"name": "Kaede Akamatsu",
+"from": "Danganronpa V3: Killing Harmony",
+"desc": "Danganronpa character",
+"fame": 1
+},
+{
+"qid": "Q65660823",
+"name": "Monokuma",
+"from": "Danganronpa: Trigger Happy Havoc",
+"desc": "main antagonist of Danganronpa",
+"fame": 6
+}
+]

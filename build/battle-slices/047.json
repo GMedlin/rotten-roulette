@@ -1,0 +1,177 @@
+[
+{
+"qid": "Q131036635",
+"name": "Sumire Yoshizawa",
+"from": "Persona",
+"desc": "Fictional character in Persona 5 Royal",
+"fame": 2
+},
+{
+"qid": "Q123520190",
+"name": "Tae Takemi",
+"from": "Persona",
+"desc": "Persona 5 character",
+"fame": 2
+},
+{
+"qid": "Q16171298",
+"name": "Yu Narukami",
+"from": "Persona",
+"desc": "fictional character from Persona 4",
+"fame": 5
+},
+{
+"qid": "Q89513729",
+"name": "Rise Kujikawa",
+"from": "Persona 4",
+"desc": "fictional character from Persona 4",
+"fame": 2
+},
+{
+"qid": "Q89513574",
+"name": "Yukiko Amagi",
+"from": "Persona 4",
+"desc": "fictional character from Persona 4",
+"fame": 2
+},
+{
+"qid": "Q65515945",
+"name": "Kasumi Yoshizawa",
+"from": "Persona 5 Royal",
+"desc": "Persona 5 character",
+"fame": 4
+},
+{
+"qid": "Q65495612",
+"name": "Morgana",
+"from": "Persona 5: The Animation",
+"desc": "fictional cat from Persona 5",
+"fame": 1
+},
+{
+"qid": "Q130326414",
+"name": "Nei",
+"from": "Phantasy Star II",
+"desc": "character in the video game Phantasy Star II",
+"fame": 1
+},
+{
+"qid": "Q11266963",
+"name": "Dick Gumshoe",
+"from": "Phoenix Wright: Ace Attorney",
+"desc": "Ace Attorney character",
+"fame": 5
+},
+{
+"qid": "Q11258632",
+"name": "Larry Butz",
+"from": "Phoenix Wright: Ace Attorney",
+"desc": "Ace Attorney character",
+"fame": 5
+},
+{
+"qid": "Q12620342",
+"name": "Manfred von Karma",
+"from": "Phoenix Wright: Ace Attorney",
+"desc": "Ace Attorney character",
+"fame": 3
+},
+{
+"qid": "Q3855973",
+"name": "Mia Fey",
+"from": "Phoenix Wright: Ace Attorney",
+"desc": "fictional character from the Ace Attorney series",
+"fame": 6
+},
+{
+"qid": "Q9033113",
+"name": "Miles Edgeworth",
+"from": "Phoenix Wright: Ace Attorney",
+"desc": "fictional character from the Ace Attorney series",
+"fame": 10
+},
+{
+"qid": "Q19976343",
+"name": "Athena Cykes",
+"from": "Phoenix Wright: Ace Attorney – Dual Destinies",
+"desc": "Ace Attorney character",
+"fame": 3
+},
+{
+"qid": "Q848540",
+"name": "Franziska von Karma",
+"from": "Phoenix Wright: Ace Attorney – Justice for All",
+"desc": "fictional character in the Ace Attorney series",
+"fame": 7
+},
+{
+"qid": "Q11256609",
+"name": "Pearl Fey",
+"from": "Phoenix Wright: Ace Attorney – Justice for All",
+"desc": "Ace Attorney character",
+"fame": 5
+},
+{
+"qid": "Q12596107",
+"name": "Dahlia Hawthorne",
+"from": "Phoenix Wright: Ace Attorney – Trials and Tribulations",
+"desc": "Ace Attorney character",
+"fame": 2
+},
+{
+"qid": "Q5576788",
+"name": "Godot",
+"from": "Phoenix Wright: Ace Attorney – Trials and Tribulations",
+"desc": "Ace Attorney character",
+"fame": 3
+},
+{
+"qid": "Q121150796",
+"name": "Oatchi",
+"from": "Pikmin 4",
+"desc": "fictional character from the Pikmin video game series",
+"fame": 1
+},
+{
+"qid": "Q116781773",
+"name": "Peppino Spaghetti",
+"from": "Pizza Tower",
+"desc": "fictional character",
+"fame": 1
+},
+{
+"qid": "Q4767783",
+"name": "Annah-of-the-Shadows",
+"from": "Planescape: Torment",
+"desc": "player character in the 1999 role-playing video game Planescape: Torment",
+"fame": 1
+},
+{
+"qid": "Q6914419",
+"name": "Morte",
+"from": "Planescape: Torment",
+"desc": "fictional character from Planescape: Torment",
+"fame": 1
+},
+{
+"qid": "Q7753066",
+"name": "The Nameless One",
+"from": "Planescape: Torment",
+"desc": "fictional character from Planescape: Torment",
+"fame": 2
+},
+{
+"qid": "Q125502467",
+"name": "Chomper",
+"from": "Plants vs. Zombies",
+"desc": "fictional plant species in Plants vs. Zombies",
+"fame": 1
+},
+{
+"qid": "Q125502537",
+"name": "Doom-shroom",
+"from": "Plants vs. Zombies",
+"desc": "fictional plant species in Plants vs. Zombies",
+"fame": 1
+}
+]

@@ -1,0 +1,177 @@
+[
+{
+"qid": "Q83629",
+"name": "Mad Hatter",
+"from": "Batman",
+"desc": "fictional character in DC Comics",
+"fame": 22
+},
+{
+"qid": "Q90463380",
+"name": "Michael Lane",
+"from": "Batman",
+"desc": "fictional character in DC Comics",
+"fame": 1
+},
+{
+"qid": "Q557584",
+"name": "Mr. Freeze",
+"from": "Batman",
+"desc": "fictional character throughout the DC Universe",
+"fame": 30
+},
+{
+"qid": "Q375671",
+"name": "Poison Ivy",
+"from": "Batman",
+"desc": "fictional character throughout the DC Universe",
+"fame": 37
+},
+{
+"qid": "Q7248182",
+"name": "Professor Pyg",
+"from": "Batman",
+"desc": "fictional character in DC Comics and an enemy of Batman and Robin",
+"fame": 10
+},
+{
+"qid": "Q295599",
+"name": "Two-Face",
+"from": "Batman",
+"desc": "villain in the DC Comics universe",
+"fame": 44
+},
+{
+"qid": "Q546506",
+"name": "Vicki Vale",
+"from": "Batman",
+"desc": "fictional character throughout the DC Universe",
+"fame": 10
+},
+{
+"qid": "Q2663997",
+"name": "Victor Zsasz",
+"from": "Batman Begins",
+"desc": "DC comics antagonist",
+"fame": 17
+},
+{
+"qid": "Q836789",
+"name": "Riddler",
+"from": "Batman Forever",
+"desc": "fictional character, a comic book supervillain who appears in comic books published by DC Comics",
+"fame": 39
+},
+{
+"qid": "Q974336",
+"name": "Killer Croc",
+"from": "Batman Unlimited: Animal Instincts",
+"desc": "fictional character in the DC Universe",
+"fame": 25
+},
+{
+"qid": "Q2282627",
+"name": "Hush",
+"from": "Batman Unlimited: Mech vs. Mutants",
+"desc": "fictional character, a comic book supervillain who appears in comic books published by DC Comics",
+"fame": 15
+},
+{
+"qid": "Q158940",
+"name": "Bane",
+"from": "Batman: Arkham Asylum",
+"desc": "fictional character in the DC Comics universe, a supervillain",
+"fame": 35
+},
+{
+"qid": "Q71336195",
+"name": "Joker",
+"from": "Batman: Arkham Asylum",
+"desc": "main antagonist of the Batman: Arkham franchise",
+"fame": 1
+},
+{
+"qid": "Q159051",
+"name": "Alfred Pennyworth",
+"from": "Batman: Arkham City",
+"desc": "fictional character throughout the DC Universe",
+"fame": 31
+},
+{
+"qid": "Q612720",
+"name": "The Creeper",
+"from": "Batman: Arkham City",
+"desc": "DC Comics superhero character",
+"fame": 9
+},
+{
+"qid": "Q19866817",
+"name": "Arkham Knight",
+"from": "Batman: Arkham Knight",
+"desc": "DC Comics character",
+"fame": 4
+},
+{
+"qid": "Q13564912",
+"name": "Deacon Blackfire",
+"from": "Batman: Arkham Knight",
+"desc": "DC Comics supervillain",
+"fame": 4
+},
+{
+"qid": "Q3019763",
+"name": "Alberto Falcone",
+"from": "Batman: Arkham Origins",
+"desc": "fictional DC Comics villain",
+"fame": 4
+},
+{
+"qid": "Q1994660",
+"name": "Amanda Waller",
+"from": "Batman: Hush",
+"desc": "DC Comics character",
+"fame": 15
+},
+{
+"qid": "Q3825487",
+"name": "Lady Shiva",
+"from": "Batman: Hush",
+"desc": "fictional character",
+"fame": 8
+},
+{
+"qid": "Q4817193",
+"name": "Atom",
+"from": "Batman: The Brave and the Bold",
+"desc": "DC Comics superhero",
+"fame": 5
+},
+{
+"qid": "Q391161",
+"name": "Black Adam",
+"from": "Batman: The Brave and the Bold",
+"desc": "fictional character in DC Comics",
+"fame": 23
+},
+{
+"qid": "Q2345627",
+"name": "Hal Jordan",
+"from": "Batman: The Brave and the Bold",
+"desc": "fictional superhero published by DC Comics",
+"fame": 25
+},
+{
+"qid": "Q2487202",
+"name": "Joe Chill",
+"from": "Batman: The Brave and the Bold",
+"desc": "fictional character in the DC Comics Batman series",
+"fame": 11
+},
+{
+"qid": "Q979825",
+"name": "Jeremiah Arkham",
+"from": "Batman: The Last Arkham",
+"desc": "fictional character",
+"fame": 4
+}
+]
