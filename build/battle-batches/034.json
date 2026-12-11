@@ -1,0 +1,252 @@
+[
+{
+"id": "sagume_kishin",
+"qid": "Q121433121",
+"fame": 2,
+"name": "Sagume Kishin",
+"from": "Touhou",
+"stats": [
+4,
+5,
+5,
+7,
+9
+],
+"tags": [
+"magic",
+"godlike",
+"psychic"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"brawler"
+],
+"strength": "Her words flip fate, so don't ask her to speak.",
+"weakness": "One word per day, and she can't pick them well.",
+"move": "Reverse Speech"
+},
+{
+"id": "seiran",
+"qid": "Q118309373",
+"fame": 1,
+"name": "Seiran",
+"from": "Touhou",
+"stats": [
+4,
+7,
+4,
+5,
+5
+],
+"tags": [
+"ranged",
+"tiny",
+"beast"
+],
+"beats": [
+"flying"
+],
+"weak": [
+"magic"
+],
+"strength": "Moon rabbit with a mallet and a mass of dango.",
+"weakness": "Moon rabbits are always the support act.",
+"move": "Dango Barrage"
+},
+{
+"id": "rena_ryugu",
+"qid": "Q1045242",
+"fame": 6,
+"name": "Rena Ryūgū",
+"from": "Higurashi",
+"stats": [
+6,
+6,
+5,
+8,
+5
+],
+"tags": [
+"blade",
+"brawler",
+"stealth"
+],
+"beats": [
+"tiny",
+"ranged"
+],
+"weak": [
+"gun"
+],
+"strength": "Cleaver in one hand, cute catchphrase in the other.",
+"weakness": "Takes it home with her.",
+"move": "Cleaver Strike"
+},
+{
+"id": "diana_burnwood",
+"qid": "Q119842287",
+"fame": 4,
+"name": "Diana Burnwood",
+"from": "Hitman",
+"stats": [
+3,
+5,
+4,
+8,
+5
+],
+"tags": [
+"stealth",
+"tech"
+],
+"beats": [
+"gun"
+],
+"weak": [
+"brawler"
+],
+"strength": "Keeps the world's deadliest man on a leash, by phone.",
+"weakness": "Handler, not a fighter.",
+"move": "Handler's Whisper"
+},
+{
+"id": "arlan",
+"qid": "Q136526501",
+"fame": 1,
+"name": "Arlan",
+"from": "Honkai: Star Rail",
+"stats": [
+7,
+5,
+5,
+6,
+6
+],
+"tags": [
+"blade",
+"brawler"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"ranged"
+],
+"strength": "Fights harder the more hurt he is.",
+"weakness": "Hurts himself more than the enemy.",
+"move": "Reaper's Edge"
+},
+{
+"id": "aventurine",
+"qid": "Q129264006",
+"fame": 4,
+"name": "Aventurine",
+"from": "Honkai: Star Rail",
+"stats": [
+5,
+6,
+8,
+7,
+7
+],
+"tags": [
+"tech",
+"magic"
+],
+"beats": [
+"magic",
+"tech"
+],
+"weak": [
+"blade"
+],
+"strength": "Gambles his life on the ace he will draw.",
+"weakness": "His whole house is a bet.",
+"move": "All-In"
+},
+{
+"id": "cyrene",
+"qid": "Q136692526",
+"fame": 4,
+"name": "Cyrene",
+"from": "Honkai: Star Rail",
+"stats": [
+3,
+5,
+5,
+6,
+8
+],
+"tags": [
+"magic",
+"holy"
+],
+"beats": [
+"dark"
+],
+"weak": [
+"brawler"
+],
+"strength": "Her song has an unfairly large effect.",
+"weakness": "More idol than fighter.",
+"move": "Remembrance Song"
+},
+{
+"id": "feixiao",
+"qid": "Q136526512",
+"fame": 1,
+"name": "Feixiao",
+"from": "Honkai: Star Rail",
+"stats": [
+8,
+9,
+5,
+7,
+7
+],
+"tags": [
+"blade",
+"speedster",
+"ranged"
+],
+"beats": [
+"flying",
+"stealth"
+],
+"weak": [
+"magic"
+],
+"strength": "Thunder-fast general with a good appetite.",
+"weakness": "Hates delays; leaps in first.",
+"move": "Thunder Strike"
+},
+{
+"id": "fu_xuan",
+"qid": "Q136526513",
+"fame": 1,
+"name": "Fu Xuan",
+"from": "Honkai: Star Rail",
+"stats": [
+3,
+4,
+8,
+7,
+8
+],
+"tags": [
+"magic",
+"psychic"
+],
+"beats": [
+"ranged"
+],
+"weak": [
+"stealth"
+],
+"strength": "Divines everyone's fate, mostly without blinking.",
+"weakness": "Terrified of her own bookkeeping.",
+"move": "Divination"
+}
+]

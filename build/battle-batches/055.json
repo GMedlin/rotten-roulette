@@ -1,0 +1,702 @@
+[
+ {
+  "id": "brad_vickers",
+  "qid": "Q62395676",
+  "fame": 1,
+  "name": "Brad Vickers",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "undead",
+   "beast"
+  ],
+  "strength": "The S.T.A.R.S. pilot who is always running.",
+  "weakness": "Known as Chickenheart for a reason.",
+  "move": "Chickenheart Dash"
+ },
+ {
+  "id": "carlos_oliveira",
+  "qid": "Q2463980",
+  "fame": 2,
+  "name": "Carlos Oliveira",
+  "from": "Resident Evil",
+  "stats": [
+   7,
+   6,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "undead",
+   "beast"
+  ],
+  "weak": [
+   "psychic",
+   "giant"
+  ],
+  "strength": "A mercenary with a soft heart and a good aim.",
+  "weakness": "A gentle soul among hard men.",
+  "move": "Assault Rifle Burst"
+ },
+ {
+  "id": "mikhail_victor",
+  "qid": "Q89281049",
+  "fame": 1,
+  "name": "Mikhail Victor",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   4,
+   7,
+   6,
+   6
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "beast"
+  ],
+  "strength": "A veteran with a very big grenade and a plan.",
+  "weakness": "Plans and grenades both explode.",
+  "move": "Grenade Sacrifice"
+ },
+ {
+  "id": "nicholai_zinoviev",
+  "qid": "Q89365296",
+  "fame": 2,
+  "name": "Nicholai Zinoviev",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "tech",
+   "gun"
+  ],
+  "weak": [
+   "psychic",
+   "brawler"
+  ],
+  "strength": "Mercenary who plays both sides for fun.",
+  "weakness": "Always plays one side too many.",
+  "move": "Double Cross"
+ },
+ {
+  "id": "ashley_graham",
+  "qid": "Q4129511",
+  "fame": 11,
+  "name": "Ashley Graham",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "beast",
+   "giant"
+  ],
+  "strength": "The President's daughter and the one to rescue.",
+  "weakness": "Won't stay out of trouble.",
+  "move": "Suit of Armor"
+ },
+ {
+  "id": "ingrid_hunnigan",
+  "qid": "Q16565826",
+  "fame": 3,
+  "name": "Ingrid Hunnigan",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Voice in Leon's ear and the hand on the data.",
+  "weakness": "A voice over the radio, nothing more.",
+  "move": "Radio Support"
+ },
+ {
+  "id": "jack_krauser",
+  "qid": "Q3805609",
+  "fame": 4,
+  "name": "Jack Krauser",
+  "from": "Resident Evil",
+  "stats": [
+   8,
+   8,
+   7,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "beast",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "brawler"
+  ],
+  "weak": [
+   "electric",
+   "fire"
+  ],
+  "strength": "Mutated arm blade and a grudge against Leon.",
+  "weakness": "Obsesses over a former student.",
+  "move": "Mutant Arm Blade"
+ },
+ {
+  "id": "luis_sera",
+  "qid": "Q3179464",
+  "fame": 3,
+  "name": "Luis Sera",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "A charming researcher with a quick tongue.",
+  "weakness": "Doesn't last long once the plot turns.",
+  "move": "Quick Draw"
+ },
+ {
+  "id": "osmund_saddler",
+  "qid": "Q3836779",
+  "fame": 4,
+  "name": "Osmund Saddler",
+  "from": "Resident Evil",
+  "stats": [
+   8,
+   4,
+   8,
+   5,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "psychic"
+  ],
+  "beats": [
+   "brawler",
+   "gun",
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "stealth"
+  ],
+  "strength": "Cult leader with a giant parasite on tap.",
+  "weakness": "Needs his sceptre and a long sermon.",
+  "move": "Las Plagas Mutation"
+ },
+ {
+  "id": "alyssa_ashcroft",
+  "qid": "Q112844300",
+  "fame": 1,
+  "name": "Alyssa Ashcroft",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "beast",
+   "giant"
+  ],
+  "strength": "A reporter who gets her scoop with a handgun.",
+  "weakness": "In over her head, with a camera.",
+  "move": "Press Pass Shot"
+ },
+ {
+  "id": "cindy_lennox",
+  "qid": "Q5769454",
+  "fame": 1,
+  "name": "Cindy Lennox",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "undead",
+   "beast"
+  ],
+  "strength": "A waitress who jumped from the frying pan.",
+  "weakness": "Sweet and not made for this.",
+  "move": "Waitress Shot"
+ },
+ {
+  "id": "kevin_ryman",
+  "qid": "Q112844060",
+  "fame": 1,
+  "name": "Kevin Ryman",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "beast",
+   "giant"
+  ],
+  "strength": "A cop who gets a pistol and a clean shot.",
+  "weakness": "Takes a bullet in the plot.",
+  "move": "Cop's Aim"
+ },
+ {
+  "id": "jessica_sherawat",
+  "qid": "Q3375860",
+  "fame": 2,
+  "name": "Jessica Sherawat",
+  "from": "Resident Evil",
+  "stats": [
+   5,
+   7,
+   5,
+   8,
+   5
+  ],
+  "tags": [
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "undead",
+   "tech"
+  ],
+  "weak": [
+   "brawler",
+   "beast"
+  ],
+  "strength": "A bomb tech with a very cool head.",
+  "weakness": "Underestimated on every mission.",
+  "move": "Bomb Defuse"
+ },
+ {
+  "id": "alex_wesker",
+  "qid": "Q5666072",
+  "fame": 2,
+  "name": "Alex Wesker",
+  "from": "Resident Evil",
+  "stats": [
+   7,
+   6,
+   8,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "psychic",
+   "tech"
+  ],
+  "beats": [
+   "brawler",
+   "gun"
+  ],
+  "weak": [
+   "holy",
+   "fire"
+  ],
+  "strength": "Gets younger every time she takes a new body.",
+  "weakness": "Got lost in her own immortality.",
+  "move": "Uroboros Mutation"
+ },
+ {
+  "id": "evgeny_rebic",
+  "qid": "Q112892482",
+  "fame": 1,
+  "name": "Evgeny Rebic",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "stealth"
+  ],
+  "strength": "A soldier with a gun and a lot of rank.",
+  "weakness": "Followed the wrong leader.",
+  "move": "Soldier's Salvo"
+ },
+ {
+  "id": "moira_burton",
+  "qid": "Q19204339",
+  "fame": 4,
+  "name": "Moira Burton",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   7,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "undead",
+   "beast"
+  ],
+  "weak": [
+   "giant",
+   "gun"
+  ],
+  "strength": "Carries a crowbar and a very loud mouth.",
+  "weakness": "Insists she hates guns.",
+  "move": "Crowbar Smash"
+ },
+ {
+  "id": "natalia_korda",
+  "qid": "Q90240354",
+  "fame": 1,
+  "name": "Natalia Korda",
+  "from": "Resident Evil",
+  "stats": [
+   5,
+   7,
+   4,
+   5,
+   8
+  ],
+  "tags": [
+   "psychic",
+   "tiny"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Little girl who can sense monsters through walls.",
+  "weakness": "Little girl with a brick.",
+  "move": "Power Sense"
+ },
+ {
+  "id": "vertin",
+  "qid": "Q126935979",
+  "fame": 1,
+  "name": "Vertin",
+  "from": "Reverse: 1999",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "gun",
+   "brawler"
+  ],
+  "strength": "Time-travelling arcanist with a mean umbrella.",
+  "weakness": "Always late, being out of time.",
+  "move": "Arcane Umbrella"
+ },
+ {
+  "id": "ran_hibiki",
+  "qid": "Q11702112",
+  "fame": 4,
+  "name": "Ran Hibiki",
+  "from": "Rival Schools",
+  "stats": [
+   5,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant",
+   "ranged"
+  ],
+  "strength": "A fiery fighter with a school uniform.",
+  "weakness": "Too stubborn for her own good.",
+  "move": "School Spirit Kick"
+ },
+ {
+  "id": "roland_digging",
+  "qid": "Q7360144",
+  "fame": 2,
+  "name": "Roland",
+  "from": "Roland Goes Digging",
+  "stats": [
+   2,
+   4,
+   3,
+   2,
+   2
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "giant",
+   "brawler"
+  ],
+  "strength": "Digs for treasure in a very small tunnel.",
+  "weakness": "A shovel and a very small dream.",
+  "move": "Dig Dig",
+  "joke": true
+ },
+ {
+  "id": "moka_akashiya",
+  "qid": "Q3860183",
+  "fame": 3,
+  "name": "Moka Akashiya",
+  "from": "Rosario + Vampire",
+  "stats": [
+   8,
+   8,
+   6,
+   7,
+   9
+  ],
+  "tags": [
+   "dark",
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "holy",
+   "water"
+  ],
+  "strength": "Takes off her rosary and becomes a true vampire.",
+  "weakness": "Weak and sweet until the rosary comes off.",
+  "move": "Know Your Place"
+ },
+ {
+  "id": "blake_belladonna",
+  "qid": "Q65837239",
+  "fame": 2,
+  "name": "Blake Belladonna",
+  "from": "RWBY",
+  "stats": [
+   6,
+   9,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth",
+   "ranged"
+  ],
+  "beats": [
+   "gun",
+   "tech"
+  ],
+  "weak": [
+   "fire",
+   "brawler"
+  ],
+  "strength": "Shadow clones and a ribbon-bladed katana.",
+  "weakness": "Hides her past with a bow.",
+  "move": "Gambol Shroud"
+ },
+ {
+  "id": "ruby_rose",
+  "qid": "Q65829635",
+  "fame": 2,
+  "name": "Ruby Rose",
+  "from": "RWBY",
+  "stats": [
+   7,
+   10,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "speedster",
+   "blade",
+   "ranged"
+  ],
+  "beats": [
+   "giant",
+   "beast"
+  ],
+  "weak": [
+   "psychic",
+   "magic"
+  ],
+  "strength": "Scythe-sniper hybrid with a speed to match.",
+  "weakness": "Overexcited and prone to cookies.",
+  "move": "Crescent Rose"
+ },
+ {
+  "id": "weiss_schnee",
+  "qid": "Q65832261",
+  "fame": 2,
+  "name": "Weiss Schnee",
+  "from": "RWBY",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "ice",
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "fire",
+   "beast"
+  ],
+  "weak": [
+   "dark",
+   "brawler"
+  ],
+  "strength": "Fencing and glyphs, with a dash of frost.",
+  "weakness": "Heiress with a temper.",
+  "move": "Myrtenaster Glyph"
+ },
+ {
+  "id": "yang_xiao_long",
+  "qid": "Q65839905",
+  "fame": 3,
+  "name": "Yang Xiao Long",
+  "from": "RWBY",
+  "stats": [
+   9,
+   6,
+   7,
+   6,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "fire",
+   "gun"
+  ],
+  "beats": [
+   "giant",
+   "beast"
+  ],
+  "weak": [
+   "psychic",
+   "ice"
+  ],
+  "strength": "Hits harder when she's hurt, and louder when she is angry.",
+  "weakness": "Her hair is her weak spot.",
+  "move": "Ember Celica Blast"
+ }
+]

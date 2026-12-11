@@ -1,0 +1,671 @@
+[
+ {
+  "id": "arcueid_brunestud",
+  "qid": "Q14915743",
+  "fame": 2,
+  "name": "Arcueid Brunestud",
+  "from": "Tsukihime",
+  "stats": [
+   9,
+   8,
+   7,
+   7,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "godlike"
+  ],
+  "beats": [
+   "brawler",
+   "blade",
+   "gun"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "A true ancestor who treats being stabbed as a nuisance.",
+  "weakness": "Moods swing like a cat near a laser pointer.",
+  "move": "Marble Phantasm"
+ },
+ {
+  "id": "alex_hunter",
+  "qid": "Q25209484",
+  "fame": 9,
+  "name": "Alex Hunter",
+  "from": "FIFA",
+  "stats": [
+   4,
+   7,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Fast feet, and a golden boy's confidence.",
+  "weakness": "Settles every dispute with a stepover.",
+  "move": "Rabona"
+ },
+ {
+  "id": "makoto_mizoguchi",
+  "qid": "Q4924533",
+  "fame": 3,
+  "name": "Makoto Mizoguchi",
+  "from": "Fighter's History",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Karate kid with a sensible gi and no gimmick.",
+  "weakness": "Has to win by dull, honest technique.",
+  "move": "Karate Strike"
+ },
+ {
+  "id": "honey",
+  "qid": "Q28360814",
+  "fame": 3,
+  "name": "Honey",
+  "from": "Fighting Vipers",
+  "stats": [
+   5,
+   8,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Breaks armor and keeps her lipstick.",
+  "weakness": "Armor is an outfit, not a defense.",
+  "move": "Honey Combo"
+ },
+ {
+  "id": "aerith_gainsborough",
+  "qid": "Q2294772",
+  "fame": 18,
+  "name": "Aerith Gainsborough",
+  "from": "Final Fantasy VII",
+  "stats": [
+   3,
+   5,
+   4,
+   6,
+   9
+  ],
+  "tags": [
+   "magic",
+   "holy"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "blade",
+   "gun"
+  ],
+  "strength": "Summons a meteor stopper from a flower cart.",
+  "weakness": "Gets caught in the one scene you remember.",
+  "move": "Holy"
+ },
+ {
+  "id": "ardyn_izunia",
+  "qid": "Q99411444",
+  "fame": 2,
+  "name": "Ardyn Izunia",
+  "from": "Final Fantasy XV",
+  "stats": [
+   7,
+   6,
+   8,
+   8,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "godlike"
+  ],
+  "beats": [
+   "blade",
+   "gun",
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Fedora, cape, and a grudge older than the kingdom.",
+  "weakness": "Monologues while his plan gets stolen.",
+  "move": "Armiger Swarm"
+ },
+ {
+  "id": "balthier",
+  "qid": "Q4852672",
+  "fame": 3,
+  "name": "Balthier",
+  "from": "Final Fantasy XII",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "flying"
+  ],
+  "beats": [
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A sky pirate who is also the leading man.",
+  "weakness": "Tells everyone he is the leading man.",
+  "move": "Fire Shot"
+ },
+ {
+  "id": "barret_wallace",
+  "qid": "Q3493144",
+  "fame": 10,
+  "name": "Barret Wallace",
+  "from": "Final Fantasy VII",
+  "stats": [
+   8,
+   4,
+   7,
+   6,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "robot",
+   "flying"
+  ],
+  "weak": [
+   "speedster",
+   "magic"
+  ],
+  "strength": "A gun arm that doubles as a speech.",
+  "weakness": "Cannot stop yelling about the Planet.",
+  "move": "Big Shot"
+ },
+ {
+  "id": "cactuar",
+  "qid": "Q1969964",
+  "fame": 6,
+  "name": "Cactuar",
+  "from": "Final Fantasy",
+  "stats": [
+   3,
+   9,
+   3,
+   5,
+   9
+  ],
+  "tags": [
+   "tiny",
+   "beast"
+  ],
+  "beats": [
+   "giant",
+   "godlike"
+  ],
+  "weak": [
+   "fire",
+   "brawler"
+  ],
+  "strength": "Sprints in, then 10,000 needles.",
+  "weakness": "A cactus in a world full of fire spells.",
+  "move": "10,000 Needles"
+ },
+ {
+  "id": "cait_sith",
+  "qid": "Q11680398",
+  "fame": 4,
+  "name": "Cait Sith",
+  "from": "Final Fantasy VII",
+  "stats": [
+   3,
+   5,
+   4,
+   6,
+   8
+  ],
+  "tags": [
+   "magic",
+   "robot",
+   "tiny"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "A fortune-telling cat riding a giant moogle.",
+  "weakness": "His fortunes always say it ends badly.",
+  "move": "Slots"
+ },
+ {
+  "id": "celes_chere",
+  "qid": "Q11680647",
+  "fame": 4,
+  "name": "Celes Chere",
+  "from": "Final Fantasy VI",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "magic",
+   "blade"
+  ],
+  "beats": [
+   "magic"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "A magic knight who can cancel your spells.",
+  "weakness": "Opera singing is not a combat skill.",
+  "move": "Runic"
+ },
+ {
+  "id": "chocobo",
+  "qid": "Q1910444",
+  "fame": 22,
+  "name": "Chocobo",
+  "from": "Final Fantasy",
+  "stats": [
+   4,
+   9,
+   5,
+   4,
+   5
+  ],
+  "tags": [
+   "beast",
+   "speedster"
+  ],
+  "beats": [],
+  "weak": [
+   "fire",
+   "gun"
+  ],
+  "strength": "Kweh, and it outruns your plot.",
+  "weakness": "Owns zero opinions beyond greens.",
+  "move": "Chocobo Kick"
+ },
+ {
+  "id": "cid_highwind",
+  "qid": "Q66287650",
+  "fame": 3,
+  "name": "Cid Highwind",
+  "from": "Final Fantasy VII",
+  "stats": [
+   7,
+   5,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "flying"
+  ],
+  "beats": [
+   "flying",
+   "giant"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Pilots rockets and swears in the same breath.",
+  "weakness": "Will sulk over a rocket for twenty years.",
+  "move": "Dragon Dive"
+ },
+ {
+  "id": "cindy_aurum",
+  "qid": "Q66942109",
+  "fame": 3,
+  "name": "Cindy Aurum",
+  "from": "Final Fantasy XV",
+  "stats": [
+   4,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "giant",
+   "brawler"
+  ],
+  "strength": "Fixes your car mid-fight, and the car argues back.",
+  "weakness": "Her mechanic's wrench is a mechanic's wrench.",
+  "move": "Wrench Swing"
+ },
+ {
+  "id": "edea_kramer",
+  "qid": "Q3718973",
+  "fame": 3,
+  "name": "Edea Kramer",
+  "from": "Final Fantasy VIII",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   10
+  ],
+  "tags": [
+   "magic",
+   "ice",
+   "dark"
+  ],
+  "beats": [
+   "magic",
+   "psychic"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "A sorceress who mothers the child she hurts.",
+  "weakness": "Is clearly being controlled by someone.",
+  "move": "Ice Strike"
+ },
+ {
+  "id": "exdeath",
+  "qid": "Q3735794",
+  "fame": 4,
+  "name": "Exdeath",
+  "from": "Final Fantasy V",
+  "stats": [
+   9,
+   4,
+   9,
+   6,
+   9
+  ],
+  "tags": [
+   "dark",
+   "magic",
+   "giant"
+  ],
+  "beats": [
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "holy",
+   "fire"
+  ],
+  "strength": "A very angry tree with a void in its pocket.",
+  "weakness": "A tree, and fire exists.",
+  "move": "Grand Cross"
+ },
+ {
+  "id": "faris_scherwiz",
+  "qid": "Q64752161",
+  "fame": 1,
+  "name": "Faris Scherwiz",
+  "from": "Final Fantasy V",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   5
+  ],
+  "tags": [
+   "blade",
+   "water"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "A pirate captain who out-fences the whole crew.",
+  "weakness": "Her secret is a worse disguise than her outfit.",
+  "move": "Cutlass Flurry"
+ },
+ {
+  "id": "freya_crescent",
+  "qid": "Q72221276",
+  "fame": 3,
+  "name": "Freya Crescent",
+  "from": "Final Fantasy IX",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "flying"
+  ],
+  "beats": [
+   "flying",
+   "giant"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Rat-faced dragon knight with a very long jump.",
+  "weakness": "Her jump leaves her wide open on landing.",
+  "move": "Dragon Crest"
+ },
+ {
+  "id": "garnet_til_alexandros_xvii",
+  "qid": "Q3758396",
+  "fame": 4,
+  "name": "Garnet Til Alexandros XVII",
+  "from": "Final Fantasy IX",
+  "stats": [
+   4,
+   5,
+   5,
+   6,
+   9
+  ],
+  "tags": [
+   "magic",
+   "holy"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "A princess whose summons arrive with fanfare.",
+  "weakness": "Her summons take forever to cast.",
+  "move": "Alexander"
+ },
+ {
+  "id": "ignis_scientia",
+  "qid": "Q99348439",
+  "fame": 2,
+  "name": "Ignis Scientia",
+  "from": "Final Fantasy XV",
+  "stats": [
+   6,
+   7,
+   5,
+   9,
+   6
+  ],
+  "tags": [
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Cooks dinner and kills daemons in the same hour.",
+  "weakness": "Fights blind by the end, quietly.",
+  "move": "Dagger Flurry"
+ },
+ {
+  "id": "kuja",
+  "qid": "Q1060306",
+  "fame": 2,
+  "name": "Kuja",
+  "from": "Final Fantasy IX",
+  "stats": [
+   5,
+   7,
+   6,
+   8,
+   10
+  ],
+  "tags": [
+   "magic",
+   "flying",
+   "dark"
+  ],
+  "beats": [
+   "magic",
+   "flying"
+  ],
+  "weak": [
+   "holy",
+   "brawler"
+  ],
+  "strength": "Beautiful, vain, and he nukes the whole world.",
+  "weakness": "His tantrums outlast his armor.",
+  "move": "Ultima"
+ },
+ {
+  "id": "laguna_loire",
+  "qid": "Q3826124",
+  "fame": 3,
+  "name": "Laguna Loire",
+  "from": "Final Fantasy VIII",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Soldier, journalist, president, and magnet for bullets.",
+  "weakness": "Daydreams his way into every ambush.",
+  "move": "Machine Gun Barrage"
+ },
+ {
+  "id": "locke_cole",
+  "qid": "Q3835999",
+  "fame": 3,
+  "name": "Locke Cole",
+  "from": "Final Fantasy VI",
+  "stats": [
+   5,
+   8,
+   5,
+   8,
+   5
+  ],
+  "tags": [
+   "stealth",
+   "blade"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A treasure hunter, never a thief, and he steals your sword.",
+  "weakness": "Insists he is not a thief, mid-theft.",
+  "move": "Mug"
+ },
+ {
+  "id": "lunafreya_nox_fleuret",
+  "qid": "Q111182315",
+  "fame": 4,
+  "name": "Lunafreya Nox Fleuret",
+  "from": "Final Fantasy XV",
+  "stats": [
+   4,
+   5,
+   4,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "holy"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Oracle whose trident sings through the dark.",
+  "weakness": "Spends most of the story as a dedicated bystander.",
+  "move": "Trident Rite"
+ }
+]

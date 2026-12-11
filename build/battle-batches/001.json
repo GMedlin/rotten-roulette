@@ -1,0 +1,468 @@
+[
+{
+"id": "kite",
+"qid": "Q96386078",
+"fame": 1,
+"name": "Kite",
+"from": ".hack",
+"stats": [
+6,
+6,
+5,
+7,
+6
+],
+"tags": [
+"magic",
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"dark"
+],
+"strength": "Twin blades and a bracelet that rewrites reality.",
+"weakness": "Lives in an MMO; the logout button is a weakness.",
+"move": "Data Drain"
+},
+{
+"id": "ovan",
+"qid": "Q102345536",
+"fame": 1,
+"name": "Ovan",
+"from": ".hack",
+"stats": [
+4,
+5,
+4,
+6,
+7
+],
+"tags": [
+"tech",
+"psychic"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"blade",
+"brawler"
+],
+"strength": "Knows the game's secrets and hides all of them.",
+"weakness": "Poor in a fight, rich in plot twists.",
+"move": "Cursed Wave"
+},
+{
+"id": "atoli",
+"qid": "Q97610092",
+"fame": 1,
+"name": "Atoli",
+"from": ".hack//G.U.",
+"stats": [
+4,
+6,
+5,
+5,
+5
+],
+"tags": [
+"ranged",
+"tech"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"brawler",
+"giant"
+],
+"strength": "Sunny, loyal, and surprisingly good with a bow.",
+"weakness": "Hits like a polite request.",
+"move": "Arrow Rain"
+},
+{
+"id": "haseo",
+"qid": "Q5678806",
+"fame": 1,
+"name": "Haseo",
+"from": ".hack//G.U.",
+"stats": [
+8,
+7,
+6,
+8,
+8
+],
+"tags": [
+"blade",
+"dark",
+"tech"
+],
+"beats": [
+"robot",
+"blade"
+],
+"weak": [
+"holy"
+],
+"strength": "The Terror of Death carries a grudge and a scythe.",
+"weakness": "The grudge is a very large hit box.",
+"move": "Terror of Death"
+},
+{
+"id": "ema_skye",
+"qid": "Q106839858",
+"fame": 2,
+"name": "Ema Skye",
+"from": "Ace Attorney",
+"stats": [
+4,
+5,
+5,
+7,
+4
+],
+"tags": [
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Forensic science and a snack for every crime scene.",
+"weakness": "Evidence is not a weapon.",
+"move": "Luminol Spray"
+},
+{
+"id": "kay_faraday",
+"qid": "Q11352828",
+"fame": 5,
+"name": "Kay Faraday",
+"from": "Ace Attorney",
+"stats": [
+4,
+7,
+4,
+6,
+6
+],
+"tags": [
+"stealth",
+"speedster"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"gun",
+"brawler"
+],
+"strength": "The Great Thief Yatagarasu, age sixteen.",
+"weakness": "The cape is mostly a scarf.",
+"move": "Yatagarasu Strike"
+},
+{
+"id": "phoenix_wright",
+"qid": "Q1038163",
+"fame": 12,
+"name": "Phoenix Wright",
+"from": "Ace Attorney",
+"stats": [
+3,
+5,
+5,
+8,
+8
+],
+"tags": [
+"psychic"
+],
+"beats": [
+"gun"
+],
+"weak": [
+"brawler",
+"stealth"
+],
+"strength": "Slams the desk and the other side's whole case collapses.",
+"weakness": "Cannot take a punch, only an objection.",
+"move": "Objection!"
+},
+{
+"id": "luna_snow",
+"qid": "Q65162657",
+"fame": 9,
+"name": "Luna Snow",
+"from": "Marvel Rivals",
+"stats": [
+6,
+7,
+5,
+7,
+8
+],
+"tags": [
+"ice",
+"ranged"
+],
+"beats": [
+"fire"
+],
+"weak": [
+"fire",
+"electric"
+],
+"strength": "A K-pop idol with a freezing glare and a dance break.",
+"weakness": "Melts under stage lights.",
+"move": "Fated Radiance"
+},
+{
+"id": "johnny_gat",
+"qid": "Q51913061",
+"fame": 2,
+"name": "Johnny Gat",
+"from": "Saints Row",
+"stats": [
+8,
+6,
+7,
+8,
+6
+],
+"tags": [
+"gun",
+"brawler"
+],
+"beats": [
+"gun",
+"blade"
+],
+"weak": [
+"magic",
+"psychic"
+],
+"strength": "Bullets, bats and a very short fuse.",
+"weakness": "Subtlety was never in the loadout.",
+"move": "Gat Out of Hell"
+},
+{
+"id": "alan_wake",
+"qid": "Q21010056",
+"fame": 1,
+"name": "Alan Wake",
+"from": "Alan Wake",
+"stats": [
+5,
+5,
+5,
+7,
+7
+],
+"tags": [
+"ranged"
+],
+"beats": [
+"dark",
+"undead"
+],
+"weak": [
+"stealth"
+],
+"strength": "Burns the Taken with a flashlight and a deadline.",
+"weakness": "Writer's block is also a monster.",
+"move": "Flashlight Burst"
+},
+{
+"id": "alex_kidd",
+"qid": "Q29839009",
+"fame": 4,
+"name": "Alex Kidd",
+"from": "Alex Kidd",
+"stats": [
+6,
+6,
+5,
+5,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun",
+"ranged"
+],
+"strength": "Punches through rock, janken and enemies.",
+"weakness": "Dies to nearly everything.",
+"move": "Rock Punch"
+},
+{
+"id": "amanda_ripley",
+"qid": "Q18857265",
+"fame": 5,
+"name": "Amanda Ripley",
+"from": "Alien: Isolation",
+"stats": [
+5,
+6,
+5,
+7,
+6
+],
+"tags": [
+"stealth",
+"gun"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"beast"
+],
+"strength": "Survives a xenomorph with duct tape and a motion tracker.",
+"weakness": "The motion tracker beeps too loudly.",
+"move": "Flare Gun"
+},
+{
+"id": "triss_merigold",
+"qid": "Q4463198",
+"fame": 8,
+"name": "Triss Merigold",
+"from": "The Witcher",
+"stats": [
+5,
+6,
+5,
+7,
+9
+],
+"tags": [
+"magic",
+"fire"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"stealth",
+"blade"
+],
+"strength": "Redhead sorceress who fireballs first and flirts later.",
+"weakness": "Always the second choice in the love triangle.",
+"move": "Fireball"
+},
+{
+"id": "bomb_bird",
+"qid": "Q26829809",
+"fame": 1,
+"name": "Bomb Bird",
+"from": "Angry Birds",
+"stats": [
+8,
+4,
+4,
+3,
+8
+],
+"tags": [
+"flying"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"tiny",
+"ranged"
+],
+"strength": "Black bird, short fuse, exactly one trick.",
+"weakness": "The trick ends the bird.",
+"move": "Explode"
+},
+{
+"id": "ankha",
+"qid": "Q141645059",
+"fame": 1,
+"name": "Ankha",
+"from": "Animal Crossing",
+"stats": [
+5,
+5,
+5,
+5,
+5
+],
+"tags": [
+"beast"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"magic"
+],
+"strength": "Stares at you from a pyramid of interior decor.",
+"weakness": "Zero patience, one loud frown.",
+"move": "Cat Stare"
+},
+{
+"id": "isabelle",
+"qid": "Q59220438",
+"fame": 13,
+"name": "Isabelle",
+"from": "Animal Crossing",
+"stats": [
+2,
+7,
+5,
+7,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "Relentlessly cheerful secretary with a stack of paperwork.",
+"weakness": "Tags out when the paperwork runs out.",
+"move": "Announcement"
+},
+{
+"id": "k_k_slider",
+"qid": "Q79853946",
+"fame": 8,
+"name": "K.K. Slider",
+"from": "Animal Crossing",
+"stats": [
+2,
+5,
+4,
+8,
+7
+],
+"tags": [
+"psychic"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Dog guitarist whose one song heals the room.",
+"weakness": "Free concerts, no health bar.",
+"move": "Hypno Song"
+}
+]

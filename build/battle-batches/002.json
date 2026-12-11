@@ -1,0 +1,433 @@
+[
+{
+"id": "mabel",
+"qid": "Q89858504",
+"fame": 1,
+"name": "Mabel",
+"from": "Animal Crossing",
+"stats": [
+4,
+7,
+5,
+7,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "Sister of a shop, sharp with a needle and a price.",
+"weakness": "Not a fighter, unless there is a sale.",
+"move": "Haggle"
+},
+{
+"id": "mr_resetti",
+"qid": "Q16238023",
+"fame": 4,
+"name": "Mr. Resetti",
+"from": "Animal Crossing",
+"stats": [
+5,
+5,
+6,
+5,
+6
+],
+"tags": [
+"beast",
+"brawler"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun"
+],
+"strength": "Will lecture you into a reset.",
+"weakness": "Loud, but the mole is underground.",
+"move": "Reset Surveillance"
+},
+{
+"id": "zipper_t_bunny",
+"qid": "Q91302685",
+"fame": 2,
+"name": "Zipper T. Bunny",
+"from": "Animal Crossing",
+"stats": [
+4,
+7,
+5,
+6,
+6
+],
+"tags": [
+"tiny",
+"speedster"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler",
+"beast"
+],
+"strength": "Hops in with eggs and a bunny hat.",
+"weakness": "Eggs are not a weapon.",
+"move": "Egg Toss"
+},
+{
+"id": "raymond",
+"qid": "Q93968231",
+"fame": 5,
+"name": "Raymond",
+"from": "Animal Crossing",
+"stats": [
+3,
+5,
+5,
+6,
+5
+],
+"tags": [
+"tiny",
+"beast"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"gun"
+],
+"strength": "Smug cat in a vest who also sells you stuff.",
+"weakness": "Doesn't fight, just sneers.",
+"move": "Smug Look"
+},
+{
+"id": "ashley_mizuki_robbins",
+"qid": "Q106901169",
+"fame": 1,
+"name": "Ashley Mizuki Robbins",
+"from": "Another Code",
+"stats": [
+4,
+6,
+5,
+6,
+5
+],
+"tags": [
+"psychic"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"brawler"
+],
+"strength": "Solves puzzles with a DS and a lot of memories.",
+"weakness": "Can't punch her way out of a puzzle.",
+"move": "DAS Scan"
+},
+{
+"id": "cave_johnson",
+"qid": "Q4992177",
+"fame": 10,
+"name": "Cave Johnson",
+"from": "Portal",
+"stats": [
+6,
+3,
+5,
+6,
+8
+],
+"tags": [
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"psychic",
+"gun"
+],
+"strength": "Combustible lemons and a very loud voice.",
+"weakness": "Dies in the middle of the experiment.",
+"move": "Combustible Lemons"
+},
+{
+"id": "catalyst",
+"qid": "Q138313136",
+"fame": 1,
+"name": "Catalyst",
+"from": "Apex Legends",
+"stats": [
+6,
+5,
+7,
+6,
+8
+],
+"tags": [
+"magic",
+"dark"
+],
+"beats": [
+"gun"
+],
+"weak": [
+"tech"
+],
+"strength": "Shades the battlefield with ferrofluid walls.",
+"weakness": "Still gets shot through a hole.",
+"move": "Piercing Spikes"
+},
+{
+"id": "loba",
+"qid": "Q138312967",
+"fame": 1,
+"name": "Loba",
+"from": "Apex Legends",
+"stats": [
+5,
+7,
+5,
+7,
+6
+],
+"tags": [
+"stealth",
+"gun"
+],
+"beats": [
+"gun"
+],
+"weak": [
+"blade"
+],
+"strength": "Teleports into your best loot.",
+"weakness": "Steals, never wins fair.",
+"move": "Black Market"
+},
+{
+"id": "apollo_justice",
+"qid": "Q7468725",
+"fame": 4,
+"name": "Apollo Justice",
+"from": "Ace Attorney",
+"stats": [
+3,
+5,
+4,
+7,
+7
+],
+"tags": [
+"psychic"
+],
+"beats": [
+"gun"
+],
+"weak": [
+"brawler"
+],
+"strength": "Pins the lie with a bracelet and a hot streak.",
+"weakness": "Hot streaks do not stop punches.",
+"move": "Chords of Steel"
+},
+{
+"id": "trucy_wright",
+"qid": "Q16183458",
+"fame": 3,
+"name": "Trucy Wright",
+"from": "Ace Attorney",
+"stats": [
+3,
+7,
+4,
+7,
+6
+],
+"tags": [
+"stealth",
+"tiny"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"brawler"
+],
+"strength": "Magician who palms the evidence and the weapon.",
+"weakness": "Is a magician; never a fighter.",
+"move": "Panty Trick"
+},
+{
+"id": "caitlyn",
+"qid": "Q100254976",
+"fame": 4,
+"name": "Caitlyn",
+"from": "Arcane",
+"stats": [
+6,
+5,
+5,
+9,
+7
+],
+"tags": [
+"gun",
+"ranged"
+],
+"beats": [
+"stealth"
+],
+"weak": [
+"blade",
+"speedster"
+],
+"strength": "Sheriff of Piltover and best shot in the city.",
+"weakness": "Rifles are slow at close range.",
+"move": "Ace in the Hole"
+},
+{
+"id": "vi",
+"qid": "Q100255100",
+"fame": 10,
+"name": "Vi",
+"from": "Arcane",
+"stats": [
+9,
+6,
+8,
+6,
+7
+],
+"tags": [
+"brawler",
+"tech"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"ranged",
+"gun"
+],
+"strength": "Gauntlets that rebuild walls and faces.",
+"weakness": "Rage first, plan later.",
+"move": "Piltover Breaker"
+},
+{
+"id": "tachanka",
+"qid": "Q130727469",
+"fame": 1,
+"name": "Tachanka",
+"from": "Rainbow Six Siege",
+"stats": [
+8,
+3,
+6,
+6,
+7
+],
+"tags": [
+"gun",
+"giant"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"stealth",
+"speedster"
+],
+"strength": "The Lord, who mounts a gun on a tripod.",
+"weakness": "Stuck on his tripod and everyone knows it.",
+"move": "Mounted LMG"
+},
+{
+"id": "min_min",
+"qid": "Q105513839",
+"fame": 2,
+"name": "Min Min",
+"from": "Arms",
+"stats": [
+8,
+5,
+5,
+7,
+8
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"gun"
+],
+"weak": [
+"speedster"
+],
+"strength": "Ramen noodle arms that go thirty feet.",
+"weakness": "The arms are heavy to pull back.",
+"move": "Dragon Arm"
+},
+{
+"id": "twintelle",
+"qid": "Q65090452",
+"fame": 3,
+"name": "Twintelle",
+"from": "Arms",
+"stats": [
+5,
+6,
+5,
+6,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun"
+],
+"strength": "Supermodel with a flowing hair-whip.",
+"weakness": "Her hair gets in the way.",
+"move": "Hair Whip"
+},
+{
+"id": "geese_howard",
+"qid": "Q1044039",
+"fame": 8,
+"name": "Geese Howard",
+"from": "Fatal Fury",
+"stats": [
+9,
+6,
+8,
+9,
+9
+],
+"tags": [
+"brawler",
+"dark"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"tech"
+],
+"strength": "Reppuken in a suit, standing on a tower.",
+"weakness": "Falls off tall buildings.",
+"move": "Raging Storm"
+}
+]

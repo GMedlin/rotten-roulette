@@ -1,0 +1,641 @@
+[
+ {
+  "id": "kasumi_todo",
+  "qid": "Q3267778",
+  "fame": 3,
+  "name": "Kasumi Todo",
+  "from": "Art of Fighting",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Karate heir who fights for family honor.",
+  "weakness": "Honor won't stop a punch.",
+  "move": "Haoh Shoukou Ken"
+ },
+ {
+  "id": "king",
+  "qid": "Q3181527",
+  "fame": 6,
+  "name": "King",
+  "from": "Art of Fighting",
+  "stats": [
+   7,
+   8,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Kicks first, bar owner second.",
+  "weakness": "Guns hurt more than tricks.",
+  "move": "Tiger Kick"
+ },
+ {
+  "id": "robert_garcia",
+  "qid": "Q3275108",
+  "fame": 6,
+  "name": "Robert Garcia",
+  "from": "Art of Fighting",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Rich kid who learned to fight for real.",
+  "weakness": "A rich man's fighting style.",
+  "move": "Ryuuga"
+ },
+ {
+  "id": "ryo_sakazaki",
+  "qid": "Q3057465",
+  "fame": 8,
+  "name": "Ryo Sakazaki",
+  "from": "Art of Fighting",
+  "stats": [
+   8,
+   6,
+   7,
+   8,
+   8
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Kyokugen Karate and a very loud fireball.",
+  "weakness": "The fireball is also very loud.",
+  "move": "Haoh Shoukou Ken"
+ },
+ {
+  "id": "takuma_sakazaki",
+  "qid": "Q9295686",
+  "fame": 3,
+  "name": "Takuma Sakazaki",
+  "from": "Art of Fighting",
+  "stats": [
+   8,
+   5,
+   8,
+   8,
+   7
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Kyokugen master masquerading as Mr. Karate.",
+  "weakness": "Mask hides nothing, ego everything.",
+  "move": "Haoh Shoukou Ken"
+ },
+ {
+  "id": "yuri_sakazaki",
+  "qid": "Q3180485",
+  "fame": 6,
+  "name": "Yuri Sakazaki",
+  "from": "Art of Fighting",
+  "stats": [
+   6,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Ryo's little sister, hits harder than she looks.",
+  "weakness": "Gets captured, a lot.",
+  "move": "Haoh Shoukou Ken"
+ },
+ {
+  "id": "alexios_and_kassandra",
+  "qid": "Q104536120",
+  "fame": 4,
+  "name": "Alexios and Kassandra",
+  "from": "Assassin's Creed",
+  "stats": [
+   8,
+   7,
+   7,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Spartan mercenary with the Spear of Leonidas.",
+  "weakness": "Two heroes, one spear arm.",
+  "move": "Spartan Kick"
+ },
+ {
+  "id": "altair_ibn_laahad",
+  "qid": "Q4063579",
+  "fame": 24,
+  "name": "Altair Ibn-La'Ahad",
+  "from": "Assassin's Creed",
+  "stats": [
+   7,
+   7,
+   6,
+   9,
+   7
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Leap of faith, hidden blade, white hood.",
+  "weakness": "The hood is the only camouflage.",
+  "move": "Hidden Blade"
+ },
+ {
+  "id": "arno_dorian",
+  "qid": "Q18711529",
+  "fame": 7,
+  "name": "Arno Dorian",
+  "from": "Assassin's Creed",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Parisian assassin with a pretty good sword.",
+  "weakness": "Cares more about a girl than a creed.",
+  "move": "Phantom Blade"
+ },
+ {
+  "id": "aveline_de_grandpre",
+  "qid": "Q18416899",
+  "fame": 3,
+  "name": "Aveline de Grandpre",
+  "from": "Assassin's Creed",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Persona-shifting assassin in New Orleans.",
+  "weakness": "Persona shift costs her speed.",
+  "move": "Persona Change"
+ },
+ {
+  "id": "bayek_of_siwa",
+  "qid": "Q55704684",
+  "fame": 9,
+  "name": "Bayek of Siwa",
+  "from": "Assassin's Creed",
+  "stats": [
+   8,
+   6,
+   7,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "ranged"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Medjay of Egypt, eagle on his arm.",
+  "weakness": "Grief weighs heavy.",
+  "move": "Medjay Eagle"
+ },
+ {
+  "id": "desmond_miles",
+  "qid": "Q2035249",
+  "fame": 17,
+  "name": "Desmond Miles",
+  "from": "Assassin's Creed",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "stealth"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Bartender who inherited his ancestors' moves.",
+  "weakness": "Bleeding effect makes him tired.",
+  "move": "Bleeding Effect"
+ },
+ {
+  "id": "edward_kenway",
+  "qid": "Q6426771",
+  "fame": 11,
+  "name": "Edward Kenway",
+  "from": "Assassin's Creed",
+  "stats": [
+   8,
+   7,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "gun"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Pirate with two swords and four pistols.",
+  "weakness": "Treasure distracts him.",
+  "move": "Four Pistols"
+ },
+ {
+  "id": "eivor_varinsdottir",
+  "qid": "Q92600458",
+  "fame": 3,
+  "name": "Eivor Varinsdottir",
+  "from": "Assassin's Creed",
+  "stats": [
+   9,
+   6,
+   8,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Viking raider with an axe and an eagle.",
+  "weakness": "Likes a raid more than a plan.",
+  "move": "Raven Raid"
+ },
+ {
+  "id": "frye_twins",
+  "qid": "Q108872621",
+  "fame": 3,
+  "name": "Frye twins",
+  "from": "Assassin's Creed",
+  "stats": [
+   7,
+   8,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Jacob and Evie, London's best-dressed siblings.",
+  "weakness": "They argue at every rooftop.",
+  "move": "Rope Launcher"
+ },
+ {
+  "id": "haytham_kenway",
+  "qid": "Q25407606",
+  "fame": 6,
+  "name": "Haytham Kenway",
+  "from": "Assassin's Creed",
+  "stats": [
+   7,
+   6,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Templar Grand Master who plans decades ahead.",
+  "weakness": "Plans don't survive his son.",
+  "move": "Templar Strike"
+ },
+ {
+  "id": "lucy_stillman",
+  "qid": "Q26466448",
+  "fame": 2,
+  "name": "Lucy Stillman",
+  "from": "Assassin's Creed",
+  "stats": [
+   3,
+   6,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "tech",
+   "stealth"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Mole in the lab, working both sides.",
+  "weakness": "Backstabs the wrong person.",
+  "move": "Assassin Betrayal"
+ },
+ {
+  "id": "connor",
+  "qid": "Q3687082",
+  "fame": 8,
+  "name": "Connor",
+  "from": "Assassin's Creed",
+  "stats": [
+   8,
+   7,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Connor, hatchet, bow and an ancient grudge.",
+  "weakness": "Hates being taken for a ride.",
+  "move": "Tomahawk Strike"
+ },
+ {
+  "id": "shay_patrick_cormac",
+  "qid": "Q51884573",
+  "fame": 6,
+  "name": "Shay Patrick Cormac",
+  "from": "Assassin's Creed",
+  "stats": [
+   7,
+   6,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "gun"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Assassin turned Templar hunter.",
+  "weakness": "Betrayed his own order.",
+  "move": "Air Rifle"
+ },
+ {
+  "id": "elise_de_la_serre",
+  "qid": "Q132131040",
+  "fame": 1,
+  "name": "Elise De La Serre",
+  "from": "Assassin's Creed",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Templar noble who wields a short blade.",
+  "weakness": "Carries a grudge in a dress.",
+  "move": "Phantom Blade"
+ },
+ {
+  "id": "basim_ibn_ishak",
+  "qid": "Q131338326",
+  "fame": 2,
+  "name": "Basim Ibn Ishak",
+  "from": "Assassin's Creed",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "stealth",
+   "dark"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Loki wears Basim as a hood.",
+  "weakness": "Two minds, one body.",
+  "move": "Hidden Blade"
+ },
+ {
+  "id": "parappa",
+  "qid": "Q109284113",
+  "fame": 2,
+  "name": "PaRappa",
+  "from": "PaRappa the Rapper",
+  "stats": [
+   4,
+   6,
+   4,
+   6,
+   8
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Raps his way past karate onions.",
+  "weakness": "Needs a beat to win.",
+  "move": "Kick Punch Chop"
+ },
+ {
+  "id": "yoyo",
+  "qid": "Q125554026",
+  "fame": 2,
+  "name": "Yoyo",
+  "from": "Bahamut Lagoon",
+  "stats": [
+   5,
+   7,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "flying",
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Fairy with a small sword and big optimism.",
+  "weakness": "Not much else to the sword.",
+  "move": "Fairy Slash"
+ },
+ {
+  "id": "baldi",
+  "qid": "Q60695143",
+  "fame": 1,
+  "name": "Baldi",
+  "from": "Baldi's Basics",
+  "stats": [
+   5,
+   5,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Teacher with a ruler and a lesson on pain.",
+  "weakness": "Cheers when you get it wrong.",
+  "move": "Ruler Slap"
+ }
+]

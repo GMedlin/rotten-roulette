@@ -1,0 +1,225 @@
+[
+ {
+  "id": "caim",
+  "qid": "Q138544314",
+  "fame": 1,
+  "name": "Caim",
+  "from": "Drakengard",
+  "stats": [
+   9,
+   6,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Cuts through armies with a dragon on speed dial.",
+  "weakness": "Grief is his primary trait.",
+  "move": "Dragon Pact"
+ },
+ {
+  "id": "captain_price",
+  "qid": "Q2064983",
+  "fame": 20,
+  "name": "Captain Price",
+  "from": "Call of Duty",
+  "stats": [
+   7,
+   6,
+   7,
+   10,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "stealth",
+   "robot"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Cigar, bucket hat, and an answer to everything.",
+  "weakness": "Plans ruin when civilians appear.",
+  "move": "Cigar Contingency"
+ },
+ {
+  "id": "carla_radames",
+  "qid": "Q68184129",
+  "fame": 1,
+  "name": "Carla Radames",
+  "from": "Resident Evil",
+  "stats": [
+   3,
+   5,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "dark",
+   "tech"
+  ],
+  "beats": [
+   "psychic"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Became Ada Wong by committee.",
+  "weakness": "Her true face is rarely her own.",
+  "move": "Identity Theft"
+ },
+ {
+  "id": "cassidy_overwatch",
+  "qid": "Q90138264",
+  "fame": 3,
+  "name": "Cassidy",
+  "from": "Overwatch",
+  "stats": [
+   7,
+   6,
+   6,
+   9,
+   7
+  ],
+  "tags": [
+   "gun",
+   "ranged"
+  ],
+  "beats": [
+   "tech",
+   "stealth"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Cowboy who announces his own showdown.",
+  "weakness": "High noon is a self-imposed schedule.",
+  "move": "Deadeye"
+ },
+ {
+  "id": "cecil_harvey",
+  "qid": "Q125758393",
+  "fame": 2,
+  "name": "Cecil Harvey",
+  "from": "Final Fantasy",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "blade",
+   "holy",
+   "dark"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Dark knight turned paladin, no extra paperwork.",
+  "weakness": "Haunted by his own past.",
+  "move": "Dark Wave"
+ },
+ {
+  "id": "chromie",
+  "qid": "Q140610700",
+  "fame": 2,
+  "name": "Chromie",
+  "from": "Warcraft",
+  "stats": [
+   4,
+   4,
+   4,
+   6,
+   8
+  ],
+  "tags": [
+   "magic",
+   "tiny"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Time dragon who rewinds her mistakes.",
+  "weakness": "Always late, ironically.",
+  "move": "Temporal Loop"
+ },
+ {
+  "id": "colette_green",
+  "qid": "Q5777357",
+  "fame": 1,
+  "name": "Colette Green",
+  "from": "Half-Life",
+  "stats": [
+   4,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "gun",
+   "tiny"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "brawler",
+   "beast"
+  ],
+  "strength": "Scientist with a sidearm and a firm grip on protocol.",
+  "weakness": "Mostly there to open doors.",
+  "move": "Hazard Suit Dash"
+ },
+ {
+  "id": "commander_zavala",
+  "qid": "Q140690644",
+  "fame": 1,
+  "name": "Commander Zavala",
+  "from": "Destiny",
+  "stats": [
+   8,
+   5,
+   9,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "stealth",
+   "robot"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "The Vanguard's shield, with the voice of a leader.",
+  "weakness": "Has to stay and give orders.",
+  "move": "Ward of Dawn"
+ }
+]

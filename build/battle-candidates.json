@@ -2639,7 +2639,7 @@
 "from": "Banjo-Kazooie",
 "desc": "main protagonist of the Banjo-Kazooie video game series",
 "fame": 2,
-"existing_id": null
+"existing_id": "banjo"
 },
 {
 "qid": "Q64683207",
@@ -2647,7 +2647,7 @@
 "from": "Banjo-Kazooie",
 "desc": "titular characters of Banjo-Kazooie",
 "fame": 4,
-"existing_id": "banjo"
+"existing_id": null
 },
 {
 "qid": "Q3194467",
@@ -2703,7 +2703,7 @@
 "from": "Barker Bill's Trick Shooting",
 "desc": "Nintendo character",
 "fame": 2,
-"existing_id": null
+"existing_id": "duck_hunt_dog"
 },
 {
 "qid": "Q794106",
@@ -6527,7 +6527,7 @@
 "from": "Final Fantasy VI",
 "desc": "character from Final Fantasy VI",
 "fame": 2,
-"existing_id": "shadow"
+"existing_id": null
 },
 {
 "qid": "Q125643527",
@@ -10375,7 +10375,7 @@
 "from": "Mario & Sonic at the Olympic Games",
 "desc": "fictional character from the Sonic franchise",
 "fame": 35,
-"existing_id": null
+"existing_id": "shadow"
 },
 {
 "qid": "Q3717068",
@@ -12055,7 +12055,7 @@
 "from": "PlayStation Move Heroes",
 "desc": "titular protagonist of Ratchet & Clank",
 "fame": 9,
-"existing_id": null
+"existing_id": "ratchet"
 },
 {
 "qid": "Q1334381",
@@ -13111,7 +13111,7 @@
 "from": "Ratchet & Clank",
 "desc": "titular duo and main protagonists of the Ratchet & Clank franchise",
 "fame": 1,
-"existing_id": "ratchet"
+"existing_id": null
 },
 {
 "qid": "Q3132419",

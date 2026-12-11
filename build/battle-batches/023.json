@@ -1,0 +1,686 @@
+[
+ {
+  "id": "lulu",
+  "qid": "Q2788343",
+  "fame": 5,
+  "name": "Lulu",
+  "from": "Final Fantasy X",
+  "stats": [
+   3,
+   4,
+   4,
+   6,
+   10
+  ],
+  "tags": [
+   "magic",
+   "fire",
+   "electric"
+  ],
+  "beats": [
+   "ice",
+   "flying"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Black mage with a belt fashion statement.",
+  "weakness": "Her moogle doll gets more attention than her magic.",
+  "move": "Fury"
+ },
+ {
+  "id": "rikku",
+  "qid": "Q2366592",
+  "fame": 7,
+  "name": "Rikku",
+  "from": "Final Fantasy X",
+  "stats": [
+   4,
+   9,
+   3,
+   7,
+   5
+  ],
+  "tags": [
+   "stealth",
+   "speedster"
+  ],
+  "beats": [
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Mixes items into a grenade with a grin.",
+  "weakness": "Mix runs out of items fast.",
+  "move": "Mix"
+ },
+ {
+  "id": "seymour_guado",
+  "qid": "Q3359363",
+  "fame": 2,
+  "name": "Seymour Guado",
+  "from": "Final Fantasy X",
+  "stats": [
+   6,
+   5,
+   7,
+   7,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark"
+  ],
+  "beats": [
+   "magic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "A polite maester with a very bad plan.",
+  "weakness": "Marries the girl he plans to kill.",
+  "move": "Anima"
+ },
+ {
+  "id": "fran",
+  "qid": "Q85761885",
+  "fame": 3,
+  "name": "Fran",
+  "from": "Final Fantasy XII",
+  "stats": [
+   6,
+   8,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "ranged",
+   "beast"
+  ],
+  "beats": [
+   "flying"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Viera archer; she hears the arrow before you do.",
+  "weakness": "Dryly unimpressed by every human.",
+  "move": "Rapid-Fire Bow"
+ },
+ {
+  "id": "vaan",
+  "qid": "Q844277",
+  "fame": 8,
+  "name": "Vaan",
+  "from": "Final Fantasy XII",
+  "stats": [
+   5,
+   7,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A street thief who is the main character on paper.",
+  "weakness": "The party outclasses him in every scene.",
+  "move": "Quickening"
+ },
+ {
+  "id": "dion_lesage",
+  "qid": "Q115654997",
+  "fame": 2,
+  "name": "Dion Lesage",
+  "from": "Final Fantasy XVI",
+  "stats": [
+   8,
+   6,
+   8,
+   8,
+   7
+  ],
+  "tags": [
+   "fire",
+   "flying",
+   "blade"
+  ],
+  "beats": [
+   "giant",
+   "beast",
+   "flying"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Dragon lord who flies his whole kingdom out of trouble.",
+  "weakness": "Carries too many cousins' feelings.",
+  "move": "Megaflare"
+ },
+ {
+  "id": "abigail",
+  "qid": "Q48760515",
+  "fame": 2,
+  "name": "Abigail",
+  "from": "Final Fight",
+  "stats": [
+   9,
+   3,
+   8,
+   4,
+   5
+  ],
+  "tags": [
+   "giant",
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "speedster",
+   "ranged"
+  ],
+  "strength": "A mutant wrestler built like a delivery truck.",
+  "weakness": "Slow as a parked truck.",
+  "move": "Body Slam"
+ },
+ {
+  "id": "carlos_miyamoto",
+  "qid": "Q11295214",
+  "fame": 2,
+  "name": "Carlos Miyamoto",
+  "from": "Final Fight",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Katana in a fight full of fists.",
+  "weakness": "Fights better than he talks, which is not much.",
+  "move": "Katana Slash"
+ },
+ {
+  "id": "cody",
+  "qid": "Q3107955",
+  "fame": 6,
+  "name": "Cody",
+  "from": "Final Fight",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "blade"
+  ],
+  "beats": [
+   "tiny",
+   "gun"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Retired from the street, still in prison stripes.",
+  "weakness": "Brings a knife to a street fight, repeatedly.",
+  "move": "Criminal Upper"
+ },
+ {
+  "id": "guy",
+  "qid": "Q3052175",
+  "fame": 6,
+  "name": "Guy",
+  "from": "Final Fight",
+  "stats": [
+   6,
+   9,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "giant",
+   "gun"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A ninja in a tank top, too quick to hit.",
+  "weakness": "Wears a headband, not armor.",
+  "move": "Bushin Senpuukyaku"
+ },
+ {
+  "id": "hugo_andore",
+  "qid": "Q3278828",
+  "fame": 5,
+  "name": "Hugo Andore",
+  "from": "Final Fight",
+  "stats": [
+   10,
+   3,
+   9,
+   3,
+   5
+  ],
+  "tags": [
+   "giant",
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "speedster",
+   "tech"
+  ],
+  "strength": "Wrestler the size of a doorway.",
+  "weakness": "Cannot catch anyone who runs.",
+  "move": "Moonsault Press"
+ },
+ {
+  "id": "lucia",
+  "qid": "Q11348930",
+  "fame": 2,
+  "name": "Lucia",
+  "from": "Final Fight",
+  "stats": [
+   5,
+   7,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A detective with a badge and a vengeance.",
+  "weakness": "Her case file is longer than her ammo belt.",
+  "move": "Pistol Shot"
+ },
+ {
+  "id": "maki_genryusai",
+  "qid": "Q6739480",
+  "fame": 5,
+  "name": "Maki Genryūsai",
+  "from": "Final Fight",
+  "stats": [
+   7,
+   9,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Kunoichi with tonfa and a bad attitude.",
+  "weakness": "Tests every opponent with a fast kick.",
+  "move": "Kunoichi Spin"
+ },
+ {
+  "id": "mike_haggar",
+  "qid": "Q3273881",
+  "fame": 8,
+  "name": "Mike Haggar",
+  "from": "Final Fight",
+  "stats": [
+   9,
+   4,
+   9,
+   6,
+   8
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "beast"
+  ],
+  "weak": [
+   "speedster",
+   "gun"
+  ],
+  "strength": "Mayor, wrestler, with a piledriver and a pipe.",
+  "weakness": "Mayoral duties keep eating his weekends.",
+  "move": "Spinning Piledriver"
+ },
+ {
+  "id": "poison",
+  "qid": "Q516478",
+  "fame": 6,
+  "name": "Poison",
+  "from": "Final Fight",
+  "stats": [
+   6,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "beast"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "A whip, heels, and a very loyal fan club.",
+  "weakness": "Underestimated, and hits harder because of it.",
+  "move": "Poison Kiss"
+ },
+ {
+  "id": "rolento",
+  "qid": "Q4386168",
+  "fame": 5,
+  "name": "Rolento",
+  "from": "Final Fight",
+  "stats": [
+   7,
+   8,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "stealth",
+   "tech"
+  ],
+  "beats": [
+   "gun",
+   "robot"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Grenades, a baton, and military discipline.",
+  "weakness": "Tells you all about his army of one.",
+  "move": "Patriot Circle"
+ },
+ {
+  "id": "sodom",
+  "qid": "Q4386776",
+  "fame": 3,
+  "name": "Sodom",
+  "from": "Final Fight",
+  "stats": [
+   8,
+   5,
+   7,
+   6,
+   6
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "A samurai fan who misread every manual.",
+  "weakness": "Mispronounces his own special moves.",
+  "move": "Jigoku Scrape"
+ },
+ {
+  "id": "bernadetta_von_varley",
+  "qid": "Q115498671",
+  "fame": 2,
+  "name": "Bernadetta von Varley",
+  "from": "Fire Emblem",
+  "stats": [
+   4,
+   4,
+   4,
+   8,
+   5
+  ],
+  "tags": [
+   "ranged",
+   "stealth"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Great shot, as long as no one is looking.",
+  "weakness": "Hides in her room, then in the next one.",
+  "move": "Archer's Shot"
+ },
+ {
+  "id": "byleth",
+  "qid": "Q107335347",
+  "fame": 4,
+  "name": "Byleth",
+  "from": "Fire Emblem",
+  "stats": [
+   8,
+   6,
+   7,
+   8,
+   7
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "giant",
+   "beast"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A mercenary teacher who wields the Sword of the Creator.",
+  "weakness": "Barely says a word, even mid-battle.",
+  "move": "Sword of the Creator"
+ },
+ {
+  "id": "chrom",
+  "qid": "Q108651323",
+  "fame": 4,
+  "name": "Chrom",
+  "from": "Fire Emblem",
+  "stats": [
+   8,
+   6,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Prince, sword, and a ready speech.",
+  "weakness": "Leads from the front, which is also the front line.",
+  "move": "Falchion"
+ },
+ {
+  "id": "claude_von_riegan",
+  "qid": "Q107129079",
+  "fame": 2,
+  "name": "Claude von Riegan",
+  "from": "Fire Emblem",
+  "stats": [
+   5,
+   6,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "ranged",
+   "flying"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Schemes and shoots, with a wyvern for backup.",
+  "weakness": "Smiles too much to trust.",
+  "move": "Gambit"
+ },
+ {
+  "id": "dimitri_alexandre_blaiddyd",
+  "qid": "Q115499096",
+  "fame": 1,
+  "name": "Dimitri Alexandre Blaiddyd",
+  "from": "Fire Emblem",
+  "stats": [
+   9,
+   5,
+   8,
+   7,
+   7
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "The boar prince hits like a charging truck.",
+  "weakness": "Revenge costs more than he has.",
+  "move": "Areadbhar"
+ },
+ {
+  "id": "dorothea_arnault",
+  "qid": "Q115498794",
+  "fame": 2,
+  "name": "Dorothea Arnault",
+  "from": "Fire Emblem",
+  "stats": [
+   4,
+   5,
+   4,
+   6,
+   8
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A diva with a lightning spell.",
+  "weakness": "Sings better than she fights, and she fights well.",
+  "move": "Thoron"
+ },
+ {
+  "id": "edelgard_von_hresvelg",
+  "qid": "Q101136766",
+  "fame": 3,
+  "name": "Edelgard von Hresvelg",
+  "from": "Fire Emblem",
+  "stats": [
+   8,
+   6,
+   7,
+   8,
+   8
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "giant",
+   "beast"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "An empress with an axe and a plan.",
+  "weakness": "Her plan starts a continent-wide war.",
+  "move": "Aymr"
+ },
+ {
+  "id": "gatekeeper",
+  "qid": "Q115515507",
+  "fame": 1,
+  "name": "Gatekeeper",
+  "from": "Fire Emblem",
+  "stats": [
+   2,
+   2,
+   5,
+   2,
+   4
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Stands by the gate. That is the whole job.",
+  "weakness": "Gates do not usually win fights.",
+  "move": "Gate Duty",
+  "joke": true
+ }
+]

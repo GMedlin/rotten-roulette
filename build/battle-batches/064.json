@@ -1,0 +1,575 @@
+[
+{
+"id": "master_hand",
+"qid": "Q17176817",
+"fame": 5,
+"name": "Master Hand",
+"from": "Super Smash Bros.",
+"stats": [
+9,
+6,
+9,
+6,
+8
+],
+"tags": [
+"giant",
+"godlike",
+"magic"
+],
+"beats": [
+"brawler",
+"tiny"
+],
+"weak": [
+"magic"
+],
+"strength": "A giant hand with a finger on the world.",
+"weakness": "Crazy Hand is a worse sibling.",
+"move": "Finger Gun"
+},
+{
+"id": "rob",
+"qid": "Q1156500",
+"fame": 17,
+"name": "R.O.B.",
+"from": "Super Smash Bros.",
+"stats": [
+5,
+4,
+7,
+6,
+6
+],
+"tags": [
+"robot",
+"tech",
+"ranged"
+],
+"beats": [
+"fire",
+"tiny"
+],
+"weak": [
+"electric"
+],
+"strength": "A NES accessory that was never a toy.",
+"weakness": "One of the slowest on a good day.",
+"move": "Gyro Throw"
+},
+{
+"id": "great_fairy",
+"qid": "Q108486525",
+"fame": 1,
+"name": "Great Fairy",
+"from": "The Legend of Zelda",
+"stats": [
+2,
+3,
+4,
+2,
+7
+],
+"tags": [
+"magic",
+"holy",
+"flying"
+],
+"beats": [
+"dark",
+"undead"
+],
+"weak": [
+"blade"
+],
+"strength": "Heals anyone who throws a bomb at her.",
+"weakness": "Hates it when you laugh.",
+"move": "Great Healing",
+"joke": true
+},
+{
+"id": "redead",
+"qid": "Q20111794",
+"fame": 2,
+"name": "ReDead",
+"from": "The Legend of Zelda",
+"stats": [
+5,
+3,
+6,
+4,
+8
+],
+"tags": [
+"undead",
+"dark",
+"beast"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"holy",
+"fire"
+],
+"strength": "Screams until you freeze for a snack.",
+"weakness": "Will not stop shuffling toward you.",
+"move": "Paralyzing Scream"
+},
+{
+"id": "ken_masters",
+"qid": "Q11020382",
+"fame": 18,
+"name": "Ken Masters",
+"from": "Street Fighter",
+"stats": [
+7,
+7,
+6,
+8,
+8
+],
+"tags": [
+"fire",
+"brawler"
+],
+"beats": [
+"brawler",
+"beast"
+],
+"weak": [
+"water"
+],
+"strength": "Shoryuken with flame, and a good tan.",
+"weakness": "Rich kid, doesn't train enough.",
+"move": "Shoryureppa"
+},
+{
+"id": "mythra",
+"qid": "Q110942229",
+"fame": 2,
+"name": "Mythra",
+"from": "Xenoblade Chronicles",
+"stats": [
+8,
+9,
+6,
+8,
+9
+],
+"tags": [
+"holy",
+"blade",
+"godlike"
+],
+"beats": [
+"dark",
+"undead"
+],
+"weak": [
+"dark"
+],
+"strength": "Light Blade of the Aegis, fast as thought.",
+"weakness": "Fighting alone takes a toll.",
+"move": "Lightning Buster"
+},
+{
+"id": "pyra",
+"qid": "Q110942227",
+"fame": 2,
+"name": "Pyra",
+"from": "Xenoblade Chronicles",
+"stats": [
+9,
+6,
+7,
+7,
+9
+],
+"tags": [
+"fire",
+"blade",
+"godlike"
+],
+"beats": [
+"ice",
+"undead"
+],
+"weak": [
+"water"
+],
+"strength": "Flame Sword of the Aegis, hot-headed.",
+"weakness": "Her sibling Mythra steals the show.",
+"move": "Prominence Revolt"
+},
+{
+"id": "shulk",
+"qid": "Q17349786",
+"fame": 4,
+"name": "Shulk",
+"from": "Xenoblade Chronicles",
+"stats": [
+7,
+7,
+6,
+8,
+8
+],
+"tags": [
+"blade",
+"psychic"
+],
+"beats": [
+"robot",
+"giant"
+],
+"weak": [
+"stealth"
+],
+"strength": "The Monado shows what happens next.",
+"weakness": "He sees the future, not the other future.",
+"move": "Monado Arts"
+},
+{
+"id": "wii_fit_trainer",
+"qid": "Q65089841",
+"fame": 2,
+"name": "Wii Fit Trainer",
+"from": "Wii Fit",
+"stats": [
+4,
+6,
+5,
+5,
+5
+],
+"tags": [
+"brawler",
+"tiny"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"blade",
+"gun"
+],
+"strength": "Yoga poses that dishearten any fighter.",
+"weakness": "Wants you to go for a walk.",
+"move": "Sun Salutation"
+},
+{
+"id": "cammy_white",
+"qid": "Q2074563",
+"fame": 13,
+"name": "Cammy White",
+"from": "Street Fighter",
+"stats": [
+7,
+9,
+6,
+8,
+7
+],
+"tags": [
+"brawler",
+"speedster"
+],
+"beats": [
+"tiny",
+"gun"
+],
+"weak": [
+"psychic"
+],
+"strength": "Spiral Arrow, tight boots, delta red.",
+"weakness": "Her past is not hers to write.",
+"move": "Spiral Arrow"
+},
+{
+"id": "dee_jay",
+"qid": "Q2734389",
+"fame": 5,
+"name": "Dee Jay",
+"from": "Street Fighter",
+"stats": [
+6,
+7,
+6,
+7,
+6
+],
+"tags": [
+"brawler",
+"ranged"
+],
+"beats": [
+"flying"
+],
+"weak": [
+"giant"
+],
+"strength": "Kickboxer who dances to every fight.",
+"weakness": "Needs a beat or he stalls.",
+"move": "Max Out"
+},
+{
+"id": "fei_long",
+"qid": "Q2631732",
+"fame": 8,
+"name": "Fei Long",
+"from": "Street Fighter",
+"stats": [
+7,
+9,
+5,
+8,
+6
+],
+"tags": [
+"brawler",
+"speedster",
+"fire"
+],
+"beats": [
+"tiny",
+"blade"
+],
+"weak": [
+"giant"
+],
+"strength": "Rekkaken: a kung fu movie in a fist.",
+"weakness": "Screams like a movie hero before a hit.",
+"move": "Rekkaken"
+},
+{
+"id": "t_hawk",
+"qid": "Q2558136",
+"fame": 5,
+"name": "T. Hawk",
+"from": "Street Fighter",
+"stats": [
+8,
+4,
+8,
+6,
+7
+],
+"tags": [
+"brawler",
+"giant"
+],
+"beats": [
+"flying",
+"beast"
+],
+"weak": [
+"speedster",
+"ranged"
+],
+"strength": "Mexica warrior with a tomahawk spin.",
+"weakness": "Out of hand when the chief is missing.",
+"move": "Tomahawk Buster"
+},
+{
+"id": "hakan",
+"qid": "Q4381775",
+"fame": 6,
+"name": "Hakan",
+"from": "Street Fighter",
+"stats": [
+7,
+5,
+7,
+6,
+6
+],
+"tags": [
+"brawler",
+"giant"
+],
+"beats": [
+"tiny",
+"beast"
+],
+"weak": [
+"blade"
+],
+"strength": "Oil wrestler, always slick.",
+"weakness": "Slippery to the very end.",
+"move": "Oil Rocket"
+},
+{
+"id": "juri_han",
+"qid": "Q619540",
+"fame": 8,
+"name": "Juri Han",
+"from": "Street Fighter",
+"stats": [
+7,
+8,
+5,
+8,
+8
+],
+"tags": [
+"brawler",
+"dark",
+"speedster"
+],
+"beats": [
+"brawler",
+"psychic"
+],
+"weak": [
+"holy"
+],
+"strength": "Smiles when you land a hit on her.",
+"weakness": "Chases a thrill, not a win.",
+"move": "Feng Shui Engine"
+},
+{
+"id": "kate_walker",
+"qid": "Q3813335",
+"fame": 4,
+"name": "Kate Walker",
+"from": "Syberia",
+"stats": [
+4,
+6,
+5,
+7,
+4
+],
+"tags": [
+"tiny",
+"stealth"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"brawler"
+],
+"strength": "A lawyer who solves puzzles with a train.",
+"weakness": "Her weapon is paperwork.",
+"move": "Contract Review"
+},
+{
+"id": "shodan",
+"qid": "Q2079562",
+"fame": 7,
+"name": "SHODAN",
+"from": "System Shock",
+"stats": [
+6,
+3,
+9,
+9,
+9
+],
+"tags": [
+"robot",
+"tech",
+"psychic",
+"godlike"
+],
+"beats": [
+"brawler",
+"gun"
+],
+"weak": [
+"electric",
+"stealth"
+],
+"strength": "A rogue AI that calls humans insects.",
+"weakness": "Her ego has a delete key.",
+"move": "Cyberspace Overload"
+},
+{
+"id": "lloyd_irving",
+"qid": "Q10750259",
+"fame": 5,
+"name": "Lloyd Irving",
+"from": "Tales",
+"stats": [
+7,
+7,
+6,
+7,
+7
+],
+"tags": [
+"blade",
+"brawler"
+],
+"beats": [
+"beast",
+"robot"
+],
+"weak": [
+"magic"
+],
+"strength": "Dual-sword strikes and a good heart.",
+"weakness": "Too trusting for a hero.",
+"move": "Demon Fang"
+},
+{
+"id": "luke_fon_fabre",
+"qid": "Q17005916",
+"fame": 3,
+"name": "Luke fon Fabre",
+"from": "Tales",
+"stats": [
+7,
+6,
+6,
+6,
+8
+],
+"tags": [
+"blade",
+"magic"
+],
+"beats": [
+"brawler",
+"beast"
+],
+"weak": [
+"psychic"
+],
+"strength": "An echoed prince with a big sword.",
+"weakness": "Spoiled at the start of the journey.",
+"move": "Eruption Blast"
+},
+{
+"id": "colette_brunel",
+"qid": "Q11680793",
+"fame": 3,
+"name": "Colette Brunel",
+"from": "Tales",
+"stats": [
+4,
+7,
+5,
+4,
+7
+],
+"tags": [
+"holy",
+"flying",
+"ranged"
+],
+"beats": [
+"dark",
+"undead"
+],
+"weak": [
+"blade"
+],
+"strength": "A chosen one who trips over her own boots.",
+"weakness": "Clumsy beyond belief.",
+"move": "Angel Feathers"
+}
+]

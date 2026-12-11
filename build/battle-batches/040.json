@@ -1,0 +1,588 @@
+[
+{
+"id": "bobbery",
+"qid": "Q142336741",
+"fame": 1,
+"name": "Bobbery",
+"from": "Mario",
+"stats": [
+6,
+3,
+7,
+4,
+8
+],
+"tags": [
+"fire"
+],
+"beats": [
+"ice",
+"undead"
+],
+"weak": [
+"water"
+],
+"strength": "A sailor with a bomb for a head.",
+"weakness": "Fuse timing and a cold sea.",
+"move": "Bomb Rush"
+},
+{
+"id": "bowser_jr",
+"qid": "Q2608870",
+"fame": 24,
+"name": "Bowser Jr.",
+"from": "Mario",
+"stats": [
+5,
+6,
+5,
+5,
+6
+],
+"tags": [
+"tech"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"stealth"
+],
+"strength": "Magic paintbrush and a Junior Clown Car.",
+"weakness": "Wants Papa's approval too much.",
+"move": "Magic Paintbrush"
+},
+{
+"id": "chain_chomp",
+"qid": "Q1319187",
+"fame": 7,
+"name": "Chain Chomp",
+"from": "Mario",
+"stats": [
+8,
+3,
+8,
+3,
+6
+],
+"tags": [
+"beast"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"speedster"
+],
+"strength": "Barks and drags a whole post along.",
+"weakness": "The chain is a leash.",
+"move": "Chomp Lunge"
+},
+{
+"id": "fawful",
+"qid": "Q2595801",
+"fame": 4,
+"name": "Fawful",
+"from": "Mario",
+"stats": [
+4,
+5,
+4,
+8,
+8
+],
+"tags": [
+"tech",
+"dark"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"holy"
+],
+"strength": "I HAVE FURY, and a beanbean grudge.",
+"weakness": "Syntax errors in every threat.",
+"move": "Fury of Fawful"
+},
+{
+"id": "funky_kong",
+"qid": "Q2544531",
+"fame": 6,
+"name": "Funky Kong",
+"from": "Mario",
+"stats": [
+6,
+8,
+6,
+7,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"water"
+],
+"weak": [
+"fire"
+],
+"strength": "Shades, surfboard and a vibe that cannot be shaken.",
+"weakness": "Distracted by any wave.",
+"move": "Surfboard Slam"
+},
+{
+"id": "goombella",
+"qid": "Q142336736",
+"fame": 1,
+"name": "Goombella",
+"from": "Mario",
+"stats": [
+3,
+5,
+4,
+7,
+5
+],
+"tags": [
+"tiny",
+"tech"
+],
+"beats": [],
+"weak": [
+"giant"
+],
+"strength": "Headbonk and an archaeology degree.",
+"weakness": "Knowledge does not hurt.",
+"move": "Headbonk"
+},
+{
+"id": "koopa_troopa",
+"qid": "Q2291541",
+"fame": 18,
+"name": "Koopa Troopa",
+"from": "Mario",
+"stats": [
+4,
+4,
+6,
+4,
+6
+],
+"tags": [
+"beast",
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Shell is a weapon and a house.",
+"weakness": "Gets stomped, then does it again.",
+"move": "Shell Spin"
+},
+{
+"id": "koops",
+"qid": "Q142336737",
+"fame": 1,
+"name": "Koops",
+"from": "Mario",
+"stats": [
+4,
+4,
+6,
+5,
+5
+],
+"tags": [
+"beast",
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Shell toss and a shy smile.",
+"weakness": "Stage fright at the worst time.",
+"move": "Shell Toss"
+},
+{
+"id": "lakitu",
+"qid": "Q3276083",
+"fame": 10,
+"name": "Lakitu",
+"from": "Mario",
+"stats": [
+3,
+6,
+3,
+7,
+7
+],
+"tags": [
+"flying",
+"ranged",
+"tiny"
+],
+"beats": [
+"giant",
+"brawler"
+],
+"weak": [
+"gun"
+],
+"strength": "Drops spiny eggs from his cloud.",
+"weakness": "Cloud is his only armor.",
+"move": "Spiny Egg Toss"
+},
+{
+"id": "ms_mowz",
+"qid": "Q142336742",
+"fame": 1,
+"name": "Ms. Mowz",
+"from": "Mario",
+"stats": [
+4,
+8,
+4,
+8,
+7
+],
+"tags": [
+"stealth",
+"tiny"
+],
+"beats": [
+"giant",
+"tech"
+],
+"weak": [
+"beast"
+],
+"strength": "A thief who steals badges and hearts.",
+"weakness": "Her flirting has a tell.",
+"move": "Love Slap"
+},
+{
+"id": "mystery_goomba",
+"qid": "Q136695685",
+"fame": 1,
+"name": "Mystery Goomba",
+"from": "Mario",
+"stats": [
+3,
+2,
+10,
+3,
+6
+],
+"tags": [
+"tiny",
+"beast"
+],
+"beats": [],
+"weak": [
+"tech"
+],
+"strength": "Impossible to kill, and has coins.",
+"weakness": "Cannot hurt anyone either.",
+"move": "Unkillable Stare"
+},
+{
+"id": "piranha_plant",
+"qid": "Q3273441",
+"fame": 7,
+"name": "Piranha Plant",
+"from": "Mario",
+"stats": [
+7,
+2,
+5,
+4,
+6
+],
+"tags": [
+"beast"
+],
+"beats": [
+"tiny",
+"brawler"
+],
+"weak": [
+"fire"
+],
+"strength": "Pops out of the pipe on cue.",
+"weakness": "Rooted to a pipe.",
+"move": "Pipe Pop"
+},
+{
+"id": "polterpup",
+"qid": "Q136703615",
+"fame": 1,
+"name": "Polterpup",
+"from": "Mario",
+"stats": [
+4,
+6,
+3,
+5,
+6
+],
+"tags": [
+"undead",
+"beast"
+],
+"beats": [
+"stealth"
+],
+"weak": [
+"holy"
+],
+"strength": "Ghost dog that digs up treasure.",
+"weakness": "Bark bigger than the bite.",
+"move": "Ghost Dig"
+},
+{
+"id": "princess_daisy",
+"qid": "Q1148659",
+"fame": 31,
+"name": "Princess Daisy",
+"from": "Mario",
+"stats": [
+6,
+7,
+6,
+6,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"psychic"
+],
+"strength": "Tomboy princess who tackles first.",
+"weakness": "Always second to Peach.",
+"move": "Flower Power"
+},
+{
+"id": "rosalina",
+"qid": "Q2208427",
+"fame": 21,
+"name": "Rosalina",
+"from": "Mario",
+"stats": [
+6,
+6,
+6,
+7,
+10
+],
+"tags": [
+"magic",
+"godlike"
+],
+"beats": [
+"dark",
+"tech"
+],
+"weak": [
+"stealth"
+],
+"strength": "Cosmic guardian with a wand and Lumas.",
+"weakness": "Daydreams while the Lumas work.",
+"move": "Luma Shot"
+},
+{
+"id": "waluigi",
+"qid": "Q1050827",
+"fame": 29,
+"name": "Waluigi",
+"from": "Mario",
+"stats": [
+6,
+6,
+5,
+6,
+5
+],
+"tags": [
+"brawler",
+"stealth"
+],
+"beats": [
+"ranged"
+],
+"weak": [
+"gun"
+],
+"strength": "Wah! Always in the sports spinoffs.",
+"weakness": "Never in the main series.",
+"move": "Wah"
+},
+{
+"id": "geno",
+"qid": "Q3759870",
+"fame": 3,
+"name": "Geno",
+"from": "Mario",
+"stats": [
+7,
+5,
+6,
+8,
+9
+],
+"tags": [
+"magic",
+"ranged"
+],
+"beats": [
+"robot",
+"tiny"
+],
+"weak": [
+"psychic"
+],
+"strength": "A star spirit in a doll.",
+"weakness": "Cursed to stay in a doll.",
+"move": "Geno Whirl"
+},
+{
+"id": "e_123_omega",
+"qid": "Q3717068",
+"fame": 7,
+"name": "E-123 Omega",
+"from": "Sonic the Hedgehog",
+"stats": [
+9,
+4,
+9,
+6,
+7
+],
+"tags": [
+"robot",
+"gun",
+"tech"
+],
+"beats": [
+"brawler",
+"ranged"
+],
+"weak": [
+"electric"
+],
+"strength": "Cannons for arms and a grudge against Eggman.",
+"weakness": "Rattles slowly.",
+"move": "Gatling Barrage"
+},
+{
+"id": "rabbid_peach",
+"qid": "Q71411834",
+"fame": 2,
+"name": "Rabbid Peach",
+"from": "Mario + Rabbids",
+"stats": [
+3,
+6,
+3,
+5,
+7
+],
+"tags": [
+"tech"
+],
+"beats": [
+"psychic"
+],
+"weak": [
+"gun"
+],
+"strength": "Selfie stick as a weapon.",
+"weakness": "Attention-seeking, low battery.",
+"move": "Selfie Blast"
+},
+{
+"id": "cow",
+"qid": "Q134701619",
+"fame": 2,
+"name": "Cow",
+"from": "Mario Kart",
+"stats": [
+2,
+4,
+4,
+2,
+3
+],
+"tags": [
+"beast"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"speedster"
+],
+"strength": "Stands in the road, undeterred.",
+"weakness": "Gets run over by a kart.",
+"move": "Moo",
+"joke": true
+},
+{
+"id": "koopa_kid",
+"qid": "Q1867621",
+"fame": 3,
+"name": "Koopa Kid",
+"from": "Mario Party",
+"stats": [
+4,
+5,
+4,
+5,
+6
+],
+"tags": [
+"tiny",
+"beast"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Pranks the party from the shadows.",
+"weakness": "Loses every Mario Party minigame.",
+"move": "Party Prank"
+},
+{
+"id": "brigade",
+"qid": "Q4967146",
+"fame": 1,
+"name": "Brigade",
+"from": "Marvel Nemesis",
+"stats": [
+8,
+4,
+9,
+5,
+6
+],
+"tags": [
+"tech",
+"giant"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"magic"
+],
+"strength": "Mechanized war machine.",
+"weakness": "Slow, stiff and well documented.",
+"move": "Siege Barrage"
+}
+]

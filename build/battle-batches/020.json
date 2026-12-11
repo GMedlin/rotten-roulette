@@ -1,0 +1,685 @@
+[
+ {
+  "id": "b_jenet",
+  "qid": "Q11190771",
+  "fame": 2,
+  "name": "B. Jenet",
+  "from": "Fatal Fury",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "tiny",
+   "magic"
+  ],
+  "strength": "A pirate captain who treats fights like heists.",
+  "weakness": "Always after loot.",
+  "move": "Pirate's Plunder"
+ },
+ {
+  "id": "billy_kane",
+  "qid": "Q1045438",
+  "fame": 5,
+  "name": "Billy Kane",
+  "from": "Fatal Fury",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "fire"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Spins a three-section staff for the Geese.",
+  "weakness": "Bows to a boss that is long dead.",
+  "move": "Three Section Staff"
+ },
+ {
+  "id": "blue_mary",
+  "qid": "Q923143",
+  "fame": 3,
+  "name": "Blue Mary",
+  "from": "Fatal Fury",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Grapples first and talks later.",
+  "weakness": "Always on the clock.",
+  "move": "Mary Spider"
+ },
+ {
+  "id": "duck_king",
+  "qid": "Q10268953",
+  "fame": 2,
+  "name": "Duck King",
+  "from": "Fatal Fury",
+  "stats": [
+   5,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Dances while he fights, and vice versa.",
+  "weakness": "The disco went out of style.",
+  "move": "Break Spiral"
+ },
+ {
+  "id": "hotaru_futaba",
+  "qid": "Q17216477",
+  "fame": 2,
+  "name": "Hotaru Futaba",
+  "from": "Fatal Fury",
+  "stats": [
+   5,
+   7,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "A prodigy who's still learning.",
+  "weakness": "Quiet in a loud crowd.",
+  "move": "Futaba's Wave"
+ },
+ {
+  "id": "joe_higashi",
+  "qid": "Q3110625",
+  "fame": 5,
+  "name": "Joe Higashi",
+  "from": "Fatal Fury",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "giant",
+   "ranged"
+  ],
+  "strength": "Muay Thai champ who throws tiger blasts.",
+  "weakness": "Still can't beat Terry.",
+  "move": "Tiger Kick"
+ },
+ {
+  "id": "kim_kaphwan",
+  "qid": "Q1133115",
+  "fame": 8,
+  "name": "Kim Kaphwan",
+  "from": "Fatal Fury",
+  "stats": [
+   7,
+   8,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "holy"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "ranged",
+   "giant"
+  ],
+  "strength": "Taekwondo master with a justice complex.",
+  "weakness": "Preaches at his foes mid-fight.",
+  "move": "Hangetsuzan"
+ },
+ {
+  "id": "li_xiangfei",
+  "qid": "Q17218757",
+  "fame": 2,
+  "name": "Li Xiangfei",
+  "from": "Fatal Fury",
+  "stats": [
+   5,
+   7,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "A chop-socky girl with a big heart.",
+  "weakness": "Gets bored of big bosses fast.",
+  "move": "Xiangfei Kick"
+ },
+ {
+  "id": "ryuji_yamazaki",
+  "qid": "Q3274494",
+  "fame": 6,
+  "name": "Ryuji Yamazaki",
+  "from": "Fatal Fury",
+  "stats": [
+   8,
+   6,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "blade"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "ranged",
+   "holy"
+  ],
+  "strength": "Snake-handed thug who loves a bloodied fight.",
+  "weakness": "Overconfident until you hit him.",
+  "move": "Drill"
+ },
+ {
+  "id": "tizoc",
+  "qid": "Q10751390",
+  "fame": 3,
+  "name": "Tizoc",
+  "from": "Fatal Fury",
+  "stats": [
+   9,
+   4,
+   8,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Masked wrestler who is also a king.",
+  "weakness": "Too slow for the quick.",
+  "move": "Griffon Mask"
+ },
+ {
+  "id": "tung_fu_rue",
+  "qid": "Q10385461",
+  "fame": 3,
+  "name": "Tung Fu Rue",
+  "from": "Fatal Fury",
+  "stats": [
+   6,
+   4,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "magic"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "speedster",
+   "tech"
+  ],
+  "strength": "A weak old man who bulks up like a god.",
+  "weakness": "Big form, small time limit.",
+  "move": "Muscle Form"
+ },
+ {
+  "id": "wolfgang_krauser",
+  "qid": "Q1044190",
+  "fame": 4,
+  "name": "Wolfgang Krauser",
+  "from": "Fatal Fury",
+  "stats": [
+   9,
+   6,
+   8,
+   8,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "speedster",
+   "magic"
+  ],
+  "strength": "Noble who treats every fight as an audience.",
+  "weakness": "Humiliated by his own pride.",
+  "move": "Kaiser Wave"
+ },
+ {
+  "id": "kain_r_heinlein",
+  "qid": "Q11293859",
+  "fame": 3,
+  "name": "Kain R. Heinlein",
+  "from": "Fatal Fury: City of the Wolves",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "fire"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Flame, fists, and a name from the old guard.",
+  "weakness": "Hates being compared to his father.",
+  "move": "Fire Blast"
+ },
+ {
+  "id": "archer_fate",
+  "qid": "Q3543951",
+  "fame": 4,
+  "name": "Archer",
+  "from": "Fate",
+  "stats": [
+   7,
+   7,
+   6,
+   9,
+   8
+  ],
+  "tags": [
+   "blade",
+   "ranged"
+  ],
+  "beats": [
+   "magic",
+   "tech"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Unlimited blade works, limited amounts of patience.",
+  "weakness": "Lost to a self-hating sparring session.",
+  "move": "Unlimited Blade Works"
+ },
+ {
+  "id": "astolfo",
+  "qid": "Q106191885",
+  "fame": 2,
+  "name": "Astolfo",
+  "from": "Fate",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "flying",
+   "magic"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "A paladin with a lance and a hippogriff.",
+  "weakness": "Reason is not in the lance.",
+  "move": "Casseur de Logistille"
+ },
+ {
+  "id": "illyasviel_von_einzbern",
+  "qid": "Q4918698",
+  "fame": 5,
+  "name": "Illyasviel von Einzbern",
+  "from": "Fate",
+  "stats": [
+   5,
+   5,
+   5,
+   7,
+   9
+  ],
+  "tags": [
+   "magic",
+   "psychic"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Homunculus kid who commands a giant.",
+  "weakness": "Doesn't have long to live.",
+  "move": "Heracles' Order"
+ },
+ {
+  "id": "kirei_kotomine",
+  "qid": "Q4919813",
+  "fame": 4,
+  "name": "Kirei Kotomine",
+  "from": "Fate",
+  "stats": [
+   7,
+   6,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "holy"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "A priest who enjoys other people's suffering.",
+  "weakness": "Cannot find his own purpose.",
+  "move": "Black Keys"
+ },
+ {
+  "id": "kiritsugu_emiya",
+  "qid": "Q4925676",
+  "fame": 8,
+  "name": "Kiritsugu Emiya",
+  "from": "Fate",
+  "stats": [
+   7,
+   6,
+   6,
+   10,
+   7
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "magic"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Magus Killer who never fights fair.",
+  "weakness": "Works a job while his own life crumbles.",
+  "move": "Origin Bullet"
+ },
+ {
+  "id": "mash_kyrielight",
+  "qid": "Q117752976",
+  "fame": 4,
+  "name": "Mash Kyrielight",
+  "from": "Fate",
+  "stats": [
+   5,
+   5,
+   9,
+   5,
+   7
+  ],
+  "tags": [
+   "holy",
+   "magic"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "A shield maiden with a heart of gold.",
+  "weakness": "Keeps getting in the way, for others.",
+  "move": "Lord Chaldeas"
+ },
+ {
+  "id": "rider_fate",
+  "qid": "Q4925331",
+  "fame": 3,
+  "name": "Rider",
+  "from": "Fate",
+  "stats": [
+   7,
+   9,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "flying",
+   "magic"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Medusa with a nail and a horse.",
+  "weakness": "Beautiful, but also hard to look at.",
+  "move": "Bellerophon"
+ },
+ {
+  "id": "rin_tohsaka",
+  "qid": "Q4919883",
+  "fame": 9,
+  "name": "Rin Tohsaka",
+  "from": "Fate",
+  "stats": [
+   6,
+   6,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "magic",
+   "fire"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "Gem magic that costs a fortune per spell.",
+  "weakness": "Always broke, always bossing.",
+  "move": "Jewel Magic"
+ },
+ {
+  "id": "saber_fate",
+  "qid": "Q4918886",
+  "fame": 13,
+  "name": "Saber",
+  "from": "Fate",
+  "stats": [
+   9,
+   7,
+   8,
+   9,
+   9
+  ],
+  "tags": [
+   "blade",
+   "holy",
+   "godlike"
+  ],
+  "beats": [
+   "dark",
+   "tiny"
+  ],
+  "weak": [
+   "stealth",
+   "ranged"
+  ],
+  "strength": "King of Knights with a sword of light.",
+  "weakness": "Eats like a horse and fights like a lion.",
+  "move": "Excalibur"
+ },
+ {
+  "id": "sakura_mato",
+  "qid": "Q4918636",
+  "fame": 7,
+  "name": "Sakura Matō",
+  "from": "Fate",
+  "stats": [
+   3,
+   4,
+   4,
+   6,
+   9
+  ],
+  "tags": [
+   "dark",
+   "magic"
+  ],
+  "beats": [
+   "holy"
+  ],
+  "weak": [
+   "giant",
+   "brawler"
+  ],
+  "strength": "Soft-spoken, until she lets the shadow out.",
+  "weakness": "Doesn't fight; her shadow does.",
+  "move": "Shadow Wave"
+ },
+ {
+  "id": "shiro_emiya",
+  "qid": "Q4919835",
+  "fame": 10,
+  "name": "Shirō Emiya",
+  "from": "Fate",
+  "stats": [
+   5,
+   5,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "ranged",
+   "giant"
+  ],
+  "strength": "Projects swords and wants to be a hero.",
+  "weakness": "Throws himself into every danger.",
+  "move": "Trace On"
+ },
+ {
+  "id": "waver_velvet",
+  "qid": "Q102315460",
+  "fame": 2,
+  "name": "Waver Velvet",
+  "from": "Fate",
+  "stats": [
+   3,
+   5,
+   4,
+   8,
+   8
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Student mage dragged into a grail war.",
+  "weakness": "Acts a hero when behind a Rider.",
+  "move": "Rider's Summon"
+ }
+]

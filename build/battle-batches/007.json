@@ -1,0 +1,662 @@
+[
+ {
+  "id": "jin_kisaragi",
+  "qid": "Q3808452",
+  "fame": 3,
+  "name": "Jin Kisaragi",
+  "from": "BlazBlue",
+  "stats": [
+   8,
+   8,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "ice",
+   "blade"
+  ],
+  "beats": [
+   "fire",
+   "brawler"
+  ],
+  "weak": [
+   "fire",
+   "electric"
+  ],
+  "strength": "Freezes the room and his brother's name.",
+  "weakness": "Obsessed with one younger brother.",
+  "move": "Hyouga Slash"
+ },
+ {
+  "id": "kagura_mutsuki",
+  "qid": "Q105748703",
+  "fame": 1,
+  "name": "Kagura Mutsuki",
+  "from": "BlazBlue",
+  "stats": [
+   7,
+   6,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "psychic",
+   "gun"
+  ],
+  "strength": "Big sword, big mouth, big guilt.",
+  "weakness": "Never read a map or a room.",
+  "move": "Greatsword Cleave"
+ },
+ {
+  "id": "litchi_faye_ling",
+  "qid": "Q105712666",
+  "fame": 1,
+  "name": "Litchi Faye-Ling",
+  "from": "BlazBlue",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "magic",
+   "brawler"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "gun",
+   "stealth"
+  ],
+  "strength": "Doctor with a staff and a bad habit.",
+  "weakness": "Cares too much about patients.",
+  "move": "Staff Spin"
+ },
+ {
+  "id": "makoto_nanaya",
+  "qid": "Q105737013",
+  "fame": 1,
+  "name": "Makoto Nanaya",
+  "from": "BlazBlue",
+  "stats": [
+   7,
+   7,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "beast"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "magic",
+   "gun"
+  ],
+  "strength": "Squirrel girl with a powerful punch.",
+  "weakness": "Squirrel instincts, weak plans.",
+  "move": "Squirrel Punch"
+ },
+ {
+  "id": "nine_the_phantom",
+  "qid": "Q105737038",
+  "fame": 1,
+  "name": "Nine the Phantom",
+  "from": "BlazBlue",
+  "stats": [
+   4,
+   5,
+   4,
+   8,
+   9
+  ],
+  "tags": [
+   "magic",
+   "psychic"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy",
+   "blade"
+  ],
+  "strength": "Fires magic like she is bored.",
+  "weakness": "Mostly bored, rarely careful.",
+  "move": "Phantom Orb"
+ },
+ {
+  "id": "noel_vermillion",
+  "qid": "Q105710957",
+  "fame": 3,
+  "name": "Noel Vermillion",
+  "from": "BlazBlue",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "magic",
+   "psychic"
+  ],
+  "strength": "Twin guns and a very polite apology.",
+  "weakness": "The apology comes after the bullets.",
+  "move": "Twin Gun Barrage"
+ },
+ {
+  "id": "platinum_the_trinity",
+  "qid": "Q105737263",
+  "fame": 1,
+  "name": "Platinum the Trinity",
+  "from": "BlazBlue",
+  "stats": [
+   4,
+   6,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "tiny",
+   "magic"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Plays with a magic wand and a doll.",
+  "weakness": "Tiny, sleepy and mostly harmless.",
+  "move": "Wand Waving"
+ },
+ {
+  "id": "rachel_alucard",
+  "qid": "Q105710986",
+  "fame": 1,
+  "name": "Rachel Alucard",
+  "from": "BlazBlue",
+  "stats": [
+   5,
+   5,
+   5,
+   7,
+   9
+  ],
+  "tags": [
+   "dark",
+   "magic",
+   "undead"
+  ],
+  "beats": [
+   "holy"
+  ],
+  "weak": [
+   "holy",
+   "psychic"
+  ],
+  "strength": "Vampire with a tea cup and a wind.",
+  "weakness": "Can't stand sunlight or rain.",
+  "move": "Wind Gale"
+ },
+ {
+  "id": "ragna_the_bloodedge",
+  "qid": "Q3929435",
+  "fame": 3,
+  "name": "Ragna the Bloodedge",
+  "from": "BlazBlue",
+  "stats": [
+   9,
+   6,
+   7,
+   7,
+   8
+  ],
+  "tags": [
+   "blade",
+   "dark"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "holy",
+   "psychic"
+  ],
+  "strength": "Wanted poster, giant sword and an attitude.",
+  "weakness": "The attitude is the whole plan.",
+  "move": "Carnage Scissors"
+ },
+ {
+  "id": "relius_clover",
+  "qid": "Q105741466",
+  "fame": 1,
+  "name": "Relius Clover",
+  "from": "BlazBlue",
+  "stats": [
+   5,
+   5,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "tech",
+   "magic"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "brawler",
+   "stealth"
+  ],
+  "strength": "Puppet master with a robot army.",
+  "weakness": "The army is a mid-life crisis.",
+  "move": "Puppet Army"
+ },
+ {
+  "id": "taokaka",
+  "qid": "Q105711006",
+  "fame": 1,
+  "name": "Taokaka",
+  "from": "BlazBlue",
+  "stats": [
+   5,
+   9,
+   3,
+   4,
+   6
+  ],
+  "tags": [
+   "beast",
+   "speedster"
+  ],
+  "beats": [
+   "tech",
+   "stealth"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Cat girl who forgets why she's fighting.",
+  "weakness": "Forgets why she's fighting.",
+  "move": "Cat Pounce"
+ },
+ {
+  "id": "tsubaki_yayoi",
+  "qid": "Q105724878",
+  "fame": 1,
+  "name": "Tsubaki Yayoi",
+  "from": "BlazBlue",
+  "stats": [
+   7,
+   6,
+   7,
+   6,
+   6
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "psychic",
+   "stealth"
+  ],
+  "strength": "Drops a sword and an entire regime.",
+  "weakness": "Serving the wrong organisation.",
+  "move": "Sword Rush"
+ },
+ {
+  "id": "valkenhayn_hellsing",
+  "qid": "Q105724925",
+  "fame": 1,
+  "name": "Valkenhayn R. Hellsing",
+  "from": "BlazBlue",
+  "stats": [
+   8,
+   7,
+   7,
+   8,
+   7
+  ],
+  "tags": [
+   "beast",
+   "brawler",
+   "dark"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "holy",
+   "gun"
+  ],
+  "strength": "Butler by day, werewolf by dinner.",
+  "weakness": "Moon rises, manners fall.",
+  "move": "Werewolf Claw"
+ },
+ {
+  "id": "yuki_terumi",
+  "qid": "Q105737139",
+  "fame": 1,
+  "name": "Yuki Terumi",
+  "from": "BlazBlue",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   9
+  ],
+  "tags": [
+   "electric",
+   "dark"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "holy",
+   "psychic"
+  ],
+  "strength": "Rotten lightning and a delighted laugh.",
+  "weakness": "Hates being predictable, so he is.",
+  "move": "Lightning Strike"
+ },
+ {
+  "id": "lambda_11",
+  "qid": "Q105737173",
+  "fame": 1,
+  "name": "Λ-No.11-",
+  "from": "BlazBlue",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "blade",
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "psychic"
+  ],
+  "strength": "Clone sword, all of them in Sunday best.",
+  "weakness": "A copy of a copy, still a clone.",
+  "move": "Sword Dance"
+ },
+ {
+  "id": "mu_12",
+  "qid": "Q105737219",
+  "fame": 1,
+  "name": "μ-No.12-",
+  "from": "BlazBlue",
+  "stats": [
+   7,
+   6,
+   6,
+   6,
+   8
+  ],
+  "tags": [
+   "magic",
+   "tech"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "psychic",
+   "brawler"
+  ],
+  "strength": "Fires purge cannons for fun.",
+  "weakness": "Wants to be loved, mostly.",
+  "move": "Purge Cannon"
+ },
+ {
+  "id": "nu_13",
+  "qid": "Q105719267",
+  "fame": 1,
+  "name": "ν-No.13-",
+  "from": "BlazBlue",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   8
+  ],
+  "tags": [
+   "blade",
+   "tech"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "psychic",
+   "holy"
+  ],
+  "strength": "Swords that rain from the sky.",
+  "weakness": "Sword rains aren't subtle.",
+  "move": "Sword Rain"
+ },
+ {
+  "id": "kain_legacy",
+  "qid": "Q630720",
+  "fame": 8,
+  "name": "Kain",
+  "from": "Legacy of Kain",
+  "stats": [
+   8,
+   6,
+   7,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "undead",
+   "blade"
+  ],
+  "beats": [
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "holy",
+   "fire"
+  ],
+  "strength": "Vampire king who opens up with a sword.",
+  "weakness": "Wants everything, even the whole world.",
+  "move": "Soul Reaver"
+ },
+ {
+  "id": "rayne",
+  "qid": "Q1612343",
+  "fame": 9,
+  "name": "Rayne",
+  "from": "BloodRayne",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "dark"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Half vampire with blade arms.",
+  "weakness": "Her mood swings kill on schedule.",
+  "move": "Arm Blades"
+ },
+ {
+  "id": "shiori_fujisaki",
+  "qid": "Q11623991",
+  "fame": 4,
+  "name": "Shiori Fujisaki",
+  "from": "Tokimeki Memorial",
+  "stats": [
+   1,
+   3,
+   2,
+   3,
+   3
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Very polite, very popular and very unarmed.",
+  "weakness": "Bomb grin is cute but useless.",
+  "move": "Polite Bow",
+  "joke": true
+ },
+ {
+  "id": "claptrap",
+  "qid": "Q16868728",
+  "fame": 2,
+  "name": "Claptrap",
+  "from": "Borderlands",
+  "stats": [
+   5,
+   5,
+   6,
+   5,
+   8
+  ],
+  "tags": [
+   "robot",
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "electric",
+   "tech"
+  ],
+  "strength": "Will tell you how brave he is.",
+  "weakness": "Nobody lets him finish a sentence.",
+  "move": "Claptrap Dance"
+ },
+ {
+  "id": "handsome_jack",
+  "qid": "Q21004482",
+  "fame": 2,
+  "name": "Handsome Jack",
+  "from": "Borderlands",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Hero of Hyperion, ego like a moon.",
+  "weakness": "Calls himself the hero.",
+  "move": "Eridium Blast"
+ },
+ {
+  "id": "jimmy_hopkins",
+  "qid": "Q5931182",
+  "fame": 2,
+  "name": "Jimmy Hopkins",
+  "from": "Bully",
+  "stats": [
+   5,
+   7,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Slingshot, stink bomb, detention.",
+  "weakness": "Gets sent to the principal anyway.",
+  "move": "Stink Bomb"
+ },
+ {
+  "id": "bokoblin",
+  "qid": "Q119157699",
+  "fame": 1,
+  "name": "Bokoblin",
+  "from": "The Legend of Zelda",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [],
+  "weak": [
+   "blade"
+  ],
+  "strength": "Club and a battle cry.",
+  "weakness": "Dies to one hit then respawns.",
+  "move": "Club Swing"
+ }
+]

@@ -1,0 +1,637 @@
+[
+ {
+  "id": "raichu",
+  "qid": "Q1647331",
+  "fame": 26,
+  "name": "Raichu",
+  "from": "Pokemon",
+  "stats": [
+   7,
+   8,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "electric",
+   "beast"
+  ],
+  "beats": [
+   "flying",
+   "water"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Pikachu with a real charge.",
+  "weakness": "Overshadowed by its own pre-evolution.",
+  "move": "Thunderbolt"
+ },
+ {
+  "id": "regice",
+  "qid": "Q11127805",
+  "fame": 10,
+  "name": "Regice",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   3,
+   10,
+   3,
+   6
+  ],
+  "tags": [
+   "ice",
+   "giant"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "fire",
+   "brawler"
+  ],
+  "strength": "A glacier that fights by existing.",
+  "weakness": "Cannot do anything fast.",
+  "move": "Ice Beam"
+ },
+ {
+  "id": "regidrago",
+  "qid": "Q96116696",
+  "fame": 7,
+  "name": "Regidrago",
+  "from": "Pokemon",
+  "stats": [
+   9,
+   5,
+   6,
+   5,
+   7
+  ],
+  "tags": [
+   "beast",
+   "giant"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "ice"
+  ],
+  "strength": "Dragon energy compressed into a statue.",
+  "weakness": "The arm is the real weakness.",
+  "move": "Dragon Energy"
+ },
+ {
+  "id": "regieleki",
+  "qid": "Q96129266",
+  "fame": 7,
+  "name": "Regieleki",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   10,
+   3,
+   5,
+   7
+  ],
+  "tags": [
+   "electric",
+   "speedster",
+   "robot"
+  ],
+  "beats": [
+   "water",
+   "flying"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Moves faster than a thunderbolt.",
+  "weakness": "Sounds like a grid fault.",
+  "move": "Thunder Cage"
+ },
+ {
+  "id": "regigigas",
+  "qid": "Q1196430",
+  "fame": 6,
+  "name": "Regigigas",
+  "from": "Pokemon",
+  "stats": [
+   10,
+   4,
+   8,
+   4,
+   5
+  ],
+  "tags": [
+   "giant",
+   "brawler",
+   "godlike"
+  ],
+  "beats": [
+   "giant",
+   "beast"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Moved continents by hand.",
+  "weakness": "Will not fight at full power for you.",
+  "move": "Giga Impact"
+ },
+ {
+  "id": "regirock",
+  "qid": "Q1266682",
+  "fame": 12,
+  "name": "Regirock",
+  "from": "Pokemon",
+  "stats": [
+   7,
+   3,
+   9,
+   3,
+   5
+  ],
+  "tags": [
+   "giant",
+   "brawler"
+  ],
+  "beats": [
+   "fire",
+   "flying"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Rock-solid and made of the stuff.",
+  "weakness": "Needs a braille puzzle to wake.",
+  "move": "Stone Edge"
+ },
+ {
+  "id": "registeel",
+  "qid": "Q1263237",
+  "fame": 12,
+  "name": "Registeel",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   3,
+   10,
+   3,
+   5
+  ],
+  "tags": [
+   "robot",
+   "giant"
+  ],
+  "beats": [
+   "ice",
+   "magic"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Impossibly dense steel body.",
+  "weakness": "Hardly moves.",
+  "move": "Iron Head"
+ },
+ {
+  "id": "rika",
+  "qid": "Q126940827",
+  "fame": 2,
+  "name": "Rika",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Swaggering sidekick with a toughness complex.",
+  "weakness": "Still a Team Star grunt.",
+  "move": "Star Barrage"
+ },
+ {
+  "id": "scorbunny",
+  "qid": "Q61905431",
+  "fame": 7,
+  "name": "Scorbunny",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   9,
+   4,
+   5,
+   5
+  ],
+  "tags": [
+   "fire",
+   "speedster",
+   "beast"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Runs laps just to start fights.",
+  "weakness": "Cannot sit still for a plan.",
+  "move": "Pyro Ball"
+ },
+ {
+  "id": "serena",
+  "qid": "Q17221976",
+  "fame": 44,
+  "name": "Serena",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Performer who sometimes battles.",
+  "weakness": "Won more crowns than fights.",
+  "move": "Pokemon Showcase"
+ },
+ {
+  "id": "shedinja",
+  "qid": "Q2705396",
+  "fame": 6,
+  "name": "Shedinja",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "undead",
+   "stealth"
+  ],
+  "beats": [
+   "psychic"
+  ],
+  "weak": [
+   "fire",
+   "dark"
+  ],
+  "strength": "One hit and it is gone.",
+  "weakness": "Anything ends it in one hit.",
+  "move": "Shed Shell"
+ },
+ {
+  "id": "slowpoke",
+  "qid": "Q2312152",
+  "fame": 15,
+  "name": "Slowpoke",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   6,
+   5,
+   5
+  ],
+  "tags": [
+   "water",
+   "psychic",
+   "beast"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Eventually, a punch will arrive.",
+  "weakness": "Reacts to pain after a day.",
+  "move": "Yawn"
+ },
+ {
+  "id": "smeargle",
+  "qid": "Q2641269",
+  "fame": 10,
+  "name": "Smeargle",
+  "from": "Pokemon",
+  "stats": [
+   4,
+   6,
+   4,
+   5,
+   8
+  ],
+  "tags": [
+   "psychic",
+   "stealth"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Paints and copies any move it sees.",
+  "weakness": "Pretty much an artist.",
+  "move": "Sketch"
+ },
+ {
+  "id": "snorlax",
+  "qid": "Q2480066",
+  "fame": 19,
+  "name": "Snorlax",
+  "from": "Pokemon",
+  "stats": [
+   8,
+   1,
+   10,
+   3,
+   6
+  ],
+  "tags": [
+   "giant",
+   "beast",
+   "brawler"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Falls on you and sleeps.",
+  "weakness": "Cannot be woken without a flute.",
+  "move": "Body Slam"
+ },
+ {
+  "id": "sobble",
+  "qid": "Q61905521",
+  "fame": 6,
+  "name": "Sobble",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "water",
+   "stealth"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Disappears when it gets sad.",
+  "weakness": "Starts crying in battles.",
+  "move": "Water Gun"
+ },
+ {
+  "id": "squirtle",
+  "qid": "Q845294",
+  "fame": 36,
+  "name": "Squirtle",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   5,
+   7,
+   6,
+   5
+  ],
+  "tags": [
+   "water",
+   "beast"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "The squad leader with sunglasses.",
+  "weakness": "The shell is the entire plan.",
+  "move": "Hydro Pump"
+ },
+ {
+  "id": "starmie",
+  "qid": "Q2632550",
+  "fame": 10,
+  "name": "Starmie",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   8,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "water",
+   "psychic"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric",
+   "dark"
+  ],
+  "strength": "A shining gem that spins in water.",
+  "weakness": "The gem core is a weakness.",
+  "move": "Psychic"
+ },
+ {
+  "id": "sudowoodo",
+  "qid": "Q2738060",
+  "fame": 7,
+  "name": "Sudowoodo",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   6,
+   5,
+   5
+  ],
+  "tags": [
+   "beast",
+   "giant"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Pretends to be a tree and fails.",
+  "weakness": "Shrinks from the splash.",
+  "move": "Wood Hammer"
+ },
+ {
+  "id": "talonflame",
+  "qid": "Q16612125",
+  "fame": 4,
+  "name": "Talonflame",
+  "from": "Pokemon",
+  "stats": [
+   7,
+   9,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "fire",
+   "flying",
+   "beast"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "A hawk that flies in a blaze.",
+  "weakness": "One splash and it is just a bird.",
+  "move": "Brave Bird"
+ },
+ {
+  "id": "tinkaton",
+  "qid": "Q115731518",
+  "fame": 7,
+  "name": "Tinkaton",
+  "from": "Pokemon",
+  "stats": [
+   8,
+   5,
+   7,
+   6,
+   5
+  ],
+  "tags": [
+   "tech",
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "magic",
+   "ice"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Hits with a hammer bigger than the user.",
+  "weakness": "Stolen goods are heavy.",
+  "move": "Gigaton Hammer"
+ },
+ {
+  "id": "typhlosion",
+  "qid": "Q2295649",
+  "fame": 12,
+  "name": "Typhlosion",
+  "from": "Pokemon",
+  "stats": [
+   7,
+   6,
+   6,
+   6,
+   7
+  ],
+  "tags": [
+   "fire",
+   "beast"
+  ],
+  "beats": [
+   "ice",
+   "tech"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Volcano on its back, calm on its face.",
+  "weakness": "Needs the eruption to happen.",
+  "move": "Eruption"
+ },
+ {
+  "id": "unown",
+  "qid": "Q2037718",
+  "fame": 20,
+  "name": "Unown",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "psychic",
+   "magic",
+   "tiny"
+  ],
+  "beats": [
+   "magic"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Spells out its attack one letter at a time.",
+  "weakness": "Is literally an alphabet.",
+  "move": "Hidden Power"
+ },
+ {
+  "id": "victini",
+  "qid": "Q1203633",
+  "fame": 8,
+  "name": "Victini",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   7,
+   6,
+   6,
+   8
+  ],
+  "tags": [
+   "fire",
+   "psychic",
+   "flying"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Victory is its entire brand.",
+  "weakness": "Cannot lose, so cannot learn.",
+  "move": "V-create"
+ }
+]

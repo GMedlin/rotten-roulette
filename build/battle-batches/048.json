@@ -1,0 +1,630 @@
+[
+{
+"id": "fume_shroom",
+"qid": "Q125502520",
+"fame": 1,
+"name": "Fume-shroom",
+"from": "Plants vs. Zombies",
+"stats": [
+5,
+3,
+4,
+5,
+7
+],
+"tags": [
+"ranged"
+],
+"beats": [
+"stealth",
+"tiny"
+],
+"weak": [
+"fire",
+"water"
+],
+"strength": "Fumes pass through the screen doors.",
+"weakness": "Range is shorter than a lawn.",
+"move": "Fume Cloud"
+},
+{
+"id": "grave_buster",
+"qid": "Q125502526",
+"fame": 1,
+"name": "Grave Buster",
+"from": "Plants vs. Zombies",
+"stats": [
+5,
+2,
+4,
+6,
+7
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"undead",
+"dark"
+],
+"weak": [
+"fire",
+"speedster"
+],
+"strength": "Eats graves, one tombstone at a time.",
+"weakness": "Takes ages to finish the job.",
+"move": "Grave Chomp"
+},
+{
+"id": "ice_shroom",
+"qid": "Q125502534",
+"fame": 1,
+"name": "Ice-shroom",
+"from": "Plants vs. Zombies",
+"stats": [
+4,
+3,
+3,
+6,
+8
+],
+"tags": [
+"ice"
+],
+"beats": [
+"fire",
+"speedster"
+],
+"weak": [
+"fire"
+],
+"strength": "Freezes the whole lawn at once.",
+"weakness": "One use, then it's gone.",
+"move": "Flash Freeze"
+},
+{
+"id": "potato_mine",
+"qid": "Q125502445",
+"fame": 1,
+"name": "Potato Mine",
+"from": "Plants vs. Zombies",
+"stats": [
+8,
+2,
+2,
+5,
+8
+],
+"tags": [
+"tiny",
+"stealth"
+],
+"beats": [
+"giant",
+"brawler"
+],
+"weak": [
+"speedster"
+],
+"strength": "Boom. Underground. Surprise.",
+"weakness": "Needs a minute to arm.",
+"move": "Spudow!"
+},
+{
+"id": "puff_shroom",
+"qid": "Q125502514",
+"fame": 1,
+"name": "Puff-shroom",
+"from": "Plants vs. Zombies",
+"stats": [
+2,
+3,
+2,
+3,
+3
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"giant"
+],
+"strength": "Free, small, and eager.",
+"weakness": "Range: about one tile.",
+"move": "Spore Puff",
+"joke": true
+},
+{
+"id": "scaredy_shroom",
+"qid": "Q125502531",
+"fame": 1,
+"name": "Scaredy-shroom",
+"from": "Plants vs. Zombies",
+"stats": [
+3,
+3,
+2,
+4,
+5
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"giant",
+"brawler"
+],
+"strength": "Hides the moment anyone gets close.",
+"weakness": "Hides the moment anyone gets close.",
+"move": "Duck and Cover",
+"joke": true
+},
+{
+"id": "snow_pea",
+"qid": "Q125502318",
+"fame": 1,
+"name": "Snow Pea",
+"from": "Plants vs. Zombies",
+"stats": [
+5,
+5,
+5,
+6,
+6
+],
+"tags": [
+"ice",
+"ranged"
+],
+"beats": [
+"fire",
+"speedster"
+],
+"weak": [
+"fire"
+],
+"strength": "Slows zombies with every shot.",
+"weakness": "A very large sun cancels the spell.",
+"move": "Frozen Pea"
+},
+{
+"id": "sun_shroom",
+"qid": "Q125502518",
+"fame": 1,
+"name": "Sun-shroom",
+"from": "Plants vs. Zombies",
+"stats": [
+3,
+4,
+4,
+7,
+7
+],
+"tags": [
+"fire"
+],
+"beats": [
+"undead",
+"dark"
+],
+"weak": [
+"water"
+],
+"strength": "Slowly grows into a sun generator.",
+"weakness": "Starts small. Stays small, for a while.",
+"move": "Sun Production"
+},
+{
+"id": "sunflower",
+"qid": "Q125502325",
+"fame": 1,
+"name": "Sunflower",
+"from": "Plants vs. Zombies",
+"stats": [
+3,
+3,
+5,
+6,
+7
+],
+"tags": [
+"holy"
+],
+"beats": [
+"undead",
+"dark"
+],
+"weak": [
+"fire",
+"beast"
+],
+"strength": "Makes sunshine for everyone else.",
+"weakness": "Not a fighter, a landlord of light.",
+"move": "Sun Drop"
+},
+{
+"id": "tall_nut",
+"qid": "Q125502570",
+"fame": 1,
+"name": "Tall-nut",
+"from": "Plants vs. Zombies",
+"stats": [
+3,
+2,
+10,
+4,
+5
+],
+"tags": [
+"giant"
+],
+"beats": [
+"brawler",
+"blade"
+],
+"weak": [
+"flying",
+"fire"
+],
+"strength": "Zombies cannot jump it.",
+"weakness": "Cannot hit back.",
+"move": "Nutty Wall"
+},
+{
+"id": "wall_nut",
+"qid": "Q125502430",
+"fame": 1,
+"name": "Wall-nut",
+"from": "Plants vs. Zombies",
+"stats": [
+3,
+2,
+9,
+4,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"blade"
+],
+"weak": [
+"fire",
+"gun"
+],
+"strength": "Stands there while everyone else wins.",
+"weakness": "Eaten slowly, one bite at a time.",
+"move": "Nut Wall"
+},
+{
+"id": "peashooter",
+"qid": "Q125502229",
+"fame": 1,
+"name": "Peashooter",
+"from": "Plants vs. Zombies",
+"stats": [
+5,
+5,
+4,
+6,
+6
+],
+"tags": [
+"ranged"
+],
+"beats": [
+"flying",
+"stealth"
+],
+"weak": [
+"giant"
+],
+"strength": "Fires peas all day without complaint.",
+"weakness": "Only knows how to shoot straight.",
+"move": "Pea Shot"
+},
+{
+"id": "polygon_man",
+"qid": "Q7226425",
+"fame": 2,
+"name": "Polygon Man",
+"from": "PlayStation",
+"stats": [
+3,
+3,
+2,
+3,
+3
+],
+"tags": [
+"tech"
+],
+"beats": [],
+"weak": [
+"godlike"
+],
+"strength": "Made of triangles. Nobody asked.",
+"weakness": "Cancelled before launch.",
+"move": "Triangle Toss",
+"joke": true
+},
+{
+"id": "arceus",
+"qid": "Q1334381",
+"fame": 16,
+"name": "Arceus",
+"from": "Pokemon",
+"stats": [
+9,
+7,
+9,
+8,
+9
+],
+"tags": [
+"godlike"
+],
+"beats": [
+"dark",
+"magic",
+"giant",
+"beast"
+],
+"weak": [
+"stealth"
+],
+"strength": "Made the universe, then took a nap.",
+"weakness": "Plate collecting is a whole side quest.",
+"move": "Judgment"
+},
+{
+"id": "archie",
+"qid": "Q30900472",
+"fame": 2,
+"name": "Archie",
+"from": "Pokemon",
+"stats": [
+4,
+4,
+5,
+6,
+5
+],
+"tags": [
+"water"
+],
+"beats": [
+"fire"
+],
+"weak": [
+"electric"
+],
+"strength": "Wants more ocean; settles for a submarine.",
+"weakness": "Kyogre does the real work.",
+"move": "Primal Kyogre"
+},
+{
+"id": "ball_guy",
+"qid": "Q136679950",
+"fame": 1,
+"name": "Ball Guy",
+"from": "Pokemon",
+"stats": [
+2,
+3,
+3,
+3,
+5
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Head is a Poke Ball. Comfortably.",
+"weakness": "Head is a Poke Ball. Someone will catch it.",
+"move": "Poke Ball Toss",
+"joke": true
+},
+{
+"id": "blastoise",
+"qid": "Q1752154",
+"fame": 19,
+"name": "Blastoise",
+"from": "Pokemon",
+"stats": [
+8,
+5,
+9,
+6,
+8
+],
+"tags": [
+"water",
+"ranged"
+],
+"beats": [
+"fire",
+"giant"
+],
+"weak": [
+"electric"
+],
+"strength": "Two cannons and a shell as armor.",
+"weakness": "Slow to turn around.",
+"move": "Hydro Cannon"
+},
+{
+"id": "blaziken",
+"qid": "Q2345747",
+"fame": 12,
+"name": "Blaziken",
+"from": "Pokemon",
+"stats": [
+9,
+8,
+6,
+7,
+8
+],
+"tags": [
+"fire",
+"brawler"
+],
+"beats": [
+"ice",
+"brawler"
+],
+"weak": [
+"water",
+"flying"
+],
+"strength": "Kicks with fire, flat out.",
+"weakness": "Fire kicks need dry feet.",
+"move": "Blaze Kick"
+},
+{
+"id": "brock",
+"qid": "Q864918",
+"fame": 30,
+"name": "Brock",
+"from": "Pokemon",
+"stats": [
+4,
+3,
+8,
+6,
+4
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"fire",
+"electric",
+"flying"
+],
+"weak": [
+"water"
+],
+"strength": "Always squinting, always lifting, always rock.",
+"weakness": "Water types and Misty.",
+"move": "Rock Throw"
+},
+{
+"id": "bulbasaur",
+"qid": "Q847571",
+"fame": 48,
+"name": "Bulbasaur",
+"from": "Pokemon",
+"stats": [
+5,
+4,
+6,
+6,
+7
+],
+"tags": [
+"beast"
+],
+"beats": [
+"water",
+"electric"
+],
+"weak": [
+"fire",
+"flying"
+],
+"strength": "Starter pick for the sensible.",
+"weakness": "Fire has opinions.",
+"move": "Vine Whip"
+},
+{
+"id": "butterfree",
+"qid": "Q1252891",
+"fame": 20,
+"name": "Butterfree",
+"from": "Pokemon",
+"stats": [
+4,
+6,
+5,
+5,
+7
+],
+"tags": [
+"flying",
+"tiny"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"electric"
+],
+"strength": "Powders that put the whole room to sleep.",
+"weakness": "Gets rained on and loses points.",
+"move": "Sleep Powder"
+},
+{
+"id": "chandelure",
+"qid": "Q3666104",
+"fame": 6,
+"name": "Chandelure",
+"from": "Pokemon",
+"stats": [
+6,
+5,
+6,
+7,
+9
+],
+"tags": [
+"fire",
+"undead",
+"dark"
+],
+"beats": [
+"magic",
+"holy"
+],
+"weak": [
+"water",
+"holy"
+],
+"strength": "Feeds on the souls of the dying.",
+"weakness": "Candlelight, water, bad lighting.",
+"move": "Shadow Ball"
+},
+{
+"id": "charmander",
+"qid": "Q3178753",
+"fame": 41,
+"name": "Charmander",
+"from": "Pokemon",
+"stats": [
+5,
+6,
+4,
+5,
+6
+],
+"tags": [
+"fire"
+],
+"beats": [
+"ice"
+],
+"weak": [
+"water"
+],
+"strength": "Tail flame is a life gauge.",
+"weakness": "Rain, mostly.",
+"move": "Ember"
+}
+]

@@ -1,0 +1,588 @@
+[
+ {
+  "id": "zhao_zzz",
+  "qid": "Q141678200",
+  "fame": 2,
+  "name": "Zhao",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Dependable muscle with a dependable grin.",
+  "weakness": "Sidekick to someone more interesting.",
+  "move": "Heavy Fist"
+ },
+ {
+  "id": "zhu_yuan",
+  "qid": "Q136305123",
+  "fame": 2,
+  "name": "Zhu Yuan",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   6,
+   5,
+   9,
+   7
+  ],
+  "tags": [
+   "gun",
+   "electric"
+  ],
+  "beats": [
+   "robot",
+   "stealth"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Detective who shoots first, then files the report.",
+  "weakness": "Reports go unread.",
+  "move": "Pursuit Barrage"
+ },
+ {
+  "id": "abby_anderson",
+  "qid": "Q63190645",
+  "fame": 9,
+  "name": "Abby",
+  "from": "The Last of Us",
+  "stats": [
+   8,
+   6,
+   7,
+   8,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "gun"
+  ],
+  "beats": [
+   "stealth",
+   "beast"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Built like a tank, grudge like a mountain.",
+  "weakness": "Revenge costs everything.",
+  "move": "Golf Club Smash"
+ },
+ {
+  "id": "adun",
+  "qid": "Q8189914",
+  "fame": 2,
+  "name": "Adun",
+  "from": "StarCraft",
+  "stats": [
+   6,
+   6,
+   7,
+   8,
+   9
+  ],
+  "tags": [
+   "psychic",
+   "godlike"
+  ],
+  "beats": [
+   "dark",
+   "psychic"
+  ],
+  "weak": [
+   "tech"
+  ],
+  "strength": "Protoss hero who carried the Templar fleet.",
+  "weakness": "Long dead, a bit sentimental.",
+  "move": "Psionic Storm"
+ },
+ {
+  "id": "alcina_dimitrescu",
+  "qid": "Q105988888",
+  "fame": 17,
+  "name": "Alcina Dimitrescu",
+  "from": "Resident Evil",
+  "stats": [
+   9,
+   5,
+   8,
+   6,
+   7
+  ],
+  "tags": [
+   "giant",
+   "dark",
+   "blade"
+  ],
+  "beats": [
+   "brawler",
+   "gun"
+  ],
+  "weak": [
+   "fire",
+   "ranged"
+  ],
+  "strength": "Nine feet of tall, dark and not at all sorry.",
+  "weakness": "Hats make her tall target.",
+  "move": "Claw Rend"
+ },
+ {
+  "id": "alis_landale",
+  "qid": "Q125447061",
+  "fame": 1,
+  "name": "Alis Landale",
+  "from": "Phantasy Star",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Reluctant hero of the original sci-fi RPG.",
+  "weakness": "Cat companion does more work.",
+  "move": "Laconia Sword"
+ },
+ {
+  "id": "angus_mengsk",
+  "qid": "Q5676863",
+  "fame": 2,
+  "name": "Angus Mengsk",
+  "from": "StarCraft",
+  "stats": [
+   4,
+   4,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Old politics and older grudges.",
+  "weakness": "Fights with press releases.",
+  "move": "Press Briefing"
+ },
+ {
+  "id": "anran",
+  "qid": "Q138009411",
+  "fame": 2,
+  "name": "Anran",
+  "from": "Overwatch",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "fire",
+   "ranged"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Flame-touched marksman with a steady hand.",
+  "weakness": "Burns her own cover.",
+  "move": "Ember Shot"
+ },
+ {
+  "id": "arcturus_mengsk",
+  "qid": "Q3623207",
+  "fame": 6,
+  "name": "Arcturus Mengsk",
+  "from": "StarCraft",
+  "stats": [
+   4,
+   4,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "tech",
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "psychic",
+   "stealth"
+  ],
+  "strength": "Emperor who won the war with a betrayal.",
+  "weakness": "Everyone he betrayed shows up.",
+  "move": "Abandonment of Kerrigan"
+ },
+ {
+  "id": "asellus",
+  "qid": "Q124135028",
+  "fame": 1,
+  "name": "Asellus",
+  "from": "SaGa Frontier",
+  "stats": [
+   7,
+   6,
+   6,
+   6,
+   8
+  ],
+  "tags": [
+   "magic",
+   "blade",
+   "dark"
+  ],
+  "beats": [
+   "beast",
+   "undead"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Half-mystic princess with a nasty temper.",
+  "weakness": "Her story ends mid-sentence.",
+  "move": "Mystic Slash"
+ },
+ {
+  "id": "ashe_overwatch",
+  "qid": "Q104762966",
+  "fame": 2,
+  "name": "Ashe",
+  "from": "Overwatch",
+  "stats": [
+   7,
+   6,
+   5,
+   9,
+   7
+  ],
+  "tags": [
+   "gun",
+   "fire",
+   "ranged"
+  ],
+  "beats": [
+   "robot",
+   "stealth"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Dynamite, rifle, and a snarky robot butler.",
+  "weakness": "Gets sentimental over her gang.",
+  "move": "Dynamite"
+ },
+ {
+  "id": "astarion",
+  "qid": "Q123472476",
+  "fame": 3,
+  "name": "Astarion",
+  "from": "Baldur's Gate",
+  "stats": [
+   6,
+   8,
+   4,
+   8,
+   7
+  ],
+  "tags": [
+   "stealth",
+   "undead",
+   "blade"
+  ],
+  "beats": [
+   "tiny",
+   "psychic"
+  ],
+  "weak": [
+   "holy",
+   "fire"
+  ],
+  "strength": "Vampire rogue with excellent hair.",
+  "weakness": "Sunlight and trust issues.",
+  "move": "Backstab"
+ },
+ {
+  "id": "bahamut",
+  "qid": "Q136721921",
+  "fame": 1,
+  "name": "Bahamut",
+  "from": "Final Fantasy",
+  "stats": [
+   10,
+   6,
+   9,
+   6,
+   10
+  ],
+  "tags": [
+   "godlike",
+   "flying",
+   "fire"
+  ],
+  "beats": [
+   "giant",
+   "beast",
+   "dark"
+  ],
+  "weak": [
+   "holy",
+   "ice"
+  ],
+  "strength": "The dragon king flattens cities from orbit.",
+  "weakness": "Costs a full summon bar.",
+  "move": "Megaflare"
+ },
+ {
+  "id": "baptiste",
+  "qid": "Q116240779",
+  "fame": 2,
+  "name": "Baptiste",
+  "from": "Overwatch",
+  "stats": [
+   5,
+   6,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "tech",
+   "ranged"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Combat medic who heals and shoots with equal flair.",
+  "weakness": "Immortality Field has a cooldown.",
+  "move": "Immortality Field"
+ },
+ {
+  "id": "bastion",
+  "qid": "Q116240800",
+  "fame": 2,
+  "name": "Bastion",
+  "from": "Overwatch",
+  "stats": [
+   9,
+   2,
+   8,
+   6,
+   6
+  ],
+  "tags": [
+   "robot",
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "brawler",
+   "giant"
+  ],
+  "weak": [
+   "electric",
+   "speedster"
+  ],
+  "strength": "A turret with feelings and a love of birds.",
+  "weakness": "Sentry mode means stationary.",
+  "move": "Configuration: Tank"
+ },
+ {
+  "id": "bay_nikke",
+  "qid": "Q142315137",
+  "fame": 1,
+  "name": "Bay",
+  "from": "Goddess of Victory: Nikke",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "gun",
+   "robot"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Squad-mate with a rifle and a plan.",
+  "weakness": "Replaceable in the roster.",
+  "move": "Burst Skill"
+ },
+ {
+  "id": "beatrix",
+  "qid": "Q8245207",
+  "fame": 3,
+  "name": "Beatrix",
+  "from": "Final Fantasy",
+  "stats": [
+   8,
+   7,
+   7,
+   9,
+   8
+  ],
+  "tags": [
+   "blade",
+   "holy"
+  ],
+  "beats": [
+   "dark",
+   "undead",
+   "brawler"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "General who dispatches armies single-handed.",
+  "weakness": "Orders are orders, even stupid ones.",
+  "move": "Shock"
+ },
+ {
+  "id": "blathers",
+  "qid": "Q89598756",
+  "fame": 2,
+  "name": "Blathers",
+  "from": "Animal Crossing",
+  "stats": [
+   1,
+   2,
+   3,
+   4,
+   2
+  ],
+  "tags": [
+   "flying"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Will lecture you about fossils.",
+  "weakness": "Terrified of bugs.",
+  "move": "Fossil Appraisal",
+  "joke": true
+ },
+ {
+  "id": "bob_page",
+  "qid": "Q139671617",
+  "fame": 2,
+  "name": "Bob Page",
+  "from": "Deus Ex",
+  "stats": [
+   4,
+   4,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "tech",
+   "psychic"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Billionaire who owns half of everything, including your fate.",
+  "weakness": "Scheming takes more time than fighting.",
+  "move": "Aquinas Protocol"
+ },
+ {
+  "id": "brigitte",
+  "qid": "Q52555865",
+  "fame": 4,
+  "name": "Brigitte",
+  "from": "Overwatch",
+  "stats": [
+   7,
+   5,
+   9,
+   6,
+   6
+  ],
+  "tags": [
+   "tech",
+   "brawler"
+  ],
+  "beats": [
+   "stealth",
+   "blade"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Flail, shield, and endless armor.",
+  "weakness": "Shield is stuck in the way.",
+  "move": "Shield Bash"
+ },
+ {
+  "id": "buzz_buzz",
+  "qid": "Q5736202",
+  "fame": 2,
+  "name": "Buzz Buzz",
+  "from": "EarthBound",
+  "stats": [
+   4,
+   8,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "tiny",
+   "flying"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A fly from the future with a prophecy.",
+  "weakness": "Squashed in the first act.",
+  "move": "Prophecy Delivery"
+ }
+]

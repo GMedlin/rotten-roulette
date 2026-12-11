@@ -1,0 +1,709 @@
+[
+{
+"id": "metal_sonic",
+"qid": "Q2333421",
+"fame": 15,
+"name": "Metal Sonic",
+"from": "Sonic the Hedgehog",
+"stats": [
+8,
+10,
+7,
+7,
+7
+],
+"tags": [
+"robot",
+"speedster",
+"tech"
+],
+"beats": [
+"brawler",
+"speedster"
+],
+"weak": [
+"electric"
+],
+"strength": "Faster than Sonic, and he never gets bored.",
+"weakness": "Always copying someone else's homework.",
+"move": "Overdrive Dash"
+},
+{
+"id": "big_the_cat",
+"qid": "Q2592391",
+"fame": 5,
+"name": "Big the Cat",
+"from": "Sonic the Hedgehog",
+"stats": [
+7,
+2,
+8,
+3,
+4
+],
+"tags": [
+"beast",
+"giant"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"speedster"
+],
+"strength": "A fishing rod and a very large cat.",
+"weakness": "Distracted by Froggy mid-fight.",
+"move": "Fishing Rod Swing"
+},
+{
+"id": "blaze_the_cat",
+"qid": "Q2318309",
+"fame": 14,
+"name": "Blaze the Cat",
+"from": "Sonic the Hedgehog",
+"stats": [
+6,
+8,
+5,
+7,
+8
+],
+"tags": [
+"fire",
+"beast"
+],
+"beats": [
+"ice",
+"undead"
+],
+"weak": [
+"water"
+],
+"strength": "Pyrokinetic princess with excellent posture.",
+"weakness": "A bucket of water ends the argument.",
+"move": "Burning Kick"
+},
+{
+"id": "e_102_gamma",
+"qid": "Q3717063",
+"fame": 3,
+"name": "E-102 Gamma",
+"from": "Sonic the Hedgehog",
+"stats": [
+7,
+4,
+6,
+7,
+6
+],
+"tags": [
+"robot",
+"gun",
+"tech"
+],
+"beats": [
+"beast",
+"flying"
+],
+"weak": [
+"electric",
+"water"
+],
+"strength": "Arm cannon with a lock-on that never blinks.",
+"weakness": "Develops a conscience at the worst time.",
+"move": "Homing Blaster"
+},
+{
+"id": "seong_mi_na",
+"qid": "Q138649808",
+"fame": 2,
+"name": "Seong Mi-na",
+"from": "Soulcalibur",
+"stats": [
+6,
+8,
+5,
+7,
+6
+],
+"tags": [
+"blade"
+],
+"beats": [
+"giant",
+"brawler"
+],
+"weak": [
+"gun"
+],
+"strength": "Dual-wielded sword speed.",
+"weakness": "Her cutting edge is a bit too fast for her guard.",
+"move": "Twin Slash"
+},
+{
+"id": "astaroth",
+"qid": "Q9300594",
+"fame": 2,
+"name": "Astaroth",
+"from": "Soulcalibur",
+"stats": [
+10,
+3,
+9,
+5,
+6
+],
+"tags": [
+"giant",
+"brawler"
+],
+"beats": [
+"blade",
+"brawler"
+],
+"weak": [
+"speedster",
+"magic"
+],
+"strength": "A walking axe handle the size of a house.",
+"weakness": "Turns slowly. Very slowly.",
+"move": "Axe Grinder"
+},
+{
+"id": "cassandra_alexandra",
+"qid": "Q3661956",
+"fame": 5,
+"name": "Cassandra Alexandra",
+"from": "Soulcalibur",
+"stats": [
+6,
+7,
+6,
+7,
+5
+],
+"tags": [
+"blade",
+"holy"
+],
+"beats": [
+"dark",
+"undead"
+],
+"weak": [
+"gun"
+],
+"strength": "Shield first, sword second, nonsense never.",
+"weakness": "Lives in her sister's shadow.",
+"move": "Shield Bash Combo"
+},
+{
+"id": "cervantes_de_leon",
+"qid": "Q1165490",
+"fame": 3,
+"name": "Cervantes de Leon",
+"from": "Soulcalibur",
+"stats": [
+8,
+6,
+7,
+7,
+8
+],
+"tags": [
+"undead",
+"blade",
+"gun",
+"dark"
+],
+"beats": [
+"blade",
+"brawler"
+],
+"weak": [
+"holy"
+],
+"strength": "A ghost pirate with a sword and a pistol.",
+"weakness": "Cursed to chase a sword forever.",
+"move": "Soul Burst"
+},
+{
+"id": "chai_xianghua",
+"qid": "Q4021809",
+"fame": 3,
+"name": "Chai Xianghua",
+"from": "Soulcalibur",
+"stats": [
+6,
+8,
+5,
+8,
+5
+],
+"tags": [
+"blade"
+],
+"beats": [
+"giant",
+"brawler"
+],
+"weak": [
+"gun",
+"ranged"
+],
+"strength": "Elegant, fast, and very annoyed at fate.",
+"weakness": "Wields a sword that wants to be more famous.",
+"move": "Swift Blade Dance"
+},
+{
+"id": "heishiro_mitsurugi",
+"qid": "Q60533066",
+"fame": 2,
+"name": "Mitsurugi",
+"from": "Soulcalibur",
+"stats": [
+8,
+6,
+6,
+9,
+5
+],
+"tags": [
+"blade"
+],
+"beats": [
+"blade",
+"brawler",
+"gun"
+],
+"weak": [
+"ranged"
+],
+"strength": "A samurai who would rather duel than eat.",
+"weakness": "Stubborn in the face of obvious logic.",
+"move": "Dragon Fang"
+},
+{
+"id": "hildegard_von_krone",
+"qid": "Q3785618",
+"fame": 4,
+"name": "Hildegard von Krone",
+"from": "Soulcalibur",
+"stats": [
+8,
+5,
+7,
+7,
+5
+],
+"tags": [
+"blade",
+"tech"
+],
+"beats": [
+"brawler",
+"beast"
+],
+"weak": [
+"stealth"
+],
+"strength": "Armoured knight with a spear and a plan.",
+"weakness": "Heavy armor means light patience.",
+"move": "Lance Charge"
+},
+{
+"id": "ivy_valentine",
+"qid": "Q2306495",
+"fame": 8,
+"name": "Ivy Valentine",
+"from": "Soulcalibur",
+"stats": [
+7,
+7,
+5,
+9,
+7
+],
+"tags": [
+"blade"
+],
+"beats": [
+"brawler",
+"giant"
+],
+"weak": [
+"ranged",
+"psychic"
+],
+"strength": "A sword that turns into a whip, and a mood.",
+"weakness": "Her costume is a larger problem than her sword.",
+"move": "Snake Strike"
+},
+{
+"id": "li_long",
+"qid": "Q16237868",
+"fame": 1,
+"name": "Li Long",
+"from": "Soulcalibur",
+"stats": [
+6,
+8,
+5,
+8,
+5
+],
+"tags": [
+"brawler",
+"blade"
+],
+"beats": [
+"blade"
+],
+"weak": [
+"gun",
+"ranged"
+],
+"strength": "Nunchaku tricks and a lot of confidence.",
+"weakness": "Spends the fight posing.",
+"move": "Dragon Nunchaku"
+},
+{
+"id": "necrid",
+"qid": "Q2012825",
+"fame": 2,
+"name": "Necrid",
+"from": "Soulcalibur",
+"stats": [
+8,
+6,
+7,
+6,
+8
+],
+"tags": [
+"magic",
+"dark"
+],
+"beats": [
+"brawler",
+"blade"
+],
+"weak": [
+"holy"
+],
+"strength": "A shapeshifter who borrowed everyone's moves.",
+"weakness": "No original ideas, only copies.",
+"move": "Aether Shift"
+},
+{
+"id": "nightmare",
+"qid": "Q517115",
+"fame": 5,
+"name": "Nightmare",
+"from": "Soulcalibur",
+"stats": [
+9,
+6,
+8,
+7,
+9
+],
+"tags": [
+"blade",
+"dark",
+"undead",
+"giant"
+],
+"beats": [
+"blade",
+"brawler",
+"dark"
+],
+"weak": [
+"holy"
+],
+"strength": "Possessed by a sword that is also possessed.",
+"weakness": "The sword has the final vote.",
+"move": "Soul Edge Slash"
+},
+{
+"id": "sophitia_alexandra",
+"qid": "Q2010349",
+"fame": 7,
+"name": "Sophitia Alexandra",
+"from": "Soulcalibur",
+"stats": [
+6,
+7,
+6,
+7,
+6
+],
+"tags": [
+"blade",
+"holy"
+],
+"beats": [
+"dark",
+"undead"
+],
+"weak": [
+"ranged"
+],
+"strength": "Greek mother, sword, shield, divine backup.",
+"weakness": "Stops mid-fight to check on the kids.",
+"move": "Athena's Blessing"
+},
+{
+"id": "taki",
+"qid": "Q24206",
+"fame": 10,
+"name": "Taki",
+"from": "Soulcalibur",
+"stats": [
+7,
+9,
+5,
+8,
+6
+],
+"tags": [
+"blade",
+"stealth"
+],
+"beats": [
+"undead",
+"dark",
+"magic"
+],
+"weak": [
+"gun"
+],
+"strength": "Demon-hunting ninja with perfect timing.",
+"weakness": "Sworn to a hunt that never ends.",
+"move": "Rekka Kunai"
+},
+{
+"id": "talim",
+"qid": "Q3980428",
+"fame": 4,
+"name": "Talim",
+"from": "Soulcalibur",
+"stats": [
+5,
+9,
+4,
+7,
+7
+],
+"tags": [
+"speedster",
+"blade"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "A teenage wind spirit with tiny blades.",
+"weakness": "Too light to take a hit.",
+"move": "Wind Slash"
+},
+{
+"id": "tira",
+"qid": "Q1606932",
+"fame": 3,
+"name": "Tira",
+"from": "Soulcalibur",
+"stats": [
+7,
+7,
+5,
+7,
+6
+],
+"tags": [
+"blade",
+"dark"
+],
+"beats": [
+"brawler",
+"tiny"
+],
+"weak": [
+"holy"
+],
+"strength": "A giggling murder ring is her only fashion.",
+"weakness": "Switches moods mid-swing, then forgets the target.",
+"move": "Ring Toss"
+},
+{
+"id": "voldo",
+"qid": "Q2337647",
+"fame": 6,
+"name": "Voldo",
+"from": "Soulcalibur",
+"stats": [
+6,
+8,
+6,
+7,
+6
+],
+"tags": [
+"blade",
+"stealth"
+],
+"beats": [
+"blade",
+"brawler"
+],
+"weak": [
+"gun",
+"ranged"
+],
+"strength": "Crawls, twists, and bends in ways no spine should.",
+"weakness": "Hopelessly devoted to a master who is not there.",
+"move": "Katar Crawl"
+},
+{
+"id": "zasalamel",
+"qid": "Q4023894",
+"fame": 3,
+"name": "Zasalamel",
+"from": "Soulcalibur",
+"stats": [
+8,
+6,
+6,
+7,
+8
+],
+"tags": [
+"blade",
+"dark",
+"magic"
+],
+"beats": [
+"blade",
+"speedster"
+],
+"weak": [
+"holy"
+],
+"strength": "A scythe and several centuries of patience.",
+"weakness": "Obsessed with dying, and failing.",
+"move": "Reaper's Scythe"
+},
+{
+"id": "yoshimitsu",
+"qid": "Q3572679",
+"fame": 13,
+"name": "Yoshimitsu",
+"from": "Tekken",
+"stats": [
+7,
+8,
+6,
+9,
+6
+],
+"tags": [
+"blade",
+"stealth",
+"tech"
+],
+"beats": [
+"brawler",
+"gun"
+],
+"weak": [
+"ranged"
+],
+"strength": "Cyborg ninja who stabs himself for tactical reasons.",
+"weakness": "Often loses to his own tricks.",
+"move": "Suicide"
+},
+{
+"id": "pudding",
+"qid": "Q109511255",
+"fame": 1,
+"name": "Pudding",
+"from": "Space Channel 5",
+"stats": [
+3,
+7,
+4,
+6,
+5
+],
+"tags": [
+"speedster"
+],
+"beats": [],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "A rival reporter armed with microphone and jealousy.",
+"weakness": "Not a fighter, just a competitor.",
+"move": "Rival Dance-Off"
+},
+{
+"id": "ulala",
+"qid": "Q85811767",
+"fame": 4,
+"name": "Ulala",
+"from": "Space Channel 5",
+"stats": [
+5,
+9,
+4,
+8,
+7
+],
+"tags": [
+"speedster",
+"gun"
+],
+"beats": [
+"robot",
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "Dance moves that defeat aliens.",
+"weakness": "A fight is only as good as her rhythm.",
+"move": "Chuuu!"
+},
+{
+"id": "captain_martin_walker",
+"qid": "Q112968650",
+"fame": 1,
+"name": "Captain Martin Walker",
+"from": "Spec Ops: The Line",
+"stats": [
+6,
+5,
+6,
+7,
+4
+],
+"tags": [
+"gun"
+],
+"beats": [
+"brawler",
+"stealth"
+],
+"weak": [
+"psychic"
+],
+"strength": "Gives orders, then follows his own.",
+"weakness": "The desert, the guilt, the sunstroke.",
+"move": "White Phosphorus"
+}
+]

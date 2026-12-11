@@ -1,0 +1,628 @@
+[
+ {
+  "id": "suguru_kamoshida",
+  "qid": "Q124661059",
+  "fame": 3,
+  "name": "Suguru Kamoshida",
+  "from": "Persona 5",
+  "stats": [
+   6,
+   5,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "psychic",
+   "magic"
+  ],
+  "strength": "A volleyball coach with a castle and a cape.",
+  "weakness": "Cognitive castle falls apart at one confession.",
+  "move": "Gym Despot"
+ },
+ {
+  "id": "sylvando",
+  "qid": "Q106946825",
+  "fame": 2,
+  "name": "Sylvando",
+  "from": "Dragon Quest XI",
+  "stats": [
+   5,
+   6,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "dark",
+   "gun"
+  ],
+  "strength": "Entertainer who turns combat into a show.",
+  "weakness": "The show is not always good.",
+  "move": "Sword Dance"
+ },
+ {
+  "id": "symmetra",
+  "qid": "Q55979372",
+  "fame": 3,
+  "name": "Symmetra",
+  "from": "Overwatch",
+  "stats": [
+   5,
+   5,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "tech",
+   "electric",
+   "ranged"
+  ],
+  "beats": [
+   "robot",
+   "gun"
+  ],
+  "weak": [
+   "stealth",
+   "speedster"
+  ],
+  "strength": "Hardlight constructs that outnumber your options.",
+  "weakness": "Her turrets die to one grenade.",
+  "move": "Photon Barrier"
+ },
+ {
+  "id": "talking_flower",
+  "qid": "Q138366290",
+  "fame": 2,
+  "name": "Talking Flower",
+  "from": "Mario",
+  "stats": [
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "fire",
+   "brawler"
+  ],
+  "strength": "Heckles the hero with free commentary.",
+  "weakness": "It's a flower. It's stepped on.",
+  "move": "Chatter",
+  "joke": true
+ },
+ {
+  "id": "tauren",
+  "qid": "Q822939",
+  "fame": 9,
+  "name": "Tauren",
+  "from": "Warcraft",
+  "stats": [
+   8,
+   4,
+   9,
+   5,
+   5
+  ],
+  "tags": [
+   "giant",
+   "brawler",
+   "beast"
+  ],
+  "beats": [
+   "tiny",
+   "stealth"
+  ],
+  "weak": [
+   "ranged",
+   "speedster"
+  ],
+  "strength": "A tower of fur who treats the earth like a friend.",
+  "weakness": "Slow turning radius.",
+  "move": "War Stomp"
+ },
+ {
+  "id": "thane_krios",
+  "qid": "Q88459424",
+  "fame": 1,
+  "name": "Thane Krios",
+  "from": "Mass Effect",
+  "stats": [
+   6,
+   8,
+   4,
+   9,
+   7
+  ],
+  "tags": [
+   "stealth",
+   "blade",
+   "gun"
+  ],
+  "beats": [
+   "robot",
+   "tech",
+   "gun"
+  ],
+  "weak": [
+   "psychic",
+   "ranged"
+  ],
+  "strength": "An assassin with kinetic barriers and a prayer.",
+  "weakness": "Kepesh-Yakshi hits him from inside.",
+  "move": "Biotic Strike"
+ },
+ {
+  "id": "the_outsider",
+  "qid": "Q46996369",
+  "fame": 2,
+  "name": "The Outsider",
+  "from": "Dishonored",
+  "stats": [
+   3,
+   5,
+   6,
+   7,
+   10
+  ],
+  "tags": [
+   "magic",
+   "godlike",
+   "dark"
+  ],
+  "beats": [
+   "psychic",
+   "magic"
+  ],
+  "weak": [
+   "holy",
+   "gun"
+  ],
+  "strength": "A god of the Void who marks his champions.",
+  "weakness": "Bored by outcomes, so he rarely intervenes.",
+  "move": "The Void's Mark"
+ },
+ {
+  "id": "tonberry",
+  "qid": "Q17224353",
+  "fame": 3,
+  "name": "Tonberry",
+  "from": "Final Fantasy",
+  "stats": [
+   7,
+   2,
+   5,
+   7,
+   9
+  ],
+  "tags": [
+   "blade",
+   "dark",
+   "tiny"
+  ],
+  "beats": [
+   "brawler",
+   "giant"
+  ],
+  "weak": [
+   "ranged",
+   "speedster"
+  ],
+  "strength": "Walks forward, slowly, with a lantern and a knife.",
+  "weakness": "Takes about eight minutes to cross a room.",
+  "move": "Karma"
+ },
+ {
+  "id": "torbjorn",
+  "qid": "Q56709932",
+  "fame": 3,
+  "name": "Torbjörn",
+  "from": "Overwatch",
+  "stats": [
+   6,
+   3,
+   6,
+   6,
+   7
+  ],
+  "tags": [
+   "tech",
+   "gun",
+   "tiny"
+  ],
+  "beats": [
+   "robot",
+   "tech",
+   "stealth"
+  ],
+  "weak": [
+   "ranged",
+   "giant"
+  ],
+  "strength": "Builds a turret before you finish your sentence.",
+  "weakness": "Short in stature and in reach.",
+  "move": "Molten Core"
+ },
+ {
+  "id": "torrent",
+  "qid": "Q125146181",
+  "fame": 1,
+  "name": "Torrent",
+  "from": "Elden Ring",
+  "stats": [
+   6,
+   9,
+   7,
+   2,
+   4
+  ],
+  "tags": [
+   "beast",
+   "speedster",
+   "ranged"
+  ],
+  "beats": [
+   "tiny",
+   "stealth"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "A spectral steed with a jump and no fear.",
+  "weakness": "Cannot fight anything alone.",
+  "move": "Whistle Call"
+ },
+ {
+  "id": "toshiko_kasen",
+  "qid": "Q125500214",
+  "fame": 1,
+  "name": "Toshiko Kasen",
+  "from": "Grand Theft Auto",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Runs the underworld with a quiet scowl.",
+  "weakness": "A very large criminal ledger.",
+  "move": "Back-Alley Hit"
+ },
+ {
+  "id": "toya_aoyagi",
+  "qid": "Q142386140",
+  "fame": 1,
+  "name": "Toya Aoyagi",
+  "from": "Project Sekai",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Plays cello and can tell you about it.",
+  "weakness": "Fights like he plays; carefully.",
+  "move": "Cello Solo"
+ },
+ {
+  "id": "trish",
+  "qid": "Q1324170",
+  "fame": 7,
+  "name": "Trish",
+  "from": "Devil May Cry",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "electric",
+   "magic",
+   "blade"
+  ],
+  "beats": [
+   "undead",
+   "robot"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Lightning and a smile that says she has seen it all.",
+  "weakness": "Always walks in a bit too late.",
+  "move": "Lightning Strike"
+ },
+ {
+  "id": "troll",
+  "qid": "Q823267",
+  "fame": 5,
+  "name": "Troll",
+  "from": "Warcraft",
+  "stats": [
+   7,
+   6,
+   6,
+   5,
+   4
+  ],
+  "tags": [
+   "brawler",
+   "beast",
+   "magic"
+  ],
+  "beats": [
+   "tiny",
+   "undead"
+  ],
+  "weak": [
+   "fire",
+   "ice"
+  ],
+  "strength": "Regenerates from anything except fire.",
+  "weakness": "Heals everything but arguments.",
+  "move": "Berserking"
+ },
+ {
+  "id": "true_ogre",
+  "qid": "Q1152526",
+  "fame": 2,
+  "name": "True Ogre",
+  "from": "Tekken",
+  "stats": [
+   10,
+   6,
+   8,
+   5,
+   10
+  ],
+  "tags": [
+   "brawler",
+   "giant",
+   "beast",
+   "dark"
+  ],
+  "beats": [
+   "blade",
+   "giant",
+   "brawler"
+  ],
+  "weak": [
+   "holy",
+   "psychic"
+  ],
+  "strength": "A monster that grows with every fight.",
+  "weakness": "Forgot to exercise his brain.",
+  "move": "Ogre's Wrath"
+ },
+ {
+  "id": "ugandan_knuckles",
+  "qid": "Q67151586",
+  "fame": 1,
+  "name": "Ugandan Knuckles",
+  "from": "VRChat",
+  "stats": [
+   3,
+   5,
+   3,
+   2,
+   4
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Knows the way, and brings a hundred friends.",
+  "weakness": "Spits and shouts; they never agree on a route.",
+  "move": "Do You Know Da Wae",
+  "joke": true
+ },
+ {
+  "id": "uldren_sov",
+  "qid": "Q113461773",
+  "fame": 1,
+  "name": "Uldren Sov",
+  "from": "Destiny",
+  "stats": [
+   7,
+   6,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "gun",
+   "dark",
+   "magic"
+  ],
+  "beats": [
+   "holy",
+   "tech"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "A Prince who became a Crow and kept the attitude.",
+  "weakness": "Forgets who he used to be.",
+  "move": "Crow's Strike"
+ },
+ {
+  "id": "vault_boy",
+  "qid": "Q108651368",
+  "fame": 6,
+  "name": "Vault Boy",
+  "from": "Fallout",
+  "stats": [
+   6,
+   5,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "The thumbs-up that survives the apocalypse.",
+  "weakness": "Cartoon proportions, real mushroom cloud.",
+  "move": "Thumbs Up"
+ },
+ {
+  "id": "vendetta",
+  "qid": "Q137593723",
+  "fame": 1,
+  "name": "Vendetta",
+  "from": "Overwatch",
+  "stats": [
+   7,
+   7,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "tech",
+   "gun"
+  ],
+  "weak": [
+   "psychic",
+   "ranged"
+  ],
+  "strength": "A fresh sword and a longer grudge.",
+  "weakness": "Fights like she's late to her own revenge.",
+  "move": "Glaive Sweep"
+ },
+ {
+  "id": "venture",
+  "qid": "Q125192270",
+  "fame": 1,
+  "name": "Venture",
+  "from": "Overwatch",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Digs in and digs out; archaeology as a weapon.",
+  "weakness": "Dust gets into everything.",
+  "move": "Drill Dash"
+ },
+ {
+  "id": "viktor_reznov",
+  "qid": "Q20426867",
+  "fame": 2,
+  "name": "Viktor Reznov",
+  "from": "Call of Duty",
+  "stats": [
+   6,
+   5,
+   6,
+   8,
+   5
+  ],
+  "tags": [
+   "gun",
+   "ranged"
+  ],
+  "beats": [
+   "tech",
+   "robot"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "A Soviet who says the right line at the right time.",
+  "weakness": "Has an imaginary-friend problem.",
+  "move": "Sniper's Rage"
+ },
+ {
+  "id": "vincenzo_cilli",
+  "qid": "Q125500083",
+  "fame": 1,
+  "name": "Vincenzo Cilli",
+  "from": "Grand Theft Auto",
+  "stats": [
+   6,
+   5,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "stealth",
+   "brawler"
+  ],
+  "strength": "Mob muscle with a gun and a mean temper.",
+  "weakness": "Backstabbing is his own rule.",
+  "move": "Mob Hit"
+ }
+]

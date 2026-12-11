@@ -1,0 +1,497 @@
+[
+ {
+  "id": "ninten",
+  "qid": "Q6043239",
+  "fame": 1,
+  "name": "Ninten",
+  "stats": [
+   4,
+   5,
+   4,
+   5,
+   7
+  ],
+  "tags": [
+   "psychic"
+  ],
+  "beats": [
+   "giant",
+   "blade"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A kid with a baseball bat and PSI.",
+  "weakness": "Needs a nap after every battle.",
+  "move": "PSI Flash",
+  "from": "EarthBound Beginnings"
+ },
+ {
+  "id": "orisa",
+  "qid": "Q65229988",
+  "fame": 2,
+  "name": "Orisa",
+  "stats": [
+   8,
+   3,
+   9,
+   6,
+   7
+  ],
+  "tags": [
+   "robot",
+   "tech",
+   "gun",
+   "giant"
+  ],
+  "beats": [
+   "brawler",
+   "beast",
+   "flying"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "A tiny robot who is also a tank.",
+  "weakness": "Gets hacked by anyone.",
+  "move": "Javelin Spin",
+  "from": "Overwatch"
+ },
+ {
+  "id": "ornstein_and_smough",
+  "qid": "Q50296408",
+  "fame": 1,
+  "name": "Ornstein and Smough",
+  "stats": [
+   10,
+   5,
+   10,
+   6,
+   6
+  ],
+  "tags": [
+   "electric",
+   "giant",
+   "blade"
+  ],
+  "beats": [
+   "robot",
+   "flying",
+   "water"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Two bosses in one fight, and one gets bigger.",
+  "weakness": "Rage makes them lose to a pillar.",
+  "move": "Dragon Slayer Strike",
+  "from": "Dark Souls"
+ },
+ {
+  "id": "ortensia",
+  "qid": "Q112222916",
+  "fame": 2,
+  "name": "Ortensia",
+  "stats": [
+   4,
+   6,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "giant",
+   "beast"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Oswald's love interest with a paint thinner.",
+  "weakness": "Mostly waits to be saved.",
+  "move": "Thinner Splash",
+  "from": "Epic Mickey"
+ },
+ {
+  "id": "overmind",
+  "qid": "Q717971",
+  "fame": 4,
+  "name": "Overmind",
+  "stats": [
+   7,
+   2,
+   8,
+   6,
+   10
+  ],
+  "tags": [
+   "psychic",
+   "giant"
+  ],
+  "beats": [
+   "brawler",
+   "blade",
+   "tiny"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Controls the swarm with a single thought.",
+  "weakness": "Nobody sees it coming; neither does it.",
+  "move": "Swarm Command",
+  "from": "StarCraft"
+ },
+ {
+  "id": "paul_sindacco",
+  "qid": "Q125501244",
+  "fame": 1,
+  "name": "Paul Sindacco",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   4
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "flying",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Runs a crime family from a nice chair.",
+  "weakness": "Trusts the wrong underlings.",
+  "move": "Family Business",
+  "from": "Grand Theft Auto"
+ },
+ {
+  "id": "peely",
+  "qid": "Q127698821",
+  "fame": 1,
+  "name": "Peely",
+  "stats": [
+   4,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A banana in a trench coat.",
+  "weakness": "Peels apart immediately.",
+  "move": "Banana Slip",
+  "from": "Fortnite"
+ },
+ {
+  "id": "pentarou",
+  "qid": "Q2063517",
+  "fame": 3,
+  "name": "Pentarou",
+  "stats": [
+   2,
+   4,
+   3,
+   3,
+   3
+  ],
+  "tags": [
+   "tiny",
+   "flying"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "A penguin in an arcade game.",
+  "weakness": "It is a penguin.",
+  "move": "Penguin Waddle",
+  "from": "Gradius",
+  "joke": true
+ },
+ {
+  "id": "pharah",
+  "qid": "Q56818141",
+  "fame": 3,
+  "name": "Pharah",
+  "stats": [
+   8,
+   7,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "flying",
+   "gun",
+   "ranged"
+  ],
+  "beats": [
+   "brawler",
+   "blade",
+   "beast"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Rocket launcher, a jet suit and a mother.",
+  "weakness": "Gets shot out of the sky by anyone.",
+  "move": "Barrage",
+  "from": "Overwatch"
+ },
+ {
+  "id": "presea_combatir",
+  "qid": "Q123528038",
+  "fame": 2,
+  "name": "Presea Combatir",
+  "stats": [
+   9,
+   4,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "stealth",
+   "gun",
+   "ranged"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Swings an axe bigger than she is.",
+  "weakness": "Barely speaks about it.",
+  "move": "Axe Swing",
+  "from": "Tales of Symphonia"
+ },
+ {
+  "id": "pyra_and_mythra",
+  "qid": "Q139748011",
+  "fame": 1,
+  "name": "Pyra and Mythra",
+  "stats": [
+   9,
+   8,
+   6,
+   9,
+   10
+  ],
+  "tags": [
+   "blade",
+   "fire",
+   "magic",
+   "godlike"
+  ],
+  "beats": [
+   "brawler",
+   "stealth",
+   "ice"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Two swords in one body.",
+  "weakness": "Pick a sword, any sword.",
+  "move": "Sword of the Aegis",
+  "from": "Xenoblade Chronicles"
+ },
+ {
+  "id": "ramattra",
+  "qid": "Q116240838",
+  "fame": 1,
+  "name": "Ramattra",
+  "stats": [
+   8,
+   5,
+   8,
+   6,
+   8
+  ],
+  "tags": [
+   "robot",
+   "dark",
+   "giant"
+  ],
+  "beats": [
+   "brawler",
+   "gun",
+   "psychic"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "The leader of the Omnics, with a staff.",
+  "weakness": "Has to turn into a nemesis to win.",
+  "move": "Nemesis Form",
+  "from": "Overwatch"
+ },
+ {
+  "id": "ranni_the_witch",
+  "qid": "Q113454563",
+  "fame": 1,
+  "name": "Ranni the Witch",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   10
+  ],
+  "tags": [
+   "ice",
+   "magic"
+  ],
+  "beats": [
+   "flying",
+   "giant",
+   "beast"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Uses a doll and a moon.",
+  "weakness": "Talks a lot, helps a little.",
+  "move": "Dark Moon Greatsword",
+  "from": "Elden Ring"
+ },
+ {
+  "id": "raszagal",
+  "qid": "Q1414620",
+  "fame": 2,
+  "name": "Raszagal",
+  "stats": [
+   4,
+   5,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "psychic"
+  ],
+  "beats": [
+   "brawler",
+   "giant",
+   "blade"
+  ],
+  "weak": [
+   "tech"
+  ],
+  "strength": "The Matriarch of the Dark Templar.",
+  "weakness": "Her mind belongs to somebody else.",
+  "move": "Psionic Chant",
+  "from": "StarCraft"
+ },
+ {
+  "id": "rat_king",
+  "qid": "Q96707349",
+  "fame": 3,
+  "name": "Rat King",
+  "stats": [
+   8,
+   2,
+   9,
+   3,
+   5
+  ],
+  "tags": [
+   "undead",
+   "giant",
+   "beast"
+  ],
+  "beats": [
+   "psychic",
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Several infected stitched into a big one.",
+  "weakness": "Slow and extremely flammable.",
+  "move": "Fungal Slam",
+  "from": "The Last of Us"
+ },
+ {
+  "id": "rathalos",
+  "qid": "Q124981893",
+  "fame": 1,
+  "name": "Rathalos",
+  "stats": [
+   9,
+   8,
+   8,
+   7,
+   8
+  ],
+  "tags": [
+   "fire",
+   "flying",
+   "beast",
+   "giant"
+  ],
+  "beats": [
+   "undead",
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "ice",
+   "ranged"
+  ],
+  "strength": "The king of the sky who rains fire.",
+  "weakness": "Falls for a flash bomb.",
+  "move": "Fireball",
+  "from": "Monster Hunter"
+ },
+ {
+  "id": "reaper",
+  "qid": "Q90140186",
+  "fame": 3,
+  "name": "Reaper",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "gun",
+   "undead"
+  ],
+  "beats": [
+   "psychic",
+   "flying",
+   "beast"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Death blossoms and a shotgun pair.",
+  "weakness": "He has just one trick.",
+  "move": "Death Blossom",
+  "from": "Overwatch"
+ }
+]

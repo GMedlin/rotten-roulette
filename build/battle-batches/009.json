@@ -1,0 +1,708 @@
+[
+ {
+  "qid": "Q11680092",
+  "id": "ayla",
+  "name": "Ayla",
+  "from": "Chrono Trigger",
+  "stats": [
+   9,
+   7,
+   7,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "beast",
+   "blade",
+   "giant"
+  ],
+  "weak": [
+   "magic",
+   "ranged"
+  ],
+  "strength": "Cavewoman who punches through the Middle Ages.",
+  "weakness": "Strategy is not a prehistoric concept.",
+  "move": "Charm",
+  "fame": 4
+ },
+ {
+  "qid": "Q5971908",
+  "id": "lavos",
+  "name": "Lavos",
+  "from": "Chrono Trigger",
+  "stats": [
+   10,
+   3,
+   10,
+   5,
+   9
+  ],
+  "tags": [
+   "giant",
+   "beast",
+   "godlike",
+   "dark"
+  ],
+  "beats": [
+   "magic",
+   "tech",
+   "brawler",
+   "gun"
+  ],
+  "weak": [
+   "psychic",
+   "speedster"
+  ],
+  "strength": "A planet-eating spiny parasite from space.",
+  "weakness": "Slow, and the real fight is the three forms inside.",
+  "move": "Day of Lavos",
+  "fame": 3
+ },
+ {
+  "qid": "Q4385991",
+  "id": "lucca",
+  "name": "Lucca Ashtear",
+  "from": "Chrono Trigger",
+  "stats": [
+   5,
+   5,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "tech",
+   "fire",
+   "gun"
+  ],
+  "beats": [
+   "robot",
+   "undead",
+   "ice"
+  ],
+  "weak": [
+   "brawler",
+   "stealth"
+  ],
+  "strength": "Solves every problem with a flamethrower and a wrench.",
+  "weakness": "Glasses crack, ego does not.",
+  "move": "Flamethrower",
+  "fame": 4
+ },
+ {
+  "qid": "Q11296048",
+  "id": "melchior",
+  "name": "Melchior",
+  "from": "Chrono Trigger",
+  "stats": [
+   4,
+   4,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "tech",
+   "blade"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Forged the Masamune and rarely lets you forget.",
+  "weakness": "Sword smith, not sword swinger.",
+  "move": "Masamune Forge",
+  "fame": 2
+ },
+ {
+  "qid": "Q3274161",
+  "id": "crono",
+  "name": "Crono",
+  "from": "Chrono Trigger",
+  "stats": [
+   7,
+   8,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "blade",
+   "electric"
+  ],
+  "beats": [
+   "robot",
+   "undead",
+   "beast"
+  ],
+  "weak": [
+   "dark",
+   "magic"
+  ],
+  "strength": "Silent protagonist, loud lightning.",
+  "weakness": "Dies mid-fight and the whole plot stops.",
+  "move": "Luminaire",
+  "fame": 3
+ },
+ {
+  "qid": "Q84429703",
+  "id": "flea",
+  "name": "Flea",
+  "from": "Chrono Trigger",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "flying"
+  ],
+  "beats": [
+   "holy",
+   "tiny"
+  ],
+  "weak": [
+   "blade",
+   "brawler"
+  ],
+  "strength": "Floating, fabulous, and he knows it.",
+  "weakness": "Insists he is a man. Loudly.",
+  "move": "Flea Dance",
+  "fame": 3
+ },
+ {
+  "qid": "Q4386210",
+  "id": "frog",
+  "name": "Frog",
+  "from": "Chrono Trigger",
+  "stats": [
+   8,
+   7,
+   6,
+   9,
+   7
+  ],
+  "tags": [
+   "blade",
+   "water",
+   "holy"
+  ],
+  "beats": [
+   "undead",
+   "dark",
+   "fire"
+  ],
+  "weak": [
+   "electric",
+   "ranged"
+  ],
+  "strength": "A cursed knight with a sword called Masamune.",
+  "weakness": "Still spends his nights as an amphibian.",
+  "move": "Frog Squash",
+  "fame": 3
+ },
+ {
+  "qid": "Q3267008",
+  "id": "magus",
+  "name": "Magus",
+  "from": "Chrono Trigger",
+  "stats": [
+   7,
+   7,
+   6,
+   9,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "blade"
+  ],
+  "beats": [
+   "holy",
+   "ranged",
+   "magic"
+  ],
+  "weak": [
+   "psychic",
+   "brawler"
+  ],
+  "strength": "Calls down shadow while brooding on a scythe.",
+  "weakness": "Cannot stop trying to summon his sister's killer.",
+  "move": "Dark Matter",
+  "fame": 3
+ },
+ {
+  "qid": "Q3273298",
+  "id": "marle",
+  "name": "Marle",
+  "from": "Chrono Trigger",
+  "stats": [
+   3,
+   6,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "ice",
+   "ranged",
+   "magic"
+  ],
+  "beats": [
+   "fire",
+   "beast"
+  ],
+  "weak": [
+   "brawler",
+   "stealth"
+  ],
+  "strength": "A crossbow princess who heals and freezes.",
+  "weakness": "Keeps vanishing in time paradoxes.",
+  "move": "Ice Sword",
+  "fame": 3
+ },
+ {
+  "qid": "Q11325143",
+  "id": "nu",
+  "name": "Nu",
+  "from": "Chrono Trigger",
+  "stats": [
+   4,
+   5,
+   7,
+   4,
+   6
+  ],
+  "tags": [
+   "beast",
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "blade",
+   "fire"
+  ],
+  "strength": "Large, blue, and eerily calm.",
+  "weakness": "Mostly sells you things.",
+  "move": "Nu Nap",
+  "fame": 2
+ },
+ {
+  "qid": "Q11350646",
+  "id": "robo",
+  "name": "Robo",
+  "from": "Chrono Trigger",
+  "stats": [
+   8,
+   4,
+   9,
+   6,
+   7
+  ],
+  "tags": [
+   "robot",
+   "tech",
+   "brawler"
+  ],
+  "beats": [
+   "undead",
+   "beast"
+  ],
+  "weak": [
+   "electric",
+   "psychic"
+  ],
+  "strength": "A proud robot with a rocket punch.",
+  "weakness": "A short circuit away from a very sad 600 years.",
+  "move": "Rocket Punch",
+  "fame": 3
+ },
+ {
+  "qid": "Q3807893",
+  "id": "jennifer_simpson",
+  "name": "Jennifer Simpson",
+  "from": "Clock Tower",
+  "stats": [
+   3,
+   8,
+   4,
+   5,
+   6
+  ],
+  "tags": [
+   "stealth"
+  ],
+  "beats": [],
+  "weak": [
+   "blade",
+   "brawler"
+  ],
+  "strength": "Excellent at running and hiding in a mansion.",
+  "weakness": "Her entire combat plan is a hiding spot.",
+  "move": "Hide in Closet",
+  "fame": 1
+ },
+ {
+  "qid": "Q7434067",
+  "id": "scissorman",
+  "name": "Scissorman",
+  "from": "Clock Tower",
+  "stats": [
+   8,
+   6,
+   7,
+   6,
+   8
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "brawler",
+   "psychic"
+  ],
+  "weak": [
+   "holy",
+   "gun"
+  ],
+  "strength": "Giant shears and an impeccable sense of timing.",
+  "weakness": "One hit of a flashlight and he flinches.",
+  "move": "Giant Scissors",
+  "fame": 2
+ },
+ {
+  "qid": "Q10294970",
+  "id": "herbert_p_bear",
+  "name": "Herbert P. Bear",
+  "from": "Club Penguin",
+  "stats": [
+   5,
+   4,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "beast",
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "ice"
+  ],
+  "strength": "Evil polar bear with a tractor beam.",
+  "weakness": "Underlings are penguins.",
+  "move": "Tractor Beam",
+  "fame": 2
+ },
+ {
+  "qid": "Q142190637",
+  "id": "airi_momoi",
+  "name": "Airi Momoi",
+  "from": "Project Sekai: Colorful Stage!",
+  "stats": [
+   4,
+   6,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "ranged"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "Idol who gets by on cheer and spotlight.",
+  "weakness": "Combat limited to dance steps.",
+  "move": "Idol Cheer",
+  "fame": 1
+ },
+ {
+  "qid": "Q1196654",
+  "id": "kane",
+  "name": "Kane",
+  "from": "Command & Conquer",
+  "stats": [
+   6,
+   4,
+   6,
+   9,
+   8
+  ],
+  "tags": [
+   "tech",
+   "psychic",
+   "dark"
+  ],
+  "beats": [
+   "gun",
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "blade",
+   "brawler"
+  ],
+  "strength": "Immortal cult leader who plans decades ahead.",
+  "weakness": "Always has a monologue ready.",
+  "move": "Tiberium Plan",
+  "fame": 11
+ },
+ {
+  "qid": "Q16237364",
+  "id": "conker",
+  "name": "Conker",
+  "from": "Conker's Bad Fur Day",
+  "stats": [
+   4,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "beast",
+   "tiny",
+   "gun"
+  ],
+  "beats": [
+   "undead",
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "giant"
+  ],
+  "strength": "A hungover squirrel with a frying pan.",
+  "weakness": "Goes for the pun before the dodge.",
+  "move": "Frying Pan",
+  "fame": 4
+ },
+ {
+  "qid": "Q123475944",
+  "id": "ahti",
+  "name": "Ahti",
+  "from": "Control",
+  "stats": [
+   5,
+   6,
+   8,
+   7,
+   8
+  ],
+  "tags": [
+   "psychic",
+   "magic"
+  ],
+  "beats": [
+   "brawler",
+   "gun"
+  ],
+  "weak": [
+   "dark",
+   "tech"
+  ],
+  "strength": "The janitor who may be an ancient entity.",
+  "weakness": "Won't leave his mop.",
+  "move": "Janitor's Mop",
+  "fame": 1
+ },
+ {
+  "qid": "Q67513001",
+  "id": "jesse_faden",
+  "name": "Jesse Faden",
+  "from": "Control",
+  "stats": [
+   8,
+   6,
+   6,
+   8,
+   9
+  ],
+  "tags": [
+   "psychic",
+   "gun",
+   "magic"
+  ],
+  "beats": [
+   "robot",
+   "giant",
+   "tech"
+  ],
+  "weak": [
+   "dark",
+   "blade"
+  ],
+  "strength": "Throws furniture with her mind and a shape-shifting gun.",
+  "weakness": "Keeps being possessed by a hiss.",
+  "move": "Service Weapon Launch",
+  "fame": 2
+ },
+ {
+  "qid": "Q24054686",
+  "id": "aku_aku",
+  "name": "Aku Aku",
+  "from": "Crash Bandicoot",
+  "stats": [
+   4,
+   6,
+   6,
+   6,
+   9
+  ],
+  "tags": [
+   "magic",
+   "holy",
+   "flying"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "tech",
+   "gun"
+  ],
+  "strength": "A floating tiki mask that grants one extra hit.",
+  "weakness": "Shield only lasts one hit.",
+  "move": "Mask Shield",
+  "fame": 8
+ },
+ {
+  "qid": "Q782786",
+  "id": "doctor_n_gin",
+  "name": "Doctor N. Gin",
+  "from": "Crash Bandicoot",
+  "stats": [
+   7,
+   3,
+   8,
+   7,
+   6
+  ],
+  "tags": [
+   "tech",
+   "robot",
+   "gun"
+  ],
+  "beats": [
+   "tiny",
+   "brawler"
+  ],
+  "weak": [
+   "electric",
+   "speedster"
+  ],
+  "strength": "Half cyborg, half missile launcher.",
+  "weakness": "Mostly missed by his own rockets.",
+  "move": "Rocket Barrage",
+  "fame": 5
+ },
+ {
+  "qid": "Q13471710",
+  "id": "doctor_nefarious_tropy",
+  "name": "Doctor Nefarious Tropy",
+  "from": "Crash Bandicoot",
+  "stats": [
+   5,
+   4,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "tech",
+   "psychic"
+  ],
+  "beats": [
+   "tech",
+   "robot"
+  ],
+  "weak": [
+   "brawler",
+   "speedster"
+  ],
+  "strength": "Controls time with a giant clock-like head.",
+  "weakness": "Needs to be reminded what day it is.",
+  "move": "Time Warp",
+  "fame": 2
+ },
+ {
+  "qid": "Q582109",
+  "id": "doctor_neo_cortex",
+  "name": "Doctor Neo Cortex",
+  "from": "Crash Bandicoot",
+  "stats": [
+   4,
+   4,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "tech",
+   "gun",
+   "ranged"
+  ],
+  "beats": [
+   "tiny",
+   "beast"
+  ],
+  "weak": [
+   "brawler",
+   "speedster"
+  ],
+  "strength": "Evil genius with a giant N on his forehead.",
+  "weakness": "Loses to a bandicoot every time.",
+  "move": "Plasma Cannon",
+  "fame": 19
+ },
+ {
+  "qid": "Q1087525",
+  "id": "koala_kong",
+  "name": "Koala Kong",
+  "from": "Crash Bandicoot",
+  "stats": [
+   9,
+   3,
+   8,
+   3,
+   4
+  ],
+  "tags": [
+   "brawler",
+   "giant",
+   "beast"
+  ],
+  "beats": [
+   "tiny",
+   "robot"
+  ],
+  "weak": [
+   "ranged",
+   "speedster"
+  ],
+  "strength": "The biggest koala with a hat.",
+  "weakness": "Brain smaller than his biceps.",
+  "move": "Rock Throw",
+  "fame": 3
+ }
+]

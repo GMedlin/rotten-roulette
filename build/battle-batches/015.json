@@ -1,0 +1,594 @@
+[
+{
+"id": "lancer",
+"qid": "Q110233970",
+"fame": 1,
+"name": "Lancer",
+"from": "Deltarune",
+"stats": [
+5,
+7,
+4,
+5,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "A spade prince with a bike and a bad attitude.",
+"weakness": "Wants to be a bad guy, can't commit.",
+"move": "Spade Bomb"
+},
+{
+"id": "mettaton",
+"qid": "Q115678322",
+"fame": 3,
+"name": "Mettaton",
+"from": "Undertale",
+"stats": [
+7,
+7,
+6,
+7,
+9
+],
+"tags": [
+"robot",
+"electric",
+"tech"
+],
+"beats": [
+"brawler",
+"beast"
+],
+"weak": [
+"water",
+"electric"
+],
+"strength": "A showbiz robot who wins on ratings.",
+"weakness": "Explodes under the lights.",
+"move": "Mettaton EX Blast"
+},
+{
+"id": "napstablook",
+"qid": "Q116453731",
+"fame": 2,
+"name": "Napstablook",
+"from": "Undertale",
+"stats": [
+3,
+5,
+4,
+6,
+7
+],
+"tags": [
+"undead"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"holy"
+],
+"strength": "Sorry about all the crying.",
+"weakness": "Feels sorry for the opponent.",
+"move": "Tears of Sorrow"
+},
+{
+"id": "noelle_holiday",
+"qid": "Q116258813",
+"fame": 2,
+"name": "Noelle Holiday",
+"from": "Deltarune",
+"stats": [
+5,
+5,
+4,
+5,
+8
+],
+"tags": [
+"ice",
+"magic"
+],
+"beats": [
+"fire"
+],
+"weak": [
+"fire"
+],
+"strength": "A shy reindeer with frost magic that can go very wrong.",
+"weakness": "Scared of her own power.",
+"move": "Snowgrave"
+},
+{
+"id": "ralsei",
+"qid": "Q110233973",
+"fame": 2,
+"name": "Ralsei",
+"from": "Deltarune",
+"stats": [
+5,
+5,
+6,
+7,
+8
+],
+"tags": [
+"magic",
+"holy"
+],
+"beats": [
+"dark",
+"undead"
+],
+"weak": [
+"stealth"
+],
+"strength": "A fluffy prince who bakes a mean cake and a mean spell.",
+"weakness": "Too nice to throw a punch.",
+"move": "Pacify"
+},
+{
+"id": "rudolph_holiday",
+"qid": "Q137734585",
+"fame": 1,
+"name": "Rudolph Holiday",
+"from": "Deltarune",
+"stats": [
+2,
+2,
+3,
+4,
+3
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"brawler"
+],
+"strength": "Famously ill and still gets visitors.",
+"weakness": "Stays in a hospital bed.",
+"move": "Cough",
+"joke": true
+},
+{
+"id": "sans",
+"qid": "Q72769780",
+"fame": 21,
+"name": "Sans",
+"from": "Undertale",
+"stats": [
+7,
+5,
+2,
+10,
+10
+],
+"tags": [
+"psychic",
+"magic",
+"godlike"
+],
+"beats": [
+"brawler",
+"blade",
+"magic"
+],
+"weak": [
+"speedster"
+],
+"strength": "A lazy skeleton who dodges everything and hits with a single move.",
+"weakness": "Has 1 HP and a sleepy attitude.",
+"move": "Gaster Blaster"
+},
+{
+"id": "spamton",
+"qid": "Q110233972",
+"fame": 1,
+"name": "Spamton",
+"from": "Deltarune",
+"stats": [
+7,
+7,
+5,
+6,
+9
+],
+"tags": [
+"tech",
+"electric"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler"
+],
+"strength": "A salesman offering [Big Shot] deals nobody can refuse.",
+"weakness": "Sells his own parts.",
+"move": "Pipis Cannon"
+},
+{
+"id": "susie",
+"qid": "Q116258790",
+"fame": 2,
+"name": "Susie",
+"from": "Deltarune",
+"stats": [
+9,
+6,
+7,
+6,
+6
+],
+"tags": [
+"brawler",
+"dark"
+],
+"beats": [
+"giant",
+"blade"
+],
+"weak": [
+"magic"
+],
+"strength": "Axe-wielding monster with a soft side.",
+"weakness": "Temper lasts longer than her patience.",
+"move": "Rude Buster"
+},
+{
+"id": "tenna",
+"qid": "Q135069444",
+"fame": 1,
+"name": "Tenna",
+"from": "Deltarune",
+"stats": [
+6,
+6,
+6,
+7,
+9
+],
+"tags": [
+"tech",
+"electric",
+"psychic"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"water"
+],
+"strength": "A TV host with bigger plans than ratings.",
+"weakness": "Cancelled mid-broadcast.",
+"move": "Prime Time Blast"
+},
+{
+"id": "toriel",
+"qid": "Q55636044",
+"fame": 10,
+"name": "Toriel",
+"from": "Undertale",
+"stats": [
+7,
+5,
+8,
+6,
+8
+],
+"tags": [
+"fire",
+"magic"
+],
+"beats": [
+"ice",
+"beast"
+],
+"weak": [
+"water"
+],
+"strength": "A caring mother who can melt armor with a fireball.",
+"weakness": "Too loving to win every fight.",
+"move": "Fireball"
+},
+{
+"id": "undyne",
+"qid": "Q116251786",
+"fame": 3,
+"name": "Undyne",
+"from": "Undertale",
+"stats": [
+8,
+7,
+8,
+9,
+8
+],
+"tags": [
+"blade",
+"ranged",
+"brawler"
+],
+"beats": [
+"brawler",
+"gun"
+],
+"weak": [
+"fire"
+],
+"strength": "A fish warrior who throws spears and dumpsters of justice.",
+"weakness": "Overheats in the heat of battle.",
+"move": "Spear of Justice"
+},
+{
+"id": "cayde_6",
+"qid": "Q111165309",
+"fame": 1,
+"name": "Cayde-6",
+"from": "Destiny",
+"stats": [
+6,
+7,
+5,
+8,
+6
+],
+"tags": [
+"gun",
+"tech"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"tech"
+],
+"strength": "A Hunter Vanguard who quips with a golden gun.",
+"weakness": "Always has a joke before the fight ends.",
+"move": "Golden Gun"
+},
+{
+"id": "jc_denton",
+"qid": "Q608897",
+"fame": 4,
+"name": "JC Denton",
+"from": "Deus Ex",
+"stats": [
+7,
+7,
+7,
+8,
+8
+],
+"tags": [
+"tech",
+"stealth",
+"gun"
+],
+"beats": [
+"robot",
+"brawler"
+],
+"weak": [
+"electric",
+"psychic"
+],
+"strength": "A nano-augmented agent with all the right upgrades.",
+"weakness": "Must choose an ending.",
+"move": "Nano Augment"
+},
+{
+"id": "adam_jensen",
+"qid": "Q27300001",
+"fame": 3,
+"name": "Adam Jensen",
+"from": "Deus Ex",
+"stats": [
+7,
+7,
+7,
+8,
+8
+],
+"tags": [
+"tech",
+"blade",
+"gun"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"electric"
+],
+"strength": "Augmented agent with a perpetual scowl.",
+"weakness": "Never asked for this.",
+"move": "Arm Blades"
+},
+{
+"id": "mundus",
+"qid": "Q11343205",
+"fame": 2,
+"name": "Mundus",
+"from": "Devil May Cry",
+"stats": [
+9,
+5,
+10,
+7,
+8
+],
+"tags": [
+"dark",
+"godlike",
+"giant"
+],
+"beats": [
+"beast",
+"undead"
+],
+"weak": [
+"holy"
+],
+"strength": "A demon king and the architect of every trouble.",
+"weakness": "Loses to the family he wronged.",
+"move": "Demon King Wrath"
+},
+{
+"id": "vergil",
+"qid": "Q1421075",
+"fame": 11,
+"name": "Vergil",
+"from": "Devil May Cry",
+"stats": [
+9,
+9,
+7,
+9,
+8
+],
+"tags": [
+"blade",
+"dark",
+"godlike",
+"speedster"
+],
+"beats": [
+"blade",
+"brawler",
+"undead"
+],
+"weak": [
+"holy",
+"ranged"
+],
+"strength": "Yamato in hand, stylish and cold.",
+"weakness": "Pride and obsession with his brother.",
+"move": "Judgement Cut End"
+},
+{
+"id": "lady",
+"qid": "Q55950725",
+"fame": 3,
+"name": "Lady",
+"from": "Devil May Cry",
+"stats": [
+6,
+6,
+5,
+8,
+7
+],
+"tags": [
+"gun",
+"tech"
+],
+"beats": [
+"undead"
+],
+"weak": [
+"brawler"
+],
+"strength": "A demon hunter with a rocket launcher named Kalina Ann.",
+"weakness": "Her debts are bigger than her bullets.",
+"move": "Kalina Ann"
+},
+{
+"id": "nero",
+"qid": "Q1217094",
+"fame": 5,
+"name": "Nero",
+"from": "Devil May Cry",
+"stats": [
+8,
+8,
+7,
+8,
+8
+],
+"tags": [
+"blade",
+"gun",
+"dark"
+],
+"beats": [
+"undead",
+"blade"
+],
+"weak": [
+"ranged"
+],
+"strength": "A young demon hunter with a Devil Bringer arm.",
+"weakness": "Hothead who rushes in.",
+"move": "Devil Bringer"
+},
+{
+"id": "deckard_cain",
+"qid": "Q24010814",
+"fame": 3,
+"name": "Deckard Cain",
+"from": "Diablo",
+"stats": [
+3,
+4,
+5,
+7,
+6
+],
+"tags": [
+"magic"
+],
+"beats": [
+"undead"
+],
+"weak": [
+"dark"
+],
+"strength": "Stay awhile and listen.",
+"weakness": "Tends to babble when attacked.",
+"move": "Identify"
+},
+{
+"id": "lilith_diablo",
+"qid": "Q140754030",
+"fame": 2,
+"name": "Lilith",
+"from": "Diablo",
+"stats": [
+9,
+7,
+8,
+8,
+10
+],
+"tags": [
+"dark",
+"magic",
+"godlike"
+],
+"beats": [
+"beast",
+"holy",
+"magic"
+],
+"weak": [
+"holy"
+],
+"strength": "Daughter of Hatred and the Mother of Sanctuary.",
+"weakness": "Fumbles her own family.",
+"move": "Hatred's Touch"
+}
+]

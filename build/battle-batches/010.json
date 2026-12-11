@@ -1,0 +1,735 @@
+[
+ {
+  "qid": "Q2255369",
+  "id": "nitrus_brio",
+  "name": "Nitrus Brio",
+  "from": "Crash Bandicoot",
+  "stats": [
+   4,
+   4,
+   4,
+   7,
+   7
+  ],
+  "tags": [
+   "tech",
+   "magic"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Mad scientist who wields mutagenic potions.",
+  "weakness": "Constantly shaking, a bit unstable.",
+  "move": "Unstable Potion",
+  "fame": 4
+ },
+ {
+  "qid": "Q834252",
+  "id": "papu_papu",
+  "name": "Papu Papu",
+  "from": "Crash Bandicoot",
+  "stats": [
+   8,
+   4,
+   8,
+   4,
+   4
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "tiny",
+   "beast"
+  ],
+  "weak": [
+   "speedster",
+   "ranged"
+  ],
+  "strength": "Huge chief with a hungry tribe.",
+  "weakness": "Falls for the bandicoot spin every time.",
+  "move": "Tribal Swing",
+  "fame": 3
+ },
+ {
+  "qid": "Q6076317",
+  "id": "pinstripe_potoroo",
+  "name": "Pinstripe Potoroo",
+  "from": "Crash Bandicoot",
+  "stats": [
+   4,
+   4,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "gun",
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "electric"
+  ],
+  "strength": "Gangster in a pinstripe with a tommy gun.",
+  "weakness": "Gun bigger than the gangster.",
+  "move": "Tommy Gun",
+  "fame": 2
+ },
+ {
+  "qid": "Q3936383",
+  "id": "ripper_roo",
+  "name": "Ripper Roo",
+  "from": "Crash Bandicoot",
+  "stats": [
+   6,
+   8,
+   3,
+   2,
+   8
+  ],
+  "tags": [
+   "beast",
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "psychic",
+   "stealth"
+  ],
+  "strength": "Insane kangaroo bouncing on TNT.",
+  "weakness": "Not a plan so much as a bounce.",
+  "move": "TNT Bounce",
+  "fame": 4
+ },
+ {
+  "qid": "Q6139333",
+  "id": "tawna",
+  "name": "Tawna",
+  "from": "Crash Bandicoot",
+  "stats": [
+   5,
+   7,
+   5,
+   6,
+   4
+  ],
+  "tags": [
+   "beast",
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Bandicoot who dodges dinosaurs.",
+  "weakness": "Always rescued, never rescuing.",
+  "move": "Dodge Roll",
+  "fame": 2
+ },
+ {
+  "qid": "Q2617674",
+  "id": "coco_bandicoot",
+  "name": "Coco Bandicoot",
+  "from": "Crash Bandicoot",
+  "stats": [
+   4,
+   8,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "tech",
+   "tiny",
+   "speedster"
+  ],
+  "beats": [
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "Hacks everything with her laptop.",
+  "weakness": "Her ride is a tiger cub.",
+  "move": "Laptop Hack",
+  "fame": 9
+ },
+ {
+  "qid": "Q1188164",
+  "id": "dingodile",
+  "name": "Dingodile",
+  "from": "Crash Bandicoot",
+  "stats": [
+   7,
+   5,
+   7,
+   5,
+   7
+  ],
+  "tags": [
+   "fire",
+   "gun",
+   "beast"
+  ],
+  "beats": [
+   "ice",
+   "tiny"
+  ],
+  "weak": [
+   "water",
+   "speedster"
+  ],
+  "strength": "Half dingo, full flamethrower.",
+  "weakness": "Water and emotions both douse him.",
+  "move": "Flame Vacuum",
+  "fame": 9
+ },
+ {
+  "qid": "Q2253896",
+  "id": "uka_uka",
+  "name": "Uka Uka",
+  "from": "Crash Bandicoot",
+  "stats": [
+   5,
+   3,
+   7,
+   5,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "flying"
+  ],
+  "beats": [
+   "holy",
+   "tiny"
+  ],
+  "weak": [
+   "tech",
+   "holy"
+  ],
+  "strength": "Evil tiki who whispers destruction.",
+  "weakness": "Arguments with his twin mask.",
+  "move": "Evil Mask Curse",
+  "fame": 7
+ },
+ {
+  "qid": "Q2106410",
+  "id": "angeal_hewley",
+  "name": "Angeal Hewley",
+  "from": "Final Fantasy VII",
+  "stats": [
+   8,
+   6,
+   8,
+   8,
+   8
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "blade",
+   "beast"
+  ],
+  "weak": [
+   "magic",
+   "psychic"
+  ],
+  "strength": "Buster Sword guy with a proud honor speech.",
+  "weakness": "Whole philosophy of dreams, honor, hamburger.",
+  "move": "Buster Sword",
+  "fame": 6
+ },
+ {
+  "qid": "Q2154301",
+  "id": "genesis_rhapsodos",
+  "name": "Genesis Rhapsodos",
+  "from": "Final Fantasy VII",
+  "stats": [
+   8,
+   8,
+   6,
+   8,
+   9
+  ],
+  "tags": [
+   "blade",
+   "fire",
+   "flying",
+   "magic"
+  ],
+  "beats": [
+   "blade",
+   "ice"
+  ],
+  "weak": [
+   "holy",
+   "water"
+  ],
+  "strength": "Quotes LOVELESS while slicing you.",
+  "weakness": "Degrading, and he quotes it anyway.",
+  "move": "Apocalypse",
+  "fame": 6
+ },
+ {
+  "qid": "Q107214941",
+  "id": "mugman",
+  "name": "Mugman",
+  "from": "Cuphead",
+  "stats": [
+   5,
+   6,
+   3,
+   6,
+   5
+  ],
+  "tags": [
+   "gun",
+   "tiny",
+   "ranged"
+  ],
+  "beats": [
+   "flying",
+   "giant"
+  ],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "A cup with finger guns.",
+  "weakness": "Finger gun, mug body.",
+  "move": "Peashooter",
+  "fame": 1
+ },
+ {
+  "qid": "Q141817118",
+  "id": "adam_smasher",
+  "name": "Adam Smasher",
+  "from": "Cyberpunk 2077",
+  "stats": [
+   9,
+   5,
+   9,
+   8,
+   6
+  ],
+  "tags": [
+   "robot",
+   "tech",
+   "gun",
+   "giant"
+  ],
+  "beats": [
+   "gun",
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "electric",
+   "psychic"
+  ],
+  "strength": "Cyberpunk is mostly metal and rage.",
+  "weakness": "The only human part is the ego.",
+  "move": "Full Cyborg Rampage",
+  "fame": 1
+ },
+ {
+  "qid": "Q131100908",
+  "id": "johnny_silverhand",
+  "name": "Johnny Silverhand",
+  "from": "Cyberpunk 2077",
+  "stats": [
+   7,
+   6,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "gun",
+   "tech",
+   "brawler"
+  ],
+  "beats": [
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "psychic",
+   "blade"
+  ],
+  "strength": "Rockerboy with a gun and a grudge.",
+  "weakness": "Mostly a voice in your head.",
+  "move": "Malorian Arms",
+  "fame": 2
+ },
+ {
+  "qid": "Q114067622",
+  "id": "rebecca",
+  "name": "Rebecca",
+  "from": "Cyberpunk 2077",
+  "stats": [
+   7,
+   8,
+   4,
+   7,
+   7
+  ],
+  "tags": [
+   "gun",
+   "tiny"
+  ],
+  "beats": [
+   "giant",
+   "robot"
+  ],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "Two huge pistols, tiny body, loud mouth.",
+  "weakness": "Rage burns faster than her health.",
+  "move": "Dual Shotguns",
+  "fame": 2
+ },
+ {
+  "qid": "Q139854680",
+  "id": "v_cyberpunk",
+  "name": "V",
+  "from": "Cyberpunk 2077",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "gun",
+   "tech",
+   "blade"
+  ],
+  "beats": [
+   "gun",
+   "robot"
+  ],
+  "weak": [
+   "psychic",
+   "electric"
+  ],
+  "strength": "Build your own mercenary.",
+  "weakness": "Has a chip in their head and a clock.",
+  "move": "Mantis Blades",
+  "fame": 1
+ },
+ {
+  "qid": "Q819585",
+  "id": "jaina_proudmoore",
+  "name": "Jaina Proudmoore",
+  "from": "Warcraft",
+  "stats": [
+   5,
+   5,
+   6,
+   8,
+   9
+  ],
+  "tags": [
+   "magic",
+   "ice",
+   "water"
+  ],
+  "beats": [
+   "fire",
+   "beast",
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "stealth"
+  ],
+  "strength": "Archmage who freezes whole fleets.",
+  "weakness": "Torn about which side to fight.",
+  "move": "Blizzard",
+  "fame": 7
+ },
+ {
+  "qid": "Q820088",
+  "id": "thrall",
+  "name": "Thrall",
+  "from": "Warcraft",
+  "stats": [
+   8,
+   6,
+   8,
+   7,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "electric",
+   "magic"
+  ],
+  "beats": [
+   "beast",
+   "tech",
+   "fire"
+  ],
+  "weak": [
+   "psychic",
+   "dark"
+  ],
+  "strength": "Warchief who summons elemental fury.",
+  "weakness": "Always ends up leading from the front.",
+  "move": "Lightning Bolt",
+  "fame": 10
+ },
+ {
+  "qid": "Q97667530",
+  "id": "junko_enoshima",
+  "name": "Junko Enoshima",
+  "from": "Danganronpa",
+  "stats": [
+   4,
+   6,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "psychic",
+   "stealth",
+   "gun"
+  ],
+  "beats": [
+   "psychic",
+   "brawler"
+  ],
+  "weak": [
+   "blade",
+   "holy"
+  ],
+  "strength": "Her despair is the point.",
+  "weakness": "Bored the moment it works.",
+  "move": "Despair Spear",
+  "fame": 5
+ },
+ {
+  "qid": "Q133700007",
+  "id": "mukuro_ikusaba",
+  "name": "Mukuro Ikusaba",
+  "from": "Danganronpa",
+  "stats": [
+   8,
+   8,
+   6,
+   9,
+   6
+  ],
+  "tags": [
+   "blade",
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "brawler",
+   "stealth"
+  ],
+  "weak": [
+   "psychic",
+   "magic"
+  ],
+  "strength": "Soldier who can do anything except confess.",
+  "weakness": "Her sister is her only weakness.",
+  "move": "Soldier Raid",
+  "fame": 3
+ },
+ {
+  "qid": "Q65662831",
+  "id": "chiaki_nanami",
+  "name": "Chiaki Nanami",
+  "from": "Danganronpa",
+  "stats": [
+   3,
+   5,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "tech",
+   "psychic"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "brawler",
+   "stealth"
+  ],
+  "strength": "Gamer who wins by being patient.",
+  "weakness": "Falls asleep mid-fight.",
+  "move": "Game Over",
+  "fame": 4
+ },
+ {
+  "qid": "Q65663126",
+  "id": "kyoko_kirigiri",
+  "name": "Kyoko Kirigiri",
+  "from": "Danganronpa",
+  "stats": [
+   4,
+   6,
+   5,
+   9,
+   6
+  ],
+  "tags": [
+   "stealth",
+   "psychic"
+  ],
+  "beats": [
+   "psychic",
+   "stealth"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Detective with a gloved glare.",
+  "weakness": "Cold, calm, and low on punching power.",
+  "move": "Deduction",
+  "fame": 4
+ },
+ {
+  "qid": "Q22906680",
+  "id": "makoto_naegi",
+  "name": "Makoto Naegi",
+  "from": "Danganronpa",
+  "stats": [
+   3,
+   5,
+   6,
+   6,
+   9
+  ],
+  "tags": [
+   "psychic"
+  ],
+  "beats": [
+   "dark",
+   "psychic"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Ultimate Luck and plenty of hope.",
+  "weakness": "Hope is not a weapon.",
+  "move": "Hope Shot",
+  "fame": 4
+ },
+ {
+  "qid": "Q105686844",
+  "id": "nagito_komaeda",
+  "name": "Nagito Komaeda",
+  "from": "Danganronpa",
+  "stats": [
+   3,
+   4,
+   4,
+   8,
+   7
+  ],
+  "tags": [
+   "psychic",
+   "stealth"
+  ],
+  "beats": [
+   "psychic"
+  ],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "Luck bends around him, mostly badly.",
+  "weakness": "Cheerful about his own despair.",
+  "move": "Luck Reversal",
+  "fame": 4
+ },
+ {
+  "qid": "Q141945056",
+  "id": "kaede_akamatsu",
+  "name": "Kaede Akamatsu",
+  "from": "Danganronpa",
+  "stats": [
+   3,
+   5,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "magic",
+   "ranged"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "A pianist whose song hits an audience.",
+  "weakness": "Wrist injuries from the trial.",
+  "move": "Piano Sonata",
+  "fame": 1
+ },
+ {
+  "qid": "Q65660823",
+  "id": "monokuma",
+  "name": "Monokuma",
+  "from": "Danganronpa",
+  "stats": [
+   6,
+   5,
+   8,
+   8,
+   8
+  ],
+  "tags": [
+   "robot",
+   "tech",
+   "tiny",
+   "psychic"
+  ],
+  "beats": [
+   "psychic",
+   "tiny"
+  ],
+  "weak": [
+   "electric",
+   "giant"
+  ],
+  "strength": "Bear who runs a killing game and giggles.",
+  "weakness": "Half black, half white, all rule violations.",
+  "move": "Spear of Gungnir",
+  "fame": 6
+ }
+]

@@ -1,0 +1,637 @@
+[
+ {
+  "id": "lucas_baker",
+  "qid": "Q67929385",
+  "fame": 1,
+  "name": "Lucas Baker",
+  "stats": [
+   5,
+   6,
+   5,
+   8,
+   5
+  ],
+  "tags": [
+   "tech",
+   "gun"
+  ],
+  "beats": [
+   "beast",
+   "flying"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Builds traps just to watch you try.",
+  "weakness": "Sulks when someone beats his game.",
+  "move": "Death Trap",
+  "from": "Resident Evil"
+ },
+ {
+  "id": "malenia",
+  "qid": "Q111995972",
+  "fame": 3,
+  "name": "Malenia, Blade of Miquella",
+  "stats": [
+   9,
+   9,
+   6,
+   10,
+   8
+  ],
+  "tags": [
+   "blade",
+   "speedster",
+   "godlike"
+  ],
+  "beats": [
+   "brawler",
+   "stealth",
+   "giant"
+  ],
+  "weak": [
+   "ice"
+  ],
+  "strength": "Waterfowl Dance, and a very tired boss fight.",
+  "weakness": "Rot has been eating her for years.",
+  "move": "Waterfowl Dance",
+  "from": "Elden Ring"
+ },
+ {
+  "id": "marguerite_baker",
+  "qid": "Q67930022",
+  "fame": 1,
+  "name": "Marguerite Baker",
+  "stats": [
+   6,
+   5,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "beast",
+   "dark"
+  ],
+  "beats": [
+   "tiny",
+   "stealth",
+   "psychic"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Hosts a dinner party with bugs on the menu.",
+  "weakness": "Lets her swarm do the work.",
+  "move": "Insect Swarm",
+  "from": "Resident Evil"
+ },
+ {
+  "id": "massimo_torini",
+  "qid": "Q125500152",
+  "fame": 1,
+  "name": "Massimo Torini",
+  "stats": [
+   5,
+   5,
+   6,
+   6,
+   3
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "flying",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "A crime boss with strong opinions.",
+  "weakness": "Everyone around him is a bigger threat.",
+  "move": "Boss Order",
+  "from": "Grand Theft Auto"
+ },
+ {
+  "id": "the_master_fallout",
+  "qid": "Q6784974",
+  "fame": 1,
+  "name": "The Master",
+  "stats": [
+   5,
+   2,
+   9,
+   5,
+   8
+  ],
+  "tags": [
+   "giant",
+   "psychic"
+  ],
+  "beats": [
+   "brawler",
+   "tiny",
+   "blade"
+  ],
+  "weak": [
+   "fire",
+   "tech"
+  ],
+  "strength": "A super mutant overlord who wants you to join.",
+  "weakness": "Weak to anyone with a nuke.",
+  "move": "Mutant Army",
+  "from": "Fallout"
+ },
+ {
+  "id": "matador",
+  "qid": "Q138543710",
+  "fame": 1,
+  "name": "Matador",
+  "stats": [
+   7,
+   6,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "dark"
+  ],
+  "beats": [
+   "brawler",
+   "stealth",
+   "psychic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "A death-dealing demon with a red cape.",
+  "weakness": "Charges the cape, not the person.",
+  "move": "Bullfight Slash",
+  "from": "Shin Megami Tensei"
+ },
+ {
+  "id": "mauga",
+  "qid": "Q125192265",
+  "fame": 1,
+  "name": "Mauga",
+  "stats": [
+   9,
+   4,
+   9,
+   5,
+   7
+  ],
+  "tags": [
+   "gun",
+   "giant",
+   "fire"
+  ],
+  "beats": [
+   "flying",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Two chainguns and no apologies.",
+  "weakness": "Slow and loud.",
+  "move": "Cardiac Overdrive",
+  "from": "Overwatch"
+ },
+ {
+  "id": "megaera",
+  "qid": "Q125857288",
+  "fame": 2,
+  "name": "Megaera",
+  "stats": [
+   7,
+   8,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "flying",
+   "dark"
+  ],
+  "beats": [
+   "brawler",
+   "blade",
+   "psychic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "The Fury who gives you your fighting lessons.",
+  "weakness": "Holds grudges for eons.",
+  "move": "Fury Lash",
+  "from": "Hades"
+ },
+ {
+  "id": "mei",
+  "qid": "Q28410793",
+  "fame": 8,
+  "name": "Mei",
+  "stats": [
+   5,
+   5,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "ice",
+   "tiny"
+  ],
+  "beats": [
+   "flying",
+   "giant"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Walls you in, then smiles about it.",
+  "weakness": "Her walls double as a trap for allies.",
+  "move": "Ice Wall",
+  "from": "Overwatch"
+ },
+ {
+  "id": "meowscles",
+  "qid": "Q136655072",
+  "fame": 2,
+  "name": "Meowscles",
+  "stats": [
+   8,
+   4,
+   8,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "beast"
+  ],
+  "beats": [
+   "gun",
+   "blade",
+   "tiny"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "A muscular cat who is mostly mischief.",
+  "weakness": "Too big to dodge his own tail.",
+  "move": "Cat Flex",
+  "from": "Fortnite"
+ },
+ {
+  "id": "mia_winters",
+  "qid": "Q67928855",
+  "fame": 2,
+  "name": "Mia Winters",
+  "stats": [
+   4,
+   6,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "flying"
+  ],
+  "weak": [
+   "brawler",
+   "beast"
+  ],
+  "strength": "Kills a man with a chainsaw and a smile.",
+  "weakness": "Not entirely herself.",
+  "move": "Chainsaw Swing",
+  "from": "Resident Evil"
+ },
+ {
+  "id": "miary_zo",
+  "qid": "Q138993697",
+  "fame": 1,
+  "name": "Miary Zo",
+  "stats": [
+   7,
+   8,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "ranged",
+   "blade",
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "A new fighter with some fresh moves.",
+  "weakness": "New to the tournament.",
+  "move": "Zo Kick",
+  "from": "Tekken"
+ },
+ {
+  "id": "miles_o_donovan",
+  "qid": "Q125501337",
+  "fame": 1,
+  "name": "Miles O'Donovan",
+  "stats": [
+   3,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "The mayor of Liberty City.",
+  "weakness": "Fights by cutting ribbons.",
+  "move": "Campaign Speech",
+  "from": "Grand Theft Auto"
+ },
+ {
+  "id": "minthara",
+  "qid": "Q123981459",
+  "fame": 2,
+  "name": "Minthara",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "blade",
+   "dark"
+  ],
+  "beats": [
+   "brawler",
+   "stealth",
+   "psychic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "A drow paladin who burns a grove with a smile.",
+  "weakness": "The pettiness catches up to her.",
+  "move": "Shadow Smite",
+  "from": "Baldur's Gate"
+ },
+ {
+  "id": "mio_kurosuzu",
+  "qid": "Q130305643",
+  "fame": 1,
+  "name": "Mio Kurosuzu",
+  "stats": [
+   3,
+   6,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "psychic"
+  ],
+  "beats": [
+   "giant",
+   "blade"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Sees spirits when the rest of us see none.",
+  "weakness": "Brings a notebook to a fight.",
+  "move": "Spirit Sense",
+  "from": "Paranormasight"
+ },
+ {
+  "id": "miranda_re",
+  "qid": "Q106794717",
+  "fame": 1,
+  "name": "Miranda",
+  "stats": [
+   6,
+   5,
+   6,
+   7,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "flying"
+  ],
+  "beats": [
+   "giant",
+   "beast",
+   "psychic"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Wants her daughter back and will not stop.",
+  "weakness": "A family reunion that ate a village.",
+  "move": "Mold Swarm",
+  "from": "Resident Evil"
+ },
+ {
+  "id": "miss_monday",
+  "qid": "Q131350458",
+  "fame": 2,
+  "name": "Miss Monday",
+  "stats": [
+   7,
+   8,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth",
+   "speedster"
+  ],
+  "beats": [
+   "brawler",
+   "ranged",
+   "psychic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Leaves no tracks, only a sore neck.",
+  "weakness": "Everyone dreads Monday.",
+  "move": "Monday Assassin",
+  "from": "Ninja Gaiden"
+ },
+ {
+  "id": "moira",
+  "qid": "Q60740600",
+  "fame": 4,
+  "name": "Moira",
+  "stats": [
+   5,
+   6,
+   5,
+   7,
+   9
+  ],
+  "tags": [
+   "dark",
+   "tech",
+   "ranged"
+  ],
+  "beats": [
+   "psychic",
+   "holy",
+   "brawler"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Drains and heals in one beam.",
+  "weakness": "Ethics committee has questions.",
+  "move": "Biotic Grasp",
+  "from": "Overwatch"
+ },
+ {
+  "id": "mr_x_resident_evil",
+  "qid": "Q117715850",
+  "fame": 5,
+  "name": "Mr. X",
+  "stats": [
+   9,
+   5,
+   10,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "gun",
+   "ranged",
+   "blade"
+  ],
+  "weak": [
+   "fire",
+   "tech"
+  ],
+  "strength": "Walks, punches, and never stops walking.",
+  "weakness": "Can be outrun by a hallway.",
+  "move": "Tyrant Punch",
+  "from": "Resident Evil"
+ },
+ {
+  "id": "ned_burner",
+  "qid": "Q125500247",
+  "fame": 1,
+  "name": "Ned Burner",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   4
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "flying",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "A guy who burns things.",
+  "weakness": "Burns his own plans too.",
+  "move": "Torch Job",
+  "from": "Grand Theft Auto"
+ },
+ {
+  "id": "nero_claudius",
+  "qid": "Q124652667",
+  "fame": 3,
+  "name": "Nero Claudius",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "blade",
+   "fire"
+  ],
+  "beats": [
+   "brawler",
+   "stealth",
+   "undead"
+  ],
+  "weak": [
+   "ice"
+  ],
+  "strength": "An Emperor, an artist, and a sword.",
+  "weakness": "Cannot stop singing.",
+  "move": "Aestus Domus Aurea",
+  "from": "Fate"
+ },
+ {
+  "id": "nick_valentine",
+  "qid": "Q107028136",
+  "fame": 3,
+  "name": "Nick Valentine",
+  "stats": [
+   6,
+   5,
+   7,
+   8,
+   5
+  ],
+  "tags": [
+   "robot",
+   "gun"
+  ],
+  "beats": [
+   "brawler",
+   "flying",
+   "beast"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "A synthetic detective with a good chin and a worse memory.",
+  "weakness": "His own head is a case file.",
+  "move": "Detective Shot",
+  "from": "Fallout"
+ }
+]

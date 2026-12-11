@@ -1,0 +1,443 @@
+[
+{
+"id": "jolee_bindo",
+"qid": "Q2755075",
+"fame": 5,
+"name": "Jolee Bindo",
+"from": "Star Wars",
+"stats": [
+5,
+4,
+5,
+8,
+7
+],
+"tags": [
+"psychic",
+"blade"
+],
+"beats": [
+"dark"
+],
+"weak": [
+"gun"
+],
+"strength": "A hermit Jedi who grumbles at the Council.",
+"weakness": "Too old and too opinionated.",
+"move": "Saber Throw"
+},
+{
+"id": "juhani",
+"qid": "Q1055274",
+"fame": 4,
+"name": "Juhani",
+"from": "Star Wars",
+"stats": [
+7,
+8,
+5,
+7,
+6
+],
+"tags": [
+"beast",
+"blade"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"gun"
+],
+"strength": "A Cathar Jedi with claws and a temper.",
+"weakness": "Falls to the dark side over a bad day.",
+"move": "Cathar Pounce"
+},
+{
+"id": "kyle_katarn",
+"qid": "Q51735",
+"fame": 14,
+"name": "Kyle Katarn",
+"from": "Star Wars",
+"stats": [
+7,
+6,
+6,
+8,
+7
+],
+"tags": [
+"blade",
+"gun",
+"psychic"
+],
+"beats": [
+"robot",
+"brawler"
+],
+"weak": [
+"dark"
+],
+"strength": "A mercenary who becomes a Jedi.",
+"weakness": "Switches between gun and saber at awkward moments.",
+"move": "Saber Throw"
+},
+{
+"id": "mira",
+"qid": "Q3858682",
+"fame": 2,
+"name": "Mira",
+"from": "Star Wars",
+"stats": [
+5,
+7,
+4,
+7,
+5
+],
+"tags": [
+"gun",
+"stealth"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"brawler"
+],
+"strength": "A bounty hunter with a cheeky streak.",
+"weakness": "Gets distracted by the next payout.",
+"move": "Hidden Blade"
+},
+{
+"id": "mission_vao",
+"qid": "Q3859228",
+"fame": 3,
+"name": "Mission Vao",
+"from": "Star Wars",
+"stats": [
+4,
+8,
+4,
+7,
+5
+],
+"tags": [
+"tiny",
+"stealth",
+"gun"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "A street-smart Twi'lek with a blaster.",
+"weakness": "A teenager doing a grown-up's job.",
+"move": "Mission Shot"
+},
+{
+"id": "rahm_kota",
+"qid": "Q1245387",
+"fame": 5,
+"name": "Rahm Kota",
+"from": "Star Wars",
+"stats": [
+7,
+5,
+6,
+8,
+7
+],
+"tags": [
+"blade",
+"gun",
+"psychic"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"dark"
+],
+"strength": "A blind Jedi who sees plenty.",
+"weakness": "Walked right into a trap.",
+"move": "Force Push"
+},
+{
+"id": "revan",
+"qid": "Q51745",
+"fame": 20,
+"name": "Revan",
+"from": "Star Wars",
+"stats": [
+9,
+7,
+7,
+9,
+9
+],
+"tags": [
+"blade",
+"psychic",
+"dark"
+],
+"beats": [
+"brawler",
+"gun",
+"robot"
+],
+"weak": [
+"holy"
+],
+"strength": "Hero, villain, and hero again. The Mask stays.",
+"weakness": "Cannot remember who he is.",
+"move": "Revan's Rage"
+},
+{
+"id": "rosh_penin",
+"qid": "Q907262",
+"fame": 5,
+"name": "Rosh Penin",
+"from": "Star Wars",
+"stats": [
+5,
+6,
+5,
+6,
+6
+],
+"tags": [
+"blade",
+"psychic"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"dark"
+],
+"strength": "A Jedi student who is too eager.",
+"weakness": "Impatience keeps getting him in trouble.",
+"move": "Saber Strike"
+},
+{
+"id": "t3_m4",
+"qid": "Q3979396",
+"fame": 3,
+"name": "T3-M4",
+"from": "Star Wars",
+"stats": [
+3,
+5,
+5,
+7,
+5
+],
+"tags": [
+"robot",
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"electric",
+"water"
+],
+"strength": "A droid with a tool for everything.",
+"weakness": "Clunks, beeps, and never stops.",
+"move": "Utility Tool"
+},
+{
+"id": "vette",
+"qid": "Q104313884",
+"fame": 1,
+"name": "Vette",
+"from": "Star Wars",
+"stats": [
+5,
+8,
+4,
+7,
+5
+],
+"tags": [
+"gun",
+"stealth"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"brawler"
+],
+"strength": "A Twi'lek smuggler with a very sharp tongue.",
+"weakness": "Talks first, shoots second.",
+"move": "Quick Draw"
+},
+{
+"id": "visas_marr",
+"qid": "Q15141734",
+"fame": 3,
+"name": "Visas Marr",
+"from": "Star Wars",
+"stats": [
+6,
+6,
+6,
+7,
+7
+],
+"tags": [
+"blade",
+"psychic",
+"dark"
+],
+"beats": [
+"stealth",
+"gun"
+],
+"weak": [
+"holy"
+],
+"strength": "Sees the Force, no eyes required.",
+"weakness": "Loyal to a master who left.",
+"move": "Sith Strike"
+},
+{
+"id": "alexei_stukov",
+"qid": "Q11679761",
+"fame": 4,
+"name": "Alexei Stukov",
+"from": "StarCraft",
+"stats": [
+6,
+5,
+6,
+8,
+6
+],
+"tags": [
+"gun",
+"tech"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"psychic"
+],
+"strength": "A vice admiral who returns as a zerg.",
+"weakness": "Dies, but gets better.",
+"move": "Infested Strike"
+},
+{
+"id": "samir_duran",
+"qid": "Q2386546",
+"fame": 4,
+"name": "Samir Duran",
+"from": "StarCraft",
+"stats": [
+6,
+6,
+5,
+8,
+8
+],
+"tags": [
+"psychic",
+"dark",
+"stealth"
+],
+"beats": [
+"tech",
+"gun"
+],
+"weak": [
+"holy"
+],
+"strength": "A ghost who changes sides several times.",
+"weakness": "Hard to tell whose side he's on.",
+"move": "Hybrid Strike"
+},
+{
+"id": "tassadar",
+"qid": "Q831741",
+"fame": 5,
+"name": "Tassadar",
+"from": "StarCraft",
+"stats": [
+7,
+6,
+7,
+7,
+10
+],
+"tags": [
+"psychic",
+"holy"
+],
+"beats": [
+"dark",
+"undead"
+],
+"weak": [
+"stealth"
+],
+"strength": "A Protoss hero who sacrifices himself.",
+"weakness": "His best plan is a final one.",
+"move": "Psionic Storm"
+},
+{
+"id": "special_week",
+"qid": "Q105997547",
+"fame": 2,
+"name": "Special Week",
+"from": "Uma Musume",
+"stats": [
+3,
+8,
+4,
+5,
+4
+],
+"tags": [
+"speedster"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "A racehorse girl who just wants to win.",
+"weakness": "Not built for fighting, only for running.",
+"move": "Final Sprint"
+},
+{
+"id": "rintaro_okabe",
+"qid": "Q3936121",
+"fame": 5,
+"name": "Rintaro Okabe",
+"from": "Steins;Gate",
+"stats": [
+4,
+5,
+4,
+8,
+9
+],
+"tags": [
+"tech"
+],
+"beats": [],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "A mad scientist who is slightly less mad.",
+"weakness": "Sentimental about a time machine.",
+"move": "Time Leap"
+}
+]

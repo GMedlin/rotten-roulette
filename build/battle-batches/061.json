@@ -1,0 +1,708 @@
+[
+ {
+  "id": "adon",
+  "qid": "Q1151991",
+  "fame": 6,
+  "name": "Adon",
+  "from": "Street Fighter",
+  "stats": [
+   7,
+   8,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Jaguar kicks from a Muay Thai master.",
+  "weakness": "Lost to Ryu and never stopped talking about it.",
+  "move": "Jaguar Kick"
+ },
+ {
+  "id": "birdie",
+  "qid": "Q3272904",
+  "fame": 4,
+  "name": "Birdie",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   4,
+   8,
+   5,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "tiny",
+   "beast"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "A punk with a chain and a grand appetite.",
+  "weakness": "Out of his depth in a real fight.",
+  "move": "Bull Head"
+ },
+ {
+  "id": "captain_sawada",
+  "qid": "Q93880301",
+  "fame": 4,
+  "name": "Captain Sawada",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   5,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Tough Interpol captain with a lot of pull.",
+  "weakness": "Fights better on paper than the ring.",
+  "move": "Interpol Bust"
+ },
+ {
+  "id": "gen",
+  "qid": "Q4387885",
+  "fame": 3,
+  "name": "Gen",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   7,
+   5,
+   9,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "stealth"
+  ],
+  "beats": [
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Switches between two assassin styles mid-fight.",
+  "weakness": "An old man with a bad cough.",
+  "move": "Ougi Shi-en"
+ },
+ {
+  "id": "sagat",
+  "qid": "Q742181",
+  "fame": 13,
+  "name": "Sagat",
+  "from": "Street Fighter",
+  "stats": [
+   9,
+   5,
+   8,
+   8,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "giant",
+   "ranged"
+  ],
+  "beats": [
+   "flying",
+   "beast"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Tiger Uppercut, tiger knee, tiger everything.",
+  "weakness": "Ryu's scar never lets him forget.",
+  "move": "Tiger Uppercut"
+ },
+ {
+  "id": "sheng_long",
+  "qid": "Q7494251",
+  "fame": 5,
+  "name": "Sheng Long",
+  "from": "Street Fighter",
+  "stats": [
+   9,
+   8,
+   7,
+   9,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "godlike"
+  ],
+  "beats": [
+   "brawler",
+   "dark"
+  ],
+  "weak": [
+   "tiny"
+  ],
+  "strength": "Beat Ryu once, on a rumour. Now beats everyone.",
+  "weakness": "Does not actually exist.",
+  "move": "Shoryuken"
+ },
+ {
+  "id": "aki",
+  "qid": "Q122169425",
+  "fame": 1,
+  "name": "A.K.I.",
+  "from": "Street Fighter",
+  "stats": [
+   5,
+   7,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "stealth"
+  ],
+  "beats": [
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "holy",
+   "tech"
+  ],
+  "strength": "Poison hits slowly and then all at once.",
+  "weakness": "Her cruelty is a little too on the nose.",
+  "move": "Venom Strike"
+ },
+ {
+  "id": "ed",
+  "qid": "Q55522339",
+  "fame": 2,
+  "name": "Ed",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   8,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "psychic",
+   "brawler"
+  ],
+  "beats": [
+   "tech",
+   "gun"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Psycho Power in a boxer's gloves.",
+  "weakness": "A teenager still learning the moves.",
+  "move": "Psycho Snap"
+ },
+ {
+  "id": "kimberly_jackson",
+  "qid": "Q121382635",
+  "fame": 1,
+  "name": "Kimberly Jackson",
+  "from": "Street Fighter",
+  "stats": [
+   5,
+   9,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "stealth",
+   "speedster",
+   "tiny"
+  ],
+  "beats": [
+   "giant",
+   "gun"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Ninja skills and a spray can for tags.",
+  "weakness": "Crew-leader energy, not much toughness.",
+  "move": "Spray Can Bomb"
+ },
+ {
+  "id": "luke_sullivan",
+  "qid": "Q121382296",
+  "fame": 2,
+  "name": "Luke Sullivan",
+  "from": "Street Fighter",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "ranged"
+  ],
+  "beats": [
+   "beast",
+   "blade"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Mixed martial arts with sand-colored energy.",
+  "weakness": "Rookie who still reads the moves off a list.",
+  "move": "Sand Blast"
+ },
+ {
+  "id": "charlie",
+  "qid": "Q3268116",
+  "fame": 6,
+  "name": "Charlie Nash",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   7,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "ranged"
+  ],
+  "beats": [
+   "gun",
+   "stealth"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Sonic Boom, and a flat-top that defies gravity.",
+  "weakness": "Keeps coming back from the dead and the grave.",
+  "move": "Sonic Boom"
+ },
+ {
+  "id": "dan_hibiki",
+  "qid": "Q2446375",
+  "fame": 9,
+  "name": "Dan Hibiki",
+  "from": "Street Fighter",
+  "stats": [
+   2,
+   4,
+   4,
+   3,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "gun",
+   "blade"
+  ],
+  "strength": "Gadoken: a fireball that fizzles on contact.",
+  "weakness": "Taunts more than he fights.",
+  "move": "Gadoken",
+  "joke": true
+ },
+ {
+  "id": "gouken",
+  "qid": "Q3107323",
+  "fame": 6,
+  "name": "Gouken",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   6,
+   8,
+   10,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "godlike"
+  ],
+  "beats": [
+   "brawler",
+   "dark"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Ryu and Ken's master, a legend of the art.",
+  "weakness": "Retired in a forest, and likes it that way.",
+  "move": "Shun Goku Satsu"
+ },
+ {
+  "id": "rose",
+  "qid": "Q2558257",
+  "fame": 6,
+  "name": "Rose",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   9
+  ],
+  "tags": [
+   "magic",
+   "psychic",
+   "ranged"
+  ],
+  "beats": [
+   "dark",
+   "brawler"
+  ],
+  "weak": [
+   "tech",
+   "blade"
+  ],
+  "strength": "Soul Power and a scarf that matches her tarot cards.",
+  "weakness": "Bound to Bison's dark soul.",
+  "move": "Soul Spark"
+ },
+ {
+  "id": "sakura_kasugano",
+  "qid": "Q2450317",
+  "fame": 10,
+  "name": "Sakura Kasugano",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   8,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "tiny",
+   "blade"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "A schoolgirl who copied Ryu and got good at it.",
+  "weakness": "Her hero worship is not subtle.",
+  "move": "Shunpukyaku"
+ },
+ {
+  "id": "decapre",
+  "qid": "Q16301407",
+  "fame": 3,
+  "name": "Decapre",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "brawler",
+   "gun"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Cammy-style flurries with claws.",
+  "weakness": "A copy with a mask over the real feelings.",
+  "move": "Scramble Claw"
+ },
+ {
+  "id": "juli",
+  "qid": "Q9016405",
+  "fame": 3,
+  "name": "Juli",
+  "from": "Street Fighter",
+  "stats": [
+   5,
+   7,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Shadaloo agent with swift, loud kicks.",
+  "weakness": "Always follows orders, even the bad ones.",
+  "move": "Spiral Arrow"
+ },
+ {
+  "id": "r_mika",
+  "qid": "Q3260906",
+  "fame": 5,
+  "name": "R. Mika",
+  "from": "Street Fighter",
+  "stats": [
+   7,
+   5,
+   6,
+   6,
+   7
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "giant",
+   "dark"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Wrestling with an entrance and a tag partner.",
+  "weakness": "Takes a long time to pose between moves.",
+  "move": "Shooting Peach"
+ },
+ {
+  "id": "garuda",
+  "qid": "Q3758445",
+  "fame": 4,
+  "name": "Garuda",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   6,
+   8,
+   6,
+   9
+  ],
+  "tags": [
+   "dark",
+   "flying"
+  ],
+  "beats": [
+   "brawler",
+   "gun"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Armored in masks, spits dark energy.",
+  "weakness": "Needs a Shadaloo body to wear.",
+  "move": "Kill Shot"
+ },
+ {
+  "id": "kairi",
+  "qid": "Q2279524",
+  "fame": 5,
+  "name": "Kairi",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "stealth"
+  ],
+  "beats": [
+   "blade",
+   "brawler"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Fast and focused, hits fast and hard.",
+  "weakness": "Doesn't talk, so no one knows the plan.",
+  "move": "Cobra Strike"
+ },
+ {
+  "id": "skullomania",
+  "qid": "Q3962603",
+  "fame": 4,
+  "name": "Skullomania",
+  "from": "Street Fighter",
+  "stats": [
+   3,
+   4,
+   3,
+   3,
+   4
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "blade",
+   "gun"
+  ],
+  "strength": "A suit, a mask, and a bizarre fighting style.",
+  "weakness": "Real name is Mr. Pitiful.",
+  "move": "Skull Dash",
+  "joke": true
+ },
+ {
+  "id": "shadowgeist",
+  "qid": "Q1428086",
+  "fame": 5,
+  "name": "Shadowgeist",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   6,
+   6,
+   5,
+   9
+  ],
+  "tags": [
+   "dark",
+   "psychic",
+   "undead"
+  ],
+  "beats": [
+   "magic",
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "A possessed will of Bison, all anger.",
+  "weakness": "Can't hold a human host for long.",
+  "move": "Soul Lash"
+ },
+ {
+  "id": "vulcano_rosso",
+  "qid": "Q4016627",
+  "fame": 4,
+  "name": "Vulcano Rosso",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   5,
+   7,
+   5,
+   8
+  ],
+  "tags": [
+   "fire",
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "ice",
+   "beast"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "A volcano in a gi, literally on fire.",
+  "weakness": "Burns out quickly if not enraged.",
+  "move": "Magma Fist"
+ },
+ {
+  "id": "balrog",
+  "qid": "Q2479366",
+  "fame": 10,
+  "name": "Balrog",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   6,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny",
+   "gun"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Heavyweight boxer, nothing but punches.",
+  "weakness": "Does it for money, and rarely gets paid.",
+  "move": "Dash Straight"
+ },
+ {
+  "id": "blanka",
+  "qid": "Q2300110",
+  "fame": 13,
+  "name": "Blanka",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   8,
+   6,
+   6,
+   7
+  ],
+  "tags": [
+   "electric",
+   "beast",
+   "brawler"
+  ],
+  "beats": [
+   "tech",
+   "robot"
+  ],
+  "weak": [
+   "blade",
+   "water"
+  ],
+  "strength": "Rolls, bites, and shocks any attacker.",
+  "weakness": "Spends meals in the Amazon, hates cities.",
+  "move": "Electric Thunder"
+ }
+]

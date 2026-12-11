@@ -1,0 +1,710 @@
+[
+ {
+  "id": "nahida",
+  "qid": "Q115232300",
+  "fame": 8,
+  "name": "Nahida",
+  "from": "Genshin Impact",
+  "stats": [
+   5,
+   6,
+   5,
+   8,
+   9
+  ],
+  "tags": [
+   "psychic",
+   "magic"
+  ],
+  "beats": [
+   "tech",
+   "robot",
+   "psychic"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Dendro Archon who can enter your head.",
+  "weakness": "Child-sized, so every hit counts.",
+  "move": "Illusory Heart"
+ },
+ {
+  "id": "navia",
+  "qid": "Q136338931",
+  "fame": 2,
+  "name": "Navia",
+  "from": "Genshin Impact",
+  "stats": [
+   8,
+   6,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "gun",
+   "giant"
+  ],
+  "beats": [
+   "beast",
+   "tech"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Heavy umbrella that is also a cannon.",
+  "weakness": "Keeps paying for the party.",
+  "move": "Rosula Shardshot"
+ },
+ {
+  "id": "neuvillette",
+  "qid": "Q123488014",
+  "fame": 6,
+  "name": "Neuvillette",
+  "from": "Genshin Impact",
+  "stats": [
+   8,
+   6,
+   8,
+   8,
+   10
+  ],
+  "tags": [
+   "water",
+   "beast",
+   "godlike"
+  ],
+  "beats": [
+   "fire",
+   "dark"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Chief Justice, sentences you to a flood.",
+  "weakness": "Cannot swallow a drop of the wrong water.",
+  "move": "Tidal Verdict"
+ },
+ {
+  "id": "nicole",
+  "qid": "Q141691796",
+  "fame": 1,
+  "name": "Nicole",
+  "from": "Genshin Impact",
+  "stats": [
+   4,
+   6,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "tech",
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "New face, new gear, a little hesitant.",
+  "weakness": "Barely out of the tutorial.",
+  "move": "First Spark"
+ },
+ {
+  "id": "ningguang",
+  "qid": "Q111180134",
+  "fame": 3,
+  "name": "Ningguang",
+  "from": "Genshin Impact",
+  "stats": [
+   7,
+   4,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "ranged"
+  ],
+  "beats": [
+   "tiny",
+   "flying"
+  ],
+  "weak": [
+   "stealth",
+   "speedster"
+  ],
+  "strength": "Tycoon who floats a jade palace overhead.",
+  "weakness": "Spends gold faster than she earns.",
+  "move": "Starshatter"
+ },
+ {
+  "id": "paimon",
+  "qid": "Q115320828",
+  "fame": 9,
+  "name": "Paimon",
+  "from": "Genshin Impact",
+  "stats": [
+   1,
+   5,
+   3,
+   3,
+   3
+  ],
+  "tags": [
+   "tiny",
+   "flying"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Emergency food, and a guide who never stops.",
+  "weakness": "Emergency food.",
+  "move": "Emergency Food Rant",
+  "joke": true
+ },
+ {
+  "id": "raiden_shogun",
+  "qid": "Q111655115",
+  "fame": 9,
+  "name": "Raiden Shogun",
+  "from": "Genshin Impact",
+  "stats": [
+   9,
+   7,
+   7,
+   8,
+   9
+  ],
+  "tags": [
+   "electric",
+   "blade",
+   "godlike"
+  ],
+  "beats": [
+   "fire",
+   "blade"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "A shogun who can hold eternity in a sword.",
+  "weakness": "Had her puppet do her job for centuries.",
+  "move": "Musou Isshin"
+ },
+ {
+  "id": "razor",
+  "qid": "Q136304882",
+  "fame": 2,
+  "name": "Razor",
+  "from": "Genshin Impact",
+  "stats": [
+   8,
+   8,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "electric",
+   "beast",
+   "brawler"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Raised by wolves, hits like one.",
+  "weakness": "Raised by wolves, not by anyone with manners.",
+  "move": "Lightning Fang"
+ },
+ {
+  "id": "rerir",
+  "qid": "Q141691278",
+  "fame": 1,
+  "name": "Rerir",
+  "from": "Genshin Impact",
+  "stats": [
+   7,
+   5,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "beast",
+   "ice"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Wolf with a long memory and a bad temper.",
+  "weakness": "Has not been seen in the game for long.",
+  "move": "Frost Howl"
+ },
+ {
+  "id": "ronova",
+  "qid": "Q141678574",
+  "fame": 1,
+  "name": "Ronova",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "magic",
+   "dark"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Brand new, with an agenda.",
+  "weakness": "Nobody has finished her quest yet.",
+  "move": "Dark Edict"
+ },
+ {
+  "id": "sandrone",
+  "qid": "Q140558904",
+  "fame": 2,
+  "name": "Sandrone",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   6,
+   6,
+   9,
+   8
+  ],
+  "tags": [
+   "tech",
+   "robot",
+   "psychic"
+  ],
+  "beats": [
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Marionette, who builds the puppets.",
+  "weakness": "Her best puppet is also the least reliable.",
+  "move": "Puppet Strings"
+ },
+ {
+  "id": "kokomi",
+  "qid": "Q119998675",
+  "fame": 3,
+  "name": "Sangonomiya Kokomi",
+  "from": "Genshin Impact",
+  "stats": [
+   3,
+   6,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "water",
+   "psychic"
+  ],
+  "beats": [
+   "fire",
+   "beast"
+  ],
+  "weak": [
+   "electric",
+   "brawler"
+  ],
+  "strength": "Divine priestess and the best strategist.",
+  "weakness": "Fights with fish, not with fists.",
+  "move": "Nereid's Ascension"
+ },
+ {
+  "id": "shenhe",
+  "qid": "Q110677319",
+  "fame": 3,
+  "name": "Shenhe",
+  "from": "Genshin Impact",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "ice",
+   "blade"
+  ],
+  "beats": [
+   "fire",
+   "blade"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Cultivated by an adeptus, who is a bit blunt.",
+  "weakness": "Does not understand people. At all.",
+  "move": "Spring Spirit Summoning"
+ },
+ {
+  "id": "tartaglia",
+  "qid": "Q107291847",
+  "fame": 5,
+  "name": "Tartaglia",
+  "from": "Genshin Impact",
+  "stats": [
+   9,
+   8,
+   7,
+   8,
+   8
+  ],
+  "tags": [
+   "water",
+   "blade",
+   "ranged"
+  ],
+  "beats": [
+   "fire",
+   "tech"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Eleven Fatui Harbinger; fights for the thrill.",
+  "weakness": "Loses focus when the duel gets boring.",
+  "move": "Foul Legacy"
+ },
+ {
+  "id": "traveler",
+  "qid": "Q107263864",
+  "fame": 7,
+  "name": "Traveler",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   7,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "blade"
+  ],
+  "beats": [
+   "magic",
+   "ranged"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Wears any element and a sword.",
+  "weakness": "Forever searching for a sibling.",
+  "move": "Elemental Burst"
+ },
+ {
+  "id": "venti",
+  "qid": "Q107263781",
+  "fame": 7,
+  "name": "Venti",
+  "from": "Genshin Impact",
+  "stats": [
+   5,
+   9,
+   4,
+   7,
+   8
+  ],
+  "tags": [
+   "flying",
+   "ranged",
+   "speedster"
+  ],
+  "beats": [
+   "flying",
+   "fire"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Bard of Mondstadt, and of wind and apple wine.",
+  "weakness": "Tipsy, and a poor tank.",
+  "move": "Wind's Grand Ode"
+ },
+ {
+  "id": "vesna",
+  "qid": "Q141624738",
+  "fame": 1,
+  "name": "Vesna",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "New in Snezhnaya, still finding her feet.",
+  "weakness": "Few know much about her yet.",
+  "move": "Spring Thaw"
+ },
+ {
+  "id": "vodyanitsa",
+  "qid": "Q141624746",
+  "fame": 1,
+  "name": "Vodyanitsa",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   6,
+   7,
+   6,
+   7
+  ],
+  "tags": [
+   "water",
+   "magic"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Water spirit with a long, cold memory.",
+  "weakness": "Her story has barely begun.",
+  "move": "Drowned Song"
+ },
+ {
+  "id": "wanderer",
+  "qid": "Q115617669",
+  "fame": 3,
+  "name": "Wanderer",
+  "from": "Genshin Impact",
+  "stats": [
+   7,
+   9,
+   4,
+   8,
+   7
+  ],
+  "tags": [
+   "flying",
+   "magic",
+   "speedster"
+  ],
+  "beats": [
+   "flying",
+   "ranged"
+  ],
+  "weak": [
+   "fire",
+   "brawler"
+  ],
+  "strength": "Floats like a hat and cuts like a storm.",
+  "weakness": "Used to be called Scaramouche, and still sulks.",
+  "move": "Hanega: Song of the Wind"
+ },
+ {
+  "id": "wriothesley",
+  "qid": "Q126722163",
+  "fame": 5,
+  "name": "Wriothesley",
+  "from": "Genshin Impact",
+  "stats": [
+   9,
+   6,
+   8,
+   8,
+   7
+  ],
+  "tags": [
+   "ice",
+   "brawler"
+  ],
+  "beats": [
+   "fire",
+   "gun"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Warden of Fortress Meropide, with a mean left hook.",
+  "weakness": "Cannot cook; cannot rest.",
+  "move": "Rebuke: Vaulting Fist"
+ },
+ {
+  "id": "xiao",
+  "qid": "Q107263982",
+  "fame": 4,
+  "name": "Xiao",
+  "from": "Genshin Impact",
+  "stats": [
+   9,
+   9,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "flying",
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "flying",
+   "beast"
+  ],
+  "weak": [
+   "holy",
+   "ranged"
+  ],
+  "strength": "Last yaksha, with a spear and a sweet tooth.",
+  "weakness": "Karmic debt eats his health.",
+  "move": "Bane of All Evil"
+ },
+ {
+  "id": "yae_miko",
+  "qid": "Q111631165",
+  "fame": 5,
+  "name": "Yae Miko",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   6,
+   5,
+   8,
+   9
+  ],
+  "tags": [
+   "electric",
+   "magic",
+   "beast"
+  ],
+  "beats": [
+   "tech",
+   "psychic"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Kitsune priestess who runs the publishing house.",
+  "weakness": "Teases everyone, trusts nobody.",
+  "move": "Great Secret Art"
+ },
+ {
+  "id": "yelan",
+  "qid": "Q117195714",
+  "fame": 3,
+  "name": "Yelan",
+  "from": "Genshin Impact",
+  "stats": [
+   7,
+   8,
+   5,
+   9,
+   7
+  ],
+  "tags": [
+   "water",
+   "ranged",
+   "stealth"
+  ],
+  "beats": [
+   "psychic",
+   "gun"
+  ],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "Spymaster, rope-bow, and a very straight face.",
+  "weakness": "Doesn't get paid enough.",
+  "move": "Lingering Lifeline"
+ },
+ {
+  "id": "yoimiya",
+  "qid": "Q113493715",
+  "fame": 4,
+  "name": "Yoimiya",
+  "from": "Genshin Impact",
+  "stats": [
+   7,
+   7,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "fire",
+   "ranged"
+  ],
+  "beats": [
+   "ice",
+   "beast"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Naganohara fireworks, expertly lit.",
+  "weakness": "Fireworks are a bad umbrella.",
+  "move": "Niwabi Enshou"
+ },
+ {
+  "id": "yun_jin",
+  "qid": "Q110653384",
+  "fame": 5,
+  "name": "Yun Jin",
+  "from": "Genshin Impact",
+  "stats": [
+   5,
+   6,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "tiny",
+   "blade"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Opera singer, polearm spinner.",
+  "weakness": "Better on stage than on the front.",
+  "move": "Opening Flourish"
+ }
+]

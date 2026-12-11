@@ -1,0 +1,691 @@
+[
+ {
+  "id": "moogle",
+  "qid": "Q2479291",
+  "fame": 10,
+  "name": "Moogle",
+  "from": "Final Fantasy",
+  "stats": [
+   3,
+   7,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "flying",
+   "tiny"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Kupo. Nobody checks the pom-pom for a trap.",
+  "weakness": "The main attack is a pom-pom.",
+  "move": "Pom-Pom Bonk"
+ },
+ {
+  "id": "oerba_dia_vanille",
+  "qid": "Q72223357",
+  "fame": 2,
+  "name": "Oerba Dia Vanille",
+  "from": "Final Fantasy XIII",
+  "stats": [
+   5,
+   7,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "magic",
+   "ranged"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Cheerful, with a summon the size of a skyscraper.",
+  "weakness": "Hides a secret behind that grin.",
+  "move": "Hecatoncheir"
+ },
+ {
+  "id": "oerba_yun_fang",
+  "qid": "Q67088427",
+  "fame": 1,
+  "name": "Oerba Yun Fang",
+  "from": "Final Fantasy XIII",
+  "stats": [
+   8,
+   7,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "giant",
+   "beast"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Lancer with an accent and a grudge.",
+  "weakness": "Her whole motive is a bad bargain.",
+  "move": "Highwind"
+ },
+ {
+  "id": "prompto_argentum",
+  "qid": "Q99348767",
+  "fame": 2,
+  "name": "Prompto Argentum",
+  "from": "Final Fantasy XV",
+  "stats": [
+   4,
+   6,
+   4,
+   7,
+   5
+  ],
+  "tags": [
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "flying"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Takes a selfie, then shoots whoever photobombs.",
+  "weakness": "Photobombed by a villain's army.",
+  "move": "Triple Shot"
+ },
+ {
+  "id": "quina_quen",
+  "qid": "Q3927856",
+  "fame": 2,
+  "name": "Quina Quen",
+  "from": "Final Fantasy IX",
+  "stats": [
+   5,
+   3,
+   6,
+   5,
+   8
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Eats the monster to learn the spell.",
+  "weakness": "Slow, hungry, and easily lured by frogs.",
+  "move": "White Wind"
+ },
+ {
+  "id": "rinoa_heartilly",
+  "qid": "Q1134269",
+  "fame": 6,
+  "name": "Rinoa Heartilly",
+  "from": "Final Fantasy VIII",
+  "stats": [
+   4,
+   6,
+   4,
+   6,
+   7
+  ],
+  "tags": [
+   "magic",
+   "ranged"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "giant",
+   "brawler"
+  ],
+  "strength": "Her dog Angelo does half the fighting.",
+  "weakness": "Spends most of the game as a damsel in a coma.",
+  "move": "Angelo Rush"
+ },
+ {
+  "id": "selphie_tilmitt",
+  "qid": "Q10746495",
+  "fame": 4,
+  "name": "Selphie Tilmitt",
+  "from": "Final Fantasy VIII",
+  "stats": [
+   4,
+   7,
+   4,
+   6,
+   7
+  ],
+  "tags": [
+   "magic",
+   "speedster"
+  ],
+  "beats": [
+   "flying"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A nunchaku, a slot machine, and a cheerful scream.",
+  "weakness": "Her limit break is a roulette wheel.",
+  "move": "Slot"
+ },
+ {
+  "id": "squall_leonhart",
+  "qid": "Q2607464",
+  "fame": 12,
+  "name": "Squall Leonhart",
+  "from": "Final Fantasy VIII",
+  "stats": [
+   8,
+   7,
+   7,
+   9,
+   7
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "brawler",
+   "beast"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A gunblade, a scar, and an expensive haircut.",
+  "weakness": "Whatever. Says it before the final boss.",
+  "move": "Renzokuken"
+ },
+ {
+  "id": "tidus",
+  "qid": "Q2349646",
+  "fame": 10,
+  "name": "Tidus",
+  "from": "Final Fantasy X",
+  "stats": [
+   6,
+   9,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "water",
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "giant",
+   "fire"
+  ],
+  "weak": [
+   "electric",
+   "magic"
+  ],
+  "strength": "Fastest blitzer in Spira, and he'll tell you.",
+  "weakness": "Laughs it off, then weeps in the ending.",
+  "move": "Blitz Ace"
+ },
+ {
+  "id": "vincent_valentine",
+  "qid": "Q2349973",
+  "fame": 12,
+  "name": "Vincent Valentine",
+  "from": "Final Fantasy VII",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "gun",
+   "dark",
+   "undead"
+  ],
+  "beats": [
+   "undead",
+   "beast"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Shoots like a gentleman, sleeps in a coffin.",
+  "weakness": "Broods over everything, including the end of the world.",
+  "move": "Galian Beast"
+ },
+ {
+  "id": "vivi_ornitier",
+  "qid": "Q3538165",
+  "fame": 6,
+  "name": "Vivi Ornitier",
+  "from": "Final Fantasy IX",
+  "stats": [
+   3,
+   4,
+   3,
+   6,
+   10
+  ],
+  "tags": [
+   "magic",
+   "fire"
+  ],
+  "beats": [
+   "undead",
+   "ice"
+  ],
+  "weak": [
+   "brawler",
+   "speedster"
+  ],
+  "strength": "A tiny black mage with a very big Flare.",
+  "weakness": "Has a very short expiration date.",
+  "move": "Flare"
+ },
+ {
+  "id": "yuffie_kisaragi",
+  "qid": "Q4199411",
+  "fame": 10,
+  "name": "Yuffie Kisaragi",
+  "from": "Final Fantasy VII",
+  "stats": [
+   6,
+   9,
+   4,
+   7,
+   5
+  ],
+  "tags": [
+   "stealth",
+   "speedster"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Steals your materia and doesn't say sorry.",
+  "weakness": "Gets motion sick on every vehicle.",
+  "move": "All Creation"
+ },
+ {
+  "id": "yuna",
+  "qid": "Q1334722",
+  "fame": 10,
+  "name": "Yuna",
+  "from": "Final Fantasy X",
+  "stats": [
+   4,
+   6,
+   5,
+   7,
+   10
+  ],
+  "tags": [
+   "magic",
+   "holy"
+  ],
+  "beats": [
+   "undead",
+   "dark"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "A summoner with a whole pantheon on call.",
+  "weakness": "She will sacrifice herself, mid-ceremony.",
+  "move": "Valefor"
+ },
+ {
+  "id": "zack_fair",
+  "qid": "Q282800",
+  "fame": 12,
+  "name": "Zack Fair",
+  "from": "Final Fantasy VII",
+  "stats": [
+   8,
+   7,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "giant",
+   "gun"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "SOLDIER First Class with a hero's whole heart.",
+  "weakness": "His ending is a bad bullet-hurdle.",
+  "move": "Dauntless"
+ },
+ {
+  "id": "zidane_tribal",
+  "qid": "Q1424180",
+  "fame": 7,
+  "name": "Zidane Tribal",
+  "from": "Final Fantasy IX",
+  "stats": [
+   6,
+   9,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth",
+   "speedster"
+  ],
+  "beats": [
+   "giant",
+   "magic"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "A thief, a flirt, and an expert pickpocket.",
+  "weakness": "Flirts through boss fights.",
+  "move": "Grand Lethal"
+ },
+ {
+  "id": "cyan_garamonde",
+  "qid": "Q125535132",
+  "fame": 1,
+  "name": "Cyan Garamonde",
+  "from": "Final Fantasy VI",
+  "stats": [
+   8,
+   4,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A samurai who slashes once the bar fills.",
+  "weakness": "The bushido bar fills only on a long, long wait.",
+  "move": "Bushido Cleave"
+ },
+ {
+  "id": "edgar_figaro",
+  "qid": "Q11681264",
+  "fame": 2,
+  "name": "Edgar Figaro",
+  "from": "Final Fantasy VI",
+  "stats": [
+   5,
+   6,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "tech",
+   "blade"
+  ],
+  "beats": [
+   "robot",
+   "beast"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "A king with a chainsaw and a flirting habit.",
+  "weakness": "Flips a coin to decide who gets rescued.",
+  "move": "Chainsaw"
+ },
+ {
+  "id": "gau",
+  "qid": "Q11682054",
+  "fame": 1,
+  "name": "Gau",
+  "from": "Final Fantasy VI",
+  "stats": [
+   7,
+   8,
+   5,
+   4,
+   7
+  ],
+  "tags": [
+   "beast",
+   "brawler"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Wild child who copies every monster move he hears.",
+  "weakness": "Cannot be controlled, as the name Rage implies.",
+  "move": "Rage"
+ },
+ {
+  "id": "kefka_palazzo",
+  "qid": "Q2397400",
+  "fame": 6,
+  "name": "Kefka Palazzo",
+  "from": "Final Fantasy VI",
+  "stats": [
+   7,
+   6,
+   6,
+   7,
+   10
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "godlike"
+  ],
+  "beats": [
+   "magic",
+   "holy"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "A clown who became a god and dropped the world.",
+  "weakness": "Giggles at his own sabotage.",
+  "move": "Light of Judgment"
+ },
+ {
+  "id": "leo_christophe",
+  "qid": "Q125743874",
+  "fame": 1,
+  "name": "Leo Christophe",
+  "from": "Final Fantasy VI",
+  "stats": [
+   8,
+   5,
+   8,
+   8,
+   6
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "brawler",
+   "gun"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A general whose shock comes down like a hammer.",
+  "weakness": "Loyal to an empire that does not deserve it.",
+  "move": "Shock"
+ },
+ {
+  "id": "relm_arrowny",
+  "qid": "Q12508386",
+  "fame": 3,
+  "name": "Relm Arrowny",
+  "from": "Final Fantasy VI",
+  "stats": [
+   3,
+   6,
+   3,
+   6,
+   7
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Sketches your best move and uses it.",
+  "weakness": "A teenager with a temper and an easel.",
+  "move": "Sketch"
+ },
+ {
+  "id": "sabin_figaro",
+  "qid": "Q142106575",
+  "fame": 1,
+  "name": "Sabin Figaro",
+  "from": "Final Fantasy VI",
+  "stats": [
+   8,
+   6,
+   7,
+   7,
+   8
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "beast",
+   "giant",
+   "robot"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Suplexed a train. A whole train.",
+  "weakness": "Input errors on every Blitz command.",
+  "move": "Phantom Train Suplex"
+ },
+ {
+  "id": "setzer_gabbiani",
+  "qid": "Q11703779",
+  "fame": 5,
+  "name": "Setzer Gabbiani",
+  "from": "Final Fantasy VI",
+  "stats": [
+   5,
+   6,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "ranged",
+   "tech"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Gambles with fate and an airship.",
+  "weakness": "Bets everything on one spin.",
+  "move": "Slots"
+ },
+ {
+  "id": "strago_magus",
+  "qid": "Q125643527",
+  "fame": 1,
+  "name": "Strago Magus",
+  "from": "Final Fantasy VI",
+  "stats": [
+   3,
+   3,
+   4,
+   6,
+   9
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Learns every monster move and lectures about them.",
+  "weakness": "Gets old-man quips at every inn.",
+  "move": "Lore"
+ },
+ {
+  "id": "terra_branford",
+  "qid": "Q11704342",
+  "fame": 7,
+  "name": "Terra Branford",
+  "from": "Final Fantasy VI",
+  "stats": [
+   5,
+   6,
+   6,
+   8,
+   10
+  ],
+  "tags": [
+   "magic",
+   "fire"
+  ],
+  "beats": [
+   "undead",
+   "ice"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Half-esper whose trance lights up the screen.",
+  "weakness": "Spends half the story not believing herself.",
+  "move": "Esper Trance"
+ }
+]

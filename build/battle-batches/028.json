@@ -1,0 +1,621 @@
+[
+{
+"id": "zhongli",
+"qid": "Q107287615",
+"fame": 7,
+"name": "Zhongli",
+"from": "Genshin Impact",
+"stats": [
+8,
+5,
+10,
+8,
+9
+],
+"tags": [
+"godlike",
+"magic",
+"giant"
+],
+"beats": [
+"blade",
+"brawler",
+"beast"
+],
+"weak": [
+"water"
+],
+"strength": "Rock god who forgets his wallet.",
+"weakness": "Forgot his wallet. Again.",
+"move": "Planet Befall"
+},
+{
+"id": "zibai",
+"qid": "Q139596378",
+"fame": 2,
+"name": "Zibai",
+"from": "Genshin Impact",
+"stats": [
+6,
+6,
+6,
+6,
+6
+],
+"tags": [
+"magic"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"dark"
+],
+"strength": "Fresh arrival with an unknown agenda.",
+"weakness": "Almost nothing about him is known yet.",
+"move": "Opening Move"
+},
+{
+"id": "flandre_scarlet",
+"qid": "Q41561041",
+"fame": 4,
+"name": "Flandre Scarlet",
+"from": "Touhou Project",
+"stats": [
+9,
+8,
+6,
+5,
+10
+],
+"tags": [
+"dark",
+"flying",
+"undead"
+],
+"beats": [
+"giant",
+"brawler"
+],
+"weak": [
+"water",
+"holy"
+],
+"strength": "Destroys anything she squeezes in her hand.",
+"weakness": "Locked in a basement for 495 years.",
+"move": "Forbidden Barrage"
+},
+{
+"id": "lily_white",
+"qid": "Q118464638",
+"fame": 1,
+"name": "Lily White",
+"from": "Touhou Project",
+"stats": [
+1,
+5,
+2,
+4,
+4
+],
+"tags": [
+"flying",
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler",
+"fire"
+],
+"strength": "Announces spring, loudly.",
+"weakness": "Only fights in spring.",
+"move": "Spring Herald",
+"joke": true
+},
+{
+"id": "marisa_kirisame",
+"qid": "Q3293703",
+"fame": 6,
+"name": "Marisa Kirisame",
+"from": "Touhou Project",
+"stats": [
+8,
+8,
+5,
+7,
+10
+],
+"tags": [
+"magic",
+"flying",
+"ranged"
+],
+"beats": [
+"tech",
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "Ordinary magician. Will steal your books.",
+"weakness": "Mini-hakkero needs recharge.",
+"move": "Master Spark"
+},
+{
+"id": "reimu_hakurei",
+"qid": "Q851352",
+"fame": 8,
+"name": "Reimu Hakurei",
+"from": "Touhou Project",
+"stats": [
+7,
+8,
+6,
+8,
+9
+],
+"tags": [
+"magic",
+"holy",
+"flying"
+],
+"beats": [
+"dark",
+"undead",
+"psychic"
+],
+"weak": [
+"brawler"
+],
+"strength": "Shrine maiden who exterminates all problems.",
+"weakness": "Never gets offerings, and it shows.",
+"move": "Fantasy Seal"
+},
+{
+"id": "remilia_scarlet",
+"qid": "Q41560979",
+"fame": 4,
+"name": "Remilia Scarlet",
+"from": "Touhou Project",
+"stats": [
+9,
+8,
+7,
+7,
+9
+],
+"tags": [
+"dark",
+"undead",
+"flying"
+],
+"beats": [
+"beast",
+"brawler"
+],
+"weak": [
+"holy",
+"water"
+],
+"strength": "Scarlet Devil who controls fate.",
+"weakness": "Shrinks in sunlight and in rain.",
+"move": "Scarlet Gungnir"
+},
+{
+"id": "yuyuko_saigyouji",
+"qid": "Q52621416",
+"fame": 5,
+"name": "Yuyuko Saigyouji",
+"from": "Touhou Project",
+"stats": [
+6,
+5,
+6,
+6,
+10
+],
+"tags": [
+"undead",
+"dark",
+"magic"
+],
+"beats": [
+"undead",
+"brawler"
+],
+"weak": [
+"holy"
+],
+"strength": "Ghost princess, whose touch means death.",
+"weakness": "Always thinking about dessert.",
+"move": "Death by Butterfly"
+},
+{
+"id": "jin_sakai",
+"qid": "Q133501060",
+"fame": 1,
+"name": "Jin Sakai",
+"from": "Ghost of Tsushima",
+"stats": [
+8,
+7,
+7,
+9,
+7
+],
+"tags": [
+"blade",
+"stealth"
+],
+"beats": [
+"blade",
+"gun",
+"brawler"
+],
+"weak": [
+"ranged"
+],
+"strength": "Samurai who is proud, or a ghost.",
+"weakness": "Honor gets in the way of the knife.",
+"move": "Ghost Stance"
+},
+{
+"id": "missile",
+"qid": "Q6878248",
+"fame": 2,
+"name": "Missile",
+"from": "Ghost Trick: Phantom Detective",
+"stats": [
+4,
+6,
+4,
+6,
+6
+],
+"tags": [
+"tiny",
+"beast"
+],
+"beats": [
+"undead"
+],
+"weak": [
+"brawler"
+],
+"strength": "Pomeranian who is smarter than the cops.",
+"weakness": "Pomeranian.",
+"move": "Bark"
+},
+{
+"id": "sissel",
+"qid": "Q7530932",
+"fame": 2,
+"name": "Sissel",
+"from": "Ghost Trick: Phantom Detective",
+"stats": [
+4,
+7,
+3,
+8,
+9
+],
+"tags": [
+"undead",
+"psychic"
+],
+"beats": [
+"tech",
+"robot"
+],
+"weak": [
+"holy"
+],
+"strength": "A ghost who rewinds death.",
+"weakness": "Cannot remember who he is.",
+"move": "Possess Object"
+},
+{
+"id": "arthur",
+"qid": "Q16154325",
+"fame": 2,
+"name": "Arthur",
+"from": "Ghosts 'n Goblins",
+"stats": [
+7,
+5,
+3,
+6,
+5
+],
+"tags": [
+"blade",
+"ranged"
+],
+"beats": [
+"undead",
+"beast"
+],
+"weak": [
+"magic",
+"flying"
+],
+"strength": "Throws lances in his underwear.",
+"weakness": "Two hits, then boxers.",
+"move": "Lance Throw"
+},
+{
+"id": "red_arremer",
+"qid": "Q3072823",
+"fame": 2,
+"name": "Red Arremer",
+"from": "Ghosts 'n Goblins",
+"stats": [
+7,
+8,
+5,
+6,
+6
+],
+"tags": [
+"dark",
+"flying",
+"beast"
+],
+"beats": [
+"blade"
+],
+"weak": [
+"holy",
+"ranged"
+],
+"strength": "Winged demon who flies at your head.",
+"weakness": "Keeps swooping in for the same hit.",
+"move": "Dive Strike"
+},
+{
+"id": "setsu",
+"qid": "Q124425079",
+"fame": 1,
+"name": "Setsu",
+"from": "Gnosia",
+"stats": [
+4,
+6,
+5,
+8,
+7
+],
+"tags": [
+"psychic",
+"stealth"
+],
+"beats": [
+"psychic"
+],
+"weak": [
+"brawler"
+],
+"strength": "Calm and quiet, and knows who lies.",
+"weakness": "Does not do well in the open.",
+"move": "Voting Vote"
+},
+{
+"id": "elegg",
+"qid": "Q139907735",
+"fame": 3,
+"name": "Elegg",
+"from": "Goddess of Victory: Nikke",
+"stats": [
+8,
+6,
+6,
+7,
+7
+],
+"tags": [
+"gun",
+"tech"
+],
+"beats": [
+"robot",
+"beast"
+],
+"weak": [
+"stealth"
+],
+"strength": "Sniper squad leader with a big gun.",
+"weakness": "Overconfidence is a poor armor.",
+"move": "Heavy Barrage"
+},
+{
+"id": "claude_gta3",
+"qid": "Q14805400",
+"fame": 19,
+"name": "Claude",
+"from": "Grand Theft Auto III",
+"stats": [
+6,
+6,
+6,
+7,
+5
+],
+"tags": [
+"gun"
+],
+"beats": [
+"tech",
+"brawler"
+],
+"weak": [
+"psychic",
+"giant"
+],
+"strength": "Mute protagonist, still loaded.",
+"weakness": "Never says a word to his own defense.",
+"move": "Silent Getaway"
+},
+{
+"id": "leon_mcaffrey",
+"qid": "Q65295362",
+"fame": 2,
+"name": "Leon McAffrey",
+"from": "Grand Theft Auto III",
+"stats": [
+5,
+5,
+5,
+6,
+5
+],
+"tags": [
+"gun"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"giant",
+"ranged"
+],
+"strength": "Mafia, with a gun and a grudge.",
+"weakness": "Betrays almost on schedule.",
+"move": "Mob Hit"
+},
+{
+"id": "ma_cipriani",
+"qid": "Q62555032",
+"fame": 2,
+"name": "Ma Cipriani",
+"from": "Grand Theft Auto III",
+"stats": [
+4,
+3,
+5,
+5,
+7
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun",
+"brawler"
+],
+"strength": "Her sons will take care of it.",
+"weakness": "Her sons are the ones fighting.",
+"move": "Mama's Boys"
+},
+{
+"id": "maria_latore",
+"qid": "Q62555369",
+"fame": 2,
+"name": "Maria Latore",
+"from": "Grand Theft Auto III",
+"stats": [
+4,
+5,
+4,
+6,
+5
+],
+"tags": [
+"gun"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"giant"
+],
+"strength": "Hits the right nerve at the wrong time.",
+"weakness": "Loves a dangerous man.",
+"move": "Cold Shoulder"
+},
+{
+"id": "toni_cipriani",
+"qid": "Q2735936",
+"fame": 10,
+"name": "Toni Cipriani",
+"from": "Grand Theft Auto III",
+"stats": [
+6,
+6,
+6,
+6,
+6
+],
+"tags": [
+"gun",
+"brawler"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"giant",
+"ranged"
+],
+"strength": "Mama's boy with a sawed-off.",
+"weakness": "His mother is the boss.",
+"move": "Mama's Orders"
+},
+{
+"id": "huang_lee",
+"qid": "Q3141834",
+"fame": 4,
+"name": "Huang Lee",
+"from": "Grand Theft Auto IV",
+"stats": [
+6,
+6,
+6,
+7,
+6
+],
+"tags": [
+"blade",
+"gun"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"ranged"
+],
+"strength": "Triad heir with a revenge plan.",
+"weakness": "Trusts the wrong cousin.",
+"move": "Triad Strike"
+},
+{
+"id": "johnny_klebitz",
+"qid": "Q3182928",
+"fame": 5,
+"name": "Johnny Klebitz",
+"from": "Grand Theft Auto IV",
+"stats": [
+7,
+6,
+7,
+6,
+5
+],
+"tags": [
+"gun",
+"brawler"
+],
+"beats": [
+"tech",
+"beast"
+],
+"weak": [
+"ranged"
+],
+"strength": "Biker with a chopper and a creed.",
+"weakness": "His club is falling apart around him.",
+"move": "Lost Biker Rush"
+}
+]

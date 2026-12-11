@@ -1,0 +1,526 @@
+[
+{
+"id": "big_man",
+"qid": "Q113826549",
+"fame": 2,
+"name": "Big Man",
+"from": "Splatoon",
+"stats": [
+6,
+4,
+7,
+5,
+6
+],
+"tags": [
+"water",
+"giant"
+],
+"beats": [
+"fire"
+],
+"weak": [
+"electric"
+],
+"strength": "A manta ray with the DJ booth to match.",
+"weakness": "Cannot dodge the beat.",
+"move": "Manta Mash"
+},
+{
+"id": "frye",
+"qid": "Q121177290",
+"fame": 2,
+"name": "Frye",
+"from": "Splatoon",
+"stats": [
+5,
+7,
+4,
+7,
+6
+],
+"tags": [
+"water",
+"beast",
+"ranged"
+],
+"beats": [
+"fire"
+],
+"weak": [
+"electric"
+],
+"strength": "An eel with a squid-sized attitude.",
+"weakness": "Slippery, and slightly too proud.",
+"move": "Eel Shock"
+},
+{
+"id": "shiver",
+"qid": "Q126079232",
+"fame": 2,
+"name": "Shiver",
+"from": "Splatoon",
+"stats": [
+5,
+6,
+5,
+6,
+6
+],
+"tags": [
+"water",
+"beast"
+],
+"beats": [
+"fire",
+"tiny"
+],
+"weak": [
+"electric"
+],
+"strength": "A shark who prefers a party to a fight.",
+"weakness": "Chills out when a fight needs heat.",
+"move": "Shark Bite"
+},
+{
+"id": "ripto",
+"qid": "Q3936387",
+"fame": 3,
+"name": "Ripto",
+"from": "Spyro",
+"stats": [
+5,
+5,
+4,
+5,
+8
+],
+"tags": [
+"magic",
+"tiny"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"brawler",
+"fire"
+],
+"strength": "A tiny wizard with a very big grudge.",
+"weakness": "Mistakes shouting for strategy.",
+"move": "Magic Staff Blast"
+},
+{
+"id": "andrew_oikonny",
+"qid": "Q20948918",
+"fame": 1,
+"name": "Andrew Oikonny",
+"from": "Star Fox",
+"stats": [
+4,
+5,
+4,
+5,
+6
+],
+"tags": [
+"flying"
+],
+"beats": [],
+"weak": [
+"speedster",
+"gun"
+],
+"strength": "Andross's nephew, and his biggest fan.",
+"weakness": "A nephew, not a warrior.",
+"move": "Dive Bomb"
+},
+{
+"id": "andross",
+"qid": "Q3271686",
+"fame": 5,
+"name": "Andross",
+"from": "Star Fox",
+"stats": [
+8,
+3,
+6,
+7,
+9
+],
+"tags": [
+"giant",
+"psychic",
+"tech"
+],
+"beats": [
+"robot",
+"flying"
+],
+"weak": [
+"gun",
+"speedster"
+],
+"strength": "A giant floating head with a grudge.",
+"weakness": "Famous for dying to a barrel roll.",
+"move": "Mad Face Strike"
+},
+{
+"id": "beltino_toad",
+"qid": "Q21009638",
+"fame": 1,
+"name": "Beltino Toad",
+"from": "Star Fox",
+"stats": [
+6,
+5,
+4,
+8,
+8
+],
+"tags": [
+"tech"
+],
+"beats": [],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Slippy's father, a scientist with a spanner.",
+"weakness": "Prefers inventions to impact.",
+"move": "Gadget Surprise"
+},
+{
+"id": "falco_lombardi",
+"qid": "Q2293269",
+"fame": 12,
+"name": "Falco Lombardi",
+"from": "Star Fox",
+"stats": [
+6,
+8,
+5,
+8,
+6
+],
+"tags": [
+"gun",
+"flying",
+"speedster"
+],
+"beats": [
+"robot",
+"flying"
+],
+"weak": [
+"giant"
+],
+"strength": "Rival with a blaster and an ego to match.",
+"weakness": "Cannot take a compliment, or an insult.",
+"move": "Falco Phantasm"
+},
+{
+"id": "general_pepper",
+"qid": "Q20949674",
+"fame": 1,
+"name": "General Pepper",
+"from": "Star Fox",
+"stats": [
+4,
+3,
+5,
+7,
+5
+],
+"tags": [
+"gun"
+],
+"beats": [],
+"weak": [
+"stealth",
+"brawler"
+],
+"strength": "A general who sends other people to fight.",
+"weakness": "Orders from a chair.",
+"move": "Command Strike"
+},
+{
+"id": "james_mccloud",
+"qid": "Q3222748",
+"fame": 4,
+"name": "James McCloud",
+"from": "Star Fox",
+"stats": [
+7,
+7,
+6,
+8,
+6
+],
+"tags": [
+"gun",
+"flying"
+],
+"beats": [
+"robot",
+"flying"
+],
+"weak": [
+"psychic"
+],
+"strength": "The original Star Fox, and the better pilot.",
+"weakness": "Gone before he could prove it.",
+"move": "Barrel Roll Strike"
+},
+{
+"id": "krystal",
+"qid": "Q2663645",
+"fame": 4,
+"name": "Krystal",
+"from": "Star Fox",
+"stats": [
+6,
+7,
+5,
+7,
+9
+],
+"tags": [
+"psychic",
+"magic",
+"beast"
+],
+"beats": [
+"robot",
+"dark"
+],
+"weak": [
+"brawler"
+],
+"strength": "A blue fox with a staff and telepathy.",
+"weakness": "Mind reading is a hard sell in a fistfight.",
+"move": "Telepathic Pulse"
+},
+{
+"id": "panther_caroso",
+"qid": "Q14429586",
+"fame": 1,
+"name": "Panther Caroso",
+"from": "Star Fox",
+"stats": [
+6,
+7,
+5,
+7,
+5
+],
+"tags": [
+"beast",
+"blade"
+],
+"beats": [
+"tiny",
+"flying"
+],
+"weak": [
+"gun"
+],
+"strength": "A smooth talker with sharp claws.",
+"weakness": "Fights like he flirts: showy and distracted.",
+"move": "Claw Flourish"
+},
+{
+"id": "peppy_hare",
+"qid": "Q3054224",
+"fame": 6,
+"name": "Peppy Hare",
+"from": "Star Fox",
+"stats": [
+4,
+5,
+4,
+8,
+5
+],
+"tags": [
+"gun",
+"flying"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"giant"
+],
+"strength": "Do a barrel roll!",
+"weakness": "Mostly shouts advice nobody asked for.",
+"move": "Barrel Roll"
+},
+{
+"id": "pigma_dengar",
+"qid": "Q3222756",
+"fame": 6,
+"name": "Pigma Dengar",
+"from": "Star Fox",
+"stats": [
+6,
+4,
+7,
+5,
+5
+],
+"tags": [
+"beast",
+"gun"
+],
+"beats": [],
+"weak": [
+"speedster"
+],
+"strength": "Mercenary pig with a mean streak.",
+"weakness": "Betrays his own team, then loses.",
+"move": "Backstab Blast"
+},
+{
+"id": "rob_64",
+"qid": "Q20972916",
+"fame": 1,
+"name": "ROB 64",
+"from": "Star Fox",
+"stats": [
+4,
+4,
+6,
+6,
+5
+],
+"tags": [
+"robot",
+"tech"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"electric",
+"water"
+],
+"strength": "A helpful robot that follows orders.",
+"weakness": "Orders only, no initiative.",
+"move": "Rocket Launch"
+},
+{
+"id": "slippy_toad",
+"qid": "Q3054222",
+"fame": 6,
+"name": "Slippy Toad",
+"from": "Star Fox",
+"stats": [
+3,
+4,
+4,
+8,
+7
+],
+"tags": [
+"tech",
+"tiny"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Fixes the ship mid-fight; also gets caught.",
+"weakness": "Always needs someone to save him.",
+"move": "Gadget Gambit"
+},
+{
+"id": "wolf_o_donnell",
+"qid": "Q2320215",
+"fame": 8,
+"name": "Wolf O'Donnell",
+"from": "Star Fox",
+"stats": [
+7,
+8,
+6,
+8,
+7
+],
+"tags": [
+"gun",
+"flying",
+"beast"
+],
+"beats": [
+"flying",
+"speedster"
+],
+"weak": [
+"psychic"
+],
+"strength": "Fox's rival, and slightly better at ego.",
+"weakness": "Always one step behind Fox.",
+"move": "Wolfen Strike"
+},
+{
+"id": "general_scales",
+"qid": "Q142360535",
+"fame": 1,
+"name": "General Scales",
+"from": "Star Fox",
+"stats": [
+7,
+5,
+8,
+5,
+5
+],
+"tags": [
+"beast",
+"blade"
+],
+"beats": [
+"tiny",
+"flying"
+],
+"weak": [
+"ranged"
+],
+"strength": "SharpClaw's boss, a very large lizard.",
+"weakness": "Overconfident, overarmored.",
+"move": "Tail Whip"
+},
+{
+"id": "fayt_leingod",
+"qid": "Q11681796",
+"fame": 3,
+"name": "Fayt Leingod",
+"from": "Star Ocean",
+"stats": [
+7,
+7,
+6,
+7,
+8
+],
+"tags": [
+"blade",
+"psychic",
+"tech"
+],
+"beats": [
+"robot",
+"beast"
+],
+"weak": [
+"dark"
+],
+"strength": "A teenager who discovers he is a video game character.",
+"weakness": "Existential crisis mid-fight.",
+"move": "Rune Strike"
+}
+]

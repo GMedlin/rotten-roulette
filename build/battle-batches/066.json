@@ -1,0 +1,518 @@
+[
+ {
+  "id": "alex_tekken",
+  "qid": "Q10746503",
+  "fame": 3,
+  "name": "Alex",
+  "from": "Tekken 2",
+  "stats": [
+   7,
+   4,
+   7,
+   5,
+   4
+  ],
+  "tags": [
+   "beast",
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "gun",
+   "speedster"
+  ],
+  "strength": "A boxing dinosaur. Yes.",
+  "weakness": "Is a dinosaur, in a ring.",
+  "move": "Tail Swipe"
+ },
+ {
+  "id": "angel",
+  "qid": "Q10746896",
+  "fame": 2,
+  "name": "Angel",
+  "from": "Tekken 2",
+  "stats": [
+   6,
+   6,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "holy",
+   "brawler"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Heaven sent a fighter.",
+  "weakness": "Divine on paper, moody in practice.",
+  "move": "Holy Light"
+ },
+ {
+  "id": "devil_jin",
+  "qid": "Q2664991",
+  "fame": 5,
+  "name": "Devil Jin",
+  "from": "Tekken 3",
+  "stats": [
+   8,
+   7,
+   8,
+   8,
+   9
+  ],
+  "tags": [
+   "dark",
+   "brawler",
+   "flying"
+  ],
+  "beats": [
+   "brawler",
+   "magic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Laser eyes and a very bad dad.",
+  "weakness": "Daddy issues, loudly.",
+  "move": "Devil Beam"
+ },
+ {
+  "id": "forest_law",
+  "qid": "Q3748017",
+  "fame": 7,
+  "name": "Forest Law",
+  "from": "Tekken 3",
+  "stats": [
+   7,
+   8,
+   5,
+   8,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Little Dragon kicks, no sequel rights.",
+  "weakness": "Judged against a legend.",
+  "move": "Dragon Kick"
+ },
+ {
+  "id": "ogre",
+  "qid": "Q2536359",
+  "fame": 7,
+  "name": "Ogre",
+  "from": "Tekken 3",
+  "stats": [
+   9,
+   5,
+   9,
+   7,
+   9
+  ],
+  "tags": [
+   "godlike",
+   "dark",
+   "giant",
+   "beast"
+  ],
+  "beats": [
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Ancient fighting god with a soul diet.",
+  "weakness": "Needs three forms to say hello.",
+  "move": "Devouring Wave"
+ },
+ {
+  "id": "panda",
+  "qid": "Q2529937",
+  "fame": 6,
+  "name": "Panda",
+  "from": "Tekken 3",
+  "stats": [
+   5,
+   4,
+   7,
+   5,
+   3
+  ],
+  "tags": [
+   "beast",
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "gun"
+  ],
+  "strength": "A bodyguard with a lot of bear.",
+  "weakness": "Snacks on bamboo mid-fight.",
+  "move": "Bamboo Smash"
+ },
+ {
+  "id": "lars_alexandersson",
+  "qid": "Q2737453",
+  "fame": 11,
+  "name": "Lars Alexandersson",
+  "from": "Tekken 3D: Prime Edition",
+  "stats": [
+   7,
+   8,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "electric",
+   "brawler"
+  ],
+  "beats": [
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Lightning fists and a family grudge.",
+  "weakness": "Mission drift, hair staying spiked.",
+  "move": "Lightning Fist"
+ },
+ {
+  "id": "zafina",
+  "qid": "Q1982597",
+  "fame": 4,
+  "name": "Zafina",
+  "from": "Tekken 3D: Prime Edition",
+  "stats": [
+   6,
+   9,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "magic",
+   "brawler"
+  ],
+  "beats": [
+   "psychic",
+   "ranged"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Star-reading assassin who bends like a pretzel.",
+  "weakness": "Gets lost in her own star charts.",
+  "move": "Scorpion Stance"
+ },
+ {
+  "id": "combot",
+  "qid": "Q2272170",
+  "fame": 4,
+  "name": "Combot",
+  "from": "Tekken 4",
+  "stats": [
+   5,
+   5,
+   6,
+   5,
+   3
+  ],
+  "tags": [
+   "robot",
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "electric"
+  ],
+  "strength": "A training dummy that learned to punch.",
+  "weakness": "Is, in fact, a training dummy.",
+  "move": "Practice Punch"
+ },
+ {
+  "id": "raven_tekken",
+  "qid": "Q2720052",
+  "fame": 4,
+  "name": "Raven",
+  "from": "Tekken 5",
+  "stats": [
+   6,
+   9,
+   4,
+   8,
+   7
+  ],
+  "tags": [
+   "stealth",
+   "blade",
+   "tech"
+  ],
+  "beats": [
+   "gun",
+   "ranged"
+  ],
+  "weak": [
+   "fire",
+   "brawler"
+  ],
+  "strength": "Ninja with a government file.",
+  "weakness": "Spends more time on the cover story.",
+  "move": "Shadow Strike"
+ },
+ {
+  "id": "miguel_caballero_rojo",
+  "qid": "Q1982622",
+  "fame": 5,
+  "name": "Miguel Caballero Rojo",
+  "from": "Tekken 6",
+  "stats": [
+   8,
+   5,
+   7,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Fights for revenge, loudly.",
+  "weakness": "Every plan is a charge.",
+  "move": "Reckless Charge"
+ },
+ {
+  "id": "claudio_serafino",
+  "qid": "Q24932952",
+  "fame": 1,
+  "name": "Claudio Serafino",
+  "from": "Tekken 7",
+  "stats": [
+   7,
+   6,
+   6,
+   8,
+   9
+  ],
+  "tags": [
+   "holy",
+   "brawler"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Star of Ebisu glows near devils.",
+  "weakness": "Useless without a devil to point at.",
+  "move": "Star of Ebisu"
+ },
+ {
+  "id": "josie_rizal",
+  "qid": "Q24961794",
+  "fame": 2,
+  "name": "Josie Rizal",
+  "from": "Tekken 7",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Philippine fighter with a point to prove.",
+  "weakness": "Always one rematch behind.",
+  "move": "Rising Kick"
+ },
+ {
+  "id": "lucky_chloe",
+  "qid": "Q42266660",
+  "fame": 3,
+  "name": "Lucky Chloe",
+  "from": "Tekken 7",
+  "stats": [
+   5,
+   8,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Idol with kitten ears and a deadly dance.",
+  "weakness": "More fans than defense.",
+  "move": "Kitty Combo"
+ },
+ {
+  "id": "leroy_smith",
+  "qid": "Q67548870",
+  "fame": 1,
+  "name": "Leroy Smith",
+  "from": "Tekken 7: Fated Retribution",
+  "stats": [
+   6,
+   7,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Disciplined Wing Chun nobody asked about.",
+  "weakness": "Joined the roster as an afterthought.",
+  "move": "Wing Chun Palm"
+ },
+ {
+  "id": "unknown_tekken",
+  "qid": "Q246146",
+  "fame": 5,
+  "name": "Unknown",
+  "from": "Tekken",
+  "stats": [
+   7,
+   6,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "brawler"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "A hooded mystery with a familiar kick.",
+  "weakness": "The only thing you cannot hit is her identity.",
+  "move": "Hidden Strike"
+ },
+ {
+  "id": "tyler_ronan",
+  "qid": "Q106611300",
+  "fame": 1,
+  "name": "Tyler Ronan",
+  "from": "Tell Me Why",
+  "stats": [
+   4,
+   5,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "psychic"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Telepathic link to his sister, rare and handy.",
+  "weakness": "Writes feelings, not fists.",
+  "move": "Twin Bond"
+ },
+ {
+  "id": "laura_bow",
+  "qid": "Q91359571",
+  "fame": 1,
+  "name": "Laura Bow",
+  "from": "Laura Bow",
+  "stats": [
+   4,
+   5,
+   4,
+   7,
+   5
+  ],
+  "tags": [
+   "stealth"
+  ],
+  "beats": [],
+  "weak": [
+   "gun",
+   "brawler"
+  ],
+  "strength": "Gets clues out of murderers politely.",
+  "weakness": "Brave only in a mystery.",
+  "move": "Sleuth's Notebook"
+ },
+ {
+  "id": "bunny",
+  "qid": "Q127502990",
+  "fame": 1,
+  "name": "Bunny",
+  "from": "The First Descendant",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "electric",
+   "speedster"
+  ],
+  "beats": [
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Lightning sprints that arrive early.",
+  "weakness": "Named Bunny. Fights like one.",
+  "move": "Lightning Rush"
+ }
+]

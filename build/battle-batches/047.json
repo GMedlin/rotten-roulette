@@ -1,0 +1,686 @@
+[
+ {
+  "id": "sumire_yoshizawa",
+  "qid": "Q131036635",
+  "fame": 2,
+  "name": "Sumire Yoshizawa",
+  "from": "Persona",
+  "stats": [
+   6,
+   8,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "tiny",
+   "ranged"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Gymnast, ribbon, and a quiet will.",
+  "weakness": "Still compared to her sister.",
+  "move": "Ribbon Slash"
+ },
+ {
+  "id": "tae_takemi",
+  "qid": "Q123520190",
+  "fame": 2,
+  "name": "Tae Takemi",
+  "from": "Persona",
+  "stats": [
+   3,
+   4,
+   4,
+   7,
+   7
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Doctor with a very questionable pharmacy.",
+  "weakness": "Not a fighter. Just a doctor.",
+  "move": "Experimental Medicine"
+ },
+ {
+  "id": "yu_narukami",
+  "qid": "Q16171298",
+  "fame": 5,
+  "name": "Yu Narukami",
+  "from": "Persona",
+  "stats": [
+   8,
+   7,
+   7,
+   8,
+   8
+  ],
+  "tags": [
+   "blade",
+   "electric"
+  ],
+  "beats": [
+   "flying",
+   "giant"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Katana, Izanagi, and a gift for friendship.",
+  "weakness": "Spends the whole game nodding politely.",
+  "move": "Myriad Truths"
+ },
+ {
+  "id": "rise_kujikawa",
+  "qid": "Q89513729",
+  "fame": 2,
+  "name": "Rise Kujikawa",
+  "from": "Persona",
+  "stats": [
+   3,
+   6,
+   4,
+   8,
+   7
+  ],
+  "tags": [
+   "psychic",
+   "ranged"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Idol, navigator, human radar.",
+  "weakness": "Fighter? She's the radar.",
+  "move": "Kanzeon Scan"
+ },
+ {
+  "id": "yukiko_amagi",
+  "qid": "Q89513574",
+  "fame": 2,
+  "name": "Yukiko Amagi",
+  "from": "Persona",
+  "stats": [
+   5,
+   5,
+   5,
+   7,
+   9
+  ],
+  "tags": [
+   "fire",
+   "magic"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water",
+   "ice"
+  ],
+  "strength": "Fire fan, polite laugh, devastating blaze.",
+  "weakness": "The inn needs her; she has duties.",
+  "move": "Agidyne"
+ },
+ {
+  "id": "kasumi_yoshizawa",
+  "qid": "Q65515945",
+  "fame": 4,
+  "name": "Kasumi Yoshizawa",
+  "from": "Persona",
+  "stats": [
+   6,
+   9,
+   4,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Ribbon whip, dizzying spins.",
+  "weakness": "Her story is a lot to carry.",
+  "move": "Ribbon Whip"
+ },
+ {
+  "id": "morgana",
+  "qid": "Q65495612",
+  "fame": 1,
+  "name": "Morgana",
+  "from": "Persona",
+  "stats": [
+   5,
+   7,
+   4,
+   7,
+   8
+  ],
+  "tags": [
+   "beast",
+   "magic"
+  ],
+  "beats": [
+   "tiny",
+   "stealth"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Insists he is not a cat.",
+  "weakness": "Is a cat.",
+  "move": "Garudyne"
+ },
+ {
+  "id": "nei",
+  "qid": "Q130326414",
+  "fame": 1,
+  "name": "Nei",
+  "from": "Phantasy Star",
+  "stats": [
+   6,
+   8,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "beast",
+   "speedster"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Half-human, half-Biomonster, all claws.",
+  "weakness": "Famously dies mid-game.",
+  "move": "Claw Slash"
+ },
+ {
+  "id": "dick_gumshoe",
+  "qid": "Q11266963",
+  "fame": 5,
+  "name": "Dick Gumshoe",
+  "from": "Ace Attorney",
+  "stats": [
+   4,
+   3,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Always on the case, never on the payroll.",
+  "weakness": "Paid in instant noodles.",
+  "move": "Badge Flash"
+ },
+ {
+  "id": "larry_butz",
+  "qid": "Q11258632",
+  "fame": 5,
+  "name": "Larry Butz",
+  "from": "Ace Attorney",
+  "stats": [
+   2,
+   3,
+   3,
+   2,
+   4
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Loyal to a fault. A very big fault.",
+  "weakness": "Is Larry Butz.",
+  "move": "Girlfriend Drama",
+  "joke": true
+ },
+ {
+  "id": "manfred_von_karma",
+  "qid": "Q12620342",
+  "fame": 3,
+  "name": "Manfred von Karma",
+  "from": "Ace Attorney",
+  "stats": [
+   5,
+   3,
+   6,
+   9,
+   8
+  ],
+  "tags": [
+   "dark"
+  ],
+  "beats": [
+   "psychic"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Never lost a trial in forty years.",
+  "weakness": "Held a grudge for fifteen.",
+  "move": "Perfect Verdict"
+ },
+ {
+  "id": "mia_fey",
+  "qid": "Q3855973",
+  "fame": 6,
+  "name": "Mia Fey",
+  "from": "Ace Attorney",
+  "stats": [
+   3,
+   5,
+   5,
+   8,
+   9
+  ],
+  "tags": [
+   "psychic",
+   "holy"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Teaches from beyond the grave.",
+  "weakness": "Needs a medium to say the line.",
+  "move": "Channeling"
+ },
+ {
+  "id": "miles_edgeworth",
+  "qid": "Q9033113",
+  "fame": 10,
+  "name": "Miles Edgeworth",
+  "from": "Ace Attorney",
+  "stats": [
+   3,
+   5,
+   5,
+   9,
+   8
+  ],
+  "tags": [
+   "psychic"
+  ],
+  "beats": [
+   "psychic",
+   "stealth"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Has never met a contradiction he could not press.",
+  "weakness": "Faints at the sight of the tallest ghost.",
+  "move": "Cross-Examination"
+ },
+ {
+  "id": "athena_cykes",
+  "qid": "Q19976343",
+  "fame": 3,
+  "name": "Athena Cykes",
+  "from": "Ace Attorney",
+  "stats": [
+   3,
+   5,
+   4,
+   7,
+   9
+  ],
+  "tags": [
+   "psychic",
+   "tech"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Her Mood Matrix reads everyone's heart.",
+  "weakness": "Hears too much and says it anyway.",
+  "move": "Mood Matrix"
+ },
+ {
+  "id": "franziska_von_karma",
+  "qid": "Q848540",
+  "fame": 7,
+  "name": "Franziska von Karma",
+  "from": "Ace Attorney",
+  "stats": [
+   6,
+   5,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "tiny",
+   "brawler"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "A whip and an attitude that never takes a day off.",
+  "weakness": "Perfection is a heavy mantle.",
+  "move": "Whip Crack"
+ },
+ {
+  "id": "pearl_fey",
+  "qid": "Q11256609",
+  "fame": 5,
+  "name": "Pearl Fey",
+  "from": "Ace Attorney",
+  "stats": [
+   2,
+   4,
+   4,
+   5,
+   9
+  ],
+  "tags": [
+   "psychic",
+   "holy",
+   "tiny"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "A medium with a ghost on call.",
+  "weakness": "Doesn't last long without her cousin.",
+  "move": "Spirit Channeling"
+ },
+ {
+  "id": "dahlia_hawthorne",
+  "qid": "Q12596107",
+  "fame": 2,
+  "name": "Dahlia Hawthorne",
+  "from": "Ace Attorney",
+  "stats": [
+   4,
+   4,
+   5,
+   8,
+   9
+  ],
+  "tags": [
+   "dark",
+   "psychic"
+  ],
+  "beats": [
+   "psychic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Possesses people, then poisons them.",
+  "weakness": "Lost anyway, and came back to lose again.",
+  "move": "Possession"
+ },
+ {
+  "id": "godot",
+  "qid": "Q5576788",
+  "fame": 3,
+  "name": "Godot",
+  "from": "Ace Attorney",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "stealth"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Fourteen cups of coffee, one dramatic visor.",
+  "weakness": "The visor blocks half the view and all the emotion.",
+  "move": "Black Coffee"
+ },
+ {
+  "id": "oatchi",
+  "qid": "Q121150796",
+  "fame": 1,
+  "name": "Oatchi",
+  "from": "Pikmin",
+  "stats": [
+   6,
+   6,
+   7,
+   5,
+   5
+  ],
+  "tags": [
+   "beast"
+  ],
+  "beats": [
+   "tiny",
+   "stealth"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "A very, very good dog.",
+  "weakness": "Needs a Pikmin to carry anything.",
+  "move": "Rush"
+ },
+ {
+  "id": "peppino_spaghetti",
+  "qid": "Q116781773",
+  "fame": 1,
+  "name": "Peppino Spaghetti",
+  "from": "Pizza Tower",
+  "stats": [
+   8,
+   9,
+   6,
+   6,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "giant",
+   "stealth"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Mach 4 and a lot of cheese.",
+  "weakness": "Panics under time limits.",
+  "move": "Mach Run"
+ },
+ {
+  "id": "annah_of_the_shadows",
+  "qid": "Q4767783",
+  "fame": 1,
+  "name": "Annah-of-the-Shadows",
+  "from": "Planescape: Torment",
+  "stats": [
+   6,
+   8,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth",
+   "dark"
+  ],
+  "beats": [
+   "gun",
+   "ranged"
+  ],
+  "weak": [
+   "holy",
+   "magic"
+  ],
+  "strength": "Tiefling thief with a tail and a temper.",
+  "weakness": "Never says thanks.",
+  "move": "Backstab"
+ },
+ {
+  "id": "morte",
+  "qid": "Q6914419",
+  "fame": 1,
+  "name": "Morte",
+  "from": "Planescape: Torment",
+  "stats": [
+   3,
+   4,
+   4,
+   6,
+   7
+  ],
+  "tags": [
+   "undead",
+   "flying",
+   "tiny"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Out-insults everyone, including himself.",
+  "weakness": "A skull with a tongue and no body.",
+  "move": "Cutting Insult"
+ },
+ {
+  "id": "the_nameless_one",
+  "qid": "Q7753066",
+  "fame": 2,
+  "name": "The Nameless One",
+  "from": "Planescape: Torment",
+  "stats": [
+   6,
+   5,
+   9,
+   7,
+   9
+  ],
+  "tags": [
+   "undead",
+   "magic"
+  ],
+  "beats": [
+   "undead",
+   "beast"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Dies, wakes up, argues about it.",
+  "weakness": "Thousands of lives, no memory of any.",
+  "move": "Resurrection"
+ },
+ {
+  "id": "chomper",
+  "qid": "Q125502467",
+  "fame": 1,
+  "name": "Chomper",
+  "from": "Plants vs. Zombies",
+  "stats": [
+   8,
+   2,
+   5,
+   4,
+   6
+  ],
+  "tags": [
+   "beast"
+  ],
+  "beats": [
+   "undead",
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Swallows a zombie whole.",
+  "weakness": "Takes forever to chew.",
+  "move": "Chomp"
+ },
+ {
+  "id": "doom_shroom",
+  "qid": "Q125502537",
+  "fame": 1,
+  "name": "Doom-shroom",
+  "from": "Plants vs. Zombies",
+  "stats": [
+   10,
+   2,
+   3,
+   3,
+   10
+  ],
+  "tags": [
+   "fire"
+  ],
+  "beats": [
+   "undead",
+   "giant"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "One use. The lawn is gone.",
+  "weakness": "One use. The shroom is gone.",
+  "move": "Doom Blast"
+ }
+]

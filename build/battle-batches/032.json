@@ -1,0 +1,608 @@
+[
+{
+"id": "nyaruko",
+"qid": "Q105908915",
+"fame": 3,
+"name": "Nyaruko",
+"from": "Haiyore! Nyaruko-san",
+"stats": [
+6,
+7,
+6,
+5,
+8
+],
+"tags": [
+"godlike",
+"psychic"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"holy"
+],
+"strength": "Eldritch horror with a stalker's devotion.",
+"weakness": "Obsessed with one boy.",
+"move": "Nyarlathotep's Wrath"
+},
+{
+"id": "g_man",
+"qid": "Q8139731",
+"fame": 25,
+"name": "G-Man",
+"from": "Half-Life",
+"stats": [
+3,
+5,
+8,
+9,
+10
+],
+"tags": [
+"godlike",
+"psychic"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"gun"
+],
+"strength": "Shows up, adjusts his tie, and the world moves.",
+"weakness": "Only ever delivers an offer.",
+"move": "Time Skip"
+},
+{
+"id": "headcrab",
+"qid": "Q1072320",
+"fame": 11,
+"name": "headcrab",
+"from": "Half-Life",
+"stats": [
+5,
+7,
+4,
+5,
+6
+],
+"tags": [
+"beast",
+"tiny"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun"
+],
+"strength": "Will jump on your face. You will not enjoy it.",
+"weakness": "One crowbar swing and it is over.",
+"move": "Face Hug"
+},
+{
+"id": "alyx_vance",
+"qid": "Q250221",
+"fame": 21,
+"name": "Alyx Vance",
+"from": "Half-Life",
+"stats": [
+5,
+7,
+5,
+8,
+6
+],
+"tags": [
+"gun",
+"tech",
+"stealth"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler"
+],
+"strength": "Hacks a combine door and then kicks it.",
+"weakness": "Needs Gordon to carry the heavy part.",
+"move": "Hacking Spree"
+},
+{
+"id": "dog",
+"qid": "Q1211818",
+"fame": 7,
+"name": "Dog",
+"from": "Half-Life",
+"stats": [
+8,
+5,
+8,
+4,
+5
+],
+"tags": [
+"robot",
+"giant"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"tech"
+],
+"strength": "Robot pet who throws cars at problems.",
+"weakness": "Fetching is sacred. Letting go is hard.",
+"move": "Car Toss"
+},
+{
+"id": "adrian_shephard",
+"qid": "Q1049471",
+"fame": 11,
+"name": "Adrian Shephard",
+"from": "Half-Life",
+"stats": [
+6,
+6,
+6,
+6,
+5
+],
+"tags": [
+"gun"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"psychic"
+],
+"strength": "Marine who fights with a very silent protagonist's stoicism.",
+"weakness": "Everyone remembers Gordon instead.",
+"move": "Opposing Force"
+},
+{
+"id": "arbiter",
+"qid": "Q2739920",
+"fame": 7,
+"name": "Arbiter",
+"from": "Halo",
+"stats": [
+8,
+6,
+7,
+7,
+6
+],
+"tags": [
+"blade",
+"tech"
+],
+"beats": [
+"gun"
+],
+"weak": [
+"ranged"
+],
+"strength": "Disgraced Elite with an energy sword and a score to settle.",
+"weakness": "Hates being called anything but 'Arbiter'.",
+"move": "Energy Sword Lunge"
+},
+{
+"id": "343_guilty_spark",
+"qid": "Q7886454",
+"fame": 3,
+"name": "343 Guilty Spark",
+"from": "Halo",
+"stats": [
+2,
+7,
+4,
+5,
+8
+],
+"tags": [
+"robot",
+"tech",
+"flying"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"electric"
+],
+"strength": "Monitor who needs you to press the button.",
+"weakness": "Cannot be trusted with the button.",
+"move": "Reclamation Beam"
+},
+{
+"id": "cortana",
+"qid": "Q2744250",
+"fame": 13,
+"name": "Cortana",
+"from": "Halo",
+"stats": [
+2,
+8,
+3,
+9,
+8
+],
+"tags": [
+"tech",
+"psychic"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"electric"
+],
+"strength": "Hacks anything with a signal and a snarky aside.",
+"weakness": "Rampancy has a shelf life.",
+"move": "Rampant Hack"
+},
+{
+"id": "miranda_keyes",
+"qid": "Q3315884",
+"fame": 1,
+"name": "Miranda Keyes",
+"from": "Halo",
+"stats": [
+4,
+6,
+5,
+7,
+5
+],
+"tags": [
+"gun"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"brawler"
+],
+"strength": "Colonel who gets things done with a pistol and a plan.",
+"weakness": "Plans on a ring world rarely stay.",
+"move": "Command Presence"
+},
+{
+"id": "akito_shinonome",
+"qid": "Q142386029",
+"fame": 1,
+"name": "Akito Shinonome",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Hip-hop prodigy who makes music with an iron grip.",
+"weakness": "A little too proud of his own beats.",
+"move": "Street Beat"
+},
+{
+"id": "an_shiraishi",
+"qid": "Q141662998",
+"fame": 1,
+"name": "An Shiraishi",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Hip-hop dancer who never backs down from a beat.",
+"weakness": "Stubborn about everything but dessert.",
+"move": "Dance Battle"
+},
+{
+"id": "emu_otori",
+"qid": "Q142386154",
+"fame": 1,
+"name": "Emu Otori",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Her energy is endless and quite loud.",
+"weakness": "Her enthusiasm is the real hazard.",
+"move": "Wonderhoy Cheer"
+},
+{
+"id": "haruka_kiritani",
+"qid": "Q142385709",
+"fame": 1,
+"name": "Haruka Kiritani",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Gentle singer who keeps the group in tune.",
+"weakness": "Gentle is not a fighting style.",
+"move": "Soft Harmony"
+},
+{
+"id": "honami_mochizuki",
+"qid": "Q142385472",
+"fame": 1,
+"name": "Honami Mochizuki",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Keyboardist who leads with a calm smile.",
+"weakness": "Calm is a poor shield.",
+"move": "Quiet Cadence"
+},
+{
+"id": "ichika_hoshino",
+"qid": "Q141597592",
+"fame": 2,
+"name": "Ichika Hoshino",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Leader of the band who never gives up on the dream.",
+"weakness": "The dream is not a weapon.",
+"move": "Leader's Call"
+},
+{
+"id": "kohane_azusawa",
+"qid": "Q142385826",
+"fame": 1,
+"name": "Kohane Azusawa",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Shy singer who keeps going on stage anyway.",
+"weakness": "Fear is the opponent, not a fighter.",
+"move": "Stage Fright Breakthrough"
+},
+{
+"id": "minori_hanasato",
+"qid": "Q141683419",
+"fame": 1,
+"name": "Minori Hanasato",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Hard-working idol who keeps trying.",
+"weakness": "Trying does not stop a hit.",
+"move": "Never Give Up"
+},
+{
+"id": "nene_kusanagi",
+"qid": "Q142386170",
+"fame": 1,
+"name": "Nene Kusanagi",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Quiet fan of robots with a quiet flair for drama.",
+"weakness": "Cannot be pulled away from a robot.",
+"move": "Robot Rehearsal"
+},
+{
+"id": "rui_kamishiro",
+"qid": "Q142386158",
+"fame": 1,
+"name": "Rui Kamishiro",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Stage director who wants to make everything a spectacle.",
+"weakness": "Spectacle is not defense.",
+"move": "Fireworks Stage"
+},
+{
+"id": "saki_tenma",
+"qid": "Q142385458",
+"fame": 1,
+"name": "Saki Tenma",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Cheerful idol with endless pep.",
+"weakness": "Weak when her brother is near.",
+"move": "Smile Burst"
+},
+{
+"id": "shiho_hinomori",
+"qid": "Q141683412",
+"fame": 1,
+"name": "Shiho Hinomori",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Fiery drummer who keeps the beat for her friends.",
+"weakness": "Beats are not a defense.",
+"move": "Drum Break"
+},
+{
+"id": "tsukasa_tenma",
+"qid": "Q141628073",
+"fame": 1,
+"name": "Tsukasa Tenma",
+"from": "Project Sekai",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Star performer and self-declared future star.",
+"weakness": "Self-declared is doing a lot.",
+"move": "Star Entrance"
+},
+{
+"id": "fiona_belli",
+"qid": "Q131740073",
+"fame": 1,
+"name": "Fiona Belli",
+"from": "Haunting Ground",
+"stats": [
+5,
+6,
+6,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"giant"
+],
+"strength": "Only fights when her dog does.",
+"weakness": "Hides in a closet and hopes.",
+"move": "Call Hewie"
+}
+]

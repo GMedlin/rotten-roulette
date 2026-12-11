@@ -1,0 +1,672 @@
+[
+ {
+  "id": "misuzu_hataya",
+  "qid": "Q134570639",
+  "fame": 2,
+  "name": "Misuzu Hataya",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   3,
+   6,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Stage presence that reaches the back row.",
+  "weakness": "Fights with choreography, which is not a weapon.",
+  "move": "Spotlight Pose"
+ },
+ {
+  "id": "rinami_himesaki",
+  "qid": "Q134570637",
+  "fame": 2,
+  "name": "Rinami Himesaki",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   4,
+   5,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Rehearsed every move twice.",
+  "weakness": "Stage fright arrives right on cue.",
+  "move": "Debut Stage"
+ },
+ {
+  "id": "saki_hanami",
+  "qid": "Q134570608",
+  "fame": 2,
+  "name": "Saki Hanami",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   4,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Plays the lead with total sincerity.",
+  "weakness": "Burns out before the second encore.",
+  "move": "Center Stage"
+ },
+ {
+  "id": "sena_juo",
+  "qid": "Q134570641",
+  "fame": 2,
+  "name": "Sena Juo",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   3,
+   6,
+   4,
+   7,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "gun",
+   "brawler"
+  ],
+  "strength": "Cool under every spotlight.",
+  "weakness": "Cool is not armor.",
+  "move": "Idol Smile"
+ },
+ {
+  "id": "sumika_shiun",
+  "qid": "Q134570635",
+  "fame": 2,
+  "name": "Sumika Shiun",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   4,
+   5,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Practice makes passable.",
+  "weakness": "Cannot say no to one more lesson.",
+  "move": "Audition Piece"
+ },
+ {
+  "id": "temari_tsukimura",
+  "qid": "Q134570629",
+  "fame": 2,
+  "name": "Temari Tsukimura",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   3,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "blade",
+   "brawler"
+  ],
+  "strength": "Cheers up a room, and occasionally a duel.",
+  "weakness": "Gets tired fast.",
+  "move": "Cheer Burst"
+ },
+ {
+  "id": "tsubame_amaya",
+  "qid": "Q137101602",
+  "fame": 2,
+  "name": "Tsubame Amaya",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   3,
+   7,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Quick on her feet and on her cues.",
+  "weakness": "Quick is not tough.",
+  "move": "Swift Step"
+ },
+ {
+  "id": "ume_hanami",
+  "qid": "Q134570638",
+  "fame": 2,
+  "name": "Ume Hanami",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   4,
+   5,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Her determination outlasts her stamina.",
+  "weakness": "Thinks the fight is an audition.",
+  "move": "Blooming Voice"
+ },
+ {
+  "id": "mr_game_and_watch",
+  "qid": "Q2734167",
+  "fame": 8,
+  "name": "Mr. Game & Watch",
+  "from": "Game & Watch",
+  "stats": [
+   6,
+   7,
+   4,
+   7,
+   8
+  ],
+  "tags": [
+   "tiny",
+   "tech"
+  ],
+  "beats": [
+   "giant",
+   "robot"
+  ],
+  "weak": [
+   "psychic",
+   "ranged"
+  ],
+  "strength": "Two dimensions, zero reflexes needed to read him.",
+  "weakness": "Flat as a pancake, and a bell is his only armor.",
+  "move": "Judge"
+ },
+ {
+  "id": "kait_diaz",
+  "qid": "Q99472136",
+  "fame": 1,
+  "name": "Kait Diaz",
+  "from": "Gears of War",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "beast",
+   "tech"
+  ],
+  "weak": [
+   "giant",
+   "ranged"
+  ],
+  "strength": "Pulls a lancer trigger and a Locust over a ridge.",
+  "weakness": "Her family tree keeps trying to eat her.",
+  "move": "Lancer Chainsaw"
+ },
+ {
+  "id": "augustus_cole",
+  "qid": "Q102348794",
+  "fame": 1,
+  "name": "Augustus Cole",
+  "from": "Gears of War",
+  "stats": [
+   8,
+   5,
+   9,
+   6,
+   7
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "beast",
+   "tech"
+  ],
+  "weak": [
+   "speedster",
+   "stealth"
+  ],
+  "strength": "Former Thrashball star, still tackles like one.",
+  "weakness": "Cannot stop shouting WOOO.",
+  "move": "Cole Train"
+ },
+ {
+  "id": "damon_baird",
+  "qid": "Q102348747",
+  "fame": 1,
+  "name": "Damon Baird",
+  "from": "Gears of War",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Builds a better gun, then insults yours.",
+  "weakness": "Mouth outpaces his armor.",
+  "move": "Gadget Barrage"
+ },
+ {
+  "id": "jd_fenix",
+  "qid": "Q104868971",
+  "fame": 1,
+  "name": "JD Fenix",
+  "from": "Gears of War",
+  "stats": [
+   7,
+   6,
+   7,
+   6,
+   5
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "giant",
+   "stealth"
+  ],
+  "strength": "Fenix blood, Fenix aim.",
+  "weakness": "Always living in his father's shadow.",
+  "move": "Lancer Burst"
+ },
+ {
+  "id": "locust",
+  "qid": "Q5978313",
+  "fame": 2,
+  "name": "Locust",
+  "from": "Gears of War",
+  "stats": [
+   7,
+   6,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "beast",
+   "gun"
+  ],
+  "beats": [
+   "tiny",
+   "brawler"
+  ],
+  "weak": [
+   "fire",
+   "tech"
+  ],
+  "strength": "Come up from underground in numbers.",
+  "weakness": "They hate the light and a Hammer of Dawn.",
+  "move": "Drone Swarm"
+ },
+ {
+  "id": "aether",
+  "qid": "Q107263893",
+  "fame": 2,
+  "name": "Aether",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   7,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "blade"
+  ],
+  "beats": [
+   "magic",
+   "ranged"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Switches elements like a man with one too many hats.",
+  "weakness": "Hasn't found his sister yet and it shows.",
+  "move": "Elemental Burst"
+ },
+ {
+  "id": "alhaitham",
+  "qid": "Q125471833",
+  "fame": 5,
+  "name": "Alhaitham",
+  "from": "Genshin Impact",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "psychic",
+   "blade"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Wins by being right, then by being quick.",
+  "weakness": "Will not stop a debate for lunch.",
+  "move": "Particular Field"
+ },
+ {
+  "id": "amber",
+  "qid": "Q111008775",
+  "fame": 5,
+  "name": "Amber",
+  "from": "Genshin Impact",
+  "stats": [
+   5,
+   8,
+   4,
+   8,
+   6
+  ],
+  "tags": [
+   "fire",
+   "ranged"
+  ],
+  "beats": [
+   "flying",
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "Outrider with a bow and a bunny balloon.",
+  "weakness": "Her baron bunny is flammable.",
+  "move": "Baron Bunny"
+ },
+ {
+  "id": "anastasya",
+  "qid": "Q141678983",
+  "fame": 1,
+  "name": "Anastasya",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "ice",
+   "magic"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "fire",
+   "blade"
+  ],
+  "strength": "Arrives with a season's worth of frost.",
+  "weakness": "Barely in the game yet, so nobody can say.",
+  "move": "Winter Gale"
+ },
+ {
+  "id": "arataki_itto",
+  "qid": "Q112414367",
+  "fame": 4,
+  "name": "Arataki Itto",
+  "from": "Genshin Impact",
+  "stats": [
+   9,
+   5,
+   8,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "giant",
+   "beast"
+  ],
+  "beats": [
+   "blade",
+   "tech"
+  ],
+  "weak": [
+   "ranged",
+   "speedster"
+  ],
+  "strength": "Oni boss with a bull on his shoulder.",
+  "weakness": "Cannot stop yelling about beetles.",
+  "move": "Royal Descent"
+ },
+ {
+  "id": "arlecchino",
+  "qid": "Q125688628",
+  "fame": 5,
+  "name": "Arlecchino",
+  "from": "Genshin Impact",
+  "stats": [
+   9,
+   8,
+   7,
+   9,
+   8
+  ],
+  "tags": [
+   "fire",
+   "dark",
+   "blade"
+  ],
+  "beats": [
+   "psychic",
+   "magic"
+  ],
+  "weak": [
+   "ice",
+   "holy"
+  ],
+  "strength": "Fatui Harbinger with a spear, a plan and a household.",
+  "weakness": "Cares about orphans, which is the leak.",
+  "move": "Balemoon Rising"
+ },
+ {
+  "id": "azhdaha",
+  "qid": "Q140305469",
+  "fame": 2,
+  "name": "Azhdaha",
+  "from": "Genshin Impact",
+  "stats": [
+   9,
+   5,
+   9,
+   5,
+   8
+  ],
+  "tags": [
+   "beast",
+   "giant",
+   "dark"
+  ],
+  "beats": [
+   "blade",
+   "brawler"
+  ],
+  "weak": [
+   "ranged",
+   "holy"
+  ],
+  "strength": "Dragon who is also a geology lesson.",
+  "weakness": "Old grudges slow the whole body.",
+  "move": "Geo Breath"
+ },
+ {
+  "id": "baizhu",
+  "qid": "Q136338761",
+  "fame": 2,
+  "name": "Baizhu",
+  "from": "Genshin Impact",
+  "stats": [
+   3,
+   5,
+   4,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "psychic"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Doctor with a snake and a cure for most things.",
+  "weakness": "Not good at fighting. Is a doctor.",
+  "move": "Healing Snake"
+ },
+ {
+  "id": "barbara",
+  "qid": "Q110911467",
+  "fame": 4,
+  "name": "Barbara",
+  "from": "Genshin Impact",
+  "stats": [
+   3,
+   5,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "water",
+   "holy"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Heals the party and sings the encore.",
+  "weakness": "Her idol dream beats her sword dream.",
+  "move": "Shining Miracle"
+ },
+ {
+  "id": "beidou",
+  "qid": "Q136338765",
+  "fame": 2,
+  "name": "Beidou",
+  "from": "Genshin Impact",
+  "stats": [
+   8,
+   6,
+   8,
+   7,
+   7
+  ],
+  "tags": [
+   "electric",
+   "blade",
+   "giant"
+  ],
+  "beats": [
+   "water",
+   "brawler"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Captain who parries a wave and a cannon.",
+  "weakness": "Drinks more than her ship holds.",
+  "move": "Stormbreaker"
+ }
+]

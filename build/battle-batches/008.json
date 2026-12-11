@@ -1,0 +1,656 @@
+[
+ {
+  "id": "impa",
+  "qid": "Q9008098",
+  "fame": 4,
+  "name": "Impa",
+  "from": "The Legend of Zelda",
+  "stats": [
+   6,
+   7,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "blade",
+   "stealth"
+  ],
+  "weak": [
+   "magic",
+   "psychic"
+  ],
+  "strength": "Sheikah guard who never lets Zelda alone.",
+  "weakness": "Always a step behind the actual chosen one.",
+  "move": "Sheikah Strike"
+ },
+ {
+  "id": "tingle",
+  "qid": "Q2745583",
+  "fame": 9,
+  "name": "Tingle",
+  "from": "The Legend of Zelda",
+  "stats": [
+   1,
+   4,
+   3,
+   2,
+   3
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "Fairy man with a green suit and balloons.",
+  "weakness": "Tingle Tingle Kooloo Limpah.",
+  "move": "Tingle Bomb",
+  "joke": true
+ },
+ {
+  "id": "soap_mactavish",
+  "qid": "Q18639782",
+  "fame": 9,
+  "name": "John \"Soap\" MacTavish",
+  "from": "Call of Duty",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Mohawk, assault rifle and a Scottish grin.",
+  "weakness": "Takes too many bullets for a sergeant.",
+  "move": "Assault Rifle"
+ },
+ {
+  "id": "simon_ghost_riley",
+  "qid": "Q12811850",
+  "fame": 8,
+  "name": "Simon \"Ghost\" Riley",
+  "from": "Call of Duty",
+  "stats": [
+   6,
+   6,
+   7,
+   8,
+   5
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Skull mask and a very quiet kill.",
+  "weakness": "Doesn't trust anyone, including friends.",
+  "move": "Silent Takedown"
+ },
+ {
+  "id": "dimitri_petrenko",
+  "qid": "Q129849793",
+  "fame": 1,
+  "name": "Dimitri Petrenko",
+  "from": "Call of Duty",
+  "stats": [
+   5,
+   5,
+   6,
+   7,
+   4
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Sniper in a cold war with one friend.",
+  "weakness": "Had his hardest day on the first day.",
+  "move": "Sniper Shot"
+ },
+ {
+  "id": "heinrich_amsel",
+  "qid": "Q129829846",
+  "fame": 1,
+  "name": "Heinrich Amsel",
+  "from": "Call of Duty",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "stealth",
+   "brawler"
+  ],
+  "strength": "Wehrmacht rifleman with an eyepatch.",
+  "weakness": "Zombies are not impressed.",
+  "move": "Rifle Burst"
+ },
+ {
+  "id": "ingrid_sf",
+  "qid": "Q4417829",
+  "fame": 4,
+  "name": "Ingrid",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   7,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "magic",
+   "psychic",
+   "godlike"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "psychic",
+   "stealth"
+  ],
+  "strength": "A witch of light and short temper.",
+  "weakness": "Fights only when the moon says so.",
+  "move": "Sun Burst"
+ },
+ {
+  "id": "haohmaru",
+  "qid": "Q3273762",
+  "fame": 9,
+  "name": "Haohmaru",
+  "from": "Samurai Shodown",
+  "stats": [
+   8,
+   6,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "blade",
+   "brawler"
+  ],
+  "weak": [
+   "gun",
+   "speedster"
+  ],
+  "strength": "Wandering swordsman and a bottle of sake.",
+  "weakness": "One bad day away from a Tuesday.",
+  "move": "Tenha Zankou"
+ },
+ {
+  "id": "eagle_sf",
+  "qid": "Q4386198",
+  "fame": 3,
+  "name": "Eagle",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "blade"
+  ],
+  "beats": [],
+  "weak": [
+   "gun",
+   "speedster"
+  ],
+  "strength": "Fights with two sticks and no excuses.",
+  "weakness": "Wears a sleeveless vest in winter.",
+  "move": "Stick Flurry"
+ },
+ {
+  "id": "morrigan_aensland",
+  "qid": "Q2713943",
+  "fame": 12,
+  "name": "Morrigan Aensland",
+  "from": "Darkstalkers",
+  "stats": [
+   7,
+   8,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "magic",
+   "flying"
+  ],
+  "beats": [
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "holy",
+   "fire"
+  ],
+  "strength": "Succubus, shapeshifter and fashion icon.",
+  "weakness": "Gets bored of her own power.",
+  "move": "Soul Fist"
+ },
+ {
+  "id": "rock_howard",
+  "qid": "Q2913636",
+  "fame": 5,
+  "name": "Rock Howard",
+  "from": "Garou: Mark of the Wolves",
+  "stats": [
+   8,
+   7,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "magic",
+   "psychic"
+  ],
+  "strength": "Gets his father's moves and his father's rage.",
+  "weakness": "Takes all of dad's problems too.",
+  "move": "Raging Storm"
+ },
+ {
+  "id": "captain_commando",
+  "qid": "Q2937628",
+  "fame": 3,
+  "name": "Captain Commando",
+  "from": "Captain Commando",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "tech",
+   "gun"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Space cop with a teammate and a chin.",
+  "weakness": "Teammates keep doing the work.",
+  "move": "Captain Fire"
+ },
+ {
+  "id": "king_hippo",
+  "qid": "Q6411715",
+  "fame": 1,
+  "name": "King Hippo",
+  "from": "Punch-Out!!",
+  "stats": [
+   9,
+   2,
+   9,
+   3,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Boxer whose guard is his face.",
+  "weakness": "Pull down his shorts and he panics.",
+  "move": "Belly Block"
+ },
+ {
+  "id": "toadette",
+  "qid": "Q2609744",
+  "fame": 13,
+  "name": "Toadette",
+  "from": "Super Mario",
+  "stats": [
+   4,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "beast"
+  ],
+  "strength": "Eager helper with pigtails.",
+  "weakness": "Not a threat to anyone.",
+  "move": "Toadette Cheer"
+ },
+ {
+  "id": "carmen_sandiego",
+  "qid": "Q5043578",
+  "fame": 2,
+  "name": "Carmen Sandiego",
+  "from": "Carmen Sandiego",
+  "stats": [
+   3,
+   8,
+   4,
+   8,
+   5
+  ],
+  "tags": [
+   "stealth"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Steals landmarks and slips away.",
+  "weakness": "Always one step behind the detective.",
+  "move": "Red Coat Escape"
+ },
+ {
+  "id": "carmilla",
+  "qid": "Q28669582",
+  "fame": 2,
+  "name": "Carmilla",
+  "from": "Castlevania",
+  "stats": [
+   5,
+   6,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "dark",
+   "undead"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy",
+   "fire"
+  ],
+  "strength": "Vampire queen with a rose for a face.",
+  "weakness": "Wants Dracula's job, gets the boss's grudge.",
+  "move": "Blood Mist"
+ },
+ {
+  "id": "sypha_belnades",
+  "qid": "Q126946479",
+  "fame": 1,
+  "name": "Sypha Belnades",
+  "from": "Castlevania",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   9
+  ],
+  "tags": [
+   "magic",
+   "ice",
+   "fire",
+   "electric"
+  ],
+  "beats": [
+   "undead",
+   "dark"
+  ],
+  "weak": [
+   "gun",
+   "blade"
+  ],
+  "strength": "Speaker sorceress and sharp witted.",
+  "weakness": "Lightning is a battery for zombies.",
+  "move": "Elemental Spell"
+ },
+ {
+  "id": "trevor_belmont",
+  "qid": "Q88780411",
+  "fame": 1,
+  "name": "Trevor Belmont",
+  "from": "Castlevania",
+  "stats": [
+   8,
+   6,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "holy",
+   "blade"
+  ],
+  "beats": [
+   "undead",
+   "dark"
+  ],
+  "weak": [
+   "magic",
+   "psychic"
+  ],
+  "strength": "Sworn whip against the night.",
+  "weakness": "Dracula finds him boring.",
+  "move": "Vampire Killer"
+ },
+ {
+  "id": "shanoa",
+  "qid": "Q65089074",
+  "fame": 1,
+  "name": "Shanoa",
+  "from": "Castlevania",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "dark"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Absorbs glyphs like a sponge.",
+  "weakness": "Glyphs run out before the fight.",
+  "move": "Glyph Absorb"
+ },
+ {
+  "id": "soma_cruz",
+  "qid": "Q3132617",
+  "fame": 6,
+  "name": "Soma Cruz",
+  "from": "Castlevania",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "magic"
+  ],
+  "beats": [
+   "undead",
+   "dark"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Eats souls and steals their moves.",
+  "weakness": "Might be the next Dracula.",
+  "move": "Soul Steal"
+ },
+ {
+  "id": "richter_belmont",
+  "qid": "Q107389591",
+  "fame": 2,
+  "name": "Richter Belmont",
+  "from": "Castlevania",
+  "stats": [
+   8,
+   7,
+   7,
+   7,
+   8
+  ],
+  "tags": [
+   "holy",
+   "blade"
+  ],
+  "beats": [
+   "undead",
+   "dark"
+  ],
+  "weak": [
+   "psychic",
+   "magic"
+  ],
+  "strength": "Whip, holy water, dive off a bridge.",
+  "weakness": "Brainwashing is a hard weakness.",
+  "move": "Vampire Killer"
+ },
+ {
+  "id": "maria_renard",
+  "qid": "Q71336612",
+  "fame": 1,
+  "name": "Maria Renard",
+  "from": "Castlevania",
+  "stats": [
+   5,
+   7,
+   4,
+   6,
+   7
+  ],
+  "tags": [
+   "magic",
+   "beast"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Summons a dove and a fireball.",
+  "weakness": "Teen with no armor.",
+  "move": "Holy Dove"
+ },
+ {
+  "id": "erica_anderson",
+  "qid": "Q64748828",
+  "fame": 1,
+  "name": "Erica Anderson",
+  "from": "Catherine",
+  "stats": [
+   1,
+   3,
+   3,
+   2,
+   2
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "Bar waitress with a very heavy soul.",
+  "weakness": "Nightmares aren't her job.",
+  "move": "Serve Drink",
+  "joke": true
+ },
+ {
+  "id": "doctor_destroyer",
+  "qid": "Q5287309",
+  "fame": 1,
+  "name": "Doctor Destroyer",
+  "from": "Champions Online",
+  "stats": [
+   6,
+   4,
+   7,
+   7,
+   8
+  ],
+  "tags": [
+   "tech",
+   "robot"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Armored dictator of a very small country.",
+  "weakness": "Bad plans, great armor.",
+  "move": "Doom Cannon"
+ }
+]

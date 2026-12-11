@@ -1,0 +1,691 @@
+[
+ {
+  "id": "morrigan",
+  "qid": "Q30899673",
+  "fame": 3,
+  "name": "Morrigan",
+  "from": "Dragon Age: Inquisition",
+  "stats": [
+   6,
+   6,
+   5,
+   8,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "flying"
+  ],
+  "beats": [
+   "brawler",
+   "beast"
+  ],
+  "weak": [
+   "holy",
+   "ranged"
+  ],
+  "strength": "Shapeshifter who has a sneer for everyone.",
+  "weakness": "Hates being told what to do.",
+  "move": "Swarm of Flies"
+ },
+ {
+  "id": "sera",
+  "qid": "Q86755332",
+  "fame": 1,
+  "name": "Sera",
+  "from": "Dragon Age: Inquisition",
+  "stats": [
+   5,
+   8,
+   3,
+   8,
+   5
+  ],
+  "tags": [
+   "ranged",
+   "stealth"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "magic",
+   "brawler"
+  ],
+  "strength": "Cookie-loving archer with a prank for a plan.",
+  "weakness": "Pranks first, plans never.",
+  "move": "Jars of Bees"
+ },
+ {
+  "id": "solas",
+  "qid": "Q86753222",
+  "fame": 1,
+  "name": "Solas",
+  "from": "Dragon Age: Inquisition",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   10
+  ],
+  "tags": [
+   "magic",
+   "psychic",
+   "godlike"
+  ],
+  "beats": [
+   "undead",
+   "giant"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "The Dread Wolf, with a staff and a secret.",
+  "weakness": "Always has a plan; never a good one.",
+  "move": "Fade Walk"
+ },
+ {
+  "id": "the_iron_bull",
+  "qid": "Q89018977",
+  "fame": 1,
+  "name": "The Iron Bull",
+  "from": "Dragon Age: Inquisition",
+  "stats": [
+   9,
+   4,
+   8,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "giant",
+   "blade"
+  ],
+  "beats": [
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "ranged",
+   "magic"
+  ],
+  "strength": "Qunari spy who punches dragons for fun.",
+  "weakness": "His alter ego is an open secret.",
+  "move": "Bull's Charge"
+ },
+ {
+  "id": "vivienne",
+  "qid": "Q104532864",
+  "fame": 1,
+  "name": "Vivienne",
+  "from": "Dragon Age: Inquisition",
+  "stats": [
+   5,
+   4,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "magic",
+   "ice"
+  ],
+  "beats": [
+   "fire",
+   "blade"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Fashion plate who freezes enemies solid.",
+  "weakness": "A mage who holds a grudge and her pose.",
+  "move": "Winter's Grasp"
+ },
+ {
+  "id": "loghain_mac_tir",
+  "qid": "Q86762104",
+  "fame": 1,
+  "name": "Loghain Mac Tir",
+  "from": "Dragon Age: Origins",
+  "stats": [
+   7,
+   5,
+   8,
+   8,
+   5
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "magic",
+   "ranged"
+  ],
+  "strength": "Hero of the river, traitor of the realm.",
+  "weakness": "Hates mages and trusts nobody.",
+  "move": "Greatsword Cleave"
+ },
+ {
+  "id": "gogeta",
+  "qid": "Q11303567",
+  "fame": 6,
+  "name": "Gogeta",
+  "from": "Dragon Ball",
+  "stats": [
+   10,
+   8,
+   8,
+   7,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "godlike",
+   "ranged"
+  ],
+  "beats": [
+   "giant",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A fusion dance so cool it's a spoiler.",
+  "weakness": "Fusion wears off at the worst time.",
+  "move": "Stardust Fall"
+ },
+ {
+  "id": "android_21",
+  "qid": "Q54855930",
+  "fame": 4,
+  "name": "Android 21",
+  "from": "Dragon Ball FighterZ",
+  "stats": [
+   8,
+   7,
+   7,
+   8,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "robot"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "electric",
+   "holy"
+  ],
+  "strength": "Eats everything, then eats you.",
+  "weakness": "Two minds in one body, fighting.",
+  "move": "Majin Absorption"
+ },
+ {
+  "id": "dragonlord",
+  "qid": "Q11598343",
+  "fame": 2,
+  "name": "Dragonlord",
+  "from": "Dragon Quest",
+  "stats": [
+   8,
+   5,
+   8,
+   6,
+   8
+  ],
+  "tags": [
+   "dark",
+   "magic",
+   "giant",
+   "flying"
+  ],
+  "beats": [
+   "holy",
+   "tiny"
+  ],
+  "weak": [
+   "ice",
+   "water"
+  ],
+  "strength": "Offers half the world and means none of it.",
+  "weakness": "Hero knocks him down once, then it's over.",
+  "move": "Dragon Form"
+ },
+ {
+  "id": "malroth",
+  "qid": "Q124745355",
+  "fame": 1,
+  "name": "Malroth",
+  "from": "Dragon Quest",
+  "stats": [
+   9,
+   6,
+   8,
+   5,
+   8
+  ],
+  "tags": [
+   "dark",
+   "giant"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy",
+   "magic"
+  ],
+  "strength": "Destroyer of worlds with a bad temper.",
+  "weakness": "Unfortunately has no strategy.",
+  "move": "Dark Eruption"
+ },
+ {
+  "id": "slime",
+  "qid": "Q877386",
+  "fame": 8,
+  "name": "Slime",
+  "from": "Dragon Quest",
+  "stats": [
+   2,
+   4,
+   3,
+   3,
+   3
+  ],
+  "tags": [
+   "water",
+   "tiny"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "fire",
+   "blade"
+  ],
+  "strength": "Smiles through every beating.",
+  "weakness": "Grinning is its only defense.",
+  "move": "Slime Bounce",
+  "joke": true
+ },
+ {
+  "id": "torneko_taloon",
+  "qid": "Q11322068",
+  "fame": 2,
+  "name": "Torneko Taloon",
+  "from": "Dragon Quest Characters: Torneko no Daibōken 3",
+  "stats": [
+   5,
+   3,
+   7,
+   6,
+   5
+  ],
+  "tags": [
+   "blade",
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "ranged",
+   "magic"
+  ],
+  "strength": "A merchant with a sword and a shop.",
+  "weakness": "Always haggling when he should be hitting.",
+  "move": "Merchant's Slash"
+ },
+ {
+  "id": "hero_dq3",
+  "qid": "Q129254157",
+  "fame": 3,
+  "name": "Hero",
+  "from": "Dragon Quest III",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "blade",
+   "magic",
+   "holy"
+  ],
+  "beats": [
+   "undead",
+   "dark"
+  ],
+  "weak": [
+   "stealth",
+   "ranged"
+  ],
+  "strength": "Legendary hero, destined to fell Zoma.",
+  "weakness": "Wasn't allowed to speak his mind.",
+  "move": "Hero's Slash"
+ },
+ {
+  "id": "alena",
+  "qid": "Q125856191",
+  "fame": 2,
+  "name": "Alena",
+  "from": "Dragon Quest IV",
+  "stats": [
+   8,
+   8,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "magic",
+   "ranged"
+  ],
+  "strength": "A tomboy princess who fights barehanded.",
+  "weakness": "Sneaks out of the castle too often.",
+  "move": "Princess Punch"
+ },
+ {
+  "id": "healie",
+  "qid": "Q127699021",
+  "fame": 2,
+  "name": "Healie",
+  "from": "Dragon Quest IV",
+  "stats": [
+   3,
+   5,
+   6,
+   5,
+   7
+  ],
+  "tags": [
+   "holy",
+   "tiny"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "giant",
+   "brawler"
+  ],
+  "strength": "A tiny healer who does the opposite of damage.",
+  "weakness": "Doesn't actually fight back.",
+  "move": "Healing Wave"
+ },
+ {
+  "id": "hero_dq4",
+  "qid": "Q125981645",
+  "fame": 3,
+  "name": "Hero",
+  "from": "Dragon Quest IV",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "blade",
+   "holy"
+  ],
+  "beats": [
+   "undead",
+   "dark"
+  ],
+  "weak": [
+   "stealth",
+   "ranged"
+  ],
+  "strength": "The chosen one with a long list of allies.",
+  "weakness": "Alone at the start, still alone in his head.",
+  "move": "Hero's Slash"
+ },
+ {
+  "id": "maya_and_meena",
+  "qid": "Q126164225",
+  "fame": 1,
+  "name": "Maya and Meena",
+  "from": "Dragon Quest IV",
+  "stats": [
+   4,
+   8,
+   4,
+   7,
+   7
+  ],
+  "tags": [
+   "tiny",
+   "magic"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "giant",
+   "gun"
+  ],
+  "strength": "Dancing sisters who confuse enemies and each other.",
+  "weakness": "Two for the price of one, half the fight.",
+  "move": "Sisterly Dance"
+ },
+ {
+  "id": "psaro",
+  "qid": "Q125783830",
+  "fame": 1,
+  "name": "Psaro",
+  "from": "Dragon Quest IV",
+  "stats": [
+   9,
+   6,
+   8,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "magic",
+   "godlike"
+  ],
+  "beats": [
+   "holy"
+  ],
+  "weak": [
+   "holy",
+   "tiny"
+  ],
+  "strength": "Wants to destroy humanity, takes the long way.",
+  "weakness": "Evil looks better than it works.",
+  "move": "Evolved Form"
+ },
+ {
+  "id": "ragnar_mcryan",
+  "qid": "Q126112965",
+  "fame": 1,
+  "name": "Ragnar McRyan",
+  "from": "Dragon Quest IV",
+  "stats": [
+   7,
+   4,
+   8,
+   7,
+   4
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "beast",
+   "tiny"
+  ],
+  "weak": [
+   "magic",
+   "ranged"
+  ],
+  "strength": "A royal knight who always shows up on time.",
+  "weakness": "Never runs, just walks into the problem.",
+  "move": "Knight's Slash"
+ },
+ {
+  "id": "hero_dq5",
+  "qid": "Q125981073",
+  "fame": 1,
+  "name": "Hero",
+  "from": "Dragon Quest V",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "beast",
+   "undead"
+  ],
+  "weak": [
+   "ranged",
+   "stealth"
+  ],
+  "strength": "Slave to hero to king, in one good lifetime.",
+  "weakness": "Gets his wife chosen for him.",
+  "move": "Hero's Slash"
+ },
+ {
+  "id": "ladja",
+  "qid": "Q130283384",
+  "fame": 1,
+  "name": "Ladja",
+  "from": "Dragon Quest V",
+  "stats": [
+   8,
+   5,
+   7,
+   6,
+   7
+  ],
+  "tags": [
+   "dark",
+   "blade"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy",
+   "magic"
+  ],
+  "strength": "Zealot with a grudge and a big sword.",
+  "weakness": "Reasons are not his strong suit.",
+  "move": "Dark Blade"
+ },
+ {
+  "id": "amazon_dragons_crown",
+  "qid": "Q124847370",
+  "fame": 1,
+  "name": "Amazon",
+  "from": "Dragon's Crown",
+  "stats": [
+   10,
+   5,
+   8,
+   5,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "ranged",
+   "magic"
+  ],
+  "strength": "Muscles the size of a castle gate.",
+  "weakness": "Carries no spells or common sense.",
+  "move": "Rodeo Throw"
+ },
+ {
+  "id": "sorceress_dragons_crown",
+  "qid": "Q126208890",
+  "fame": 1,
+  "name": "Sorceress",
+  "from": "Dragon's Crown",
+  "stats": [
+   4,
+   5,
+   4,
+   7,
+   9
+  ],
+  "tags": [
+   "magic",
+   "psychic"
+  ],
+  "beats": [
+   "undead",
+   "giant"
+  ],
+  "weak": [
+   "brawler",
+   "stealth"
+  ],
+  "strength": "Summons skeletons with a lazy smile.",
+  "weakness": "Lighter on armor than a feather.",
+  "move": "Skeleton Summon"
+ },
+ {
+  "id": "dirk_the_daring",
+  "qid": "Q21170289",
+  "fame": 1,
+  "name": "Dirk the Daring",
+  "from": "Dragon's Lair",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   4
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "giant",
+   "magic"
+  ],
+  "strength": "Dies a hundred ways before the princess.",
+  "weakness": "Please do not press the button.",
+  "move": "Sword Swipe"
+ }
+]

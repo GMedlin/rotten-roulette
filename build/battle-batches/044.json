@@ -1,0 +1,723 @@
+[
+ {
+  "id": "cassie_cage",
+  "qid": "Q19810467",
+  "fame": 11,
+  "name": "Cassie Cage",
+  "from": "Mortal Kombat",
+  "stats": [
+   6,
+   7,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "tiny",
+   "tech"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Special forces and a family's worth of smugness.",
+  "weakness": "Her father's jokes are catching.",
+  "move": "Pistol Flip"
+ },
+ {
+  "id": "cyrax",
+  "qid": "Q2306089",
+  "fame": 12,
+  "name": "Cyrax",
+  "from": "Mortal Kombat",
+  "stats": [
+   6,
+   5,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "robot",
+   "tech",
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "undead"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Lin Kuei cyborg with a net and a self-destruct.",
+  "weakness": "Self-destruct is a poor retirement plan.",
+  "move": "Self-Destruct"
+ },
+ {
+  "id": "ermac",
+  "qid": "Q2617545",
+  "fame": 16,
+  "name": "Ermac",
+  "from": "Mortal Kombat",
+  "stats": [
+   7,
+   6,
+   6,
+   7,
+   9
+  ],
+  "tags": [
+   "psychic",
+   "undead",
+   "magic"
+  ],
+  "beats": [
+   "brawler",
+   "tech",
+   "gun"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "A thousand souls who all disagree.",
+  "weakness": "Cannot decide which of them is in charge.",
+  "move": "Telekinetic Slam"
+ },
+ {
+  "id": "goro",
+  "qid": "Q1825726",
+  "fame": 20,
+  "name": "Goro",
+  "from": "Mortal Kombat",
+  "stats": [
+   10,
+   3,
+   9,
+   5,
+   5
+  ],
+  "tags": [
+   "giant",
+   "brawler",
+   "beast"
+  ],
+  "beats": [
+   "brawler",
+   "blade",
+   "tiny"
+  ],
+  "weak": [
+   "speedster",
+   "ranged"
+  ],
+  "strength": "Four arms, five hundred years undefeated.",
+  "weakness": "Four arms and one slow brain.",
+  "move": "Fireball Stomp"
+ },
+ {
+  "id": "jade",
+  "qid": "Q2578178",
+  "fame": 16,
+  "name": "Jade",
+  "from": "Mortal Kombat",
+  "stats": [
+   6,
+   8,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "stealth",
+   "speedster",
+   "blade"
+  ],
+  "beats": [
+   "ranged",
+   "gun"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Staff, boomerang, and a tendency to back the loser.",
+  "weakness": "Constantly mistaken for Kitana.",
+  "move": "Boomerang Strike"
+ },
+ {
+  "id": "jax",
+  "qid": "Q1653758",
+  "fame": 15,
+  "name": "Jax",
+  "from": "Mortal Kombat",
+  "stats": [
+   8,
+   5,
+   8,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Metal arms and a policeman's temper.",
+  "weakness": "Clap hands on the same wrong foe twice.",
+  "move": "Ground Pound"
+ },
+ {
+  "id": "johnny_cage",
+  "qid": "Q1655444",
+  "fame": 22,
+  "name": "Johnny Cage",
+  "from": "Mortal Kombat",
+  "stats": [
+   6,
+   7,
+   6,
+   6,
+   7
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Movie star with a splits punch for a signature.",
+  "weakness": "Takes the pose before the punch.",
+  "move": "Shadow Kick"
+ },
+ {
+  "id": "kabal",
+  "qid": "Q1403688",
+  "fame": 11,
+  "name": "Kabal",
+  "from": "Mortal Kombat",
+  "stats": [
+   6,
+   9,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "speedster",
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "gun",
+   "ranged"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Respirator, hookswords, and no time for talk.",
+  "weakness": "Burned once and still wearing the mask.",
+  "move": "Hookswords"
+ },
+ {
+  "id": "kano",
+  "qid": "Q1654156",
+  "fame": 21,
+  "name": "Kano",
+  "from": "Mortal Kombat",
+  "stats": [
+   6,
+   5,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "blade",
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Laser eye, knife, and a very bad attitude.",
+  "weakness": "Everyone he works for dies.",
+  "move": "Knife Spin"
+ },
+ {
+  "id": "kenshi",
+  "qid": "Q2603794",
+  "fame": 15,
+  "name": "Kenshi",
+  "from": "Mortal Kombat",
+  "stats": [
+   6,
+   5,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "blade",
+   "psychic",
+   "ranged"
+  ],
+  "beats": [
+   "stealth",
+   "dark"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "A blind swordsman with a telekinetic sword.",
+  "weakness": "Cannot see the thing coming. Fine, he can.",
+  "move": "Telekinetic Sword"
+ },
+ {
+  "id": "kitana",
+  "qid": "Q1654171",
+  "fame": 20,
+  "name": "Kitana",
+  "from": "Mortal Kombat",
+  "stats": [
+   6,
+   8,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "gun",
+   "ranged"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Royal steel fans and a short fuse.",
+  "weakness": "Her stepdad tends to be a problem.",
+  "move": "Fan Lift"
+ },
+ {
+  "id": "kotal_kahn",
+  "qid": "Q19814142",
+  "fame": 4,
+  "name": "Kotal Kahn",
+  "from": "Mortal Kombat",
+  "stats": [
+   8,
+   5,
+   7,
+   6,
+   7
+  ],
+  "tags": [
+   "blade",
+   "brawler",
+   "magic"
+  ],
+  "beats": [
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Aztec emperor with a very stern face.",
+  "weakness": "Very stern. Takes everything personally.",
+  "move": "Sun Gate"
+ },
+ {
+  "id": "kung_jin",
+  "qid": "Q19822358",
+  "fame": 5,
+  "name": "Kung Jin",
+  "from": "Mortal Kombat",
+  "stats": [
+   5,
+   7,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "ranged",
+   "blade"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Bow, staff, and a cousin's reputation to live down.",
+  "weakness": "The famous cousin gets the credit.",
+  "move": "Bow Barrage"
+ },
+ {
+  "id": "kung_lao",
+  "qid": "Q691782",
+  "fame": 18,
+  "name": "Kung Lao",
+  "from": "Mortal Kombat",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "ranged"
+  ],
+  "beats": [
+   "brawler",
+   "giant",
+   "flying"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "The razor hat is a boomerang.",
+  "weakness": "Needs the hat back.",
+  "move": "Razor Hat"
+ },
+ {
+  "id": "kurtis_stryker",
+  "qid": "Q1989910",
+  "fame": 12,
+  "name": "Kurtis Stryker",
+  "from": "Mortal Kombat",
+  "stats": [
+   5,
+   5,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Riot cop with a grenade and a dangerous baton.",
+  "weakness": "Cops do not have tanks.",
+  "move": "Riot Baton"
+ },
+ {
+  "id": "liu_kang",
+  "qid": "Q2266023",
+  "fame": 23,
+  "name": "Liu Kang",
+  "from": "Mortal Kombat",
+  "stats": [
+   8,
+   8,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "fire"
+  ],
+  "beats": [
+   "undead",
+   "dark",
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Bicycle kick and a dragon's worth of fire.",
+  "weakness": "Died. Did not stop him.",
+  "move": "Bicycle Kick"
+ },
+ {
+  "id": "mileena",
+  "qid": "Q2300118",
+  "fame": 17,
+  "name": "Mileena",
+  "from": "Mortal Kombat",
+  "stats": [
+   7,
+   8,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "beast",
+   "speedster"
+  ],
+  "beats": [
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Twin sai, Tarkatan teeth, and a very sharp grin.",
+  "weakness": "A clone who is angry she is a clone.",
+  "move": "Sai Rush"
+ },
+ {
+  "id": "motaro",
+  "qid": "Q2597039",
+  "fame": 9,
+  "name": "Motaro",
+  "from": "Mortal Kombat",
+  "stats": [
+   8,
+   5,
+   8,
+   5,
+   6
+  ],
+  "tags": [
+   "beast",
+   "giant",
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "speedster",
+   "ranged"
+  ],
+  "strength": "Centaur, boss, and teleports to your face.",
+  "weakness": "Half horse, all stubborn, all slow.",
+  "move": "Tail Whip"
+ },
+ {
+  "id": "nightwolf",
+  "qid": "Q2549549",
+  "fame": 13,
+  "name": "Nightwolf",
+  "from": "Mortal Kombat",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "holy",
+   "magic",
+   "ranged"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Shaman with a hatchet and a spirit bow.",
+  "weakness": "Gets very, very philosophical.",
+  "move": "Spirit Arrow"
+ },
+ {
+  "id": "noob_saibot",
+  "qid": "Q2344425",
+  "fame": 16,
+  "name": "Noob Saibot",
+  "from": "Mortal Kombat",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "stealth",
+   "undead"
+  ],
+  "beats": [
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "A shadow with a clone and a grudge.",
+  "weakness": "Needs a shadow to work. Gets a lightbulb.",
+  "move": "Shadow Clone"
+ },
+ {
+  "id": "rain",
+  "qid": "Q2606284",
+  "fame": 15,
+  "name": "Rain",
+  "from": "Mortal Kombat",
+  "stats": [
+   6,
+   5,
+   6,
+   7,
+   9
+  ],
+  "tags": [
+   "water",
+   "magic"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric",
+   "ice"
+  ],
+  "strength": "Lightning, rain, and royal paperwork.",
+  "weakness": "Everyone forgets he is a prince.",
+  "move": "Rain Storm"
+ },
+ {
+  "id": "reptile",
+  "qid": "Q1825776",
+  "fame": 20,
+  "name": "Reptile",
+  "from": "Mortal Kombat",
+  "stats": [
+   6,
+   8,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "beast",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "tiny"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "A lizard in green who spits acid.",
+  "weakness": "Hisses a lot. Says little.",
+  "move": "Acid Spit"
+ },
+ {
+  "id": "sektor",
+  "qid": "Q2477510",
+  "fame": 15,
+  "name": "Sektor",
+  "from": "Mortal Kombat",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "robot",
+   "tech",
+   "fire",
+   "ranged"
+  ],
+  "beats": [
+   "tech",
+   "brawler",
+   "ice"
+  ],
+  "weak": [
+   "electric",
+   "water"
+  ],
+  "strength": "Red cyborg with a rocket and a bad attitude.",
+  "weakness": "Outranked by his own cyborg ID number.",
+  "move": "Homing Missile"
+ },
+ {
+  "id": "shang_tsung",
+  "qid": "Q2266031",
+  "fame": 24,
+  "name": "Shang Tsung",
+  "from": "Mortal Kombat",
+  "stats": [
+   6,
+   5,
+   6,
+   8,
+   10
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "undead"
+  ],
+  "beats": [
+   "brawler",
+   "blade",
+   "gun"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Steals souls and shapeshifts into your favorite fighter.",
+  "weakness": "Always borrowing someone else's moves.",
+  "move": "Soul Steal"
+ },
+ {
+  "id": "shao_kahn",
+  "qid": "Q1654161",
+  "fame": 21,
+  "name": "Shao Kahn",
+  "from": "Mortal Kombat",
+  "stats": [
+   10,
+   4,
+   9,
+   6,
+   7
+  ],
+  "tags": [
+   "giant",
+   "brawler",
+   "godlike"
+  ],
+  "beats": [
+   "brawler",
+   "blade",
+   "tiny"
+  ],
+  "weak": [
+   "speedster",
+   "ranged"
+  ],
+  "strength": "Emperor of Outworld and a hammer with a mask.",
+  "weakness": "Cannot lose gracefully.",
+  "move": "Wrath Hammer"
+ }
+]

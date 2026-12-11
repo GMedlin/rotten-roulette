@@ -1,0 +1,709 @@
+[
+ {
+  "id": "fang",
+  "qid": "Q104870632",
+  "fame": 2,
+  "name": "F.A.N.G.",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "stealth",
+   "dark"
+  ],
+  "beats": [
+   "brawler",
+   "beast"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Poison master with a long Shadaloo grudge.",
+  "weakness": "Lets rivals talk too long.",
+  "move": "Nise Dokunomi"
+ },
+ {
+  "id": "laura_matsuda",
+  "qid": "Q55531352",
+  "fame": 3,
+  "name": "Laura Matsuda",
+  "from": "Street Fighter",
+  "stats": [
+   7,
+   7,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "electric",
+   "brawler"
+  ],
+  "beats": [
+   "tech",
+   "robot"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Brazilian jiu-jitsu with a lightning chaser.",
+  "weakness": "Wants to be Sean's best fan.",
+  "move": "Thunder Clap"
+ },
+ {
+  "id": "necalli",
+  "qid": "Q55522495",
+  "fame": 3,
+  "name": "Necalli",
+  "from": "Street Fighter",
+  "stats": [
+   9,
+   6,
+   8,
+   6,
+   9
+  ],
+  "tags": [
+   "dark",
+   "godlike",
+   "brawler"
+  ],
+  "beats": [
+   "giant",
+   "undead"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Ancient eater of souls, born to fight.",
+  "weakness": "Lost his leash on the world.",
+  "move": "Consuming Rage"
+ },
+ {
+  "id": "alisa_bosconovitch",
+  "qid": "Q2666520",
+  "fame": 9,
+  "name": "Alisa Bosconovitch",
+  "from": "Tekken",
+  "stats": [
+   6,
+   7,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "robot",
+   "tech",
+   "ranged"
+  ],
+  "beats": [
+   "brawler",
+   "gun"
+  ],
+  "weak": [
+   "electric",
+   "magic"
+  ],
+  "strength": "Pink android with chainsaw arms.",
+  "weakness": "A battery that was not meant to be used.",
+  "move": "Chainsaw Arms"
+ },
+ {
+  "id": "asuka_kazama",
+  "qid": "Q2714423",
+  "fame": 10,
+  "name": "Asuka Kazama",
+  "from": "Tekken",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Kazama-style karate with a teenage temper.",
+  "weakness": "Kicks first, thinks never.",
+  "move": "Kazama Style Kick"
+ },
+ {
+  "id": "bob",
+  "qid": "Q3820946",
+  "fame": 3,
+  "name": "Bob",
+  "from": "Tekken",
+  "stats": [
+   8,
+   5,
+   8,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "tiny",
+   "beast"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Heavy, but moves like a lightweight.",
+  "weakness": "Has to watch his diet.",
+  "move": "Rolling Pin"
+ },
+ {
+  "id": "bryan_fury",
+  "qid": "Q2471298",
+  "fame": 9,
+  "name": "Bryan Fury",
+  "from": "Tekken",
+  "stats": [
+   8,
+   7,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "tech",
+   "undead"
+  ],
+  "beats": [
+   "gun",
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Cyborg kickboxer, legs that sing.",
+  "weakness": "Sloppy when he's on a rampage.",
+  "move": "Snake Edge"
+ },
+ {
+  "id": "christie_monteiro",
+  "qid": "Q1992637",
+  "fame": 12,
+  "name": "Christie Monteiro",
+  "from": "Tekken",
+  "stats": [
+   6,
+   9,
+   5,
+   8,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "giant",
+   "blade"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Capoeira from Eddy's twin, but with a bonus.",
+  "weakness": "Plays his twin's strengths.",
+  "move": "Capoeira Spin"
+ },
+ {
+  "id": "craig_marduk",
+  "qid": "Q2348171",
+  "fame": 4,
+  "name": "Craig Marduk",
+  "from": "Tekken",
+  "stats": [
+   9,
+   4,
+   8,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "tiny",
+   "beast"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "A vale-tudo champion with a boxer's jaw.",
+  "weakness": "A step too slow for his weight.",
+  "move": "Cranial Bulldog"
+ },
+ {
+  "id": "eddy_gordo",
+  "qid": "Q2279942",
+  "fame": 13,
+  "name": "Eddy Gordo",
+  "from": "Tekken",
+  "stats": [
+   6,
+   9,
+   5,
+   8,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "giant",
+   "blade"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Button mashing unlocks the best capoeira.",
+  "weakness": "Needs a rhythm, or he falls.",
+  "move": "Capoeira Flurry"
+ },
+ {
+  "id": "hwoarang",
+  "qid": "Q2298339",
+  "fame": 11,
+  "name": "Hwoarang",
+  "from": "Tekken",
+  "stats": [
+   7,
+   8,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "tiny",
+   "blade"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "A Taekwondo punk with a chip on his shoulder.",
+  "weakness": "Always loses to Jin at the end.",
+  "move": "Flamingo Kick"
+ },
+ {
+  "id": "jack",
+  "qid": "Q3312219",
+  "fame": 8,
+  "name": "Jack",
+  "from": "Tekken",
+  "stats": [
+   9,
+   3,
+   9,
+   5,
+   6
+  ],
+  "tags": [
+   "robot",
+   "giant",
+   "tech"
+  ],
+  "beats": [
+   "tiny",
+   "brawler"
+  ],
+  "weak": [
+   "electric",
+   "speedster"
+  ],
+  "strength": "Robot built to flatten walls and rivals.",
+  "weakness": "Needs maintenance and a firmware update.",
+  "move": "Gigaton Punch"
+ },
+ {
+  "id": "kuma",
+  "qid": "Q3301530",
+  "fame": 5,
+  "name": "Kuma",
+  "from": "Tekken",
+  "stats": [
+   8,
+   5,
+   8,
+   5,
+   5
+  ],
+  "tags": [
+   "beast",
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "tiny",
+   "blade"
+  ],
+  "weak": [
+   "fire",
+   "gun"
+  ],
+  "strength": "A bear who is a trained fighter.",
+  "weakness": "A bear, no fine print.",
+  "move": "Bear Slam"
+ },
+ {
+  "id": "lei_wulong",
+  "qid": "Q2590753",
+  "fame": 8,
+  "name": "Lei Wulong",
+  "from": "Tekken",
+  "stats": [
+   6,
+   8,
+   5,
+   9,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "tiny",
+   "blade"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Cop with a drunken master's moves.",
+  "weakness": "Treats every fight like a movie.",
+  "move": "Five Animals"
+ },
+ {
+  "id": "lili",
+  "qid": "Q82195",
+  "fame": 14,
+  "name": "Lili",
+  "from": "Tekken",
+  "stats": [
+   5,
+   9,
+   4,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "tiny",
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "A rich girl who dances, never shows panic.",
+  "weakness": "Doesn't take hits well.",
+  "move": "Rochefort Kick"
+ },
+ {
+  "id": "marshall_law",
+  "qid": "Q1825604",
+  "fame": 11,
+  "name": "Marshall Law",
+  "from": "Tekken",
+  "stats": [
+   7,
+   8,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "blade",
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Bruce Lee homage, minus the lawsuit.",
+  "weakness": "Always owes someone money.",
+  "move": "Dragon Kick"
+ },
+ {
+  "id": "paul_phoenix",
+  "qid": "Q1179645",
+  "fame": 13,
+  "name": "Paul Phoenix",
+  "from": "Tekken",
+  "stats": [
+   9,
+   5,
+   7,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "giant",
+   "gun"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Death Fist, a hair that bends light.",
+  "weakness": "Perpetually just short of the title.",
+  "move": "Death Fist"
+ },
+ {
+  "id": "steve_fox",
+  "qid": "Q2629058",
+  "fame": 7,
+  "name": "Steve Fox",
+  "from": "Tekken",
+  "stats": [
+   6,
+   8,
+   5,
+   8,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "blade",
+   "gun"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Boxer who ducks and weaves nonstop.",
+  "weakness": "Loses to anyone with a sword.",
+  "move": "Crouch Jab"
+ },
+ {
+  "id": "blaze_fielding",
+  "qid": "Q20880566",
+  "fame": 4,
+  "name": "Blaze Fielding",
+  "from": "Streets of Rage",
+  "stats": [
+   6,
+   8,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "fire"
+  ],
+  "beats": [
+   "gun",
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Judo, plus the best fire kick on a street.",
+  "weakness": "The hard-case mob doesn't scare her.",
+  "move": "Fire Kick"
+ },
+ {
+  "id": "morton_koopa_jr",
+  "qid": "Q11344860",
+  "fame": 3,
+  "name": "Morton Koopa Jr.",
+  "from": "Mario",
+  "stats": [
+   6,
+   3,
+   7,
+   3,
+   5
+  ],
+  "tags": [
+   "giant",
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "speedster"
+  ],
+  "strength": "Wands, brawn, and a stomp-proof shell.",
+  "weakness": "Got the 'jr.' but none of the good lines.",
+  "move": "Wand Slam"
+ },
+ {
+  "id": "donkey_kong_jr",
+  "qid": "Q11323425",
+  "fame": 3,
+  "name": "Donkey Kong Jr.",
+  "from": "Donkey Kong",
+  "stats": [
+   5,
+   7,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "beast",
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant",
+   "gun"
+  ],
+  "strength": "Swings vines and shows up in every kart race.",
+  "weakness": "His dad is the real fighter.",
+  "move": "Vine Swing"
+ },
+ {
+  "id": "mallow",
+  "qid": "Q5990656",
+  "fame": 1,
+  "name": "Mallow",
+  "from": "Super Mario RPG",
+  "stats": [
+   4,
+   4,
+   4,
+   4,
+   8
+  ],
+  "tags": [
+   "water",
+   "magic",
+   "tiny"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "A cloud kid with a thunderstorm in him.",
+  "weakness": "Once thought he was a frog.",
+  "move": "Thunderbolt"
+ },
+ {
+  "id": "buzzy_beetle",
+  "qid": "Q8192298",
+  "fame": 4,
+  "name": "Buzzy Beetle",
+  "from": "Mario",
+  "stats": [
+   4,
+   4,
+   9,
+   4,
+   3
+  ],
+  "tags": [
+   "beast",
+   "fire",
+   "tiny"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "Fireproof shell and a stubborn attitude.",
+  "weakness": "Can only shuffle and hide.",
+  "move": "Shell Hide"
+ },
+ {
+  "id": "mr_l",
+  "qid": "Q6025545",
+  "fame": 2,
+  "name": "Mr. L",
+  "from": "Mario",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "tech"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "A brainwashed brother with a bad vibe.",
+  "weakness": "Always the second Luigi.",
+  "move": "Green Thunder"
+ },
+ {
+  "id": "jeff",
+  "qid": "Q11309288",
+  "fame": 1,
+  "name": "Jeff",
+  "from": "EarthBound",
+  "stats": [
+   3,
+   4,
+   4,
+   9,
+   4
+  ],
+  "tags": [
+   "tech",
+   "gun"
+  ],
+  "beats": [
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "The brain among kids, with a gadget.",
+  "weakness": "Can't fight, can fix.",
+  "move": "Gadget Rig"
+ }
+]

@@ -1,0 +1,610 @@
+[
+ {
+  "id": "niko_bellic",
+  "qid": "Q1774685",
+  "fame": 39,
+  "name": "Niko Bellic",
+  "from": "Grand Theft Auto",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Veteran of a war and three cousin-related bad ideas.",
+  "weakness": "Always one favor away from a funeral.",
+  "move": "Cousin, Let's Go Bowling"
+ },
+ {
+  "id": "franklin_clinton",
+  "qid": "Q15229356",
+  "fame": 13,
+  "name": "Franklin Clinton",
+  "from": "Grand Theft Auto",
+  "stats": [
+   5,
+   7,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "gun",
+   "speedster"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Drives like the road owes him money.",
+  "weakness": "Still has to ask Lamar's permission.",
+  "move": "Chop Assist"
+ },
+ {
+  "id": "michael_de_santa",
+  "qid": "Q15008050",
+  "fame": 15,
+  "name": "Michael De Santa",
+  "from": "Grand Theft Auto",
+  "stats": [
+   6,
+   5,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Retired bank robber with a heavy bag of grudges.",
+  "weakness": "Therapy has not helped.",
+  "move": "Bullet Time Bargain"
+ },
+ {
+  "id": "trevor_philips",
+  "qid": "Q15622224",
+  "fame": 25,
+  "name": "Trevor Philips",
+  "from": "Grand Theft Auto",
+  "stats": [
+   8,
+   6,
+   7,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "gun"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Unpredictable in the way a lit fuse is.",
+  "weakness": "Cannot be reasoned with, including by himself.",
+  "move": "Meltdown Rampage"
+ },
+ {
+  "id": "boobie_ike",
+  "qid": "Q134397148",
+  "fame": 1,
+  "name": "Boobie Ike",
+  "from": "Grand Theft Auto",
+  "stats": [
+   6,
+   5,
+   6,
+   5,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Club owner who fights by invoice.",
+  "weakness": "Better at hiring muscle than being it.",
+  "move": "Back-Room Collection"
+ },
+ {
+  "id": "brian_heder",
+  "qid": "Q134397152",
+  "fame": 1,
+  "name": "Brian Heder",
+  "from": "Grand Theft Auto",
+  "stats": [
+   5,
+   5,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "Pays his crew, which is rarer than it sounds.",
+  "weakness": "Plans age badly.",
+  "move": "Heist Plan B"
+ },
+ {
+  "id": "cal_hampton",
+  "qid": "Q134397147",
+  "fame": 1,
+  "name": "Cal Hampton",
+  "from": "Grand Theft Auto",
+  "stats": [
+   5,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "Dependable in the way a dented van is.",
+  "weakness": "Dependable until the heat arrives.",
+  "move": "Sawed-Off Welcome"
+ },
+ {
+  "id": "dre_quan_priest",
+  "qid": "Q134397149",
+  "fame": 1,
+  "name": "Dre'Quan Priest",
+  "from": "Grand Theft Auto",
+  "stats": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Rap mogul with a security detail.",
+  "weakness": "The security detail does the fighting.",
+  "move": "Platinum Threat"
+ },
+ {
+  "id": "jason_duval",
+  "qid": "Q119133150",
+  "fame": 9,
+  "name": "Jason Duval",
+  "from": "Grand Theft Auto",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Ex-soldier turned wheelman with a loyal streak.",
+  "weakness": "Loyalty is a liability in Leonida.",
+  "move": "Getaway Gambit"
+ },
+ {
+  "id": "lucia_caminos",
+  "qid": "Q119133151",
+  "fame": 10,
+  "name": "Lucia Caminos",
+  "from": "Grand Theft Auto",
+  "stats": [
+   6,
+   7,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "gun",
+   "speedster"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Prison-hardened and done being the plan's afterthought.",
+  "weakness": "Her plan involves Jason's plan.",
+  "move": "Prison Yard Instinct"
+ },
+ {
+  "id": "raul_bautista",
+  "qid": "Q134397151",
+  "fame": 1,
+  "name": "Raul Bautista",
+  "from": "Grand Theft Auto",
+  "stats": [
+   5,
+   5,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "Smuggler who knows every back road and bribe.",
+  "weakness": "Back roads have cops too.",
+  "move": "Border Run"
+ },
+ {
+  "id": "big_smoke",
+  "qid": "Q14541951",
+  "fame": 4,
+  "name": "Big Smoke",
+  "from": "Grand Theft Auto",
+  "stats": [
+   6,
+   3,
+   7,
+   5,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Order number nine, extra betrayal.",
+  "weakness": "Needs a lot of sauce to move fast.",
+  "move": "Number Nine Large"
+ },
+ {
+  "id": "carl_johnson",
+  "qid": "Q376682",
+  "fame": 38,
+  "name": "Carl Johnson",
+  "from": "Grand Theft Auto",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Back in Los Santos and bad at staying out of it.",
+  "weakness": "All we had to do was follow the damn train.",
+  "move": "Grove Street Home"
+ },
+ {
+  "id": "cesar_vialpando",
+  "qid": "Q14541958",
+  "fame": 1,
+  "name": "Cesar Vialpando",
+  "from": "Grand Theft Auto",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Lowrider loyalist with a clean car and a cleaner shot.",
+  "weakness": "Loves his girlfriend more than his own safety.",
+  "move": "Varrios Drive-By"
+ },
+ {
+  "id": "kent_paul",
+  "qid": "Q14544980",
+  "fame": 1,
+  "name": "Kent Paul",
+  "from": "Grand Theft Auto",
+  "stats": [
+   4,
+   5,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Washed-up manager with a gift for survival.",
+  "weakness": "Survives by being useful to whoever has the gun.",
+  "move": "Name Drop"
+ },
+ {
+  "id": "og_loc",
+  "qid": "Q14542323",
+  "fame": 1,
+  "name": "OG Loc",
+  "from": "Grand Theft Auto",
+  "stats": [
+   4,
+   5,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Wannabe rapper armed with confidence and bad rhymes.",
+  "weakness": "Lyrics hurt the listener more.",
+  "move": "Freestyle Disaster"
+ },
+ {
+  "id": "ryder",
+  "qid": "Q12810578",
+  "fame": 1,
+  "name": "Ryder",
+  "from": "Grand Theft Auto",
+  "stats": [
+   5,
+   5,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "Loud, armed, and always about to get shot.",
+  "weakness": "Intelligence and Ryder rarely share a room.",
+  "move": "Pistol Whip Hop"
+ },
+ {
+  "id": "wu_zi_mu",
+  "qid": "Q14541961",
+  "fame": 1,
+  "name": "Wu Zi Mu",
+  "from": "Grand Theft Auto",
+  "stats": [
+   4,
+   4,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Casino boss who is calm and always right.",
+  "weakness": "His gambling empire is on someone else's turf.",
+  "move": "High Roller"
+ },
+ {
+  "id": "avery_carrington",
+  "qid": "Q14905878",
+  "fame": 2,
+  "name": "Avery Carrington",
+  "from": "Grand Theft Auto",
+  "stats": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Developer who sues faster than he shoots.",
+  "weakness": "His muscle is lawyers.",
+  "move": "Hostile Takeover"
+ },
+ {
+  "id": "sonny_forelli",
+  "qid": "Q6074662",
+  "fame": 1,
+  "name": "Sonny Forelli",
+  "from": "Grand Theft Auto",
+  "stats": [
+   6,
+   4,
+   6,
+   5,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Mob boss with a big ego and bigger entourage.",
+  "weakness": "Underestimates Tommy for the last time.",
+  "move": "Mafia Handshake"
+ },
+ {
+  "id": "tommy_vercetti",
+  "qid": "Q2725594",
+  "fame": 30,
+  "name": "Tommy Vercetti",
+  "from": "Grand Theft Auto",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Walks into a city and leaves owning it.",
+  "weakness": "Sonny will never let it go.",
+  "move": "Chainsaw Welcome"
+ },
+ {
+  "id": "kat",
+  "qid": "Q55615731",
+  "fame": 1,
+  "name": "Kat",
+  "from": "Gravity Rush",
+  "stats": [
+   5,
+   8,
+   4,
+   6,
+   8
+  ],
+  "tags": [
+   "flying",
+   "psychic"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Falls up, with style, in any direction.",
+  "weakness": "Gets lost and mugs her own sense of direction.",
+  "move": "Gravity Kick"
+ },
+ {
+  "id": "axl_low",
+  "qid": "Q17230762",
+  "fame": 2,
+  "name": "Axl Low",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "ranged",
+   "brawler"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Time-lost Brit with a sickle chain from the sky.",
+  "weakness": "Time travel gives him neither a map nor a plan.",
+  "move": "Rensen Sickle"
+ }
+]

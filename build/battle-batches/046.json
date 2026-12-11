@@ -1,0 +1,698 @@
+[
+ {
+  "id": "abe",
+  "qid": "Q2821456",
+  "fame": 5,
+  "name": "Abe",
+  "from": "Oddworld",
+  "stats": [
+   3,
+   4,
+   4,
+   6,
+   7
+  ],
+  "tags": [
+   "psychic",
+   "stealth"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Chants, possesses the guard, and the guard does the rest.",
+  "weakness": "A very worried Mudokon.",
+  "move": "Possession"
+ },
+ {
+  "id": "mercy",
+  "qid": "Q28592386",
+  "fame": 9,
+  "name": "Mercy",
+  "from": "Overwatch",
+  "stats": [
+   3,
+   7,
+   4,
+   7,
+   9
+  ],
+  "tags": [
+   "holy",
+   "flying",
+   "tech"
+  ],
+  "beats": [
+   "undead",
+   "dark"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Heroes never die, and she has the paperwork.",
+  "weakness": "Everyone's carrying her and she knows it.",
+  "move": "Resurrect"
+ },
+ {
+  "id": "vanessa_z_schneider",
+  "qid": "Q124481659",
+  "fame": 2,
+  "name": "Vanessa Z. Schneider",
+  "from": "P.N.03",
+  "stats": [
+   6,
+   8,
+   5,
+   8,
+   5
+  ],
+  "tags": [
+   "tech",
+   "speedster"
+  ],
+  "beats": [
+   "gun",
+   "ranged"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Dances through lasers in a skin-tight suit.",
+  "weakness": "The game never found its audience.",
+  "move": "Phantom Dash"
+ },
+ {
+  "id": "pac_man_ghost",
+  "qid": "Q5557393",
+  "fame": 4,
+  "name": "Ghost",
+  "from": "Pac-Man",
+  "stats": [
+   4,
+   6,
+   3,
+   5,
+   6
+  ],
+  "tags": [
+   "undead",
+   "flying"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy",
+   "tiny"
+  ],
+  "strength": "Four colors, one purpose.",
+  "weakness": "Turns blue and edible on cue.",
+  "move": "Chase"
+ },
+ {
+  "id": "bobby",
+  "qid": "Q124517863",
+  "fame": 1,
+  "name": "Bobby",
+  "from": "Paper Mario",
+  "stats": [
+   5,
+   3,
+   5,
+   4,
+   7
+  ],
+  "tags": [
+   "fire"
+  ],
+  "beats": [
+   "tiny",
+   "blade"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "A Bob-omb who forgot everything except exploding.",
+  "weakness": "Cannot stop thinking about the fuse.",
+  "move": "Detonate"
+ },
+ {
+  "id": "professor_frankly",
+  "qid": "Q142367409",
+  "fame": 1,
+  "name": "Professor Frankly",
+  "from": "Paper Mario",
+  "stats": [
+   2,
+   2,
+   3,
+   8,
+   3
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Has a lecture prepared for every disaster.",
+  "weakness": "Cannot hit anything but a book.",
+  "move": "Footnote",
+  "joke": true
+ },
+ {
+  "id": "punio",
+  "qid": "Q142369304",
+  "fame": 1,
+  "name": "Punio",
+  "from": "Paper Mario",
+  "stats": [
+   3,
+   5,
+   4,
+   5,
+   7
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler",
+   "fire"
+  ],
+  "strength": "Leads a whole tiny army of Puni.",
+  "weakness": "The army is the only strength.",
+  "move": "Puni Swarm"
+ },
+ {
+  "id": "tec_xx",
+  "qid": "Q142368172",
+  "fame": 1,
+  "name": "TEC-XX",
+  "from": "Paper Mario",
+  "stats": [
+   4,
+   3,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "tech",
+   "robot"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "electric",
+   "brawler"
+  ],
+  "strength": "Knows everything and says it politely.",
+  "weakness": "A computer. Unplug it.",
+  "move": "Data Download"
+ },
+ {
+  "id": "vivian",
+  "qid": "Q47170010",
+  "fame": 7,
+  "name": "Vivian",
+  "from": "Paper Mario",
+  "stats": [
+   4,
+   6,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "dark",
+   "fire",
+   "stealth"
+  ],
+  "beats": [
+   "tiny",
+   "beast"
+  ],
+  "weak": [
+   "water",
+   "holy"
+  ],
+  "strength": "Hides in shadows and in a mood.",
+  "weakness": "Overshadowed by her own sisters.",
+  "move": "Fiery Jinx"
+ },
+ {
+  "id": "aya_brea",
+  "qid": "Q1993270",
+  "fame": 9,
+  "name": "Aya Brea",
+  "from": "Parasite Eve",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "gun",
+   "psychic"
+  ],
+  "beats": [
+   "beast",
+   "tiny"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "Mitochondria-powered, and a cop with a good shot.",
+  "weakness": "Her own cells are the enemy.",
+  "move": "Parasite Energy"
+ },
+ {
+  "id": "joanna_dark",
+  "qid": "Q3179649",
+  "fame": 5,
+  "name": "Joanna Dark",
+  "from": "Perfect Dark",
+  "stats": [
+   6,
+   7,
+   6,
+   9,
+   5
+  ],
+  "tags": [
+   "gun",
+   "stealth",
+   "tech"
+  ],
+  "beats": [
+   "robot",
+   "gun"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Perfect agent, perfect aim.",
+  "weakness": "Trained to infiltrate, not to tank.",
+  "move": "Falcon 2 Headshot"
+ },
+ {
+  "id": "chen",
+  "qid": "Q116693479",
+  "fame": 2,
+  "name": "Chen",
+  "from": "Touhou",
+  "stats": [
+   4,
+   8,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "beast",
+   "magic",
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Two tails and zero dignity.",
+  "weakness": "A cat. Hates water.",
+  "move": "Cat Pounce"
+ },
+ {
+  "id": "yuuka_kazami",
+  "qid": "Q41558763",
+  "fame": 3,
+  "name": "Yuuka Kazami",
+  "from": "Touhou",
+  "stats": [
+   8,
+   6,
+   8,
+   8,
+   8
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "beast",
+   "tiny"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Flower master with a parasol and a smile.",
+  "weakness": "Her favorite weapon is a flower.",
+  "move": "Parasol Spark"
+ },
+ {
+  "id": "aigis",
+  "qid": "Q16740095",
+  "fame": 1,
+  "name": "Aigis",
+  "from": "Persona",
+  "stats": [
+   8,
+   5,
+   8,
+   8,
+   6
+  ],
+  "tags": [
+   "robot",
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "blade",
+   "beast"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "An android weapon with a very big heart.",
+  "weakness": "Still learning what a joke is.",
+  "move": "Orgia Mode"
+ },
+ {
+  "id": "ann_takamaki",
+  "qid": "Q65495741",
+  "fame": 4,
+  "name": "Ann Takamaki",
+  "from": "Persona",
+  "stats": [
+   7,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "fire",
+   "gun"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Pistol, whip, fire, and zero tolerance for creeps.",
+  "weakness": "Carmen runs hot and burns out.",
+  "move": "Agneyastra"
+ },
+ {
+  "id": "chie_satonaka",
+  "qid": "Q16829413",
+  "fame": 3,
+  "name": "Chie Satonaka",
+  "from": "Persona",
+  "stats": [
+   8,
+   7,
+   7,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "robot",
+   "giant"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Kicks first. Eats steak after.",
+  "weakness": "Always one steak away from distracted.",
+  "move": "Dragon Kick"
+ },
+ {
+  "id": "goro_akechi",
+  "qid": "Q96379734",
+  "fame": 4,
+  "name": "Goro Akechi",
+  "from": "Persona",
+  "stats": [
+   6,
+   8,
+   5,
+   9,
+   7
+  ],
+  "tags": [
+   "gun",
+   "dark",
+   "stealth"
+  ],
+  "beats": [
+   "psychic",
+   "magic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Detective prince with a mask and a gun.",
+  "weakness": "The mask is the whole personality.",
+  "move": "Robin Hood Snipe"
+ },
+ {
+  "id": "haru_okumura",
+  "qid": "Q65194528",
+  "fame": 4,
+  "name": "Haru Okumura",
+  "from": "Persona",
+  "stats": [
+   8,
+   4,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "blade",
+   "gun"
+  ],
+  "beats": [
+   "robot",
+   "giant"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "An axe, a gun, and a vegetable garden.",
+  "weakness": "Too polite to finish it.",
+  "move": "Axe Cleave"
+ },
+ {
+  "id": "joker_p5",
+  "qid": "Q62603901",
+  "fame": 7,
+  "name": "Joker",
+  "from": "Persona",
+  "stats": [
+   7,
+   8,
+   6,
+   9,
+   8
+  ],
+  "tags": [
+   "blade",
+   "gun",
+   "stealth",
+   "dark"
+  ],
+  "beats": [
+   "psychic",
+   "beast"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Swaps Persona mid-fight and keeps the coffee.",
+  "weakness": "Carries the entire party's problems.",
+  "move": "All-Out Attack"
+ },
+ {
+  "id": "kanji_tatsumi",
+  "qid": "Q16852234",
+  "fame": 2,
+  "name": "Kanji Tatsumi",
+  "from": "Persona",
+  "stats": [
+   9,
+   5,
+   8,
+   5,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "electric"
+  ],
+  "beats": [
+   "tech",
+   "robot"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Swings a folding chair like a longsword.",
+  "weakness": "Secretly sews. Secretly cries.",
+  "move": "Rokuten Maoh"
+ },
+ {
+  "id": "makoto_niijima",
+  "qid": "Q65515918",
+  "fame": 5,
+  "name": "Makoto Niijima",
+  "from": "Persona",
+  "stats": [
+   7,
+   6,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "blade",
+   "stealth"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Student council president with brass knuckles.",
+  "weakness": "Has a rule for everything but a plan B.",
+  "move": "Atomic Wheelie"
+ },
+ {
+  "id": "mitsuru_kirijo",
+  "qid": "Q67906528",
+  "fame": 3,
+  "name": "Mitsuru Kirijo",
+  "from": "Persona",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   9
+  ],
+  "tags": [
+   "ice",
+   "blade"
+  ],
+  "beats": [
+   "fire",
+   "beast"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Fencing, frost, and a chairwoman's glare.",
+  "weakness": "Weak to fire, and to Junpei.",
+  "move": "Niflheim"
+ },
+ {
+  "id": "nanako_dojima",
+  "qid": "Q72223139",
+  "fame": 2,
+  "name": "Nanako Dojima",
+  "from": "Persona",
+  "stats": [
+   4,
+   5,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Cutest hostage in video games.",
+  "weakness": "Seven years old. Please.",
+  "move": "Tuna Delivery"
+ },
+ {
+  "id": "naoto_shirogane",
+  "qid": "Q72223181",
+  "fame": 4,
+  "name": "Naoto Shirogane",
+  "from": "Persona",
+  "stats": [
+   5,
+   6,
+   5,
+   9,
+   7
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "stealth",
+   "magic"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Detective prince, detective's aim.",
+  "weakness": "Overthinks his pronouns and his shots.",
+  "move": "Shot of Deduction"
+ },
+ {
+  "id": "makoto_yuki",
+  "qid": "Q16161277",
+  "fame": 5,
+  "name": "Makoto Yuki",
+  "from": "Persona",
+  "stats": [
+   8,
+   7,
+   7,
+   8,
+   8
+  ],
+  "tags": [
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "dark",
+   "beast"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Evoker to the temple, Persona out of the head.",
+  "weakness": "Barely stays awake in class and in fights.",
+  "move": "Evoker Shot"
+ }
+]

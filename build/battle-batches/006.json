@@ -1,0 +1,638 @@
+[
+{
+"id": "ellis_toshinden",
+"qid": "Q134443945",
+"fame": 2,
+"name": "Ellis",
+"from": "Battle Arena Toshinden",
+"stats": [
+5,
+7,
+4,
+6,
+6
+],
+"tags": [
+"blade",
+"speedster"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun",
+"giant"
+],
+"strength": "Fast with a blade and a lot of grudge.",
+"weakness": "Reckless when a fight goes long.",
+"move": "Blade Dash"
+},
+{
+"id": "sofia_toshinden",
+"qid": "Q134443937",
+"fame": 2,
+"name": "Sofia",
+"from": "Battle Arena Toshinden",
+"stats": [
+5,
+7,
+5,
+6,
+6
+],
+"tags": [
+"blade",
+"stealth"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Whip-quick and impossibly sure of herself.",
+"weakness": "Overconfidence handles the rest.",
+"move": "Whip Lash"
+},
+{
+"id": "dark_queen",
+"qid": "Q5223365",
+"fame": 2,
+"name": "Dark Queen",
+"from": "Battletoads",
+"stats": [
+6,
+5,
+6,
+6,
+8
+],
+"tags": [
+"dark",
+"magic"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"holy",
+"electric"
+],
+"strength": "Conquers toads and then laughs about it.",
+"weakness": "Always loses to three green frogs.",
+"move": "Dark Queen Curse"
+},
+{
+"id": "jade_bge",
+"qid": "Q3915051",
+"fame": 5,
+"name": "Jade",
+"from": "Beyond Good & Evil",
+"stats": [
+5,
+7,
+5,
+7,
+5
+],
+"tags": [
+"tech",
+"stealth"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"gun",
+"psychic"
+],
+"strength": "Photographs the truth and fights for it.",
+"weakness": "Cameras do not stop bullets.",
+"move": "Camera Strike"
+},
+{
+"id": "upa",
+"qid": "Q11704925",
+"fame": 2,
+"name": "Upa",
+"from": "Bio Miracle Bokutte Upa",
+"stats": [
+1,
+3,
+3,
+2,
+2
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler",
+"giant"
+],
+"strength": "Baby with a rattle and enormous luck.",
+"weakness": "Cannot walk straight, let alone fight.",
+"move": "Rattle Smack",
+"joke": true
+},
+{
+"id": "nathan_spencer",
+"qid": "Q6968838",
+"fame": 1,
+"name": "Nathan \"Rad\" Spencer",
+"from": "Bionic Commando",
+"stats": [
+6,
+7,
+6,
+8,
+6
+],
+"tags": [
+"gun",
+"tech"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"psychic"
+],
+"strength": "Grapples first, asks questions never.",
+"weakness": "Cannot jump, only swing.",
+"move": "Bionic Arm"
+},
+{
+"id": "andrew_ryan",
+"qid": "Q4758466",
+"fame": 5,
+"name": "Andrew Ryan",
+"from": "BioShock",
+"stats": [
+4,
+3,
+5,
+6,
+6
+],
+"tags": [
+"gun",
+"psychic"
+],
+"beats": [],
+"weak": [
+"tech",
+"stealth"
+],
+"strength": "Built a city with a golf club and a grudge.",
+"weakness": "Would you kindly - he never learned.",
+"move": "Golf Club Strike"
+},
+{
+"id": "big_daddy",
+"qid": "Q4905533",
+"fame": 5,
+"name": "Big Daddy",
+"from": "BioShock",
+"stats": [
+9,
+3,
+10,
+6,
+6
+],
+"tags": [
+"robot",
+"tech",
+"giant"
+],
+"beats": [
+"tech",
+"brawler"
+],
+"weak": [
+"electric",
+"psychic"
+],
+"strength": "Drill and rivet gun in diving armor.",
+"weakness": "Still escorts Little Sisters.",
+"move": "Drill Charge"
+},
+{
+"id": "brigid_tenenbaum",
+"qid": "Q124655360",
+"fame": 1,
+"name": "Brigid Tenenbaum",
+"from": "BioShock",
+"stats": [
+4,
+5,
+5,
+7,
+7
+],
+"tags": [
+"tech"
+],
+"beats": [],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Scientist who knows what plasmids can do.",
+"weakness": "Guilt weighs more than her armor.",
+"move": "Plasmid Injection"
+},
+{
+"id": "robert_lutece",
+"qid": "Q116455425",
+"fame": 2,
+"name": "Robert Lutece",
+"from": "BioShock",
+"stats": [
+4,
+5,
+4,
+6,
+8
+],
+"tags": [
+"psychic",
+"tech"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"gun",
+"stealth"
+],
+"strength": "Reality is a puzzle he already solved.",
+"weakness": "Cannot decide which of two is real.",
+"move": "Tear Opening"
+},
+{
+"id": "rosalind_lutece",
+"qid": "Q116455427",
+"fame": 3,
+"name": "Rosalind Lutece",
+"from": "BioShock",
+"stats": [
+4,
+5,
+4,
+6,
+8
+],
+"tags": [
+"psychic",
+"tech"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"gun",
+"stealth"
+],
+"strength": "Physicist who rewrites the room.",
+"weakness": "Always needs her brother nearby.",
+"move": "Quantum Tear"
+},
+{
+"id": "booker_dewitt",
+"qid": "Q142243992",
+"fame": 1,
+"name": "Booker DeWitt",
+"from": "BioShock",
+"stats": [
+6,
+6,
+6,
+7,
+5
+],
+"tags": [
+"gun",
+"brawler"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"psychic",
+"magic"
+],
+"strength": "Pinkerton with debts and a plasmid.",
+"weakness": "Bad at being a hero.",
+"move": "Sky Hook"
+},
+{
+"id": "elizabeth_bioshock",
+"qid": "Q30315462",
+"fame": 4,
+"name": "Elizabeth",
+"from": "BioShock",
+"stats": [
+3,
+6,
+4,
+7,
+9
+],
+"tags": [
+"psychic"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"gun",
+"stealth"
+],
+"strength": "Opens any tear in any time.",
+"weakness": "Not a fighter on her own.",
+"move": "Tear Opening"
+},
+{
+"id": "asta_black_clover",
+"qid": "Q108935450",
+"fame": 7,
+"name": "Asta",
+"from": "Black Clover",
+"stats": [
+8,
+6,
+7,
+5,
+8
+],
+"tags": [
+"blade",
+"magic"
+],
+"beats": [
+"magic",
+"dark"
+],
+"weak": [
+"ranged",
+"psychic"
+],
+"strength": "No magic at all, and he cuts through yours.",
+"weakness": "Shouts loud and plans late.",
+"move": "Anti-Magic Slash"
+},
+{
+"id": "amane_nishiki",
+"qid": "Q105741648",
+"fame": 1,
+"name": "Amane Nishiki",
+"from": "BlazBlue",
+"stats": [
+6,
+5,
+6,
+6,
+6
+],
+"tags": [
+"brawler",
+"tech"
+],
+"beats": [],
+"weak": [
+"psychic",
+"stealth"
+],
+"strength": "Wears a mask, fights like a theatre.",
+"weakness": "Struggles to tell friend from foe.",
+"move": "Masked Strike"
+},
+{
+"id": "arakune",
+"qid": "Q105712755",
+"fame": 1,
+"name": "Arakune",
+"from": "BlazBlue",
+"stats": [
+6,
+5,
+6,
+5,
+8
+],
+"tags": [
+"dark",
+"undead"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"fire",
+"holy"
+],
+"strength": "A swarm that used to be a man.",
+"weakness": "Cannot hold a thought.",
+"move": "Curse Swarm"
+},
+{
+"id": "bang_shishigami",
+"qid": "Q105719261",
+"fame": 1,
+"name": "Bang Shishigami",
+"from": "BlazBlue",
+"stats": [
+6,
+7,
+5,
+6,
+7
+],
+"tags": [
+"fire",
+"brawler"
+],
+"beats": [],
+"weak": [
+"psychic",
+"gun"
+],
+"strength": "Shouts his name and his attack.",
+"weakness": "Ninja without any stealth.",
+"move": "Kakure Kiri"
+},
+{
+"id": "carl_clover",
+"qid": "Q105711034",
+"fame": 1,
+"name": "Carl Clover",
+"from": "BlazBlue",
+"stats": [
+4,
+5,
+4,
+6,
+7
+],
+"tags": [
+"tech",
+"magic"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Fights with a puppet and a grudge.",
+"weakness": "Overly attached to the puppet.",
+"move": "Puppet Strings"
+},
+{
+"id": "celica_mercury",
+"qid": "Q105748752",
+"fame": 1,
+"name": "Celica A. Mercury",
+"from": "BlazBlue",
+"stats": [
+5,
+6,
+5,
+6,
+6
+],
+"tags": [
+"tech"
+],
+"beats": [],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Teaches the class in a skirt.",
+"weakness": "Nobody pays tuition for this.",
+"move": "Tonfa Spin"
+},
+{
+"id": "hades_izanami",
+"qid": "Q105741416",
+"fame": 1,
+"name": "Hades: Izanami",
+"from": "BlazBlue",
+"stats": [
+8,
+7,
+8,
+7,
+9
+],
+"tags": [
+"dark",
+"undead",
+"godlike"
+],
+"beats": [
+"brawler",
+"dark"
+],
+"weak": [
+"holy",
+"psychic"
+],
+"strength": "Rewrites fate with a shrug.",
+"weakness": "Sealed by the thing she wants.",
+"move": "Black Hole"
+},
+{
+"id": "hakumen",
+"qid": "Q105719268",
+"fame": 1,
+"name": "Hakumen",
+"from": "BlazBlue",
+"stats": [
+9,
+6,
+9,
+9,
+7
+],
+"tags": [
+"blade",
+"godlike"
+],
+"beats": [
+"blade",
+"dark"
+],
+"weak": [
+"holy",
+"psychic"
+],
+"strength": "Cuts first, eats armor later.",
+"weakness": "One man, one sword, one grudge.",
+"move": "Zantetsu Strike"
+},
+{
+"id": "hibiki_kohaku",
+"qid": "Q105748938",
+"fame": 1,
+"name": "Hibiki Kohaku",
+"from": "BlazBlue",
+"stats": [
+5,
+6,
+4,
+6,
+6
+],
+"tags": [
+"blade",
+"stealth"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun",
+"brawler"
+],
+"strength": "Teenager with a very sharp sword.",
+"weakness": "Doesn't like the blood much.",
+"move": "Sword Dance"
+},
+{
+"id": "iron_tager",
+"qid": "Q105719258",
+"fame": 1,
+"name": "Iron Tager",
+"from": "BlazBlue",
+"stats": [
+9,
+3,
+9,
+5,
+7
+],
+"tags": [
+"brawler",
+"tech",
+"giant"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"speedster",
+"stealth"
+],
+"strength": "Magnetic slugger as wide as a doorway.",
+"weakness": "Takes a week to turn around.",
+"move": "Magnetic Smash"
+}
+]

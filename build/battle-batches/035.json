@@ -1,0 +1,700 @@
+[
+ {
+  "id": "hanya",
+  "qid": "Q136526518",
+  "fame": 1,
+  "name": "Hanya",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   7,
+   5,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "blade",
+   "holy",
+   "magic"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Hell-hardened torturer-turned-hero.",
+  "weakness": "Lives with a ludicrous debt.",
+  "move": "Fate Rending"
+ },
+ {
+  "id": "hook",
+  "qid": "Q136526521",
+  "fame": 1,
+  "name": "Hook",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   5,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "fire",
+   "brawler",
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Tiny kid with a very big hammer.",
+  "weakness": "Mostly cheers.",
+  "move": "Hammer Time"
+ },
+ {
+  "id": "jing_yuan",
+  "qid": "Q136526527",
+  "fame": 1,
+  "name": "Jing Yuan",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   7,
+   6,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "blade",
+   "electric",
+   "magic"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "General who naps through the battle then wins it.",
+  "weakness": "Sleeps on duty.",
+  "move": "Thunder Summon"
+ },
+ {
+  "id": "jingliu",
+  "qid": "Q136526528",
+  "fame": 1,
+  "name": "Jingliu",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   9,
+   8,
+   6,
+   9,
+   7
+  ],
+  "tags": [
+   "blade",
+   "ice",
+   "dark"
+  ],
+  "beats": [
+   "fire",
+   "blade"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Moonlit swordmaster, crystalline and cold.",
+  "weakness": "Cursed with a hunger she cannot satisfy.",
+  "move": "Frost Eclipse"
+ },
+ {
+  "id": "moze",
+  "qid": "Q136526534",
+  "fame": 1,
+  "name": "Moze",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   6,
+   8,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "stealth",
+   "ranged",
+   "flying"
+  ],
+  "beats": [
+   "ranged"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Thief whose escape plan always works.",
+  "weakness": "Runs when it matters.",
+  "move": "Phantom Heist"
+ },
+ {
+  "id": "pom_pom",
+  "qid": "Q136405138",
+  "fame": 3,
+  "name": "Pom-Pom",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   2,
+   3,
+   3,
+   4,
+   3
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Conductor of the Express, in a pom-pom cap.",
+  "weakness": "Stamps tickets, not attackers.",
+  "move": "Ticket Stamp",
+  "joke": true
+ },
+ {
+  "id": "ruan_mei",
+  "qid": "Q136526542",
+  "fame": 3,
+  "name": "Ruan Mei",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   3,
+   5,
+   4,
+   8,
+   9
+  ],
+  "tags": [
+   "tech",
+   "magic",
+   "psychic"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "Genius who studies life and dares death to try.",
+  "weakness": "Fights from a lab chair.",
+  "move": "Life Inquiry"
+ },
+ {
+  "id": "tingyun",
+  "qid": "Q136526549",
+  "fame": 2,
+  "name": "Tingyun",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   3,
+   6,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "electric",
+   "tiny"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Lightning that politely asks first.",
+  "weakness": "Talk is cheap and also her main skill.",
+  "move": "Lightning Ward"
+ },
+ {
+  "id": "trailblazer",
+  "qid": "Q136405131",
+  "fame": 4,
+  "name": "Trailblazer",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   7,
+   6,
+   7,
+   6,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "magic"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Wields a bat and an unwavering will to explore.",
+  "weakness": "Gets lost on purpose.",
+  "move": "Bat Swing"
+ },
+ {
+  "id": "xueyi",
+  "qid": "Q136526552",
+  "fame": 1,
+  "name": "Xueyi",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   6,
+   5,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "tech",
+   "ranged"
+  ],
+  "beats": [
+   "flying"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Executes verdicts with a whip of rules.",
+  "weakness": "Every rule is her cage.",
+  "move": "Verdict"
+ },
+ {
+  "id": "yunli",
+  "qid": "Q136526555",
+  "fame": 2,
+  "name": "Yunli",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   8,
+   6,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Counters first, asks second.",
+  "weakness": "Sword is heavy and her pride heavier.",
+  "move": "Counter Cleave"
+ },
+ {
+  "id": "sparkle",
+  "qid": "Q136526546",
+  "fame": 3,
+  "name": "Sparkle",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   4,
+   7,
+   4,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "psychic",
+   "stealth"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Masked actress with a gift for chaos.",
+  "weakness": "Laughs through the best of plans.",
+  "move": "Masquerade"
+ },
+ {
+  "id": "welt_yang",
+  "qid": "Q123361874",
+  "fame": 3,
+  "name": "Welt Yang",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   6,
+   5,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "psychic",
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "magic"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Distorts space, then pays the bill.",
+  "weakness": "Has the weight of two worlds on his coat.",
+  "move": "Gravity Well"
+ },
+ {
+  "id": "blade",
+  "qid": "Q123516191",
+  "fame": 4,
+  "name": "Blade",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   8,
+   7,
+   8,
+   7,
+   7
+  ],
+  "tags": [
+   "blade",
+   "dark",
+   "undead"
+  ],
+  "beats": [
+   "tech",
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Cannot die, and wishes he could.",
+  "weakness": "Curse of eternal life.",
+  "move": "Hellscape"
+ },
+ {
+  "id": "acheron",
+  "qid": "Q136526497",
+  "fame": 4,
+  "name": "Acheron",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   8,
+   8,
+   6,
+   9,
+   9
+  ],
+  "tags": [
+   "blade",
+   "dark",
+   "psychic",
+   "godlike"
+  ],
+  "beats": [
+   "magic",
+   "blade"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "One thousand cuts. One memory of why.",
+  "weakness": "Runs on grief.",
+  "move": "Slashed Dream"
+ },
+ {
+  "id": "anaxa",
+  "qid": "Q136526499",
+  "fame": 1,
+  "name": "Anaxa",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   5,
+   5,
+   5,
+   8,
+   9
+  ],
+  "tags": [
+   "magic",
+   "psychic",
+   "tech"
+  ],
+  "beats": [
+   "psychic"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Curious scholar with a very long list of questions.",
+  "weakness": "Curiosity kills the plan.",
+  "move": "Thought Experiment"
+ },
+ {
+  "id": "asta_hsr",
+  "qid": "Q136526502",
+  "fame": 1,
+  "name": "Asta",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   4,
+   5,
+   4,
+   7,
+   7
+  ],
+  "tags": [
+   "tech",
+   "fire",
+   "ranged"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Astronomer who watches stars while you shoot at them.",
+  "weakness": "Has a shift at the station.",
+  "move": "Meteor Storm"
+ },
+ {
+  "id": "astra_yao",
+  "qid": "Q136411529",
+  "fame": 2,
+  "name": "Astra Yao",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   3,
+   5,
+   4,
+   5,
+   7
+  ],
+  "tags": [
+   "magic",
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Popstar whose fans hit harder than she does.",
+  "weakness": "Cancelled the tour mid-fight.",
+  "move": "Encore"
+ },
+ {
+  "id": "bailu",
+  "qid": "Q136526503",
+  "fame": 1,
+  "name": "Bailu",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   2,
+   5,
+   5,
+   5,
+   8
+  ],
+  "tags": [
+   "holy",
+   "magic",
+   "beast"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Dragon healer who loves a good nap.",
+  "weakness": "Has to be the one who is saved.",
+  "move": "Rejuvenation"
+ },
+ {
+  "id": "black_swan",
+  "qid": "Q136526504",
+  "fame": 1,
+  "name": "Black Swan",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   4,
+   6,
+   5,
+   8,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "psychic"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Memory-weaver whose curses linger.",
+  "weakness": "Only has one trick.",
+  "move": "Arcana"
+ },
+ {
+  "id": "boothill",
+  "qid": "Q136526505",
+  "fame": 1,
+  "name": "Boothill",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   8,
+   7,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "ranged",
+   "tech"
+  ],
+  "beats": [
+   "blade",
+   "ranged"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Space cowboy with a cybernetic arm and a good draw.",
+  "weakness": "Everyone is a rival.",
+  "move": "Dust Devil"
+ },
+ {
+  "id": "bronya",
+  "qid": "Q136526506",
+  "fame": 1,
+  "name": "Bronya",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   4,
+   6,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "tech",
+   "ranged",
+   "gun"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Cool commander with a way with silent orders.",
+  "weakness": "Hates being late.",
+  "move": "Command Shot"
+ },
+ {
+  "id": "castorice",
+  "qid": "Q136526507",
+  "fame": 3,
+  "name": "Castorice",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   8,
+   6,
+   5,
+   8,
+   9
+  ],
+  "tags": [
+   "dark",
+   "undead",
+   "magic",
+   "flying"
+  ],
+  "beats": [
+   "holy",
+   "fire"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Princess of the underworld who lives in a soft death.",
+  "weakness": "Dies a bit more with every use.",
+  "move": "Netherwing"
+ },
+ {
+  "id": "cerydra",
+  "qid": "Q136526508",
+  "fame": 3,
+  "name": "Cerydra",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   7,
+   6,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "magic",
+   "blade",
+   "godlike"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Absolutely regal. Takes no notes on mercy.",
+  "weakness": "Carries a crown and a grudge.",
+  "move": "Royal Decree"
+ },
+ {
+  "id": "cipher",
+  "qid": "Q136526509",
+  "fame": 1,
+  "name": "Cipher",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   4,
+   8,
+   4,
+   8,
+   6
+  ],
+  "tags": [
+   "stealth",
+   "tech"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Trickster of a hundred faces. Maybe none.",
+  "weakness": "Won't get caught, can't be pinned down.",
+  "move": "Pickpocket"
+ }
+]

@@ -1,0 +1,711 @@
+[
+ {
+  "id": "bennett",
+  "qid": "Q136304720",
+  "fame": 2,
+  "name": "Bennett",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   6,
+   6,
+   5,
+   7
+  ],
+  "tags": [
+   "fire",
+   "blade"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Fireproof buffs for the whole team.",
+  "weakness": "Worst luck in Teyvat, truly.",
+  "move": "Fantastic Voyage"
+ },
+ {
+  "id": "candace",
+  "qid": "Q121919991",
+  "fame": 2,
+  "name": "Candace",
+  "from": "Genshin Impact",
+  "stats": [
+   7,
+   6,
+   8,
+   6,
+   6
+  ],
+  "tags": [
+   "water",
+   "blade"
+  ],
+  "beats": [
+   "fire",
+   "brawler"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Shield first, spear second, complaint never.",
+  "weakness": "Slow to leave her post.",
+  "move": "Heron Strike"
+ },
+ {
+  "id": "charlotte_genshin",
+  "qid": "Q136338770",
+  "fame": 2,
+  "name": "Charlotte",
+  "from": "Genshin Impact",
+  "stats": [
+   3,
+   5,
+   4,
+   6,
+   7
+  ],
+  "tags": [
+   "ice",
+   "psychic"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Photographer. Writes the story where she wins.",
+  "weakness": "A camera is not a defensive tool.",
+  "move": "Snappy Silhouette"
+ },
+ {
+  "id": "collei",
+  "qid": "Q118153805",
+  "fame": 3,
+  "name": "Collei",
+  "from": "Genshin Impact",
+  "stats": [
+   5,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "ranged",
+   "stealth"
+  ],
+  "beats": [
+   "flying"
+  ],
+  "weak": [
+   "fire",
+   "brawler"
+  ],
+  "strength": "Forest ranger with a bow and a shy smile.",
+  "weakness": "Shyness gives her away.",
+  "move": "Floral Brush"
+ },
+ {
+  "id": "columbina",
+  "qid": "Q136338582",
+  "fame": 4,
+  "name": "Columbina Hyposelenia",
+  "from": "Genshin Impact",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   9
+  ],
+  "tags": [
+   "dark",
+   "magic",
+   "godlike"
+  ],
+  "beats": [
+   "psychic",
+   "ranged"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Fatui Harbinger who shows up as a lullaby.",
+  "weakness": "Moon-lit and mostly somewhere else.",
+  "move": "Moonlit Lullaby"
+ },
+ {
+  "id": "dehya",
+  "qid": "Q136338910",
+  "fame": 3,
+  "name": "Dehya",
+  "from": "Genshin Impact",
+  "stats": [
+   9,
+   6,
+   9,
+   6,
+   6
+  ],
+  "tags": [
+   "fire",
+   "brawler"
+  ],
+  "beats": [
+   "ice",
+   "blade"
+  ],
+  "weak": [
+   "ranged",
+   "water"
+  ],
+  "strength": "Mercenary who punches the desert sun for fun.",
+  "weakness": "A flat fee gets her to fight anyone.",
+  "move": "Flame Mane"
+ },
+ {
+  "id": "dori",
+  "qid": "Q136338911",
+  "fame": 2,
+  "name": "Dori",
+  "from": "Genshin Impact",
+  "stats": [
+   3,
+   5,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "electric",
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Always sends the bill; sometimes the lamp too.",
+  "weakness": "Prefers mora to combat.",
+  "move": "Lamp Genie Bill"
+ },
+ {
+  "id": "dottore",
+  "qid": "Q141688041",
+  "fame": 1,
+  "name": "Dottore",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   6,
+   7,
+   9,
+   9
+  ],
+  "tags": [
+   "tech",
+   "psychic"
+  ],
+  "beats": [
+   "robot",
+   "magic"
+  ],
+  "weak": [
+   "brawler",
+   "holy"
+  ],
+  "strength": "The Doctor, who is Fatui, and also an experiment.",
+  "weakness": "Experiments on his own staff.",
+  "move": "Doctor's Order"
+ },
+ {
+  "id": "eula",
+  "qid": "Q111079705",
+  "fame": 3,
+  "name": "Eula",
+  "from": "Genshin Impact",
+  "stats": [
+   9,
+   6,
+   6,
+   7,
+   9
+  ],
+  "tags": [
+   "ice",
+   "blade"
+  ],
+  "beats": [
+   "fire",
+   "blade"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Repays every grudge with interest.",
+  "weakness": "Her grudges are bigger than her health bar.",
+  "move": "Lightfall Sword"
+ },
+ {
+  "id": "fischl",
+  "qid": "Q113499833",
+  "fame": 4,
+  "name": "Fischl",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   7,
+   4,
+   6,
+   8
+  ],
+  "tags": [
+   "electric",
+   "dark",
+   "ranged"
+  ],
+  "beats": [
+   "flying",
+   "ice"
+  ],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "Prinzessin der Verurteilung, with a raven.",
+  "weakness": "Oz does most of the work.",
+  "move": "Midnight Phantasmagoria"
+ },
+ {
+  "id": "furina",
+  "qid": "Q122582963",
+  "fame": 13,
+  "name": "Furina",
+  "from": "Genshin Impact",
+  "stats": [
+   5,
+   7,
+   4,
+   6,
+   9
+  ],
+  "tags": [
+   "water",
+   "psychic"
+  ],
+  "beats": [
+   "tech",
+   "fire"
+  ],
+  "weak": [
+   "brawler",
+   "stealth"
+  ],
+  "strength": "A hydro archon with a theatrical flair.",
+  "weakness": "Nothing is more fragile than a stage ego.",
+  "move": "Let the People Rejoice"
+ },
+ {
+  "id": "gaming",
+  "qid": "Q136338914",
+  "fame": 2,
+  "name": "Gaming",
+  "from": "Genshin Impact",
+  "stats": [
+   8,
+   8,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "fire",
+   "beast"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Lion dance, but he lands.",
+  "weakness": "Sleeps on the moon in a paper costume.",
+  "move": "Lion Dance"
+ },
+ {
+  "id": "ganyu",
+  "qid": "Q107618618",
+  "fame": 4,
+  "name": "Ganyu",
+  "from": "Genshin Impact",
+  "stats": [
+   7,
+   6,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "ice",
+   "ranged",
+   "beast"
+  ],
+  "beats": [
+   "fire",
+   "flying"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Adeptus with a bow and a mountain of paperwork.",
+  "weakness": "Half qilin, half secretary, all overworked.",
+  "move": "Frostflake Arrow"
+ },
+ {
+  "id": "hu_tao",
+  "qid": "Q107618776",
+  "fame": 12,
+  "name": "Hu Tao",
+  "from": "Genshin Impact",
+  "stats": [
+   8,
+   8,
+   4,
+   7,
+   9
+  ],
+  "tags": [
+   "fire",
+   "undead"
+  ],
+  "beats": [
+   "ice",
+   "dark"
+  ],
+  "weak": [
+   "water",
+   "holy"
+  ],
+  "strength": "Funeral director who gets surprisingly physical.",
+  "weakness": "Her HP is a self-inflicted wound.",
+  "move": "Spirit Soother"
+ },
+ {
+  "id": "jean",
+  "qid": "Q107263482",
+  "fame": 3,
+  "name": "Jean",
+  "from": "Genshin Impact",
+  "stats": [
+   7,
+   7,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "flying"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Acting Grand Master, hard worker, harder blade.",
+  "weakness": "Paperwork outlives every victory.",
+  "move": "Dandelion Breeze"
+ },
+ {
+  "id": "kazuha",
+  "qid": "Q111684393",
+  "fame": 5,
+  "name": "Kaedehara Kazuha",
+  "from": "Genshin Impact",
+  "stats": [
+   7,
+   9,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "flying",
+   "speedster"
+  ],
+  "beats": [
+   "fire",
+   "giant"
+  ],
+  "weak": [
+   "gun",
+   "ranged"
+  ],
+  "strength": "A wanderer who gathers every leaf and element.",
+  "weakness": "His poetry cannot stop a bullet.",
+  "move": "Kazuha Slash"
+ },
+ {
+  "id": "kamisato_ayaka",
+  "qid": "Q107618679",
+  "fame": 4,
+  "name": "Kamisato Ayaka",
+  "from": "Genshin Impact",
+  "stats": [
+   8,
+   7,
+   5,
+   9,
+   8
+  ],
+  "tags": [
+   "ice",
+   "blade"
+  ],
+  "beats": [
+   "fire",
+   "blade"
+  ],
+  "weak": [
+   "fire",
+   "electric"
+  ],
+  "strength": "Every strike dances like snow.",
+  "weakness": "Takes the family name very, very seriously.",
+  "move": "Soumetsu"
+ },
+ {
+  "id": "keqing",
+  "qid": "Q107287676",
+  "fame": 3,
+  "name": "Keqing",
+  "from": "Genshin Impact",
+  "stats": [
+   8,
+   8,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "electric",
+   "blade"
+  ],
+  "beats": [
+   "water",
+   "stealth"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Yuheng with a sword and a schedule.",
+  "weakness": "Wants to do the lightning, herself.",
+  "move": "Stellar Restoration"
+ },
+ {
+  "id": "kujou_sara",
+  "qid": "Q136338923",
+  "fame": 2,
+  "name": "Kujou Sara",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "electric",
+   "ranged",
+   "flying"
+  ],
+  "beats": [
+   "tiny",
+   "stealth"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Tengu general, loyal to the letter.",
+  "weakness": "Obeys even the wrong orders.",
+  "move": "Subjugation: Koukou Sendou"
+ },
+ {
+  "id": "lan_yan",
+  "qid": "Q136338926",
+  "fame": 1,
+  "name": "Lan Yan",
+  "from": "Genshin Impact",
+  "stats": [
+   3,
+   6,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "magic",
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Sings a lullaby that does mild damage.",
+  "weakness": "A wanderer who drops an umbrella.",
+  "move": "Lullaby"
+ },
+ {
+  "id": "lisa",
+  "qid": "Q111133790",
+  "fame": 3,
+  "name": "Lisa",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   5,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "electric",
+   "magic"
+  ],
+  "beats": [
+   "water",
+   "robot"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Librarian who zaps students and monsters.",
+  "weakness": "Always late and always unbothered.",
+  "move": "Violet Arc"
+ },
+ {
+  "id": "lumine",
+  "qid": "Q107263929",
+  "fame": 2,
+  "name": "Lumine",
+  "from": "Genshin Impact",
+  "stats": [
+   6,
+   7,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "blade"
+  ],
+  "beats": [
+   "magic",
+   "ranged"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Switches elements like a woman with too many hats.",
+  "weakness": "Her brother turned up an enemy, again.",
+  "move": "Elemental Burst"
+ },
+ {
+  "id": "mavuika",
+  "qid": "Q131326273",
+  "fame": 7,
+  "name": "Mavuika",
+  "from": "Genshin Impact",
+  "stats": [
+   9,
+   8,
+   7,
+   8,
+   9
+  ],
+  "tags": [
+   "fire",
+   "godlike",
+   "blade"
+  ],
+  "beats": [
+   "ice",
+   "beast"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Archon who rides a motorcycle and a volcano.",
+  "weakness": "Has to burn through a war to prove she is right.",
+  "move": "Fires of Pyro"
+ },
+ {
+  "id": "mitya",
+  "qid": "Q141830875",
+  "fame": 1,
+  "name": "Mitya",
+  "from": "Genshin Impact",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Showed up, new, and eager.",
+  "weakness": "New enough that nobody knows his weakness.",
+  "move": "Debut Strike"
+ },
+ {
+  "id": "mona",
+  "qid": "Q107263985",
+  "fame": 2,
+  "name": "Mona",
+  "from": "Genshin Impact",
+  "stats": [
+   4,
+   6,
+   4,
+   8,
+   8
+  ],
+  "tags": [
+   "water",
+   "psychic"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Astrologist who predicts her own defeat.",
+  "weakness": "Always broke, gets distracted by mora.",
+  "move": "Stellaris Phantasm"
+ }
+]

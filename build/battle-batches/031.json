@@ -1,0 +1,671 @@
+[
+ {
+  "id": "goldlewis_dickinson",
+  "qid": "Q107598063",
+  "fame": 2,
+  "name": "Goldlewis Dickinson",
+  "from": "Guilty Gear",
+  "stats": [
+   7,
+   5,
+   7,
+   6,
+   6
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "President with a bazooka and a briefcase.",
+  "weakness": "Politics make slow soldiers.",
+  "move": "Ultimate Executive Order"
+ },
+ {
+  "id": "happy_chaos",
+  "qid": "Q130391664",
+  "fame": 1,
+  "name": "Happy Chaos",
+  "from": "Guilty Gear",
+  "stats": [
+   8,
+   6,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "gun",
+   "dark"
+  ],
+  "beats": [
+   "holy"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Revolver, a top hat, and his own smile.",
+  "weakness": "One bullet short of a plan.",
+  "move": "Chaos Roulette"
+ },
+ {
+  "id": "i_no",
+  "qid": "Q10750697",
+  "fame": 3,
+  "name": "I-No",
+  "from": "Guilty Gear",
+  "stats": [
+   5,
+   7,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "magic",
+   "ranged"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Rock star witch with a guitar that casts.",
+  "weakness": "Cannot go a day without a show.",
+  "move": "Longing Desperation"
+ },
+ {
+  "id": "jack_o",
+  "qid": "Q28685452",
+  "fame": 3,
+  "name": "Jack-O'",
+  "from": "Guilty Gear",
+  "stats": [
+   7,
+   5,
+   6,
+   6,
+   8
+  ],
+  "tags": [
+   "magic",
+   "giant"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Commands a whole army of jack-o'-lantern minions.",
+  "weakness": "The army needs a lot of snacks.",
+  "move": "Servant Summon"
+ },
+ {
+  "id": "leo_whitefang",
+  "qid": "Q28685505",
+  "fame": 2,
+  "name": "Leo Whitefang",
+  "from": "Guilty Gear",
+  "stats": [
+   8,
+   5,
+   8,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Kingly swordsman who wins with a dignified bow.",
+  "weakness": "Dignity is a heavy load.",
+  "move": "Eisen Sturm"
+ },
+ {
+  "id": "ramlethal_valentine",
+  "qid": "Q24870125",
+  "fame": 3,
+  "name": "Ramlethal Valentine",
+  "from": "Guilty Gear",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Walking arsenal with a sword in each hand.",
+  "weakness": "Needs friends on hand.",
+  "move": "Cauterize"
+ },
+ {
+  "id": "slayer",
+  "qid": "Q17220582",
+  "fame": 2,
+  "name": "Slayer",
+  "from": "Guilty Gear",
+  "stats": [
+   8,
+   5,
+   8,
+   8,
+   7
+  ],
+  "tags": [
+   "undead",
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Gentleman vampire, retired, hard-hitting.",
+  "weakness": "Retirement is a strong word.",
+  "move": "Pale Rider"
+ },
+ {
+  "id": "venom",
+  "qid": "Q17194004",
+  "fame": 2,
+  "name": "Venom",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   5,
+   5,
+   9,
+   7
+  ],
+  "tags": [
+   "ranged",
+   "magic"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Pool master whose every shot is placed.",
+  "weakness": "Slow at calling the next shot.",
+  "move": "Ball Generation"
+ },
+ {
+  "id": "robo_ky",
+  "qid": "Q17215663",
+  "fame": 2,
+  "name": "Robo-Ky",
+  "from": "Guilty Gear",
+  "stats": [
+   5,
+   5,
+   6,
+   5,
+   5
+  ],
+  "tags": [
+   "robot",
+   "electric"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Ky, with an extra layer of metal and an off-switch.",
+  "weakness": "The off-switch is on the back.",
+  "move": "Stun Edge Mark II"
+ },
+ {
+  "id": "answer",
+  "qid": "Q55534572",
+  "fame": 2,
+  "name": "Answer",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "stealth",
+   "tech"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Corporate ninja with a stack of paperwork.",
+  "weakness": "The paperwork wins most fights, not him.",
+  "move": "Corporate Ninjutsu"
+ },
+ {
+  "id": "bedman",
+  "qid": "Q17216383",
+  "fame": 2,
+  "name": "Bedman",
+  "from": "Guilty Gear",
+  "stats": [
+   3,
+   2,
+   6,
+   5,
+   8
+  ],
+  "tags": [
+   "magic",
+   "tech"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Fights from a hospital bed, which is also a weapon.",
+  "weakness": "Cannot get out of bed.",
+  "move": "Dream Delivery"
+ },
+ {
+  "id": "kum_haehyun",
+  "qid": "Q28685670",
+  "fame": 2,
+  "name": "Kum Haehyun",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Taekwondo master and a quiet steady fighter.",
+  "weakness": "Slow to anger, and slow to finish.",
+  "move": "Mandatory Hit"
+ },
+ {
+  "id": "zappa",
+  "qid": "Q17226276",
+  "fame": 2,
+  "name": "Zappa",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   6,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "undead",
+   "magic"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Possessed by a swarm of ghosts, and loses control easily.",
+  "weakness": "The ghosts disagree on tactics.",
+  "move": "Sword Summon"
+ },
+ {
+  "id": "bright_noa",
+  "qid": "Q905108",
+  "fame": 4,
+  "name": "Bright Noa",
+  "from": "Gundam",
+  "stats": [
+   4,
+   4,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Captain who never stops being slapped by his father.",
+  "weakness": "Gets slapped, then gets it done.",
+  "move": "White Base Command"
+ },
+ {
+  "id": "crowley_hamon",
+  "qid": "Q17215268",
+  "fame": 2,
+  "name": "Crowley Hamon",
+  "from": "Gundam",
+  "stats": [
+   5,
+   6,
+   6,
+   5,
+   5
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Soldier following a very serious order.",
+  "weakness": "Orders do not cover this.",
+  "move": "Mobile Suit Strike"
+ },
+ {
+  "id": "dozle_zabi",
+  "qid": "Q108976470",
+  "fame": 2,
+  "name": "Dozle Zabi",
+  "from": "Gundam",
+  "stats": [
+   8,
+   4,
+   8,
+   6,
+   5
+  ],
+  "tags": [
+   "giant",
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Giant and grim commander of the Zeon fleet.",
+  "weakness": "He is the biggest target in the room.",
+  "move": "Soldier Ramming"
+ },
+ {
+  "id": "garma_zabi",
+  "qid": "Q16177705",
+  "fame": 3,
+  "name": "Garma Zabi",
+  "from": "Gundam",
+  "stats": [
+   5,
+   6,
+   6,
+   5,
+   5
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Youngest Zabi, with a very short career.",
+  "weakness": "Rank is not skill.",
+  "move": "Zeon Prestige"
+ },
+ {
+  "id": "kycilia_zabi",
+  "qid": "Q108978153",
+  "fame": 2,
+  "name": "Kycilia Zabi",
+  "from": "Gundam",
+  "stats": [
+   4,
+   5,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "tech",
+   "psychic"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Scheming Zabi with a tactical mind.",
+  "weakness": "Her scheming is for her own side.",
+  "move": "Cold Calculation"
+ },
+ {
+  "id": "lalah_sune",
+  "qid": "Q994444",
+  "fame": 3,
+  "name": "Lalah Sune",
+  "from": "Gundam",
+  "stats": [
+   4,
+   5,
+   4,
+   7,
+   8
+  ],
+  "tags": [
+   "psychic"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "tech"
+  ],
+  "strength": "Newtype who feels every blow before it lands.",
+  "weakness": "Feels everything, so everything hurts.",
+  "move": "Newtype Flash"
+ },
+ {
+  "id": "mirai_yashima",
+  "qid": "Q6872631",
+  "fame": 2,
+  "name": "Mirai Yashima",
+  "from": "Gundam",
+  "stats": [
+   4,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Steady helmswoman who keeps a ship in one piece.",
+  "weakness": "Not a fighter, nobody told the Zeon.",
+  "move": "Evasive Maneuvers"
+ },
+ {
+  "id": "ramba_ral",
+  "qid": "Q17213051",
+  "fame": 2,
+  "name": "Ramba Ral",
+  "from": "Gundam",
+  "stats": [
+   8,
+   6,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "tech",
+   "brawler",
+   "gun"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Blue Giant who respects his enemy and wins anyway.",
+  "weakness": "His honor has a cost.",
+  "move": "Blue Giant Charge"
+ },
+ {
+  "id": "sayla_mass",
+  "qid": "Q3951205",
+  "fame": 3,
+  "name": "Sayla Mass",
+  "from": "Gundam",
+  "stats": [
+   4,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "psychic",
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Pilot, Newtype, and the brother of a famous rival.",
+  "weakness": "Cannot make it known she is on the side of her brother.",
+  "move": "Core Fighter Run"
+ },
+ {
+  "id": "sleggar_law",
+  "qid": "Q11313507",
+  "fame": 3,
+  "name": "Sleggar Law",
+  "from": "Gundam",
+  "stats": [
+   5,
+   5,
+   6,
+   5,
+   5
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Pilot who shows up as scheduled and loses as scheduled.",
+  "weakness": "Never saw the next shot coming.",
+  "move": "Guncannon Fire"
+ },
+ {
+  "id": "beyond_the_grave",
+  "qid": "Q96373479",
+  "fame": 1,
+  "name": "Beyond the Grave",
+  "from": "Gungrave",
+  "stats": [
+   9,
+   4,
+   9,
+   7,
+   8
+  ],
+  "tags": [
+   "gun",
+   "undead",
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Back from the grave with two guns and a coffin.",
+  "weakness": "Cannot seem to stay buried.",
+  "move": "Demolition Shot"
+ },
+ {
+  "id": "melino_e",
+  "qid": "Q115647491",
+  "fame": 3,
+  "name": "Melino\u00eb",
+  "from": "Hades",
+  "stats": [
+   7,
+   8,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "ranged"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Witch of the crossroads who beats the underworld.",
+  "weakness": "Her family keeps stopping her from leaving.",
+  "move": "Omega Cast"
+ }
+]

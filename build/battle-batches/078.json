@@ -1,0 +1,634 @@
+[
+ {
+  "id": "hopper",
+  "qid": "Q64826642",
+  "fame": 3,
+  "name": "Hopper",
+  "stats": [
+   6,
+   5,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "beast",
+   "dark"
+  ],
+  "beats": [
+   "stealth",
+   "psychic",
+   "holy"
+  ],
+  "weak": [
+   "tiny"
+  ],
+  "strength": "Runs a gang of bugs on fear alone.",
+  "weakness": "Terrified of one little bird.",
+  "move": "Grasshopper Gang",
+  "from": "A Bug's Life"
+ },
+ {
+  "id": "hudson_overwatch",
+  "qid": "Q142141609",
+  "fame": 1,
+  "name": "Hudson",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "flying",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "A steady shot in a tight spot.",
+  "weakness": "Not yet a household name.",
+  "move": "Team Shot",
+  "from": "Overwatch"
+ },
+ {
+  "id": "izuru_kamukura",
+  "qid": "Q104901591",
+  "fame": 2,
+  "name": "Izuru Kamukura",
+  "stats": [
+   7,
+   8,
+   6,
+   10,
+   6
+  ],
+  "tags": [
+   "stealth",
+   "psychic"
+  ],
+  "beats": [
+   "ranged",
+   "gun",
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Master of every talent ever invented.",
+  "weakness": "Bored; thinking it is no fun.",
+  "move": "Ultimate Talent",
+  "from": "Danganronpa"
+ },
+ {
+  "id": "jake_muller",
+  "qid": "Q2756534",
+  "fame": 5,
+  "name": "Jake Muller",
+  "stats": [
+   8,
+   7,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "gun"
+  ],
+  "beats": [
+   "ranged",
+   "blade",
+   "flying"
+  ],
+  "weak": [
+   "undead"
+  ],
+  "strength": "Punches zombies to pay the bills.",
+  "weakness": "Does it for the money, loudly.",
+  "move": "Mercenary Brawl",
+  "from": "Resident Evil"
+ },
+ {
+  "id": "jetpack_cat",
+  "qid": "Q138009413",
+  "fame": 1,
+  "name": "Jetpack Cat",
+  "stats": [
+   1,
+   6,
+   2,
+   3,
+   3
+  ],
+  "tags": [
+   "flying",
+   "tiny"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "A cat. With a jetpack.",
+  "weakness": "Still a cat.",
+  "move": "Jetpack Hover",
+  "from": "Overwatch",
+  "joke": true
+ },
+ {
+  "id": "jonesy",
+  "qid": "Q137785531",
+  "fame": 1,
+  "name": "Jonesy",
+  "stats": [
+   5,
+   6,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "flying",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "The default skin that outlasts the rest.",
+  "weakness": "Has the personality of a loading screen.",
+  "move": "Default Dance",
+  "from": "Fortnite"
+ },
+ {
+  "id": "joseph_daniel_o_toole",
+  "qid": "Q125500180",
+  "fame": 1,
+  "name": "Joseph Daniel O'Toole",
+  "stats": [
+   6,
+   5,
+   6,
+   6,
+   3
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "flying",
+   "beast",
+   "ranged"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Hits things for the mob.",
+  "weakness": "Nobody remembers his name.",
+  "move": "Street Beating",
+  "from": "Grand Theft Auto"
+ },
+ {
+  "id": "junker_queen",
+  "qid": "Q115049153",
+  "fame": 2,
+  "name": "Junker Queen",
+  "stats": [
+   8,
+   6,
+   8,
+   7,
+   8
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "stealth",
+   "gun"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Rules the wastes with a blade and a shotgun.",
+  "weakness": "Needs to be the loudest in the room.",
+  "move": "Commanding Shout",
+  "from": "Overwatch"
+ },
+ {
+  "id": "juno",
+  "qid": "Q129131294",
+  "fame": 4,
+  "name": "Juno",
+  "stats": [
+   5,
+   8,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "flying",
+   "tech",
+   "ranged"
+  ],
+  "beats": [
+   "brawler",
+   "blade",
+   "beast"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Heals the team from orbit.",
+  "weakness": "Not much of a one-on-one fighter.",
+  "move": "Pulsar Torpedoes",
+  "from": "Overwatch"
+ },
+ {
+  "id": "kael_thas_sunstrider",
+  "qid": "Q140757822",
+  "fame": 2,
+  "name": "Kael'thas Sunstrider",
+  "stats": [
+   7,
+   5,
+   6,
+   8,
+   9
+  ],
+  "tags": [
+   "fire",
+   "magic"
+  ],
+  "beats": [
+   "undead",
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "ice"
+  ],
+  "strength": "Prince of the blood elves, burning bright.",
+  "weakness": "Addicted to magic. It ends badly.",
+  "move": "Pyroblast",
+  "from": "Warcraft"
+ },
+ {
+  "id": "karin_kanzuki",
+  "qid": "Q3275094",
+  "fame": 5,
+  "name": "Karin Kanzuki",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "ranged",
+   "blade"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "A rich girl with a perfect right hook.",
+  "weakness": "Obsessed with beating one schoolgirl.",
+  "move": "Guren no Kata",
+  "from": "Street Fighter"
+ },
+ {
+  "id": "karl_heisenberg",
+  "qid": "Q106793820",
+  "fame": 1,
+  "name": "Karl Heisenberg",
+  "stats": [
+   9,
+   5,
+   9,
+   6,
+   8
+  ],
+  "tags": [
+   "tech",
+   "giant",
+   "brawler"
+  ],
+  "beats": [
+   "beast",
+   "tiny",
+   "gun"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "A man of steel who commands the factory.",
+  "weakness": "Magnets have a lot to say about that.",
+  "move": "Magnetic Hammer",
+  "from": "Resident Evil"
+ },
+ {
+  "id": "kazuki_kasen",
+  "qid": "Q125503449",
+  "fame": 1,
+  "name": "Kazuki Kasen",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   4
+  ],
+  "tags": [
+   "gun",
+   "blade"
+  ],
+  "beats": [
+   "flying",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Yakuza muscle with a bad temper.",
+  "weakness": "A minor boss in a very busy game.",
+  "move": "Yakuza Blade",
+  "from": "Grand Theft Auto"
+ },
+ {
+  "id": "kevin",
+  "qid": "Q125965662",
+  "fame": 1,
+  "name": "Kevin",
+  "stats": [
+   8,
+   7,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "beast",
+   "brawler"
+  ],
+  "beats": [
+   "tiny",
+   "stealth",
+   "gun"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "A beastman with claws and a full moon.",
+  "weakness": "Bad at deciding which half is in charge.",
+  "move": "Beast Claw",
+  "from": "Trials of Mana"
+ },
+ {
+  "id": "kim_kitsuragi",
+  "qid": "Q118135999",
+  "fame": 3,
+  "name": "Kim Kitsuragi",
+  "stats": [
+   4,
+   5,
+   6,
+   8,
+   3
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "flying",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "The calmest man in any room.",
+  "weakness": "Wins arguments by standing there disapproving.",
+  "move": "Dutiful Report",
+  "from": "Disco Elysium"
+ },
+ {
+  "id": "king_dice",
+  "qid": "Q139499225",
+  "fame": 2,
+  "name": "King Dice",
+  "stats": [
+   5,
+   5,
+   6,
+   8,
+   9
+  ],
+  "tags": [
+   "dark",
+   "magic"
+  ],
+  "beats": [
+   "psychic",
+   "holy",
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "The house always wins, and it is his house.",
+  "weakness": "Bet everything on one roll.",
+  "move": "Roll the Dice",
+  "from": "Cuphead"
+ },
+ {
+  "id": "king_of_all_cosmos",
+  "qid": "Q110281128",
+  "fame": 1,
+  "name": "King of All Cosmos",
+  "stats": [
+   3,
+   3,
+   7,
+   2,
+   10
+  ],
+  "tags": [
+   "godlike",
+   "giant"
+  ],
+  "beats": [
+   "undead",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "tiny"
+  ],
+  "strength": "Can make a new star by sneezing.",
+  "weakness": "Short on parenting, long on cape.",
+  "move": "Starry Order",
+  "from": "Katamari Damacy"
+ },
+ {
+  "id": "kiriko",
+  "qid": "Q114153088",
+  "fame": 4,
+  "name": "Kiriko",
+  "stats": [
+   5,
+   9,
+   4,
+   8,
+   8
+  ],
+  "tags": [
+   "speedster",
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "ranged",
+   "gun",
+   "brawler"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Heals with one hand and kunai with the other.",
+  "weakness": "Fragile when the wall catches her.",
+  "move": "Kitsune Rush",
+  "from": "Overwatch"
+ },
+ {
+  "id": "kumatora",
+  "qid": "Q5960914",
+  "fame": 1,
+  "name": "Kumatora",
+  "stats": [
+   6,
+   7,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "magic",
+   "psychic"
+  ],
+  "beats": [
+   "giant",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "tech"
+  ],
+  "strength": "Princess of PSI who swears like a sailor.",
+  "weakness": "Doesn't like being told what to do.",
+  "move": "PSI Rockin",
+  "from": "Mother 3"
+ },
+ {
+  "id": "leo_kasper",
+  "qid": "Q56613265",
+  "fame": 1,
+  "name": "Leo Kasper",
+  "stats": [
+   7,
+   6,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "ranged"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Silent, brutal, and surprisingly careful.",
+  "weakness": "Never sure who is giving the orders.",
+  "move": "Plastic Bag Takedown",
+  "from": "Manhunt"
+ },
+ {
+  "id": "leo_kliesen",
+  "qid": "Q124284880",
+  "fame": 3,
+  "name": "Leo Kliesen",
+  "stats": [
+   7,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "ranged",
+   "blade"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Fights like a rising star.",
+  "weakness": "Still learning what he got into.",
+  "move": "Rising Fist",
+  "from": "Tekken"
+ },
+ {
+  "id": "lifeweaver",
+  "qid": "Q125192268",
+  "fame": 3,
+  "name": "Lifeweaver",
+  "stats": [
+   3,
+   6,
+   4,
+   6,
+   7
+  ],
+  "tags": [
+   "magic",
+   "ranged"
+  ],
+  "beats": [
+   "giant",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Heals while yanking allies off a cliff.",
+  "weakness": "His heart is somewhere else.",
+  "move": "Petal Platform",
+  "from": "Overwatch"
+ }
+]

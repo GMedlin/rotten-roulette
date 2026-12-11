@@ -1,0 +1,678 @@
+[
+ {
+  "id": "baiken",
+  "qid": "Q5716598",
+  "fame": 2,
+  "name": "Baiken",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "One-armed samurai who wants one specific head.",
+  "weakness": "The revenge list has one name.",
+  "move": "Tatami Gaeshi"
+ },
+ {
+  "id": "chipp_zanuff",
+  "qid": "Q17228655",
+  "fame": 2,
+  "name": "Chipp Zanuff",
+  "from": "Guilty Gear",
+  "stats": [
+   5,
+   9,
+   4,
+   8,
+   6
+  ],
+  "tags": [
+   "speedster",
+   "stealth"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Ninja-style speed with too few hit points to afford it.",
+  "weakness": "Glass cannon, minus the cannon.",
+  "move": "Beta Blade"
+ },
+ {
+  "id": "johnny",
+  "qid": "Q17216319",
+  "fame": 2,
+  "name": "Johnny",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Sky pirate with a coin and a rapier.",
+  "weakness": "Cannot resist a theatrical entrance.",
+  "move": "Mist Finer"
+ },
+ {
+  "id": "justice",
+  "qid": "Q17214058",
+  "fame": 2,
+  "name": "Justice",
+  "from": "Guilty Gear",
+  "stats": [
+   8,
+   5,
+   8,
+   6,
+   8
+  ],
+  "tags": [
+   "godlike",
+   "dark"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Gear queen with world-ending ambitions.",
+  "weakness": "World-ending is a lot of paperwork.",
+  "move": "Justice Raid"
+ },
+ {
+  "id": "kliff_undersn",
+  "qid": "Q11299398",
+  "fame": 2,
+  "name": "Kliff Undersn",
+  "from": "Guilty Gear",
+  "stats": [
+   8,
+   2,
+   8,
+   8,
+   5
+  ],
+  "tags": [
+   "blade",
+   "giant"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Retired knight who defeated an army solo.",
+  "weakness": "Age comes for everyone, including Kliff.",
+  "move": "Dragonslayer"
+ },
+ {
+  "id": "ky_kiske",
+  "qid": "Q906136",
+  "fame": 6,
+  "name": "Ky Kiske",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   7,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "holy",
+   "blade",
+   "electric"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Polite holy knight with lightning on the blade.",
+  "weakness": "Polite almost matters in a fight.",
+  "move": "Stun Edge"
+ },
+ {
+  "id": "may",
+  "qid": "Q2744308",
+  "fame": 3,
+  "name": "May",
+  "from": "Guilty Gear",
+  "stats": [
+   5,
+   6,
+   6,
+   5,
+   7
+  ],
+  "tags": [
+   "ranged",
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "Fights from the back of a whale-sized anchor.",
+  "weakness": "The dolphin does most of the work.",
+  "move": "Great Yamada Attack"
+ },
+ {
+  "id": "millia_rage",
+  "qid": "Q4386264",
+  "fame": 4,
+  "name": "Millia Rage",
+  "from": "Guilty Gear",
+  "stats": [
+   5,
+   9,
+   4,
+   8,
+   6
+  ],
+  "tags": [
+   "speedster",
+   "stealth"
+  ],
+  "beats": [
+   "ranged"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Hair that is a weapon and a cutting argument.",
+  "weakness": "One dropped hairpin from losing.",
+  "move": "Iron Savior"
+ },
+ {
+  "id": "potemkin",
+  "qid": "Q17218883",
+  "fame": 2,
+  "name": "Potemkin",
+  "from": "Guilty Gear",
+  "stats": [
+   9,
+   3,
+   9,
+   5,
+   5
+  ],
+  "tags": [
+   "giant",
+   "brawler"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Slow, enormous, and impossible to throw.",
+  "weakness": "Nobody ever called him quick.",
+  "move": "Potemkin Buster"
+ },
+ {
+  "id": "sol_badguy",
+  "qid": "Q4384408",
+  "fame": 7,
+  "name": "Sol Badguy",
+  "from": "Guilty Gear",
+  "stats": [
+   9,
+   6,
+   8,
+   7,
+   7
+  ],
+  "tags": [
+   "fire",
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "ice"
+  ],
+  "strength": "Fire-throwing bounty hunter with a bad attitude.",
+  "weakness": "His bad attitude is also his fuel.",
+  "move": "Volcanic Viper"
+ },
+ {
+  "id": "testament",
+  "qid": "Q105333542",
+  "fame": 3,
+  "name": "Testament",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "dark",
+   "magic"
+  ],
+  "beats": [
+   "holy"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Quiet, cursed, and reaching for a scythe.",
+  "weakness": "Never smiled once at the party.",
+  "move": "Grave Reaper"
+ },
+ {
+  "id": "zato_1",
+  "qid": "Q17226741",
+  "fame": 2,
+  "name": "Zato-1",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "dark",
+   "stealth",
+   "blade"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Assassin carrying a shadow that does the stabbing.",
+  "weakness": "Eddie is a better fighter than Zato.",
+  "move": "Drill Special"
+ },
+ {
+  "id": "dizzy",
+  "qid": "Q17217048",
+  "fame": 5,
+  "name": "Dizzy",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   8
+  ],
+  "tags": [
+   "magic",
+   "flying"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Half-Gear who would honestly rather not fight.",
+  "weakness": "Kindness is not a defense.",
+  "move": "Necro Fire"
+ },
+ {
+  "id": "izuna",
+  "qid": "Q17193086",
+  "fame": 2,
+  "name": "Izuna",
+  "from": "Guilty Gear",
+  "stats": [
+   5,
+   8,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "speedster",
+   "stealth"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Fox-eared ninja with big plans and small stature.",
+  "weakness": "Easily distracted by dango.",
+  "move": "Fox Fire"
+ },
+ {
+  "id": "raven",
+  "qid": "Q17214679",
+  "fame": 2,
+  "name": "Raven",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   5,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "dark",
+   "ranged"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Dark knight who keeps his sword close and his words few.",
+  "weakness": "Those words are often wrong.",
+  "move": "Shadow Flare"
+ },
+ {
+  "id": "sin_kiske",
+  "qid": "Q17217179",
+  "fame": 2,
+  "name": "Sin Kiske",
+  "from": "Guilty Gear",
+  "stats": [
+   4,
+   5,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Ky's kid, who shows up with a very large sword.",
+  "weakness": "Still working out how to hold the sword.",
+  "move": "Wiggle Slash"
+ },
+ {
+  "id": "that_man",
+  "qid": "Q130391680",
+  "fame": 1,
+  "name": "That Man",
+  "from": "Guilty Gear",
+  "stats": [
+   8,
+   7,
+   7,
+   9,
+   9
+  ],
+  "tags": [
+   "godlike",
+   "psychic",
+   "dark"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Mastermind behind everything and the one who knows it.",
+  "weakness": "Cannot resist monologues.",
+  "move": "Origin Stake"
+ },
+ {
+  "id": "valentine",
+  "qid": "Q17193855",
+  "fame": 2,
+  "name": "Valentine",
+  "from": "Guilty Gear",
+  "stats": [
+   4,
+   7,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "blade",
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Flirty nurse with a medic's grasp of anatomy.",
+  "weakness": "Heals better than she hits.",
+  "move": "Needle Strike"
+ },
+ {
+  "id": "aba",
+  "qid": "Q4386260",
+  "fame": 4,
+  "name": "A.B.A",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "blade",
+   "tech"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "tech"
+  ],
+  "strength": "Doctor who fights with a very large key.",
+  "weakness": "His memory is in the key.",
+  "move": "Giant Key Strike"
+ },
+ {
+  "id": "jam_kuradoberi",
+  "qid": "Q4386271",
+  "fame": 4,
+  "name": "Jam Kuradoberi",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Cook who kicks harder than most chefs fight.",
+  "weakness": "Always in a fight over the bill.",
+  "move": "Asanagi no Kokyuu"
+ },
+ {
+  "id": "fanny",
+  "qid": "Q17209012",
+  "fame": 2,
+  "name": "Fanny",
+  "from": "Guilty Gear",
+  "stats": [
+   4,
+   5,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Nurse-in-training with a syringe and good intentions.",
+  "weakness": "Is it a shot or a bad hair day?",
+  "move": "Syringe Poke"
+ },
+ {
+  "id": "anji_mito",
+  "qid": "Q17213358",
+  "fame": 2,
+  "name": "Anji Mito",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "ranged"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Fan-throwing swordsman of few words.",
+  "weakness": "Quiet to a fault, and they do not hear him.",
+  "move": "Zanseiken"
+ },
+ {
+  "id": "bridget",
+  "qid": "Q14225189",
+  "fame": 8,
+  "name": "Bridget",
+  "from": "Guilty Gear",
+  "stats": [
+   5,
+   7,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "tiny",
+   "ranged"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Yo-yo wielding bounty hunter who wants to be called a girl.",
+  "weakness": "Disaster at handling the news.",
+  "move": "Return of the Killing Machine"
+ },
+ {
+  "id": "elphelt_valentine",
+  "qid": "Q24870132",
+  "fame": 3,
+  "name": "Elphelt Valentine",
+  "from": "Guilty Gear",
+  "stats": [
+   6,
+   5,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "gun",
+   "ranged"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Bride with a shotgun and a lot of love for you.",
+  "weakness": "Her love is a hostage situation.",
+  "move": "Ms. Confille"
+ },
+ {
+  "id": "faust",
+  "qid": "Q14280608",
+  "fame": 3,
+  "name": "Faust",
+  "from": "Guilty Gear",
+  "stats": [
+   7,
+   5,
+   6,
+   6,
+   7
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Doctor with a bag on his head and a giant scalpel.",
+  "weakness": "His diagnosis is always the same.",
+  "move": "Love Me Do"
+ }
+]

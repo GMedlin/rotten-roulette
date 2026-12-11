@@ -1,0 +1,669 @@
+[
+ {
+  "id": "aldo_trapani",
+  "qid": "Q3609352",
+  "fame": 1,
+  "name": "Aldo Trapani",
+  "from": "The Godfather",
+  "stats": [
+   6,
+   5,
+   6,
+   6,
+   4
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "gun",
+   "ranged"
+  ],
+  "strength": "Works his way up one favor at a time.",
+  "weakness": "Nobody knows his name.",
+  "move": "Family Business"
+ },
+ {
+  "id": "barok_van_zieks",
+  "qid": "Q136503356",
+  "fame": 1,
+  "name": "Barok van Zieks",
+  "from": "Ace Attorney",
+  "stats": [
+   4,
+   5,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "psychic"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Grim prosecutor with damning silences.",
+  "weakness": "Cross-examined by a man in a bow tie.",
+  "move": "Prosecution Rebuttal"
+ },
+ {
+  "id": "herlock_sholmes",
+  "qid": "Q106687047",
+  "fame": 2,
+  "name": "Herlock Sholmes",
+  "from": "Ace Attorney",
+  "stats": [
+   3,
+   6,
+   4,
+   9,
+   6
+  ],
+  "tags": [
+   "psychic"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Deduces from the thinnest evidence.",
+  "weakness": "Deduces wrong, confidently.",
+  "move": "Brilliant Deduction"
+ },
+ {
+  "id": "anastasia",
+  "qid": "Q138969121",
+  "fame": 2,
+  "name": "Anastasia",
+  "from": "The Idolmaster",
+  "stats": [
+   4,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "ice"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Silver hair, cool stare, alarming singing.",
+  "weakness": "Cheerfulness lost in translation.",
+  "move": "Frozen Smile"
+ },
+ {
+  "id": "chihaya_kisaragi",
+  "qid": "Q111535785",
+  "fame": 3,
+  "name": "Chihaya Kisaragi",
+  "from": "The Idolmaster",
+  "stats": [
+   3,
+   5,
+   4,
+   6,
+   8
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A voice that fills any hall.",
+  "weakness": "Cannot be talked out of a song.",
+  "move": "Solo Stage"
+ },
+ {
+  "id": "frederica_miyamoto",
+  "qid": "Q139267668",
+  "fame": 2,
+  "name": "Frederica Miyamoto",
+  "from": "The Idolmaster",
+  "stats": [
+   4,
+   4,
+   5,
+   5,
+   7
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Rich, amused, always in a good mood.",
+  "weakness": "Her jokes are the attack.",
+  "move": "Idol Smile"
+ },
+ {
+  "id": "haruka_amami",
+  "qid": "Q111535783",
+  "fame": 2,
+  "name": "Haruka Amami",
+  "from": "The Idolmaster",
+  "stats": [
+   4,
+   5,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Trips on flat floors, still hits the note.",
+  "weakness": "Trips on flat floors.",
+  "move": "Stage Debut"
+ },
+ {
+  "id": "kotori_otonashi",
+  "qid": "Q140265351",
+  "fame": 2,
+  "name": "Kotori Otonashi",
+  "from": "The Idolmaster",
+  "stats": [
+   3,
+   4,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Runs the agency on tea and sticky notes.",
+  "weakness": "Her idol dream got a desk job.",
+  "move": "Sticky Note Storm"
+ },
+ {
+  "id": "uzuki_shimamura",
+  "qid": "Q134711154",
+  "fame": 2,
+  "name": "Uzuki Shimamura",
+  "from": "The Idolmaster",
+  "stats": [
+   4,
+   5,
+   5,
+   5,
+   8
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A smile so sincere it counts as an attack.",
+  "weakness": "Just a smile, no backup.",
+  "move": "Smile Burst"
+ },
+ {
+  "id": "yayoi_takatsuki",
+  "qid": "Q111535790",
+  "fame": 2,
+  "name": "Yayoi Takatsuki",
+  "from": "The Idolmaster",
+  "stats": [
+   5,
+   6,
+   4,
+   5,
+   6
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Ferocious thrift in a small frame.",
+  "weakness": "Saves everything, fights nothing.",
+  "move": "Coupon Dash"
+ },
+ {
+  "id": "adelheid_bernstein",
+  "qid": "Q3106950",
+  "fame": 4,
+  "name": "Adelheid Bernstein",
+  "from": "The King of Fighters",
+  "stats": [
+   7,
+   6,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "dark"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Rugal's brother, rich and aggressive.",
+  "weakness": "Lives in his brother's shadow.",
+  "move": "Dark Lightning"
+ },
+ {
+  "id": "ash_crimson",
+  "qid": "Q597401",
+  "fame": 8,
+  "name": "Ash Crimson",
+  "from": "The King of Fighters",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "fire",
+   "magic",
+   "stealth"
+  ],
+  "beats": [
+   "ice",
+   "dark"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Green flames and a smug grin.",
+  "weakness": "Betrays everyone, himself included.",
+  "move": "Green Flame"
+ },
+ {
+  "id": "athena_asamiya",
+  "qid": "Q768064",
+  "fame": 10,
+  "name": "Athena Asamiya",
+  "from": "The King of Fighters",
+  "stats": [
+   5,
+   7,
+   4,
+   6,
+   9
+  ],
+  "tags": [
+   "psychic",
+   "brawler"
+  ],
+  "beats": [
+   "tech",
+   "robot"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Pop idol with a psycho ball.",
+  "weakness": "Stage career distracts her.",
+  "move": "Psycho Ball"
+ },
+ {
+  "id": "clark_still",
+  "qid": "Q8346635",
+  "fame": 4,
+  "name": "Clark Still",
+  "from": "The King of Fighters",
+  "stats": [
+   8,
+   5,
+   8,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "gun"
+  ],
+  "beats": [
+   "tiny",
+   "ranged"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Throws people over his head, politely.",
+  "weakness": "Sunglasses, no hair, no fun.",
+  "move": "Super Argentine Backbreaker"
+ },
+ {
+  "id": "elisabeth_blanctorche",
+  "qid": "Q10749935",
+  "fame": 4,
+  "name": "Elisabeth Blanctorche",
+  "from": "The King of Fighters",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Noble fighter with a rapier.",
+  "weakness": "Too haughty to lose to commoners.",
+  "move": "Rapier Barrage"
+ },
+ {
+  "id": "goenitz",
+  "qid": "Q579502",
+  "fame": 5,
+  "name": "Goenitz",
+  "from": "The King of Fighters",
+  "stats": [
+   8,
+   5,
+   8,
+   8,
+   10
+  ],
+  "tags": [
+   "godlike",
+   "magic",
+   "dark"
+  ],
+  "beats": [
+   "brawler",
+   "giant"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Priest of the wind who needs no hands.",
+  "weakness": "Hypnotizes rather than fights.",
+  "move": "Heavenly Wind"
+ },
+ {
+  "id": "heidern",
+  "qid": "Q1038000",
+  "fame": 5,
+  "name": "Heidern",
+  "from": "The King of Fighters",
+  "stats": [
+   7,
+   6,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "tech"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Eyepatch, knife, military bark.",
+  "weakness": "Over-parenting a daughter.",
+  "move": "Storm Bringer"
+ },
+ {
+  "id": "iori_yagami",
+  "qid": "Q1364261",
+  "fame": 13,
+  "name": "Iori Yagami",
+  "from": "The King of Fighters",
+  "stats": [
+   8,
+   8,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "fire",
+   "dark",
+   "brawler"
+  ],
+  "beats": [
+   "blade",
+   "brawler"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Purple flames and a blood feud.",
+  "weakness": "Hates the one rival he is best at fighting.",
+  "move": "Yami Barai"
+ },
+ {
+  "id": "isla",
+  "qid": "Q108771760",
+  "fame": 1,
+  "name": "Isla",
+  "from": "The King of Fighters",
+  "stats": [
+   4,
+   6,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Fresh to the tournament and ready.",
+  "weakness": "Few can say which game she came from.",
+  "move": "Newcomer Rush"
+ },
+ {
+  "id": "k_dash",
+  "qid": "Q425011",
+  "fame": 7,
+  "name": "K'",
+  "from": "The King of Fighters",
+  "stats": [
+   7,
+   8,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "fire",
+   "brawler"
+  ],
+  "beats": [
+   "ice",
+   "blade"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Leather glove, flames, bad attitude.",
+  "weakness": "Needs a sandwich and a pep talk.",
+  "move": "Crow Bite"
+ },
+ {
+  "id": "k9999",
+  "qid": "Q3274271",
+  "fame": 4,
+  "name": "K9999",
+  "from": "The King of Fighters",
+  "stats": [
+   8,
+   6,
+   7,
+   7,
+   8
+  ],
+  "tags": [
+   "tech",
+   "psychic"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Failed clone with gloriously unstable power.",
+  "weakness": "Unstable is the whole design.",
+  "move": "Chain Drive"
+ },
+ {
+  "id": "kyo_kusanagi",
+  "qid": "Q1369138",
+  "fame": 11,
+  "name": "Kyo Kusanagi",
+  "from": "The King of Fighters",
+  "stats": [
+   7,
+   8,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "fire",
+   "brawler"
+  ],
+  "beats": [
+   "ice",
+   "dark"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Clan flames and an effortlessly cool jacket.",
+  "weakness": "Cocky to a fault.",
+  "move": "Orochinagi"
+ },
+ {
+  "id": "leona_heidern",
+  "qid": "Q1044043",
+  "fame": 5,
+  "name": "Leona Heidern",
+  "from": "The King of Fighters",
+  "stats": [
+   6,
+   8,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "tech"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Blade-armed soldier with Orochi blood.",
+  "weakness": "Silent until she is furious.",
+  "move": "Moon Slasher"
+ },
+ {
+  "id": "mature",
+  "qid": "Q847946",
+  "fame": 5,
+  "name": "Mature",
+  "from": "The King of Fighters",
+  "stats": [
+   5,
+   6,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "magic"
+  ],
+  "beats": [
+   "psychic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Death-obsessed assassin with a purple aura.",
+  "weakness": "Takes her orders too seriously.",
+  "move": "Death Touch"
+ },
+ {
+  "id": "maxima",
+  "qid": "Q4386306",
+  "fame": 2,
+  "name": "Maxima",
+  "from": "The King of Fighters",
+  "stats": [
+   8,
+   4,
+   8,
+   5,
+   6
+  ],
+  "tags": [
+   "robot",
+   "tech",
+   "brawler"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Cyborg with a cannon fist.",
+  "weakness": "Stairs are an enemy.",
+  "move": "Vapor Cannon"
+ }
+]

@@ -1,0 +1,631 @@
+[
+{
+"id": "hayate",
+"qid": "Q56322122",
+"fame": 2,
+"name": "Hayate",
+"from": "Dead or Alive",
+"stats": [
+8,
+8,
+7,
+8,
+8
+],
+"tags": [
+"blade",
+"stealth",
+"speedster"
+],
+"beats": [
+"brawler",
+"blade"
+],
+"weak": [
+"ranged"
+],
+"strength": "The Mugen Tenshin heir, with a legacy to live up to.",
+"weakness": "Always compared to his brother.",
+"move": "Mugen Tenshin Strike"
+},
+{
+"id": "eliot",
+"qid": "Q105585207",
+"fame": 1,
+"name": "Eliot",
+"from": "Dead or Alive",
+"stats": [
+6,
+6,
+5,
+7,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"ranged"
+],
+"strength": "Gen Fu's apprentice with a blunt style.",
+"weakness": "Still new at being an apprentice.",
+"move": "Xingyiquan Palm"
+},
+{
+"id": "lisa_hamilton",
+"qid": "Q105585236",
+"fame": 2,
+"name": "Lisa Hamilton",
+"from": "Dead or Alive",
+"stats": [
+7,
+8,
+6,
+8,
+7
+],
+"tags": [
+"brawler",
+"speedster"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"gun"
+],
+"strength": "La Mariposa, a luchadora who flies from the top rope.",
+"weakness": "Takes the dramatic entrance too seriously.",
+"move": "Mariposa Dive"
+},
+{
+"id": "akira_yuki",
+"qid": "Q105594577",
+"fame": 2,
+"name": "Akira Yuki",
+"from": "Dead or Alive",
+"stats": [
+9,
+6,
+8,
+9,
+8
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"brawler",
+"giant"
+],
+"weak": [
+"ranged"
+],
+"strength": "Bajiquan master who lands a body check like a freight truck.",
+"weakness": "Never met a problem he could not punch.",
+"move": "Tetsuzanko"
+},
+{
+"id": "mila",
+"qid": "Q105589579",
+"fame": 2,
+"name": "Mila",
+"from": "Dead or Alive",
+"stats": [
+7,
+7,
+7,
+7,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"giant"
+],
+"strength": "An MMA fighter who treats fights as sport.",
+"weakness": "Rules and rounds are her comfort zone.",
+"move": "Mixed Martial Combo"
+},
+{
+"id": "pai_chan",
+"qid": "Q105594585",
+"fame": 2,
+"name": "Pai Chan",
+"from": "Dead or Alive",
+"stats": [
+7,
+9,
+5,
+9,
+7
+],
+"tags": [
+"brawler",
+"speedster"
+],
+"beats": [
+"giant",
+"tiny"
+],
+"weak": [
+"gun"
+],
+"strength": "A Hong Kong action star who is faster than the stunt double.",
+"weakness": "One missed beat and the choreography collapses.",
+"move": "Kung Fu Combo"
+},
+{
+"id": "rig",
+"qid": "Q105589396",
+"fame": 1,
+"name": "Rig",
+"from": "Dead or Alive",
+"stats": [
+7,
+5,
+8,
+6,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"speedster"
+],
+"strength": "An oil-rig worker who solves everything with a wrench or a fist.",
+"weakness": "Not built for a long chase.",
+"move": "Rig Slam"
+},
+{
+"id": "sarah_bryant",
+"qid": "Q17011216",
+"fame": 4,
+"name": "Sarah Bryant",
+"from": "Dead or Alive",
+"stats": [
+7,
+9,
+6,
+9,
+7
+],
+"tags": [
+"brawler",
+"speedster"
+],
+"beats": [
+"giant",
+"brawler"
+],
+"weak": [
+"gun"
+],
+"strength": "Cool, fast, and a genuine Jeet Kune Do prodigy.",
+"weakness": "Sibling rivalries cloud her focus.",
+"move": "Jeet Kune Do Flurry"
+},
+{
+"id": "jacky_bryant",
+"qid": "Q105596774",
+"fame": 2,
+"name": "Jacky Bryant",
+"from": "Dead or Alive",
+"stats": [
+7,
+9,
+6,
+8,
+7
+],
+"tags": [
+"brawler",
+"speedster"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"gun"
+],
+"strength": "Racer reflexes with a quick temper.",
+"weakness": "Gets reckless when the clock is running.",
+"move": "Jeet Kune Do Kick"
+},
+{
+"id": "diego",
+"qid": "Q105597730",
+"fame": 1,
+"name": "Diego",
+"from": "Dead or Alive",
+"stats": [
+7,
+6,
+7,
+6,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"speedster"
+],
+"strength": "A street brawler with a boxer's temper.",
+"weakness": "Would lose a fight on foot to a pigeon.",
+"move": "Street Haymaker"
+},
+{
+"id": "nico",
+"qid": "Q105597736",
+"fame": 1,
+"name": "NiCO",
+"from": "Dead or Alive",
+"stats": [
+6,
+6,
+5,
+7,
+7
+],
+"tags": [
+"tech",
+"psychic"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler"
+],
+"strength": "A scientist who solves problems with gadgets and a lab coat.",
+"weakness": "Never met a deadline she did not blow.",
+"move": "Gadget Strike"
+},
+{
+"id": "rem",
+"qid": "Q140726935",
+"fame": 1,
+"name": "Rem",
+"from": "Deadlock",
+"stats": [
+6,
+6,
+5,
+6,
+7
+],
+"tags": [
+"gun",
+"ranged"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"stealth"
+],
+"strength": "Shoots first and ranks it later.",
+"weakness": "Lives and dies by her hero build.",
+"move": "Rem Barrage"
+},
+{
+"id": "anna_williams",
+"qid": "Q2738631",
+"fame": 9,
+"name": "Anna Williams",
+"from": "Tekken",
+"stats": [
+7,
+7,
+5,
+8,
+6
+],
+"tags": [
+"gun",
+"stealth"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"speedster"
+],
+"strength": "Nina's less friendly sister, in red.",
+"weakness": "A sibling rivalry she can never win.",
+"move": "Dirty Fight"
+},
+{
+"id": "dr_bosconovitch",
+"qid": "Q3760835",
+"fame": 5,
+"name": "Dr. Bosconovitch",
+"from": "Tekken",
+"stats": [
+4,
+4,
+5,
+6,
+7
+],
+"tags": [
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler"
+],
+"strength": "A frozen genius who brought back himself twice.",
+"weakness": "Not a fighter, mostly a pot of ice.",
+"move": "Cryo Strike"
+},
+{
+"id": "julia_chang",
+"qid": "Q2714163",
+"fame": 8,
+"name": "Julia Chang",
+"from": "Tekken",
+"stats": [
+7,
+7,
+6,
+8,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"gun"
+],
+"strength": "A Native American martial artist protecting her tribe.",
+"weakness": "Stress lights her fuse.",
+"move": "Rainbow Strike"
+},
+{
+"id": "nina_williams",
+"qid": "Q2340829",
+"fame": 14,
+"name": "Nina Williams",
+"from": "Tekken",
+"stats": [
+8,
+8,
+6,
+9,
+7
+],
+"tags": [
+"stealth",
+"brawler",
+"gun"
+],
+"beats": [
+"brawler",
+"gun"
+],
+"weak": [
+"speedster"
+],
+"strength": "The assassin who sleeps through everything but the contract.",
+"weakness": "Her sister carries the grudge.",
+"move": "Assassin Strike"
+},
+{
+"id": "magolor",
+"qid": "Q16575005",
+"fame": 3,
+"name": "Magolor",
+"from": "Kirby",
+"stats": [
+7,
+6,
+6,
+7,
+9
+],
+"tags": [
+"magic",
+"flying"
+],
+"beats": [
+"beast",
+"giant"
+],
+"weak": [
+"holy"
+],
+"strength": "A mage with a cape and a hidden agenda.",
+"weakness": "Cannot stop plotting a better plan.",
+"move": "Master Crown Blast"
+},
+{
+"id": "alphys",
+"qid": "Q116251797",
+"fame": 2,
+"name": "Alphys",
+"from": "Undertale",
+"stats": [
+4,
+5,
+4,
+7,
+5
+],
+"tags": [
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler"
+],
+"strength": "A nerdy scientist who knows every anime.",
+"weakness": "Panics under pressure.",
+"move": "Mew Mew Mayhem"
+},
+{
+"id": "asgore_dreemurr",
+"qid": "Q59055594",
+"fame": 4,
+"name": "Asgore Dreemurr",
+"from": "Undertale",
+"stats": [
+9,
+5,
+9,
+6,
+8
+],
+"tags": [
+"fire",
+"magic"
+],
+"beats": [
+"ice",
+"brawler"
+],
+"weak": [
+"holy",
+"psychic"
+],
+"strength": "A gentle king who happens to carry a trident and a lot of grief.",
+"weakness": "Does not want to fight and everyone knows.",
+"move": "Fire Trident"
+},
+{
+"id": "asriel_dreemurr",
+"qid": "Q116252582",
+"fame": 3,
+"name": "Asriel Dreemurr",
+"from": "Undertale",
+"stats": [
+9,
+8,
+8,
+8,
+9
+],
+"tags": [
+"godlike",
+"magic",
+"fire"
+],
+"beats": [
+"undead",
+"psychic",
+"magic"
+],
+"weak": [
+"holy"
+],
+"strength": "A god of hyperdeath with a child's heart.",
+"weakness": "Still cries.",
+"move": "Hyper Goner"
+},
+{
+"id": "berdly",
+"qid": "Q128946829",
+"fame": 1,
+"name": "Berdly",
+"from": "Deltarune",
+"stats": [
+4,
+5,
+4,
+6,
+5
+],
+"tags": [
+"flying",
+"tech"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun"
+],
+"strength": "Thinks he is the smartest bird in the room.",
+"weakness": "Gets his glasses broken and his plan with them.",
+"move": "Smart Bird Strike"
+},
+{
+"id": "jevil",
+"qid": "Q122195150",
+"fame": 1,
+"name": "Jevil",
+"from": "Deltarune",
+"stats": [
+8,
+9,
+7,
+8,
+10
+],
+"tags": [
+"dark",
+"magic",
+"speedster"
+],
+"beats": [
+"speedster",
+"magic"
+],
+"weak": [
+"holy"
+],
+"strength": "Chaos, chaos, a jester with a dangerous grin.",
+"weakness": "Runs on pure unpredictability, including his own.",
+"move": "Devilsknife"
+},
+{
+"id": "kris_dreemurr",
+"qid": "Q116253179",
+"fame": 7,
+"name": "Kris Dreemurr",
+"from": "Deltarune",
+"stats": [
+7,
+7,
+6,
+8,
+7
+],
+"tags": [
+"blade",
+"godlike"
+],
+"beats": [
+"beast",
+"undead"
+],
+"weak": [
+"psychic"
+],
+"strength": "Wields a sword while barely saying a word.",
+"weakness": "Its soul is not entirely its own.",
+"move": "Dark Slash"
+}
+]

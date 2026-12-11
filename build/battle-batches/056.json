@@ -1,0 +1,601 @@
+[
+{
+"id": "koyori",
+"qid": "Q137799245",
+"fame": 1,
+"name": "Koyori",
+"from": "Samurai Aces",
+"stats": [
+5,
+7,
+5,
+6,
+6
+],
+"tags": [
+"magic",
+"flying"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun",
+"ranged"
+],
+"strength": "A shrine maiden on a flying fox, shooting spirit bullets.",
+"weakness": "Anime bullet hell, mostly dodged.",
+"move": "Shrine Barrage"
+},
+{
+"id": "kuroko_ss",
+"qid": "Q4922057",
+"fame": 3,
+"name": "Kuroko",
+"from": "Samurai Shodown",
+"stats": [
+6,
+6,
+6,
+6,
+5
+],
+"tags": [
+"stealth"
+],
+"beats": [],
+"weak": [
+"brawler",
+"blade"
+],
+"strength": "The referee who keeps the fighters honest.",
+"weakness": "Neutral to a fault.",
+"move": "Flag Ruling"
+},
+{
+"id": "scp_173",
+"qid": "Q59495270",
+"fame": 6,
+"name": "SCP-173",
+"from": "SCP - Containment Breach",
+"stats": [
+8,
+9,
+9,
+5,
+8
+],
+"tags": [
+"stealth",
+"giant",
+"dark"
+],
+"beats": [
+"brawler",
+"gun",
+"tiny"
+],
+"weak": [
+"psychic",
+"ranged"
+],
+"strength": "Moves when you blink and kills when you stop watching.",
+"weakness": "Stops cold the instant anyone watches.",
+"move": "Neck Snap"
+},
+{
+"id": "date_masamune",
+"qid": "Q56278494",
+"fame": 1,
+"name": "Date Masamune",
+"from": "Sengoku Basara",
+"stats": [
+8,
+8,
+6,
+8,
+9
+],
+"tags": [
+"blade",
+"electric",
+"gun"
+],
+"beats": [
+"giant",
+"tiny"
+],
+"weak": [
+"water",
+"holy"
+],
+"strength": "Dual-wields six swords and speaks in broken English.",
+"weakness": "Extremely, extremely loud.",
+"move": "Six Dragon Claw"
+},
+{
+"id": "sanada_yukimura",
+"qid": "Q56279346",
+"fame": 1,
+"name": "Sanada Yukimura",
+"from": "Sengoku Basara",
+"stats": [
+9,
+7,
+7,
+7,
+8
+],
+"tags": [
+"fire",
+"blade"
+],
+"beats": [
+"ice",
+"brawler"
+],
+"weak": [
+"water",
+"ranged"
+],
+"strength": "Twin spears and a shout at the top of his lungs.",
+"weakness": "Yells the name of his lord at every turn.",
+"move": "Twin Spear Inferno"
+},
+{
+"id": "serious_sam",
+"qid": "Q4448413",
+"fame": 2,
+"name": "Serious Sam",
+"from": "Serious Sam",
+"stats": [
+9,
+6,
+7,
+7,
+6
+],
+"tags": [
+"gun",
+"brawler"
+],
+"beats": [
+"beast",
+"giant",
+"robot"
+],
+"weak": [
+"psychic",
+"stealth"
+],
+"strength": "Kills thousands of aliens with a cheeky grin.",
+"weakness": "Fights alone with no plan.",
+"move": "Minigun Mayhem"
+},
+{
+"id": "amy_rose",
+"qid": "Q1072866",
+"fame": 30,
+"name": "Amy Rose",
+"from": "Sonic the Hedgehog",
+"stats": [
+6,
+6,
+6,
+5,
+6
+],
+"tags": [
+"brawler",
+"tiny"
+],
+"beats": [
+"tech",
+"robot"
+],
+"weak": [
+"speedster",
+"ranged"
+],
+"strength": "Piko Piko Hammer and unconditional fandom.",
+"weakness": "Her love is shouted at a hedgehog who runs.",
+"move": "Piko Piko Hammer"
+},
+{
+"id": "cream_the_rabbit",
+"qid": "Q1190700",
+"fame": 14,
+"name": "Cream the Rabbit",
+"from": "Sonic the Hedgehog",
+"stats": [
+6,
+6,
+6,
+6,
+5
+],
+"tags": [
+"tiny",
+"flying"
+],
+"beats": [],
+"weak": [
+"brawler",
+"dark"
+],
+"strength": "Small, polite, and backed by Cheese the Chao.",
+"weakness": "Politely apologizes while being hit.",
+"move": "Cheese Attack"
+},
+{
+"id": "rouge_the_bat",
+"qid": "Q2288335",
+"fame": 13,
+"name": "Rouge the Bat",
+"from": "Sonic the Hedgehog",
+"stats": [
+6,
+7,
+5,
+8,
+6
+],
+"tags": [
+"flying",
+"stealth",
+"brawler"
+],
+"beats": [
+"tech",
+"robot"
+],
+"weak": [
+"electric",
+"gun"
+],
+"strength": "Jewel thief with a drill kick.",
+"weakness": "Can't resist a shiny gem.",
+"move": "Screw Kick"
+},
+{
+"id": "risky_boots",
+"qid": "Q113540705",
+"fame": 1,
+"name": "Risky Boots",
+"from": "Shantae",
+"stats": [
+6,
+6,
+6,
+7,
+7
+],
+"tags": [
+"gun",
+"tech",
+"magic"
+],
+"beats": [
+"magic",
+"tiny"
+],
+"weak": [
+"brawler",
+"water"
+],
+"strength": "Pirate queen with a scheming mind and a steam-powered fleet.",
+"weakness": "Always loses to the half-genie.",
+"move": "Scimitar and Cannon"
+},
+{
+"id": "ryo_hazuki",
+"qid": "Q3943147",
+"fame": 1,
+"name": "Ryo Hazuki",
+"from": "Shenmue",
+"stats": [
+7,
+6,
+6,
+8,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"gun",
+"tiny"
+],
+"weak": [
+"giant",
+"ranged"
+],
+"strength": "Takes every crate of Sega capsules and every punch.",
+"weakness": "Stops to feed a cat during a vendetta.",
+"move": "Tiger Storm Fist"
+},
+{
+"id": "joe_musashi",
+"qid": "Q6211494",
+"fame": 3,
+"name": "Joe Musashi",
+"from": "Shinobi",
+"stats": [
+7,
+8,
+6,
+9,
+8
+],
+"tags": [
+"blade",
+"stealth",
+"ranged"
+],
+"beats": [
+"gun",
+"tech",
+"robot"
+],
+"weak": [
+"fire",
+"giant"
+],
+"strength": "Shurikens, ninjutsu, and a very clean white outfit.",
+"weakness": "Always searching for the lost kid.",
+"move": "Ninjutsu Shuriken"
+},
+{
+"id": "alessa_gillespie",
+"qid": "Q3609650",
+"fame": 3,
+"name": "Alessa Gillespie",
+"from": "Silent Hill",
+"stats": [
+5,
+5,
+5,
+5,
+9
+],
+"tags": [
+"psychic",
+"dark",
+"fire"
+],
+"beats": [
+"undead",
+"tech"
+],
+"weak": [
+"holy",
+"brawler"
+],
+"strength": "A cursed child whose pain warps a whole town.",
+"weakness": "Rooted in grief and tormented by it.",
+"move": "Otherworld Shift"
+},
+{
+"id": "harry_mason",
+"qid": "Q3783512",
+"fame": 5,
+"name": "Harry Mason",
+"from": "Silent Hill",
+"stats": [
+6,
+6,
+6,
+6,
+5
+],
+"tags": [
+"gun"
+],
+"beats": [],
+"weak": [
+"undead",
+"dark"
+],
+"strength": "An author who hunts for his lost daughter.",
+"weakness": "Not a hero at all, just a dad.",
+"move": "Handgun Shot"
+},
+{
+"id": "heather_mason",
+"qid": "Q2364220",
+"fame": 6,
+"name": "Heather Mason",
+"from": "Silent Hill",
+"stats": [
+6,
+6,
+5,
+6,
+6
+],
+"tags": [
+"gun",
+"holy"
+],
+"beats": [
+"dark",
+"undead"
+],
+"weak": [
+"giant",
+"beast"
+],
+"strength": "A teen who inherits a cult and a gun.",
+"weakness": "Cursed by her own birth.",
+"move": "Pistol Purge"
+},
+{
+"id": "james_sunderland",
+"qid": "Q3806734",
+"fame": 2,
+"name": "James Sunderland",
+"from": "Silent Hill",
+"stats": [
+6,
+6,
+6,
+6,
+5
+],
+"tags": [
+"blade",
+"gun"
+],
+"beats": [
+"undead"
+],
+"weak": [
+"dark",
+"giant"
+],
+"strength": "Searches for his wife with a plank and a guilty heart.",
+"weakness": "Hiding a terrible secret.",
+"move": "Plank Swing"
+},
+{
+"id": "bella_goth",
+"qid": "Q6098819",
+"fame": 6,
+"name": "Bella Goth",
+"from": "The Sims",
+"stats": [
+3,
+3,
+2,
+2,
+2
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Missing from the household, possibly forever.",
+"weakness": "Disappeared for no reason at all.",
+"move": "Disappear Act",
+"joke": true
+},
+{
+"id": "jubei_yagyu",
+"qid": "Q105709628",
+"fame": 1,
+"name": "Jubei Yagyu",
+"from": "Samurai Shodown",
+"stats": [
+8,
+7,
+6,
+9,
+7
+],
+"tags": [
+"blade",
+"brawler"
+],
+"beats": [
+"blade",
+"tiny"
+],
+"weak": [
+"gun",
+"ranged"
+],
+"strength": "One-eyed swordmaster with a firm sense of honor.",
+"weakness": "Honor-bound and slow to forgive.",
+"move": "Twin Blade Slash"
+},
+{
+"id": "rimururu",
+"qid": "Q6586234",
+"fame": 3,
+"name": "Rimururu",
+"from": "Samurai Shodown",
+"stats": [
+5,
+7,
+4,
+6,
+8
+],
+"tags": [
+"ice",
+"magic",
+"tiny"
+],
+"beats": [
+"fire",
+"beast"
+],
+"weak": [
+"fire",
+"blade"
+],
+"strength": "Ainu ice maiden with a frozen ribbon.",
+"weakness": "Melts under the first flame.",
+"move": "Ice Spirit Kamui"
+},
+{
+"id": "maria_robotnik",
+"qid": "Q2881115",
+"fame": 1,
+"name": "Maria Robotnik",
+"from": "Sonic the Hedgehog",
+"stats": [
+6,
+6,
+6,
+6,
+5
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "A sick girl whose last wish saves the world.",
+"weakness": "Never fought a day in her life.",
+"move": "Last Wish"
+},
+{
+"id": "emerl",
+"qid": "Q3724138",
+"fame": 1,
+"name": "Emerl",
+"from": "Sonic the Hedgehog",
+"stats": [
+7,
+7,
+7,
+6,
+8
+],
+"tags": [
+"robot",
+"tech",
+"brawler"
+],
+"beats": [
+"tech",
+"robot"
+],
+"weak": [
+"electric",
+"magic"
+],
+"strength": "Copies every move he sees on the battlefield.",
+"weakness": "Learns fast, and forgets his own goals.",
+"move": "Gizoid Copy"
+}
+]

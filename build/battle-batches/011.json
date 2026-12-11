@@ -1,0 +1,696 @@
+[
+{
+"qid": "Q117771740",
+"id": "fujiwara_no_mokou",
+"name": "Fujiwara no Mokou",
+"from": "Touhou Project",
+"stats": [
+8,
+7,
+10,
+7,
+9
+],
+"tags": [
+"fire",
+"undead",
+"brawler"
+],
+"beats": [
+"ice",
+"dark",
+"holy"
+],
+"weak": [
+"water",
+"magic"
+],
+"strength": "Immortal. She only forgets when she's bored.",
+"weakness": "Hates her only equal.",
+"move": "Phoenix Rebirth",
+"fame": 5
+},
+{
+"qid": "Q131631831",
+"id": "keine_kamishirasawa",
+"name": "Keine Kamishirasawa",
+"from": "Touhou Project",
+"stats": [
+4,
+5,
+6,
+7,
+8
+],
+"tags": [
+"magic",
+"beast",
+"psychic"
+],
+"beats": [
+"ice",
+"holy"
+],
+"weak": [
+"fire",
+"gun"
+],
+"strength": "Eats history and makes it stick.",
+"weakness": "Teacher with a headbutt problem.",
+"move": "Historical Headbutt",
+"fame": 5
+},
+{
+"qid": "Q3469425",
+"id": "sakuya_izayoi",
+"name": "Sakuya Izayoi",
+"from": "Touhou Project",
+"stats": [
+7,
+10,
+5,
+9,
+8
+],
+"tags": [
+"blade",
+"speedster",
+"stealth"
+],
+"beats": [
+"ranged",
+"gun",
+"holy"
+],
+"weak": [
+"psychic",
+"dark"
+],
+"strength": "Stops time to throw knives and tea.",
+"weakness": "Time stops only for her.",
+"move": "The World",
+"fame": 6
+},
+{
+"qid": "Q117815576",
+"id": "shinmyoumaru_sukuna",
+"name": "Shinmyoumaru Sukuna",
+"from": "Touhou Project",
+"stats": [
+4,
+5,
+4,
+6,
+8
+],
+"tags": [
+"tiny",
+"magic"
+],
+"beats": [
+"giant",
+"brawler"
+],
+"weak": [
+"gun",
+"blade"
+],
+"strength": "An inchling with a magic mallet.",
+"weakness": "Mallet is bigger than her.",
+"move": "Miracle Mallet",
+"fame": 1
+},
+{
+"qid": "Q113367697",
+"id": "suika_ibuki",
+"name": "Suika Ibuki",
+"from": "Touhou Project",
+"stats": [
+9,
+5,
+9,
+5,
+8
+],
+"tags": [
+"brawler",
+"giant",
+"beast"
+],
+"beats": [
+"blade",
+"giant",
+"tiny"
+],
+"weak": [
+"ranged",
+"psychic"
+],
+"strength": "Oni who is strong when drunk.",
+"weakness": "The gourd runs dry.",
+"move": "Missing Power",
+"fame": 3
+},
+{
+"qid": "Q118629408",
+"id": "suwako_moriya",
+"name": "Suwako Moriya",
+"from": "Touhou Project",
+"stats": [
+6,
+5,
+6,
+7,
+9
+],
+"tags": [
+"godlike",
+"water",
+"magic"
+],
+"beats": [
+"beast",
+"tech"
+],
+"weak": [
+"fire",
+"electric"
+],
+"strength": "A frog goddess with iron rings.",
+"weakness": "Dozes in the offseason.",
+"move": "Moriya Iron Ring",
+"fame": 4
+},
+{
+"qid": "Q98681901",
+"id": "yukari_yakumo",
+"name": "Yukari Yakumo",
+"from": "Touhou Project",
+"stats": [
+7,
+7,
+8,
+9,
+10
+],
+"tags": [
+"magic",
+"godlike",
+"psychic"
+],
+"beats": [
+"magic",
+"gun",
+"blade",
+"beast"
+],
+"weak": [
+"holy",
+"stealth"
+],
+"strength": "Opens gaps in space for fun.",
+"weakness": "Sleeps most of the year.",
+"move": "Gap Barrage",
+"fame": 5
+},
+{
+"qid": "Q3302138",
+"id": "max_guevara",
+"name": "Max Guevara",
+"from": "Dark Angel",
+"stats": [
+7,
+9,
+6,
+8,
+5
+],
+"tags": [
+"brawler",
+"stealth",
+"speedster"
+],
+"beats": [
+"gun",
+"tech"
+],
+"weak": [
+"electric",
+"psychic"
+],
+"strength": "Genetically bred cat girl with nightvision.",
+"weakness": "Seizures mid-fight.",
+"move": "Cat Reflexes",
+"fame": 4
+},
+{
+"qid": "Q50296444",
+"id": "aldrich_devourer_of_gods",
+"name": "Aldrich, Devourer of Gods",
+"from": "Dark Souls",
+"stats": [
+8,
+5,
+7,
+7,
+8
+],
+"tags": [
+"magic",
+"dark",
+"giant"
+],
+"beats": [
+"holy",
+"ranged"
+],
+"weak": [
+"blade",
+"fire"
+],
+"strength": "Swallowed gods and kept the sorcery.",
+"weakness": "A snack that turned into a sludge.",
+"move": "Dark Sorcery",
+"fame": 1
+},
+{
+"qid": "Q50296411",
+"id": "sif_the_great_grey_wolf",
+"name": "Sif, the Great Grey Wolf",
+"from": "Dark Souls",
+"stats": [
+8,
+7,
+7,
+8,
+5
+],
+"tags": [
+"beast",
+"blade",
+"giant"
+],
+"beats": [
+"blade",
+"tiny"
+],
+"weak": [
+"fire",
+"magic"
+],
+"strength": "Great wolf who guards a grave with a sword.",
+"weakness": "Limps through the whole fight.",
+"move": "Greatsword Sweep",
+"fame": 1
+},
+{
+"qid": "Q2757967",
+"id": "baby_bonnie_hood",
+"name": "B.B. Hood",
+"from": "Darkstalkers",
+"stats": [
+7,
+7,
+5,
+7,
+7
+],
+"tags": [
+"gun",
+"beast",
+"ranged"
+],
+"beats": [
+"beast",
+"dark"
+],
+"weak": [
+"blade",
+"fire"
+],
+"strength": "Little Red Riding Hood with a machine gun.",
+"weakness": "Spends the ammo on a picnic.",
+"move": "Dark Hunter",
+"fame": 7
+},
+{
+"qid": "Q6143282",
+"id": "bishamon",
+"name": "Bishamon",
+"from": "Darkstalkers",
+"stats": [
+8,
+5,
+6,
+7,
+8
+],
+"tags": [
+"blade",
+"undead",
+"dark"
+],
+"beats": [
+"blade",
+"brawler"
+],
+"weak": [
+"holy"
+],
+"strength": "A cursed samurai armor that bites back.",
+"weakness": "Armor is the one making the decisions.",
+"move": "Kien",
+"fame": 2
+},
+{
+"qid": "Q1002242",
+"id": "demitri_maximoff",
+"name": "Demitri Maximoff",
+"from": "Darkstalkers",
+"stats": [
+8,
+6,
+7,
+8,
+9
+],
+"tags": [
+"dark",
+"undead",
+"magic",
+"flying"
+],
+"beats": [
+"brawler",
+"gun"
+],
+"weak": [
+"holy",
+"fire"
+],
+"strength": "Vampire noble who is very rich.",
+"weakness": "Gets distracted by his own cape.",
+"move": "Midnight Pleasure",
+"fame": 5
+},
+{
+"qid": "Q6143527",
+"id": "donovan_baine",
+"name": "Donovan Baine",
+"from": "Darkstalkers",
+"stats": [
+7,
+6,
+6,
+8,
+7
+],
+"tags": [
+"blade",
+"holy",
+"magic"
+],
+"beats": [
+"undead",
+"dark"
+],
+"weak": [
+"beast",
+"ranged"
+],
+"strength": "Vampire hunter with a sword and a ghost girl.",
+"weakness": "Nearly always alongside Anita.",
+"move": "Dhampir Blade",
+"fame": 3
+},
+{
+"qid": "Q2734434",
+"id": "felicia",
+"name": "Felicia",
+"from": "Darkstalkers",
+"stats": [
+5,
+9,
+4,
+7,
+6
+],
+"tags": [
+"beast",
+"brawler",
+"speedster"
+],
+"beats": [
+"tiny",
+"ranged"
+],
+"weak": [
+"giant",
+"blade"
+],
+"strength": "Catwoman who will purr and then maul.",
+"weakness": "Takes naps in the middle of a fight.",
+"move": "Rolling Buckler",
+"fame": 9
+},
+{
+"qid": "Q11349381",
+"id": "hsien_ko",
+"name": "Hsien-Ko",
+"from": "Darkstalkers",
+"stats": [
+6,
+8,
+5,
+8,
+8
+],
+"tags": [
+"undead",
+"blade",
+"magic"
+],
+"beats": [
+"undead",
+"magic"
+],
+"weak": [
+"holy",
+"fire"
+],
+"strength": "A jiang shi with flying talismans.",
+"weakness": "Has two bodies to protect.",
+"move": "Tenrai Ha",
+"fame": 5
+},
+{
+"qid": "Q4384961",
+"id": "jedah_dohma",
+"name": "Jedah Dohma",
+"from": "Darkstalkers",
+"stats": [
+7,
+6,
+6,
+8,
+9
+],
+"tags": [
+"dark",
+"magic",
+"godlike"
+],
+"beats": [
+"holy",
+"magic"
+],
+"weak": [
+"brawler",
+"stealth"
+],
+"strength": "Priest of the underworld.",
+"weakness": "A big ego for a bit-player.",
+"move": "Dark Mass",
+"fame": 6
+},
+{
+"qid": "Q4385265",
+"id": "lilith",
+"name": "Lilith",
+"from": "Darkstalkers",
+"stats": [
+5,
+8,
+4,
+7,
+7
+],
+"tags": [
+"dark",
+"magic",
+"flying"
+],
+"beats": [
+"tiny",
+"brawler"
+],
+"weak": [
+"holy",
+"blade"
+],
+"strength": "A succubus who tends to be a fragment.",
+"weakness": "Is literally a part of Morrigan.",
+"move": "Soul Flash",
+"fame": 5
+},
+{
+"qid": "Q6144242",
+"id": "lord_raptor",
+"name": "Lord Raptor",
+"from": "Darkstalkers",
+"stats": [
+6,
+6,
+5,
+5,
+8
+],
+"tags": [
+"undead",
+"electric",
+"brawler"
+],
+"beats": [
+"tiny",
+"tech"
+],
+"weak": [
+"holy",
+"fire"
+],
+"strength": "A zombie rock star with a deadly guitar.",
+"weakness": "His stage ends when the sun rises.",
+"move": "Zombie Guitar",
+"fame": 4
+},
+{
+"qid": "Q6145801",
+"id": "sasquatch",
+"name": "Sasquatch",
+"from": "Darkstalkers",
+"stats": [
+8,
+4,
+8,
+3,
+7
+],
+"tags": [
+"ice",
+"beast",
+"giant",
+"brawler"
+],
+"beats": [
+"fire",
+"tiny"
+],
+"weak": [
+"fire",
+"speedster"
+],
+"strength": "Yeti who wins on sheer fur.",
+"weakness": "Cannot spell patience.",
+"move": "Big Freeze",
+"fame": 3
+},
+{
+"qid": "Q16704282",
+"id": "tala_darkwatch",
+"name": "Tala",
+"from": "Darkwatch",
+"stats": [
+5,
+6,
+5,
+7,
+6
+],
+"tags": [
+"magic",
+"dark",
+"ranged"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"holy",
+"blade"
+],
+"strength": "A vampire with a grudge and a bow.",
+"weakness": "Always has a better plan than Jericho.",
+"move": "Vampire Bite",
+"fame": 2
+},
+{
+"qid": "Q13422167",
+"id": "daxter",
+"name": "Daxter",
+"from": "Jak and Daxter",
+"stats": [
+4,
+8,
+4,
+6,
+5
+],
+"tags": [
+"tiny",
+"beast",
+"fire"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"giant",
+"brawler"
+],
+"strength": "An ottsel with a lot of mouth.",
+"weakness": "Fur not made for shielding.",
+"move": "Bug Spray",
+"fame": 1
+},
+{
+"qid": "Q3160602",
+"id": "jak",
+"name": "Jak",
+"from": "Jak and Daxter",
+"stats": [
+8,
+8,
+7,
+8,
+8
+],
+"tags": [
+"gun",
+"brawler",
+"dark",
+"speedster"
+],
+"beats": [
+"tech",
+"robot"
+],
+"weak": [
+"psychic",
+"magic"
+],
+"strength": "Eco powered gunner with a hoverboard.",
+"weakness": "Dark Jak is hungry.",
+"move": "Dark Jak",
+"fame": 3
+}
+]

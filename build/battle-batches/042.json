@@ -1,0 +1,729 @@
+[
+ {
+  "id": "urdnot_wrex",
+  "qid": "Q21170274",
+  "fame": 2,
+  "name": "Urdnot Wrex",
+  "from": "Mass Effect",
+  "stats": [
+   9,
+   4,
+   9,
+   6,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "gun",
+   "beast"
+  ],
+  "beats": [
+   "gun",
+   "giant",
+   "tiny"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Three hundred years of krogan grievance.",
+  "weakness": "The genophage is a bit of a mood.",
+  "move": "Krogan Fury"
+ },
+ {
+  "id": "steve_cortez",
+  "qid": "Q113003179",
+  "fame": 1,
+  "name": "Steve Cortez",
+  "from": "Mass Effect",
+  "stats": [
+   4,
+   5,
+   5,
+   7,
+   3
+  ],
+  "tags": [
+   "gun",
+   "flying"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "ranged",
+   "brawler"
+  ],
+  "strength": "A Normandy pilot with a steady hand and a missing husband.",
+  "weakness": "He pilots. He does not fight.",
+  "move": "Pilot's Pistol"
+ },
+ {
+  "id": "javik",
+  "qid": "Q51955113",
+  "fame": 1,
+  "name": "Javik",
+  "from": "Mass Effect",
+  "stats": [
+   8,
+   7,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "psychic",
+   "gun",
+   "blade"
+  ],
+  "beats": [
+   "tech",
+   "robot",
+   "brawler"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Last Prothean, last of his own empire, first to say so.",
+  "weakness": "Spends fights complaining about the present.",
+  "move": "Prothean Strike"
+ },
+ {
+  "id": "pathfinder_ryder",
+  "qid": "Q139760309",
+  "fame": 1,
+  "name": "Pathfinder Ryder",
+  "from": "Mass Effect: Andromeda",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "robot",
+   "beast"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "A pathfinder who is good at everything and ace at nothing.",
+  "weakness": "Always one dialogue wheel away from a crisis.",
+  "move": "Profile Switch"
+ },
+ {
+  "id": "saren_arterius",
+  "qid": "Q141491418",
+  "fame": 1,
+  "name": "Saren Arterius",
+  "from": "Mass Effect",
+  "stats": [
+   7,
+   6,
+   7,
+   8,
+   8
+  ],
+  "tags": [
+   "tech",
+   "gun",
+   "psychic"
+  ],
+  "beats": [
+   "gun",
+   "stealth"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Former Spectre who is convinced the reapers are right.",
+  "weakness": "Indoctrination by a giant squid is a hard sell.",
+  "move": "Spectre Strike"
+ },
+ {
+  "id": "max_payne",
+  "qid": "Q898615",
+  "fame": 15,
+  "name": "Max Payne",
+  "from": "Max Payne",
+  "stats": [
+   7,
+   6,
+   6,
+   9,
+   6
+  ],
+  "tags": [
+   "gun",
+   "speedster"
+  ],
+  "beats": [
+   "gun",
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Hits slow-mo, hits hard, hits everyone.",
+  "weakness": "Painkillers do not fix the monologue.",
+  "move": "Bullet Time"
+ },
+ {
+  "id": "mona_sax",
+  "qid": "Q965213",
+  "fame": 6,
+  "name": "Mona Sax",
+  "from": "Max Payne",
+  "stats": [
+   6,
+   8,
+   5,
+   9,
+   6
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "tech"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Dual pistols and a reputation for finishing the job.",
+  "weakness": "Always loses the guy she likes in act three.",
+  "move": "Dual Pistols"
+ },
+ {
+  "id": "doctor_wily",
+  "qid": "Q4385215",
+  "fame": 9,
+  "name": "Doctor Wily",
+  "from": "Mega Man",
+  "stats": [
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "tech",
+   "robot"
+  ],
+  "beats": [
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Eight robot masters and one fortress per level.",
+  "weakness": "Always the last boss and always loses.",
+  "move": "Wily Machine"
+ },
+ {
+  "id": "dr_light",
+  "qid": "Q13014759",
+  "fame": 2,
+  "name": "Dr. Light",
+  "from": "Mega Man",
+  "stats": [
+   4,
+   3,
+   4,
+   7,
+   7
+  ],
+  "tags": [
+   "tech",
+   "holy"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Built the robot who saves the world. Often.",
+  "weakness": "A lab coat is not armor.",
+  "move": "Upgrade Capsule"
+ },
+ {
+  "id": "roll",
+  "qid": "Q6111288",
+  "fame": 6,
+  "name": "Roll",
+  "from": "Mega Man",
+  "stats": [
+   4,
+   6,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "robot",
+   "tiny"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "gun",
+   "brawler"
+  ],
+  "strength": "Cleans the lab and calls it an arena.",
+  "weakness": "Has a broom, not a buster.",
+  "move": "Roll Buster"
+ },
+ {
+  "id": "proto_man",
+  "qid": "Q15020847",
+  "fame": 6,
+  "name": "Proto Man",
+  "from": "Mega Man",
+  "stats": [
+   7,
+   7,
+   7,
+   8,
+   7
+  ],
+  "tags": [
+   "robot",
+   "gun",
+   "electric"
+  ],
+  "beats": [
+   "robot",
+   "tech",
+   "ranged"
+  ],
+  "weak": [
+   "electric",
+   "psychic"
+  ],
+  "strength": "Whistles, shield up, shoots first.",
+  "weakness": "Has a faulty power core and a faulty ego.",
+  "move": "Proto Buster"
+ },
+ {
+  "id": "servbot",
+  "qid": "Q108685489",
+  "fame": 1,
+  "name": "Servbot",
+  "from": "Mega Man Legends",
+  "stats": [
+   2,
+   4,
+   3,
+   3,
+   3
+  ],
+  "tags": [
+   "robot",
+   "tiny"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Forty of them, each with half a brain.",
+  "weakness": "Carries a mop into a boss fight.",
+  "move": "Servbot Swarm",
+  "joke": true
+ },
+ {
+  "id": "axl",
+  "qid": "Q4924054",
+  "fame": 6,
+  "name": "Axl",
+  "from": "Mega Man X",
+  "stats": [
+   6,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "gun",
+   "robot",
+   "stealth"
+  ],
+  "beats": [
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Copies anyone he shoots, then shoots with their face.",
+  "weakness": "His own face is unreliable.",
+  "move": "Copy Shot"
+ },
+ {
+  "id": "mega_man_x",
+  "qid": "Q14632819",
+  "fame": 9,
+  "name": "Mega Man X",
+  "from": "Mega Man X",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "robot",
+   "gun",
+   "ranged"
+  ],
+  "beats": [
+   "robot",
+   "tech",
+   "flying"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Weapon swap after every boss, no questions.",
+  "weakness": "Would rather not fight, and says so loudly.",
+  "move": "X-Buster"
+ },
+ {
+  "id": "sigma_mmx",
+  "qid": "Q6128187",
+  "fame": 6,
+  "name": "Sigma",
+  "from": "Mega Man X",
+  "stats": [
+   8,
+   6,
+   8,
+   7,
+   8
+  ],
+  "tags": [
+   "robot",
+   "blade",
+   "dark"
+  ],
+  "beats": [
+   "robot",
+   "tech",
+   "ranged"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "A virus that thinks it is a king.",
+  "weakness": "Always the final boss, always returns, always loses.",
+  "move": "Sigma Blade"
+ },
+ {
+  "id": "sion_eltnam_atlasia",
+  "qid": "Q124399298",
+  "fame": 1,
+  "name": "Sion Eltnam Atlasia",
+  "from": "Melty Blood",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "magic",
+   "dark"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "holy",
+   "blade"
+  ],
+  "strength": "An alchemist with a vampire's thirst and a bad plan.",
+  "weakness": "Has a flair for the dramatic exit.",
+  "move": "Alchemy Burst"
+ },
+ {
+  "id": "big_boss",
+  "qid": "Q607943",
+  "fame": 20,
+  "name": "Big Boss",
+  "from": "Metal Gear",
+  "stats": [
+   8,
+   7,
+   7,
+   10,
+   7
+  ],
+  "tags": [
+   "gun",
+   "stealth",
+   "brawler"
+  ],
+  "beats": [
+   "gun",
+   "robot",
+   "brawler",
+   "tech"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Legend, myth, and the original Snake.",
+  "weakness": "A man with that many names has no plan.",
+  "move": "Close Quarters Combat"
+ },
+ {
+  "id": "eva",
+  "qid": "Q3046251",
+  "fame": 9,
+  "name": "EVA",
+  "from": "Metal Gear",
+  "stats": [
+   5,
+   7,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "stealth",
+   "gun",
+   "blade"
+  ],
+  "beats": [
+   "gun",
+   "tech"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Cuts the eye, mends the lie, stays cool.",
+  "weakness": "Trusted by exactly no one.",
+  "move": "Seduction Strike"
+ },
+ {
+  "id": "gray_fox",
+  "qid": "Q2518679",
+  "fame": 11,
+  "name": "Gray Fox",
+  "from": "Metal Gear",
+  "stats": [
+   7,
+   9,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "blade",
+   "tech",
+   "speedster",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "brawler",
+   "ranged"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "A cyborg ninja who has been waiting for this duel.",
+  "weakness": "Has an unpaid grudge and a leaky body.",
+  "move": "Cyborg Ninja Slash"
+ },
+ {
+  "id": "hal_emmerich",
+  "qid": "Q2703874",
+  "fame": 9,
+  "name": "Hal Emmerich",
+  "from": "Metal Gear",
+  "stats": [
+   3,
+   4,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Brings the mecha. Then cries about the mecha.",
+  "weakness": "Panics. Calls it radio support.",
+  "move": "Stealth Camo Hack"
+ },
+ {
+  "id": "liquid_snake",
+  "qid": "Q2356484",
+  "fame": 13,
+  "name": "Liquid Snake",
+  "from": "Metal Gear",
+  "stats": [
+   8,
+   7,
+   7,
+   8,
+   8
+  ],
+  "tags": [
+   "gun",
+   "brawler",
+   "flying"
+  ],
+  "beats": [
+   "gun",
+   "blade",
+   "brawler"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Brother, rival, and the better arm.",
+  "weakness": "Has a very specific obsession with his brother.",
+  "move": "Metal Gear REX"
+ },
+ {
+  "id": "meryl_silverburgh",
+  "qid": "Q2703860",
+  "fame": 7,
+  "name": "Meryl Silverburgh",
+  "from": "Metal Gear",
+  "stats": [
+   5,
+   6,
+   5,
+   7,
+   4
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Rookie who goes pistol first, plan later.",
+  "weakness": "Everyone saves her, then she shoots them.",
+  "move": "Pistol Draw"
+ },
+ {
+  "id": "psycho_mantis",
+  "qid": "Q2738882",
+  "fame": 7,
+  "name": "Psycho Mantis",
+  "from": "Metal Gear",
+  "stats": [
+   4,
+   4,
+   5,
+   7,
+   10
+  ],
+  "tags": [
+   "psychic",
+   "dark"
+  ],
+  "beats": [
+   "gun",
+   "tech",
+   "brawler"
+  ],
+  "weak": [
+   "robot"
+  ],
+  "strength": "Reads your memory card and moves your controller.",
+  "weakness": "Cannot read a robot's mind.",
+  "move": "Mind Read"
+ },
+ {
+  "id": "quiet",
+  "qid": "Q21061427",
+  "fame": 9,
+  "name": "Quiet",
+  "from": "Metal Gear",
+  "stats": [
+   6,
+   9,
+   4,
+   9,
+   6
+  ],
+  "tags": [
+   "gun",
+   "ranged",
+   "stealth",
+   "speedster"
+  ],
+  "beats": [
+   "gun",
+   "stealth",
+   "ranged"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Sniper who needs sunlight, cannot talk, still wins.",
+  "weakness": "Needs water. Fights in a swimsuit.",
+  "move": "Sniper Rifle Barrage"
+ },
+ {
+  "id": "revolver_ocelot",
+  "qid": "Q11125522",
+  "fame": 15,
+  "name": "Revolver Ocelot",
+  "from": "Metal Gear",
+  "stats": [
+   6,
+   7,
+   6,
+   10,
+   7
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "robot",
+   "brawler",
+   "stealth"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Spins the gun, hits the target, mocks the loser.",
+  "weakness": "A very specific fear of electrodes.",
+  "move": "Revolver Spin"
+ }
+]

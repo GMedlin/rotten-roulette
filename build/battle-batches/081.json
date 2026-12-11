@@ -1,0 +1,662 @@
+[
+{
+"id": "roadhog",
+"qid": "Q58883904",
+"fame": 2,
+"name": "Roadhog",
+"from": "Overwatch",
+"stats": [
+8,
+3,
+9,
+5,
+7
+],
+"tags": [
+"brawler",
+"gun",
+"giant"
+],
+"beats": [
+"tiny",
+"stealth",
+"brawler"
+],
+"weak": [
+"speedster",
+"ranged"
+],
+"strength": "A chain hook and a hog's appetite for punishment.",
+"weakness": "Slow, wide, and the hook is his only trick.",
+"move": "Chain Hook"
+},
+{
+"id": "roger_c_hole",
+"qid": "Q125500054",
+"fame": 1,
+"name": "Roger C. Hole",
+"from": "Grand Theft Auto",
+"stats": [
+3,
+4,
+3,
+4,
+2
+],
+"tags": [
+"gun"
+],
+"beats": [],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Exists, technically, in Liberty City.",
+"weakness": "Nobody remembers the name, including the game.",
+"move": "Liberty City Shrug",
+"joke": true
+},
+{
+"id": "rydia",
+"qid": "Q85798252",
+"fame": 2,
+"name": "Rydia",
+"from": "Final Fantasy IV",
+"stats": [
+4,
+6,
+4,
+7,
+9
+],
+"tags": [
+"magic",
+"beast",
+"fire"
+],
+"beats": [
+"undead",
+"flying"
+],
+"weak": [
+"blade",
+"stealth"
+],
+"strength": "Summons everything from Titan to Bahamut.",
+"weakness": "Chibi-Rydia has the HP of a damp napkin.",
+"move": "Summon: Bahamut"
+},
+{
+"id": "ryuji_sakamoto",
+"qid": "Q65495273",
+"fame": 3,
+"name": "Ryuji Sakamoto",
+"from": "Persona 5",
+"stats": [
+7,
+7,
+6,
+5,
+5
+],
+"tags": [
+"brawler",
+"gun"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"magic",
+"psychic"
+],
+"strength": "Swings a lead pipe like it owes him money.",
+"weakness": "Weak to everything that is not hitting it.",
+"move": "Captain Kidd Slash"
+},
+{
+"id": "sae_niijima",
+"qid": "Q132855568",
+"fame": 2,
+"name": "Sae Niijima",
+"from": "Persona 5",
+"stats": [
+5,
+5,
+5,
+7,
+6
+],
+"tags": [
+"gun",
+"psychic"
+],
+"beats": [
+"stealth"
+],
+"weak": [
+"magic",
+"tech"
+],
+"strength": "A prosecutor with a Persona and a case file.",
+"weakness": "Her Palace is a casino, and the house wins.",
+"move": "Cross-Examination"
+},
+{
+"id": "saint_14",
+"qid": "Q141273333",
+"fame": 1,
+"name": "Saint-14",
+"from": "Destiny",
+"stats": [
+7,
+5,
+8,
+7,
+7
+],
+"tags": [
+"brawler",
+"tech",
+"holy"
+],
+"beats": [
+"dark",
+"brawler"
+],
+"weak": [
+"ranged",
+"magic"
+],
+"strength": "Titan who punches with Sunbreaker fire and a shield.",
+"weakness": "Dead, in most timelines.",
+"move": "Shield Bash"
+},
+{
+"id": "sander_cohen",
+"qid": "Q7416113",
+"fame": 2,
+"name": "Sander Cohen",
+"from": "BioShock",
+"stats": [
+5,
+5,
+4,
+5,
+7
+],
+"tags": [
+"psychic",
+"magic"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun",
+"brawler"
+],
+"strength": "Turns his admirers into a plaster exhibit.",
+"weakness": "Needs an audience; hostile reviews break him.",
+"move": "Plasmid Encore"
+},
+{
+"id": "savathun",
+"qid": "Q140628768",
+"fame": 1,
+"name": "Savathûn",
+"from": "Destiny",
+"stats": [
+7,
+6,
+8,
+8,
+10
+],
+"tags": [
+"magic",
+"dark",
+"godlike"
+],
+"beats": [
+"magic",
+"psychic"
+],
+"weak": [
+"holy",
+"ranged"
+],
+"strength": "A witch queen who has already read this fight.",
+"weakness": "Lies so much she forgets which version won.",
+"move": "Witch Queen's Deception"
+},
+{
+"id": "selendis",
+"qid": "Q6124291",
+"fame": 1,
+"name": "Selendis",
+"from": "StarCraft",
+"stats": [
+8,
+6,
+7,
+8,
+6
+],
+"tags": [
+"psychic",
+"blade",
+"tech"
+],
+"beats": [
+"beast",
+"brawler"
+],
+"weak": [
+"ranged",
+"dark"
+],
+"strength": "Protoss Executor with warp blades and a dry wit.",
+"weakness": "Her loyalty to Aiur outranks her self-preservation.",
+"move": "Psi Blade"
+},
+{
+"id": "senua",
+"qid": "Q68697518",
+"fame": 1,
+"name": "Senua",
+"from": "Hellblade",
+"stats": [
+7,
+6,
+5,
+7,
+7
+],
+"tags": [
+"blade",
+"psychic"
+],
+"beats": [
+"dark",
+"giant"
+],
+"weak": [
+"psychic",
+"ranged"
+],
+"strength": "Fights gods with a sword and the voices in her head.",
+"weakness": "The voices heckle her mid-swing.",
+"move": "Focus Strike"
+},
+{
+"id": "shadowheart",
+"qid": "Q123847296",
+"fame": 1,
+"name": "Shadowheart",
+"from": "Baldur's Gate",
+"stats": [
+5,
+5,
+5,
+7,
+8
+],
+"tags": [
+"magic",
+"dark"
+],
+"beats": [
+"undead",
+"tiny"
+],
+"weak": [
+"brawler",
+"holy"
+],
+"strength": "A cleric who is not entirely sure which god she serves.",
+"weakness": "Tends to answer questions with a glare.",
+"move": "Harm Spell"
+},
+{
+"id": "shield_knight",
+"qid": "Q93288378",
+"fame": 1,
+"name": "Shield Knight",
+"from": "Shovel Knight",
+"stats": [
+6,
+6,
+7,
+7,
+5
+],
+"tags": [
+"blade",
+"holy"
+],
+"beats": [
+"undead"
+],
+"weak": [
+"dark",
+"ranged"
+],
+"strength": "A hero strong enough to get cursed on purpose.",
+"weakness": "Spends the whole game as a locket and a cry for help.",
+"move": "Shield Parry"
+},
+{
+"id": "shiki_misaki",
+"qid": "Q140517708",
+"fame": 1,
+"name": "Shiki Misaki",
+"from": "The World Ends with You",
+"stats": [
+5,
+6,
+5,
+5,
+5
+],
+"tags": [
+"tiny",
+"magic"
+],
+"beats": [],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Bonds with her best friend and a plush toy.",
+"weakness": "Plush backups don't win a duel.",
+"move": "Pin Power"
+},
+{
+"id": "shion",
+"qid": "Q140142216",
+"fame": 2,
+"name": "Shion",
+"from": "Overwatch",
+"stats": [
+5,
+6,
+5,
+5,
+5
+],
+"tags": [
+"tech"
+],
+"beats": [],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Comes with an Overwatch 2 skin and no fight record.",
+"weakness": "Nobody has seen her win anything.",
+"move": "Support Ping"
+},
+{
+"id": "shizuku_hinomori",
+"qid": "Q141683426",
+"fame": 1,
+"name": "Shizuku Hinomori",
+"from": "Project Sekai",
+"stats": [
+6,
+5,
+5,
+5,
+5
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Sings; rhythm is her combat discipline.",
+"weakness": "Nerves hit before the first note does.",
+"move": "Idol Smile"
+},
+{
+"id": "sigma",
+"qid": "Q106588443",
+"fame": 1,
+"name": "Sigma",
+"from": "Overwatch",
+"stats": [
+6,
+5,
+6,
+7,
+9
+],
+"tags": [
+"psychic",
+"tech",
+"flying"
+],
+"beats": [
+"gun",
+"blade"
+],
+"weak": [
+"stealth",
+"speedster"
+],
+"strength": "Bends gravity and has a gravity-bent mind.",
+"weakness": "His tangents cost him the fight.",
+"move": "Gravitic Flux"
+},
+{
+"id": "sojourn",
+"qid": "Q116240757",
+"fame": 1,
+"name": "Sojourn",
+"from": "Overwatch",
+"stats": [
+7,
+7,
+6,
+8,
+7
+],
+"tags": [
+"gun",
+"electric",
+"ranged"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"blade",
+"stealth"
+],
+"strength": "Railgun with a crit bonus and a bad attitude.",
+"weakness": "Always one reload from a long lecture.",
+"move": "Disruptor Shot"
+},
+{
+"id": "solaire_of_astora",
+"qid": "Q50296404",
+"fame": 3,
+"name": "Solaire of Astora",
+"from": "Dark Souls",
+"stats": [
+6,
+5,
+7,
+5,
+6
+],
+"tags": [
+"blade",
+"fire",
+"holy"
+],
+"beats": [
+"undead",
+"dark"
+],
+"weak": [
+"ranged",
+"magic"
+],
+"strength": "Praise the Sun, then smite the problem.",
+"weakness": "Loses the thread when the Sun is behind a cloud.",
+"move": "Sunlight Spear"
+},
+{
+"id": "soldier_76",
+"qid": "Q60790153",
+"fame": 4,
+"name": "Soldier: 76",
+"from": "Overwatch",
+"stats": [
+7,
+6,
+6,
+8,
+6
+],
+"tags": [
+"gun",
+"ranged",
+"tech"
+],
+"beats": [
+"robot",
+"flying"
+],
+"weak": [
+"stealth",
+"speedster"
+],
+"strength": "A helix rocket and the quiet conviction to use it.",
+"weakness": "His memory is his weak armor.",
+"move": "Helix Rockets"
+},
+{
+"id": "sombra",
+"qid": "Q27922607",
+"fame": 4,
+"name": "Sombra",
+"from": "Overwatch",
+"stats": [
+4,
+8,
+4,
+8,
+8
+],
+"tags": [
+"stealth",
+"tech",
+"electric"
+],
+"beats": [
+"robot",
+"tech",
+"gun"
+],
+"weak": [
+"brawler",
+"psychic"
+],
+"strength": "Hacks the fight before it starts.",
+"weakness": "Everything she does needs a clear line of sight.",
+"move": "Hack"
+},
+{
+"id": "starscourge_radahn",
+"qid": "Q111597572",
+"fame": 1,
+"name": "Starscourge Radahn",
+"from": "Elden Ring",
+"stats": [
+10,
+5,
+10,
+7,
+8
+],
+"tags": [
+"giant",
+"blade",
+"ranged",
+"godlike"
+],
+"beats": [
+"beast",
+"brawler",
+"giant"
+],
+"weak": [
+"psychic"
+],
+"strength": "Holds the stars in place with raw bulk.",
+"weakness": "Needs a very wide sky to land the kick.",
+"move": "Starscourge Gravity"
+},
+{
+"id": "stefan_bekowsky",
+"qid": "Q16636111",
+"fame": 1,
+"name": "Stefan Bekowsky",
+"from": "L.A. Noire",
+"stats": [
+5,
+5,
+5,
+6,
+5
+],
+"tags": [
+"gun"
+],
+"beats": [],
+"weak": [
+"stealth"
+],
+"strength": "Reads a crime scene like a suspect.",
+"weakness": "Detectives show up late.",
+"move": "Stern Look"
+},
+{
+"id": "strider_hiryu",
+"qid": "Q3700256",
+"fame": 5,
+"name": "Strider Hiryu",
+"from": "Strider",
+"stats": [
+8,
+10,
+6,
+9,
+7
+],
+"tags": [
+"blade",
+"speedster",
+"stealth"
+],
+"beats": [
+"robot",
+"gun",
+"giant"
+],
+"weak": [
+"psychic",
+"holy"
+],
+"strength": "Cypher slash from a wall; he is already gone.",
+"weakness": "Always hopelessly outnumbered, which he likes.",
+"move": "Cypher"
+}
+]

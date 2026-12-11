@@ -1,0 +1,408 @@
+[
+{
+"id": "its_a_bully",
+"qid": "Q60695152",
+"fame": 1,
+"name": "It's a Bully",
+"from": "Baldi's Basics",
+"stats": [
+6,
+3,
+5,
+4,
+6
+],
+"tags": [
+"brawler",
+"giant"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"speedster"
+],
+"strength": "Blocks the hallway and takes your item.",
+"weakness": "Blocking is all it does.",
+"move": "Hallway Block"
+},
+{
+"id": "playtime",
+"qid": "Q60695153",
+"fame": 1,
+"name": "Playtime",
+"from": "Baldi's Basics",
+"stats": [
+3,
+6,
+4,
+5,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"speedster"
+],
+"strength": "Jump rope or lose your item.",
+"weakness": "Cannot be talked out of it.",
+"move": "Jump Rope"
+},
+{
+"id": "principal_of_the_thing",
+"qid": "Q60695137",
+"fame": 1,
+"name": "Principal of the Thing",
+"from": "Baldi's Basics",
+"stats": [
+6,
+4,
+6,
+5,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"stealth"
+],
+"strength": "Sends you to detention for existing.",
+"weakness": "Whistle is a giveaway.",
+"move": "Detention"
+},
+{
+"id": "jaheira",
+"qid": "Q135642282",
+"fame": 1,
+"name": "Jaheira",
+"from": "Baldur's Gate",
+"stats": [
+6,
+5,
+6,
+6,
+6
+],
+"tags": [
+"brawler",
+"magic"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"fire"
+],
+"strength": "Half-elf druid who nags and heals.",
+"weakness": "Lectures instead of attacking.",
+"move": "Entangle"
+},
+{
+"id": "minsc",
+"qid": "Q1056953",
+"fame": 5,
+"name": "Minsc",
+"from": "Baldur's Gate",
+"stats": [
+9,
+5,
+8,
+6,
+6
+],
+"tags": [
+"brawler",
+"giant",
+"beast"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"magic"
+],
+"strength": "Go for the eyes, Boo! Minsc and his space hamster.",
+"weakness": "Boo is a hamster.",
+"move": "Boo!"
+},
+{
+"id": "sarevok",
+"qid": "Q3950540",
+"fame": 2,
+"name": "Sarevok",
+"from": "Baldur's Gate",
+"stats": [
+9,
+5,
+8,
+8,
+7
+],
+"tags": [
+"blade",
+"dark",
+"godlike"
+],
+"beats": [
+"blade"
+],
+"weak": [
+"holy"
+],
+"strength": "Son of Bhaal who plays at being a god of murder.",
+"weakness": "Daddy issues and a bad temper.",
+"move": "Bhaalspawn"
+},
+{
+"id": "viconia",
+"qid": "Q135642196",
+"fame": 1,
+"name": "Viconia",
+"from": "Baldur's Gate",
+"stats": [
+4,
+6,
+4,
+6,
+8
+],
+"tags": [
+"dark",
+"magic"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"holy"
+],
+"strength": "Drow cleric of Shar who heals with spite.",
+"weakness": "Everyone hates her for being a drow.",
+"move": "Spite Heal"
+},
+{
+"id": "aerie",
+"qid": "Q3605971",
+"fame": 2,
+"name": "Aerie",
+"from": "Baldur's Gate",
+"stats": [
+3,
+5,
+3,
+5,
+8
+],
+"tags": [
+"flying",
+"magic"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"dark"
+],
+"strength": "Winged elf who knows more magic than she lets on.",
+"weakness": "Needs a little courage.",
+"move": "Magic Missile"
+},
+{
+"id": "jon_irenicus",
+"qid": "Q112660812",
+"fame": 1,
+"name": "Jon Irenicus",
+"from": "Baldur's Gate",
+"stats": [
+7,
+6,
+7,
+8,
+9
+],
+"tags": [
+"magic",
+"dark",
+"psychic"
+],
+"beats": [
+"magic"
+],
+"weak": [
+"holy"
+],
+"strength": "Wizard who rips souls out of his sister.",
+"weakness": "His soul is in two halves.",
+"move": "Soul Rip"
+},
+{
+"id": "kasumi_toyama",
+"qid": "Q107994165",
+"fame": 2,
+"name": "Kasumi Toyama",
+"from": "BanG Dream!",
+"stats": [
+4,
+6,
+5,
+6,
+5
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Guitarist who loves her sparkly star.",
+"weakness": "Doesn't fight, just plays.",
+"move": "Star Beat"
+},
+{
+"id": "ciri",
+"qid": "Q1994909",
+"fame": 13,
+"name": "Ciri",
+"from": "The Witcher",
+"stats": [
+7,
+8,
+6,
+8,
+9
+],
+"tags": [
+"blade",
+"magic"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"psychic"
+],
+"strength": "Elder blood and a sword, teleporting to a win.",
+"weakness": "Teleport sickness.",
+"move": "Elder Blood"
+},
+{
+"id": "emiel_regis",
+"qid": "Q9253429",
+"fame": 2,
+"name": "Emiel Regis",
+"from": "The Witcher",
+"stats": [
+7,
+6,
+8,
+6,
+7
+],
+"tags": [
+"undead",
+"dark"
+],
+"beats": [
+"blade"
+],
+"weak": [
+"holy"
+],
+"strength": "Higher vampire who fights as a barber-surgeon.",
+"weakness": "Garlic is not the problem, silver is.",
+"move": "Vampire Bite"
+},
+{
+"id": "yennefer_of_vengerberg",
+"qid": "Q4205826",
+"fame": 13,
+"name": "Yennefer of Vengerberg",
+"from": "The Witcher",
+"stats": [
+5,
+6,
+5,
+7,
+9
+],
+"tags": [
+"magic",
+"psychic"
+],
+"beats": [
+"blade"
+],
+"weak": [
+"stealth"
+],
+"strength": "Sorceress with a lilac and gooseberry attitude.",
+"weakness": "Needs a mirror and a mood.",
+"move": "Chaos Bolt"
+},
+{
+"id": "clownpiece",
+"qid": "Q117793469",
+"fame": 1,
+"name": "Clownpiece",
+"from": "Touhou",
+"stats": [
+3,
+6,
+4,
+5,
+6
+],
+"tags": [
+"fire",
+"tiny"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"water"
+],
+"strength": "Hell fairy with a torch and clown hat.",
+"weakness": "Tiny and extremely loud.",
+"move": "Torch Flame"
+},
+{
+"id": "momoyo_himemushi",
+"qid": "Q118645108",
+"fame": 1,
+"name": "Momoyo Himemushi",
+"from": "Touhou",
+"stats": [
+8,
+6,
+8,
+6,
+6
+],
+"tags": [
+"brawler",
+"giant"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"ranged"
+],
+"strength": "Centipede youkai who eats mountains.",
+"weakness": "Has more legs than manners.",
+"move": "Centipede Crush"
+}
+]

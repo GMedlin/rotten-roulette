@@ -1,0 +1,563 @@
+[
+{
+"id": "seraphine",
+"qid": "Q105413923",
+"fame": 2,
+"name": "Seraphine",
+"from": "League of Legends",
+"stats": [
+3,
+5,
+4,
+6,
+8
+],
+"tags": [
+"magic",
+"ranged"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"stealth",
+"brawler"
+],
+"strength": "Wins by crowd and a sound wave.",
+"weakness": "Stage fright has a body count.",
+"move": "Encore"
+},
+{
+"id": "teemo",
+"qid": "Q100255087",
+"fame": 6,
+"name": "Teemo",
+"from": "League of Legends",
+"stats": [
+4,
+8,
+3,
+8,
+7
+],
+"tags": [
+"stealth",
+"tiny",
+"ranged"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"ranged",
+"tech"
+],
+"strength": "Invisible, and the mushrooms are real.",
+"weakness": "Everyone hates him, builds items for it.",
+"move": "Noxious Trap"
+},
+{
+"id": "raziel",
+"qid": "Q1050119",
+"fame": 7,
+"name": "Raziel",
+"from": "Legacy of Kain",
+"stats": [
+7,
+6,
+6,
+7,
+8
+],
+"tags": [
+"undead",
+"dark",
+"blade"
+],
+"beats": [
+"brawler",
+"beast"
+],
+"weak": [
+"holy"
+],
+"strength": "Devours souls and tears through dimensions.",
+"weakness": "Needs the souls and the time.",
+"move": "Soul Reaver"
+},
+{
+"id": "larry_laffer",
+"qid": "Q638630",
+"fame": 7,
+"name": "Larry Laffer",
+"from": "Leisure Suit Larry",
+"stats": [
+2,
+3,
+3,
+4,
+3
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"brawler"
+],
+"strength": "Believes this is his night.",
+"weakness": "It is never his night.",
+"move": "Pickup Line",
+"joke": true
+},
+{
+"id": "chloe_price",
+"qid": "Q47467669",
+"fame": 5,
+"name": "Chloe Price",
+"from": "Life Is Strange",
+"stats": [
+5,
+6,
+5,
+7,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [],
+"weak": [
+"gun"
+],
+"strength": "Kills a problem with sarcasm.",
+"weakness": "Has no time-rewind to save her.",
+"move": "Backtalk"
+},
+{
+"id": "max_caulfield",
+"qid": "Q58416525",
+"fame": 7,
+"name": "Max Caulfield",
+"from": "Life Is Strange",
+"stats": [
+3,
+6,
+4,
+7,
+9
+],
+"tags": [
+"magic",
+"psychic"
+],
+"beats": [
+"gun",
+"blade"
+],
+"weak": [
+"stealth"
+],
+"strength": "Rewinds until she wins.",
+"weakness": "Every rewind costs a nosebleed.",
+"move": "Rewind"
+},
+{
+"id": "rachel_amber",
+"qid": "Q111417189",
+"fame": 2,
+"name": "Rachel Amber",
+"from": "Life Is Strange",
+"stats": [
+3,
+6,
+4,
+7,
+6
+],
+"tags": [
+"stealth"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Charms her way past any fight.",
+"weakness": "Already missing.",
+"move": "Disappearing Act"
+},
+{
+"id": "sean_diaz",
+"qid": "Q112312565",
+"fame": 1,
+"name": "Sean Diaz",
+"from": "Life Is Strange",
+"stats": [
+4,
+5,
+4,
+6,
+5
+],
+"tags": [
+"brawler"
+],
+"beats": [],
+"weak": [
+"gun"
+],
+"strength": "Protective big brother with a backpack.",
+"weakness": "Raising a nine-year-old on the run.",
+"move": "Brotherly Shield"
+},
+{
+"id": "alex_chen",
+"qid": "Q109697629",
+"fame": 1,
+"name": "Alex Chen",
+"from": "Life Is Strange",
+"stats": [
+3,
+5,
+4,
+6,
+8
+],
+"tags": [
+"psychic"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"gun"
+],
+"strength": "Reads your feelings, then uses them.",
+"weakness": "Feels everyone, including the bad ones.",
+"move": "Empathic Surge"
+},
+{
+"id": "akira_nishikiyama",
+"qid": "Q85884173",
+"fame": 2,
+"name": "Akira Nishikiyama",
+"from": "Like a Dragon",
+"stats": [
+7,
+6,
+7,
+8,
+6
+],
+"tags": [
+"brawler",
+"gun"
+],
+"beats": [
+"blade"
+],
+"weak": [
+"psychic"
+],
+"strength": "Sworn brother with a vendetta and a tailored suit.",
+"weakness": "His best friend is the best brawler alive.",
+"move": "Dragon Hook"
+},
+{
+"id": "ichiban_kasuga",
+"qid": "Q85880894",
+"fame": 2,
+"name": "Ichiban Kasuga",
+"from": "Like a Dragon",
+"stats": [
+7,
+5,
+8,
+6,
+9
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"blade"
+],
+"weak": [
+"gun",
+"stealth"
+],
+"strength": "Turns every fight into a JRPG.",
+"weakness": "Delusions of heroism.",
+"move": "Hero Bat"
+},
+{
+"id": "kazuma_kiryu",
+"qid": "Q2503497",
+"fame": 9,
+"name": "Kazuma Kiryu",
+"from": "Like a Dragon",
+"stats": [
+9,
+6,
+8,
+8,
+8
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"blade",
+"gun",
+"brawler"
+],
+"weak": [
+"ranged"
+],
+"strength": "Fists with heart and a heat gauge.",
+"weakness": "Cannot stop fighting even to eat.",
+"move": "Extreme Heat Mode"
+},
+{
+"id": "morshu",
+"qid": "Q64846584",
+"fame": 2,
+"name": "Morshu",
+"from": "The Legend of Zelda",
+"stats": [
+3,
+2,
+4,
+3,
+7
+],
+"tags": [
+"fire",
+"tiny"
+],
+"beats": [
+"ice"
+],
+"weak": [
+"water",
+"stealth"
+],
+"strength": "Lamp oil, rope, bombs. You want it?",
+"weakness": "Not a fighter, a shopkeeper.",
+"move": "Lamp Oil, Rope, Bombs",
+"joke": true
+},
+{
+"id": "sackboy",
+"qid": "Q105102816",
+"fame": 3,
+"name": "Sackboy",
+"from": "LittleBigPlanet",
+"stats": [
+4,
+6,
+5,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"fire"
+],
+"strength": "Knit, stitched and absurdly plucky.",
+"weakness": "Fire and scissors.",
+"move": "Grab and Fling"
+},
+{
+"id": "juliet_starling",
+"qid": "Q139547966",
+"fame": 3,
+"name": "Juliet Starling",
+"from": "Lollipop Chainsaw",
+"stats": [
+7,
+8,
+6,
+8,
+8
+],
+"tags": [
+"blade",
+"brawler"
+],
+"beats": [
+"undead",
+"brawler"
+],
+"weak": [
+"giant"
+],
+"strength": "Cheerleader with a chainsaw and zombie quotas.",
+"weakness": "Pom-poms are not armor.",
+"move": "Sparkle Hunting"
+},
+{
+"id": "toad",
+"qid": "Q1061603",
+"fame": 32,
+"name": "Toad",
+"from": "Mario",
+"stats": [
+3,
+6,
+4,
+6,
+5
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"fire"
+],
+"strength": "A helpful friend who carries the party.",
+"weakness": "Sorry, the princess is in another castle.",
+"move": "Mushroom Boost"
+},
+{
+"id": "iroha_tamaki",
+"qid": "Q91242513",
+"fame": 1,
+"name": "Iroha Tamaki",
+"from": "Magia Record",
+"stats": [
+5,
+7,
+5,
+7,
+8
+],
+"tags": [
+"magic",
+"ranged"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"dark"
+],
+"strength": "Nurses her sister, fires a bow.",
+"weakness": "Frets mid-fight.",
+"move": "Magia Arrow"
+},
+{
+"id": "jace_beleren",
+"qid": "Q28678398",
+"fame": 2,
+"name": "Jace Beleren",
+"from": "Magic: The Gathering",
+"stats": [
+3,
+4,
+4,
+8,
+9
+],
+"tags": [
+"psychic",
+"magic"
+],
+"beats": [
+"psychic",
+"ranged"
+],
+"weak": [
+"brawler"
+],
+"strength": "Mind Sculptor: reads your hand.",
+"weakness": "A planeswalker with no biceps.",
+"move": "Mind Sculpt"
+},
+{
+"id": "james_earl_cash",
+"qid": "Q56613256",
+"fame": 1,
+"name": "James Earl Cash",
+"from": "Manhunt",
+"stats": [
+8,
+6,
+6,
+7,
+5
+],
+"tags": [
+"stealth",
+"brawler"
+],
+"beats": [
+"gun",
+"ranged"
+],
+"weak": [
+"giant"
+],
+"strength": "Silent takedowns with a plastic bag.",
+"weakness": "Sentenced to a snuff film.",
+"move": "Plastic Bag"
+},
+{
+"id": "lionel_starkweather",
+"qid": "Q56613270",
+"fame": 1,
+"name": "Lionel Starkweather",
+"from": "Manhunt",
+"stats": [
+4,
+4,
+4,
+6,
+6
+],
+"tags": [
+"gun"
+],
+"beats": [],
+"weak": [
+"stealth"
+],
+"strength": "Directs the violence and never gets hurt, until.",
+"weakness": "Eyes the camera, not the exit.",
+"move": "Final Cut"
+},
+{
+"id": "birdo",
+"qid": "Q1148045",
+"fame": 17,
+"name": "Birdo",
+"from": "Mario",
+"stats": [
+5,
+5,
+6,
+5,
+7
+],
+"tags": [
+"beast"
+],
+"beats": [
+"ice"
+],
+"weak": [
+"fire"
+],
+"strength": "Shoots eggs from her mouth.",
+"weakness": "Eggs run out.",
+"move": "Egg Barrage"
+}
+]

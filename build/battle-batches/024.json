@@ -1,0 +1,621 @@
+[
+ {
+  "id": "ike",
+  "qid": "Q2544561",
+  "fame": 8,
+  "name": "Ike",
+  "from": "Fire Emblem",
+  "stats": [
+   9,
+   5,
+   8,
+   7,
+   8
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "giant",
+   "beast"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A very large sword and an even larger jaw.",
+  "weakness": "Will not outthink a tome.",
+  "move": "Great Aether"
+ },
+ {
+  "id": "lucina",
+  "qid": "Q59749064",
+  "fame": 3,
+  "name": "Lucina",
+  "from": "Fire Emblem",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "dark",
+   "giant"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A masked princess with the family blade.",
+  "weakness": "Her time-travel paperwork never ends.",
+  "move": "Falchion"
+ },
+ {
+  "id": "lyn",
+  "qid": "Q118915854",
+  "fame": 3,
+  "name": "Lyn",
+  "from": "Fire Emblem",
+  "stats": [
+   6,
+   9,
+   4,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Fastest sword on the plains.",
+  "weakness": "Fragile as a leaf.",
+  "move": "Mani Katti"
+ },
+ {
+  "id": "marianne_von_edmund",
+  "qid": "Q115506699",
+  "fame": 2,
+  "name": "Marianne von Edmund",
+  "from": "Fire Emblem",
+  "stats": [
+   3,
+   5,
+   4,
+   6,
+   7
+  ],
+  "tags": [
+   "magic",
+   "flying"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Gets along with horses better than people.",
+  "weakness": "Sad about everything, before the fight starts.",
+  "move": "Fortify"
+ },
+ {
+  "id": "marth",
+  "qid": "Q150266",
+  "fame": 7,
+  "name": "Marth",
+  "from": "Fire Emblem",
+  "stats": [
+   7,
+   7,
+   6,
+   9,
+   6
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A prince whose sword hits best at the tip.",
+  "weakness": "Needs the tip, or he is a weak prince.",
+  "move": "Dancing Blade"
+ },
+ {
+  "id": "petra_macneary",
+  "qid": "Q115498939",
+  "fame": 2,
+  "name": "Petra Macneary",
+  "from": "Fire Emblem",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A hatchet and a hunter's eye.",
+  "weakness": "Asks what a word means mid-battle.",
+  "move": "Hatchet Throw"
+ },
+ {
+  "id": "robin_fe",
+  "qid": "Q108377901",
+  "fame": 3,
+  "name": "Robin",
+  "from": "Fire Emblem",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   9
+  ],
+  "tags": [
+   "magic",
+   "blade"
+  ],
+  "beats": [
+   "magic",
+   "blade"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "A tactician who can swing a sword or a tome.",
+  "weakness": "Doesn't remember anything, which is convenient.",
+  "move": "Levin Sword"
+ },
+ {
+  "id": "roy",
+  "qid": "Q2747741",
+  "fame": 4,
+  "name": "Roy",
+  "from": "Fire Emblem",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "fire"
+  ],
+  "beats": [
+   "ice",
+   "beast"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "The sword of seals, and a good heart.",
+  "weakness": "Young, still learning to lead.",
+  "move": "Flare Blade"
+ },
+ {
+  "id": "william_afton",
+  "qid": "Q104876413",
+  "fame": 7,
+  "name": "William Afton",
+  "from": "Five Nights at Freddy's",
+  "stats": [
+   7,
+   6,
+   8,
+   8,
+   9
+  ],
+  "tags": [
+   "undead",
+   "dark",
+   "tech"
+  ],
+  "beats": [
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "holy",
+   "fire"
+  ],
+  "strength": "Always comes back, usually in a worse suit.",
+  "weakness": "A springlock suit with a mind of its own.",
+  "move": "Springlock"
+ },
+ {
+  "id": "bonnie",
+  "qid": "Q116136856",
+  "fame": 4,
+  "name": "Bonnie",
+  "from": "Five Nights at Freddy's",
+  "stats": [
+   6,
+   7,
+   6,
+   5,
+   5
+  ],
+  "tags": [
+   "robot",
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "electric",
+   "water"
+  ],
+  "strength": "A guitar-wielding animatronic with a very loud face.",
+  "weakness": "Always at your door at 4 a.m.",
+  "move": "Guitar Riff"
+ },
+ {
+  "id": "chica",
+  "qid": "Q116136891",
+  "fame": 3,
+  "name": "Chica",
+  "from": "Five Nights at Freddy's",
+  "stats": [
+   5,
+   5,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "robot",
+   "beast"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "A giant chicken with a bib and a cupcake.",
+  "weakness": "Her bib says 'Let's eat!' at all times.",
+  "move": "Cupcake Lunge"
+ },
+ {
+  "id": "foxy",
+  "qid": "Q66024032",
+  "fame": 5,
+  "name": "Foxy",
+  "from": "Five Nights at Freddy's",
+  "stats": [
+   6,
+   10,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "robot",
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "stealth",
+   "gun"
+  ],
+  "weak": [
+   "tech"
+  ],
+  "strength": "Crosses the hall in under three seconds.",
+  "weakness": "Frozen while watched.",
+  "move": "Pirate Dash"
+ },
+ {
+  "id": "freddy_fazbear",
+  "qid": "Q110748756",
+  "fame": 5,
+  "name": "Freddy Fazbear",
+  "from": "Five Nights at Freddy's",
+  "stats": [
+   7,
+   5,
+   8,
+   5,
+   7
+  ],
+  "tags": [
+   "robot",
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "electric",
+   "water"
+  ],
+  "strength": "The mascot with a mic, a hat, and a grudge.",
+  "weakness": "The power runs out at 6 a.m.",
+  "move": "Toreador March"
+ },
+ {
+  "id": "vanessa_a",
+  "qid": "Q116050900",
+  "fame": 1,
+  "name": "Vanessa A.",
+  "from": "Five Nights at Freddy's",
+  "stats": [
+   4,
+   5,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A guard with a flashlight and a secret.",
+  "weakness": "Jumpy, with a bad flashlight.",
+  "move": "Tranquilizer Dart"
+ },
+ {
+  "id": "keigo_kurusu",
+  "qid": "Q61750188",
+  "fame": 1,
+  "name": "Keigo Kurusu",
+  "from": "Future Diary",
+  "stats": [
+   4,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "A cop who follows the diary to the crime.",
+  "weakness": "Diaries are easier on the cop than the killer.",
+  "move": "Detective Diary"
+ },
+ {
+  "id": "takao_hiyama",
+  "qid": "Q59618218",
+  "fame": 1,
+  "name": "Takao Hiyama",
+  "from": "Future Diary",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "dark",
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Another diary holder with a very short life.",
+  "weakness": "Seven days in the game is all he gets.",
+  "move": "Diary Strike"
+ },
+ {
+  "id": "yukiteru_amano",
+  "qid": "Q59613283",
+  "fame": 2,
+  "name": "Yukiteru Amano",
+  "from": "Future Diary",
+  "stats": [
+   3,
+   5,
+   4,
+   5,
+   8
+  ],
+  "tags": [
+   "psychic",
+   "tech"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "His diary knows the next minute before he does.",
+  "weakness": "Cries about it, then hides behind Yuno.",
+  "move": "Future Diary"
+ },
+ {
+  "id": "yuno_gasai",
+  "qid": "Q16650986",
+  "fame": 8,
+  "name": "Yuno Gasai",
+  "from": "Future Diary",
+  "stats": [
+   8,
+   8,
+   6,
+   9,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth",
+   "psychic"
+  ],
+  "beats": [
+   "psychic",
+   "tech"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Will do anything for love and has the knife to prove it.",
+  "weakness": "One love interest, zero other hobbies.",
+  "move": "Yandere Slash"
+ },
+ {
+  "id": "china_kuramoto",
+  "qid": "Q134570634",
+  "fame": 2,
+  "name": "China Kuramoto",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   3,
+   6,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "ranged"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "A trainee idol with dance steps and nerves.",
+  "weakness": "Stage fright plus a demanding audition.",
+  "move": "Stage Debut"
+ },
+ {
+  "id": "hiro_shinosawa",
+  "qid": "Q134570636",
+  "fame": 2,
+  "name": "Hiro Shinosawa",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   4,
+   7,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A trainee idol who outsprints her own fans.",
+  "weakness": "Practices at midnight and forgets lunch.",
+  "move": "Idol Dance"
+ },
+ {
+  "id": "kotone_fujita",
+  "qid": "Q134570630",
+  "fame": 2,
+  "name": "Kotone Fujita",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   3,
+   6,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "psychic"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "An idol who wins on charm, not combat.",
+  "weakness": "Cannot even throw a punch with confidence.",
+  "move": "Audition Smile"
+ },
+ {
+  "id": "lilja_katsuragi",
+  "qid": "Q134570632",
+  "fame": 2,
+  "name": "Lilja Katsuragi",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   3,
+   5,
+   4,
+   6,
+   8
+  ],
+  "tags": [
+   "ranged"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A trainee idol with a voice that carries.",
+  "weakness": "Her voice does the damage, not her fists.",
+  "move": "Stage Voice"
+ },
+ {
+  "id": "mao_arimura",
+  "qid": "Q134570631",
+  "fame": 2,
+  "name": "Mao Arimura",
+  "from": "Gakuen Idolmaster",
+  "stats": [
+   5,
+   6,
+   4,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [],
+  "weak": [
+   "giant"
+  ],
+  "strength": "A trainee idol with real stamina.",
+  "weakness": "Sleeps through the morning vocal drill.",
+  "move": "Idol Stomp"
+ }
+]

@@ -19,7 +19,8 @@ const REF = 4000; // reference matchups run long so band edges are not seed luck
 test("roster: size, schema, vocabulary, unique ids", () => {
   assert.ok(L.length >= 50 && L.length <= 2500, `roster has ${L.length}`);
   assert.equal(new Set(L.map((f) => f.id)).size, L.length);
-  assert.equal(new Set(L.map((f) => f.name)).size, L.length);
+  // Names repeat across series (three Zeros); name plus series may not.
+  assert.equal(new Set(L.map((f) => `${f.name}|${f.from}`)).size, L.length);
   for (const f of data.fighters) {
     assert.match(f.id, /^[a-z0-9_]+$/, f.id);
     assert.equal(f.stats.length, 5, f.id);

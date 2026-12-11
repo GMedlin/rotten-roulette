@@ -1,0 +1,693 @@
+[
+ {
+  "id": "little_mac",
+  "qid": "Q3256697",
+  "fame": 5,
+  "name": "Little Mac",
+  "from": "Punch-Out!!",
+  "stats": [
+   7,
+   7,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "giant",
+   "blade"
+  ],
+  "weak": [
+   "gun",
+   "ranged"
+  ],
+  "strength": "Underdog with a hot-pink tracksuit and a star uppercut.",
+  "weakness": "Runs out of hearts the moment he gets hit.",
+  "move": "Star Uppercut"
+ },
+ {
+  "id": "piston_hondo",
+  "qid": "Q7198513",
+  "fame": 1,
+  "name": "Piston Hondo",
+  "from": "Punch-Out!!",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Honest-to-goodness boxing, with a taste for the rematch.",
+  "weakness": "Telegraphs everything, including his feints.",
+  "move": "Piston Punch"
+ },
+ {
+  "id": "soda_popinski",
+  "qid": "Q16227269",
+  "fame": 1,
+  "name": "Soda Popinski",
+  "from": "Punch-Out!!",
+  "stats": [
+   7,
+   4,
+   7,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "tiny",
+   "blade"
+  ],
+  "weak": [
+   "speedster",
+   "stealth"
+  ],
+  "strength": "Chugs a drink and hits like he means it.",
+  "weakness": "Everyone can see the soda coming.",
+  "move": "Soda Pop Surge"
+ },
+ {
+  "id": "super_macho_man",
+  "qid": "Q7642554",
+  "fame": 1,
+  "name": "Super Macho Man",
+  "from": "Punch-Out!!",
+  "stats": [
+   8,
+   5,
+   6,
+   5,
+   7
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny",
+   "beast"
+  ],
+  "weak": [
+   "speedster",
+   "gun"
+  ],
+  "strength": "Spinning punches and a pose for every occasion.",
+  "weakness": "Spends more time flexing than blocking.",
+  "move": "Spin Punch"
+ },
+ {
+  "id": "von_kaiser",
+  "qid": "Q7941464",
+  "fame": 1,
+  "name": "Von Kaiser",
+  "from": "Punch-Out!!",
+  "stats": [
+   7,
+   5,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster",
+   "psychic"
+  ],
+  "strength": "Wears a monocle and expects respect.",
+  "weakness": "His fancy footwork has a pattern.",
+  "move": "Uppercut Combo"
+ },
+ {
+  "id": "ranger_quake",
+  "qid": "Q136342022",
+  "fame": 2,
+  "name": "Ranger",
+  "from": "Quake",
+  "stats": [
+   7,
+   6,
+   7,
+   6,
+   5
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "beast",
+   "undead",
+   "robot"
+  ],
+  "weak": [
+   "magic",
+   "psychic"
+  ],
+  "strength": "Walks into hell with a nailgun and a bad attitude.",
+  "weakness": "Mostly a grunt with a very big gun.",
+  "move": "Nailgun Barrage"
+ },
+ {
+  "id": "bj_blazkowicz",
+  "qid": "Q8003808",
+  "fame": 13,
+  "name": "B.J. Blazkowicz",
+  "from": "Wolfenstein",
+  "stats": [
+   8,
+   6,
+   8,
+   7,
+   7
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "robot",
+   "undead",
+   "tech"
+  ],
+  "weak": [
+   "psychic",
+   "magic"
+  ],
+  "strength": "Has been killing Nazis for several decades.",
+  "weakness": "Runs headfirst into every single trap.",
+  "move": "Dual Wielding Spree"
+ },
+ {
+  "id": "reiko_nagase",
+  "qid": "Q17226211",
+  "fame": 7,
+  "name": "Reiko Nagase",
+  "from": "Ridge Racer",
+  "stats": [
+   5,
+   8,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Drives like the track owes her money.",
+  "weakness": "Mascot, not a fighter; the car does the work.",
+  "move": "Drift Turn"
+ },
+ {
+  "id": "hikaru_gosunkugi",
+  "qid": "Q2303444",
+  "fame": 3,
+  "name": "Hikaru Gosunkugi",
+  "from": "Ranma 1/2",
+  "stats": [
+   6,
+   6,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "dark",
+   "stealth"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "holy"
+  ],
+  "strength": "Voodoo dolls and an unshakable grudge.",
+  "weakness": "Cursed with bad luck, mostly his own.",
+  "move": "Cursed Doll"
+ },
+ {
+  "id": "ukyo_kuonji",
+  "qid": "Q2755029",
+  "fame": 5,
+  "name": "Ukyo Kuonji",
+  "from": "Ranma 1/2",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "tiny",
+   "beast"
+  ],
+  "weak": [
+   "speedster",
+   "ranged"
+  ],
+  "strength": "A battle spatula and an okonomiyaki for every occasion.",
+  "weakness": "Cooks when she should be fighting.",
+  "move": "Combat Spatula"
+ },
+ {
+  "id": "captain_qwark",
+  "qid": "Q2791075",
+  "fame": 5,
+  "name": "Captain Qwark",
+  "from": "Ratchet & Clank",
+  "stats": [
+   6,
+   6,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "robot",
+   "gun"
+  ],
+  "strength": "Self-proclaimed greatest hero in the galaxy.",
+  "weakness": "Mostly a coward in a green suit.",
+  "move": "Qwark Fist"
+ },
+ {
+  "id": "doctor_nefarious",
+  "qid": "Q15903252",
+  "fame": 2,
+  "name": "Doctor Nefarious",
+  "from": "Ratchet & Clank",
+  "stats": [
+   6,
+   4,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "robot",
+   "tech",
+   "dark"
+  ],
+  "beats": [
+   "tiny",
+   "robot"
+  ],
+  "weak": [
+   "electric",
+   "brawler"
+  ],
+  "strength": "Evil robot genius with a hundred death machines.",
+  "weakness": "Cannot stop monologuing at the wrong time.",
+  "move": "Death Ray"
+ },
+ {
+  "id": "globox",
+  "qid": "Q3132419",
+  "fame": 5,
+  "name": "Globox",
+  "from": "Rayman",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "water",
+   "tiny"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric",
+   "gun"
+  ],
+  "strength": "A large, jolly frog who somehow survives everything.",
+  "weakness": "Panics at any sign of trouble.",
+  "move": "Frog Belly Flop"
+ },
+ {
+  "id": "abigail_marston",
+  "qid": "Q2821622",
+  "fame": 3,
+  "name": "Abigail Marston",
+  "from": "Red Dead Redemption",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "magic"
+  ],
+  "strength": "Holds the ranch together and keeps John in line.",
+  "weakness": "Fighting is not her day job.",
+  "move": "Rifle Warning"
+ },
+ {
+  "id": "archer_fordham",
+  "qid": "Q127328663",
+  "fame": 1,
+  "name": "Archer Fordham",
+  "from": "Red Dead Redemption",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "stealth",
+   "brawler"
+  ],
+  "strength": "Shows up with a badge and an army behind him.",
+  "weakness": "Behind a desk, far from any fight.",
+  "move": "Federal Hand"
+ },
+ {
+  "id": "dutch_van_der_linde",
+  "qid": "Q3041723",
+  "fame": 4,
+  "name": "Dutch van der Linde",
+  "from": "Red Dead Redemption",
+  "stats": [
+   7,
+   6,
+   7,
+   8,
+   8
+  ],
+  "tags": [
+   "gun",
+   "psychic"
+  ],
+  "beats": [
+   "gun",
+   "brawler",
+   "stealth"
+  ],
+  "weak": [
+   "holy",
+   "giant"
+  ],
+  "strength": "Has a plan, and a speech to go with it.",
+  "weakness": "The plan always unravels and the speech doesn't help.",
+  "move": "Gang Speech"
+ },
+ {
+  "id": "jack_marston",
+  "qid": "Q3180837",
+  "fame": 4,
+  "name": "Jack Marston",
+  "from": "Red Dead Redemption",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "Grows from bookish kid to capable gunman.",
+  "weakness": "Always a step behind his father.",
+  "move": "Quickdraw Revenge"
+ },
+ {
+  "id": "john_marston",
+  "qid": "Q665772",
+  "fame": 22,
+  "name": "John Marston",
+  "from": "Red Dead Redemption",
+  "stats": [
+   7,
+   7,
+   7,
+   9,
+   8
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "magic",
+   "psychic"
+  ],
+  "strength": "Just wants to go home to the ranch.",
+  "weakness": "Past keeps catching up to him.",
+  "move": "Dead Eye"
+ },
+ {
+  "id": "angelo_bronte",
+  "qid": "Q127092990",
+  "fame": 1,
+  "name": "Angelo Bronte",
+  "from": "Red Dead Redemption 2",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun",
+   "dark"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "stealth"
+  ],
+  "strength": "A smooth operator in a very nice suit.",
+  "weakness": "Hires everyone else to do the shooting.",
+  "move": "Crime Lord Order"
+ },
+ {
+  "id": "archie_downes",
+  "qid": "Q127687438",
+  "fame": 1,
+  "name": "Archie Downes",
+  "from": "Red Dead Redemption 2",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Well-meaning farmer on the wrong side of a feud.",
+  "weakness": "Wrong side, wrong gun, wrong day.",
+  "move": "Cornered Shot"
+ },
+ {
+  "id": "eagle_flies",
+  "qid": "Q127650870",
+  "fame": 1,
+  "name": "Eagle Flies",
+  "from": "Red Dead Redemption 2",
+  "stats": [
+   6,
+   7,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "tech",
+   "magic"
+  ],
+  "strength": "Tracks, shoots, and saves the wounded.",
+  "weakness": "Torn between two peoples.",
+  "move": "Native Rifle Shot"
+ },
+ {
+  "id": "edith_downes",
+  "qid": "Q127687489",
+  "fame": 1,
+  "name": "Edith Downes",
+  "from": "Red Dead Redemption 2",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Keeps the family's grief and grudges alive.",
+  "weakness": "Mostly gives orders, not trouble.",
+  "move": "Widow's Aim"
+ },
+ {
+  "id": "leviticus_cornwall",
+  "qid": "Q127092285",
+  "fame": 1,
+  "name": "Leviticus Cornwall",
+  "from": "Red Dead Redemption 2",
+  "stats": [
+   6,
+   6,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "stealth"
+  ],
+  "strength": "Oil baron with infinite money and a vendetta.",
+  "weakness": "Never fires a shot himself.",
+  "move": "Oil Money"
+ },
+ {
+  "id": "micah_bell",
+  "qid": "Q127230053",
+  "fame": 1,
+  "name": "Micah Bell",
+  "from": "Red Dead Redemption 2",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "tiny",
+   "gun"
+  ],
+  "weak": [
+   "holy",
+   "brawler"
+  ],
+  "strength": "Talks fast, shoots first, trusts nobody.",
+  "weakness": "A rat to the very end.",
+  "move": "Backstab"
+ },
+ {
+  "id": "molly_oshea",
+  "qid": "Q105958816",
+  "fame": 2,
+  "name": "Molly O'Shea",
+  "from": "Red Dead Redemption 2",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Sharp-tongued and sharper at survival.",
+  "weakness": "Her heart gets her in trouble.",
+  "move": "Rifle Warning Shot"
+ }
+]

@@ -1,0 +1,526 @@
+[
+ {
+  "id": "crazy_dave",
+  "qid": "Q30892705",
+  "fame": 2,
+  "name": "Crazy Dave",
+  "from": "Plants vs. Zombies",
+  "stats": [
+   4,
+   4,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Pot on his head, dumb luck on his side.",
+  "weakness": "Wanders off to buy tacos.",
+  "move": "Taco"
+ },
+ {
+  "id": "dmon",
+  "qid": "Q140843634",
+  "fame": 1,
+  "name": "D.Mon",
+  "from": "Overwatch",
+  "stats": [
+   7,
+   5,
+   6,
+   6,
+   7
+  ],
+  "tags": [
+   "robot",
+   "gun"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Mercenary mech with a loud entrance.",
+  "weakness": "Predictable patrol path.",
+  "move": "Overclock"
+ },
+ {
+  "id": "daggoth",
+  "qid": "Q5797472",
+  "fame": 2,
+  "name": "Daggoth",
+  "from": "StarCraft",
+  "stats": [
+   8,
+   5,
+   7,
+   6,
+   7
+  ],
+  "tags": [
+   "beast",
+   "giant"
+  ],
+  "beats": [
+   "tech",
+   "gun"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Zerg bruiser that breaks the first line.",
+  "weakness": "Hits hard, thinks later.",
+  "move": "Swarm Charge"
+ },
+ {
+  "id": "daniel_lamb",
+  "qid": "Q56613261",
+  "fame": 1,
+  "name": "Daniel Lamb",
+  "from": "Manhunt",
+  "stats": [
+   7,
+   6,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "stealth"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Quiet, then very loud in a bag.",
+  "weakness": "Loses his mind between kills.",
+  "move": "Plastic Bag"
+ },
+ {
+  "id": "dark_urge",
+  "qid": "Q124344976",
+  "fame": 2,
+  "name": "Dark Urge",
+  "from": "Baldur's Gate",
+  "stats": [
+   8,
+   6,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "undead",
+   "psychic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Always has a bloody explanation.",
+  "weakness": "Spoils the surprise.",
+  "move": "Urge Unleashed"
+ },
+ {
+  "id": "deathclaw",
+  "qid": "Q102346221",
+  "fame": 3,
+  "name": "Deathclaw",
+  "from": "Fallout",
+  "stats": [
+   10,
+   7,
+   8,
+   6,
+   5
+  ],
+  "tags": [
+   "beast",
+   "giant",
+   "brawler"
+  ],
+  "beats": [
+   "gun",
+   "tech"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Nightmare with claws bigger than your torso.",
+  "weakness": "Flees from a stubborn molotov.",
+  "move": "Claw Swipe"
+ },
+ {
+  "id": "doctrine",
+  "qid": "Q141440490",
+  "fame": 1,
+  "name": "Doctrine",
+  "from": "Overwatch",
+  "stats": [
+   7,
+   5,
+   7,
+   6,
+   6
+  ],
+  "tags": [
+   "robot",
+   "tech"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Null Sector enforcer who likes lectures.",
+  "weakness": "Smug monologues cost him.",
+  "move": "Doctrine Strike"
+ },
+ {
+  "id": "dogmeat",
+  "qid": "Q5288392",
+  "fame": 8,
+  "name": "Dogmeat",
+  "from": "Fallout",
+  "stats": [
+   4,
+   7,
+   5,
+   6,
+   4
+  ],
+  "tags": [
+   "beast"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Best boy in the wasteland.",
+  "weakness": "Easily distracted by a squirrel.",
+  "move": "Bite"
+ },
+ {
+  "id": "domina",
+  "qid": "Q138009401",
+  "fame": 1,
+  "name": "Domina",
+  "from": "Overwatch",
+  "stats": [
+   7,
+   5,
+   8,
+   6,
+   7
+  ],
+  "tags": [
+   "robot",
+   "giant"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Null Sector overlord with a taste for subjugation.",
+  "weakness": "Overconfident, over-armored.",
+  "move": "Null Pulse"
+ },
+ {
+  "id": "doomfist",
+  "qid": "Q33026303",
+  "fame": 5,
+  "name": "Doomfist",
+  "from": "Overwatch",
+  "stats": [
+   10,
+   6,
+   8,
+   7,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "tech",
+   "giant"
+  ],
+  "beats": [
+   "giant",
+   "robot"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Gauntlet that rewrites the term punch.",
+  "weakness": "Believes violence solves everything.",
+  "move": "Rocket Punch"
+ },
+ {
+  "id": "dusa",
+  "qid": "Q126027906",
+  "fame": 2,
+  "name": "Dusa",
+  "from": "Hades",
+  "stats": [
+   3,
+   6,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "magic",
+   "flying"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Gorgon who actually cleans the house.",
+  "weakness": "Hard to scare, too nice to fight.",
+  "move": "Gorgon Glare"
+ },
+ {
+  "id": "duster",
+  "qid": "Q5815284",
+  "fame": 1,
+  "name": "Duster",
+  "from": "Mother 3",
+  "stats": [
+   5,
+   6,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Limping thief with a very good kick.",
+  "weakness": "Walks with a limp, loves it.",
+  "move": "Limp Kick"
+ },
+ {
+  "id": "echo_overwatch",
+  "qid": "Q106440811",
+  "fame": 1,
+  "name": "Echo",
+  "from": "Overwatch",
+  "stats": [
+   6,
+   8,
+   4,
+   7,
+   9
+  ],
+  "tags": [
+   "robot",
+   "flying",
+   "tech"
+  ],
+  "beats": [
+   "robot",
+   "tiny"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Copies your best move and uses it better.",
+  "weakness": "Has no idea who she is.",
+  "move": "Duplicate"
+ },
+ {
+  "id": "edmund_duke",
+  "qid": "Q11681276",
+  "fame": 2,
+  "name": "Edmund Duke",
+  "from": "StarCraft",
+  "stats": [
+   8,
+   4,
+   9,
+   7,
+   6
+  ],
+  "tags": [
+   "tech",
+   "gun",
+   "giant"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Siege tank commander who talks bigger than his tank.",
+  "weakness": "Retreats later than he should.",
+  "move": "Siege Mode"
+ },
+ {
+  "id": "elika",
+  "qid": "Q15304687",
+  "fame": 2,
+  "name": "Elika",
+  "from": "Prince of Persia",
+  "stats": [
+   4,
+   7,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "magic",
+   "holy"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Her magic opens the way, he gets the credit.",
+  "weakness": "Only matters if the Prince shows up.",
+  "move": "Light Seed"
+ },
+ {
+  "id": "emil_drakengard",
+  "qid": "Q138748544",
+  "fame": 1,
+  "name": "Emil",
+  "from": "Drakengard",
+  "stats": [
+   6,
+   5,
+   6,
+   6,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark"
+  ],
+  "beats": [
+   "holy",
+   "beast"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Boy who turned into a big scary weapon.",
+  "weakness": "Does not like what he turns into.",
+  "move": "Petrification Gaze"
+ },
+ {
+  "id": "emre",
+  "qid": "Q138009406",
+  "fame": 2,
+  "name": "Emre",
+  "from": "Overwatch",
+  "stats": [
+   6,
+   6,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "ranged"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Agent who shoots straight and shoots often.",
+  "weakness": "Too minor to get a skin.",
+  "move": "Rapid Fire"
+ },
+ {
+  "id": "eris_morn",
+  "qid": "Q111953830",
+  "fame": 1,
+  "name": "Eris Morn",
+  "from": "Destiny",
+  "stats": [
+   5,
+   5,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "magic"
+  ],
+  "beats": [
+   "undead",
+   "psychic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Has stared at darkness and kept notes.",
+  "weakness": "Lives in a cave on the moon.",
+  "move": "Void Surge"
+ },
+ {
+  "id": "ethan_winters",
+  "qid": "Q67928598",
+  "fame": 16,
+  "name": "Ethan Winters",
+  "from": "Resident Evil",
+  "stats": [
+   5,
+   5,
+   9,
+   5,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "undead",
+   "beast"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Loses limbs, keeps walking.",
+  "weakness": "Always the last to know.",
+  "move": "Hand Reattachment"
+ }
+]

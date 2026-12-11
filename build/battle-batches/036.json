@@ -1,0 +1,705 @@
+[
+ {
+  "id": "clara",
+  "qid": "Q136526510",
+  "fame": 1,
+  "name": "Clara",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   7,
+   5,
+   8,
+   6,
+   7
+  ],
+  "tags": [
+   "robot",
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "gun",
+   "brawler"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Her robot stomps first; she follows.",
+  "weakness": "Svarog never leaves her side.",
+  "move": "Svarog's Counter"
+ },
+ {
+  "id": "dan_heng",
+  "qid": "Q123385199",
+  "fame": 3,
+  "name": "Dan Heng",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "blade",
+   "speedster",
+   "magic"
+  ],
+  "beats": [
+   "flying"
+  ],
+  "weak": [
+   "ice"
+  ],
+  "strength": "Silent spearman with a hidden past.",
+  "weakness": "Says nothing, then does everything.",
+  "move": "Lance Strike"
+ },
+ {
+  "id": "ellen_joe",
+  "qid": "Q133256645",
+  "fame": 3,
+  "name": "Ellen Joe",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   8,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "beast",
+   "brawler",
+   "blade"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Shark girl whose bite is not an exaggeration.",
+  "weakness": "Gets tired of the fight and demands a break.",
+  "move": "Shark Bite"
+ },
+ {
+  "id": "evanescia",
+  "qid": "Q139596806",
+  "fame": 1,
+  "name": "Evanescia",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   5,
+   6,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "ice"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Vanishes into a flurry of snow.",
+  "weakness": "Thinly documented.",
+  "move": "Whiteout"
+ },
+ {
+  "id": "firefly",
+  "qid": "Q130122068",
+  "fame": 4,
+  "name": "Firefly",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   8,
+   7,
+   7,
+   6,
+   8
+  ],
+  "tags": [
+   "fire",
+   "robot",
+   "tech",
+   "giant"
+  ],
+  "beats": [
+   "ice",
+   "robot"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "A giant mech with a very polite soul inside.",
+  "weakness": "Burns from the inside out.",
+  "move": "Fyrefly Type-IV"
+ },
+ {
+  "id": "fugue",
+  "qid": "Q136526514",
+  "fame": 1,
+  "name": "Fugue",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "magic",
+   "beast",
+   "fire"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "ice"
+  ],
+  "strength": "Fox with multiple tails and one plan.",
+  "weakness": "Always a little late.",
+  "move": "Fox Fire"
+ },
+ {
+  "id": "gallagher",
+  "qid": "Q136526515",
+  "fame": 1,
+  "name": "Gallagher",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   5,
+   5,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "fire",
+   "brawler"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Bartender who punches like he pours.",
+  "weakness": "His drinks hurt more than his punches.",
+  "move": "Nectar Blitz"
+ },
+ {
+  "id": "guinaifen",
+  "qid": "Q136526517",
+  "fame": 1,
+  "name": "Guinaifen",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   4,
+   6,
+   4,
+   6,
+   7
+  ],
+  "tags": [
+   "fire",
+   "magic"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Streamer whose flames are strictly for the camera.",
+  "weakness": "Needs a good set.",
+  "move": "Fire Breath"
+ },
+ {
+  "id": "herta",
+  "qid": "Q136526548",
+  "fame": 4,
+  "name": "Herta",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   3,
+   6,
+   4,
+   7,
+   8
+  ],
+  "tags": [
+   "tech",
+   "psychic",
+   "tiny"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Puppet-bodied genius. Please do not ask about it.",
+  "weakness": "Insists she is a delight.",
+  "move": "Kuru Kuru"
+ },
+ {
+  "id": "himeko",
+  "qid": "Q136526520",
+  "fame": 2,
+  "name": "Himeko",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   7,
+   5,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "fire",
+   "gun",
+   "ranged"
+  ],
+  "beats": [
+   "ice",
+   "beast"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Navigator who loves coffee and a good explosion.",
+  "weakness": "Coffee is a serious distraction.",
+  "move": "Fireworks"
+ },
+ {
+  "id": "huohuo",
+  "qid": "Q136526522",
+  "fame": 1,
+  "name": "Huohuo",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   4,
+   4,
+   5,
+   5,
+   7
+  ],
+  "tags": [
+   "undead",
+   "magic",
+   "holy"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Ghost-ridden exorcist. Perpetually scared.",
+  "weakness": "Gets spooked by her own talisman.",
+  "move": "Talisman Barrier"
+ },
+ {
+  "id": "hyacine",
+  "qid": "Q136526523",
+  "fame": 1,
+  "name": "Hyacine",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   3,
+   6,
+   4,
+   6,
+   8
+  ],
+  "tags": [
+   "holy",
+   "flying",
+   "magic"
+  ],
+  "beats": [
+   "undead",
+   "dark"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Healer who cries before the blow lands.",
+  "weakness": "Bad at not worrying.",
+  "move": "Tearful Cure"
+ },
+ {
+  "id": "hysilens",
+  "qid": "Q136526524",
+  "fame": 2,
+  "name": "Hysilens",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   5,
+   6,
+   5,
+   7,
+   9
+  ],
+  "tags": [
+   "water",
+   "magic",
+   "dark"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Siren whose voice pulls down the roof.",
+  "weakness": "Catchy, but not good for crowd control.",
+  "move": "Siren Song"
+ },
+ {
+  "id": "jiaoqiu",
+  "qid": "Q136526526",
+  "fame": 1,
+  "name": "Jiaoqiu",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   6,
+   5,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "fire",
+   "magic",
+   "dark"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Fox doctor whose brews are worse than the ailment.",
+  "weakness": "Prescribes pain.",
+  "move": "Burning Brew"
+ },
+ {
+  "id": "kafka",
+  "qid": "Q123510176",
+  "fame": 7,
+  "name": "Kafka",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   7,
+   7,
+   6,
+   9,
+   8
+  ],
+  "tags": [
+   "electric",
+   "magic",
+   "stealth",
+   "dark"
+  ],
+  "beats": [
+   "psychic",
+   "tech"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Stellaron Hunter who tells you to relax.",
+  "weakness": "Always three steps ahead and still fashionable.",
+  "move": "Thunder Kiss"
+ },
+ {
+  "id": "lingsha",
+  "qid": "Q136526529",
+  "fame": 1,
+  "name": "Lingsha",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   4,
+   5,
+   6,
+   6,
+   8
+  ],
+  "tags": [
+   "fire",
+   "holy",
+   "beast"
+  ],
+  "beats": [
+   "ice",
+   "undead"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Healer who brews strong tea and stronger drinks.",
+  "weakness": "Her ingredients are the problem.",
+  "move": "Flame Brew"
+ },
+ {
+  "id": "luka",
+  "qid": "Q136526530",
+  "fame": 1,
+  "name": "Luka",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   8,
+   6,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Boxer with a heavy glove and a heavier history.",
+  "weakness": "Overly polite for a puncher.",
+  "move": "Uppercut"
+ },
+ {
+  "id": "march_7th",
+  "qid": "Q123351498",
+  "fame": 5,
+  "name": "March 7th",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   4,
+   7,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "ice",
+   "ranged",
+   "tiny"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Archer who snaps photos and the enemy's guard.",
+  "weakness": "Cannot hit what she cannot see.",
+  "move": "Freeze Frame"
+ },
+ {
+  "id": "misha",
+  "qid": "Q136526533",
+  "fame": 1,
+  "name": "Misha",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   4,
+   5,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "ice",
+   "tiny"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Kid whose cheer is the main attack.",
+  "weakness": "Hides behind dad.",
+  "move": "Snowball Throw"
+ },
+ {
+  "id": "mydei",
+  "qid": "Q136526535",
+  "fame": 2,
+  "name": "Mydei",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   10,
+   5,
+   9,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "blade",
+   "godlike",
+   "giant"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Demigod who tanks, taunts and returns from the dead.",
+  "weakness": "Can only die once, and it's a decision.",
+  "move": "Vendetta"
+ },
+ {
+  "id": "natasha",
+  "qid": "Q136526536",
+  "fame": 1,
+  "name": "Natasha",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   2,
+   4,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "holy",
+   "tiny"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Doctor of the Underground. Gentle hands.",
+  "weakness": "Worries about everyone else.",
+  "move": "First Aid"
+ },
+ {
+  "id": "nihilux",
+  "qid": "Q141900550",
+  "fame": 1,
+  "name": "Nihilux",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   7,
+   5,
+   7,
+   6,
+   8
+  ],
+  "tags": [
+   "dark",
+   "magic",
+   "giant"
+  ],
+  "beats": [
+   "holy"
+  ],
+  "weak": [
+   "tech"
+  ],
+  "strength": "The void gives the answer it wants.",
+  "weakness": "Nothing is its only answer.",
+  "move": "Void Wave"
+ },
+ {
+  "id": "phainon",
+  "qid": "Q136526539",
+  "fame": 3,
+  "name": "Phainon",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   8,
+   7,
+   7,
+   8,
+   8
+  ],
+  "tags": [
+   "blade",
+   "godlike",
+   "holy"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Promised the world, and a heavy sword.",
+  "weakness": "The sword wants something back.",
+  "move": "Titan Strike"
+ },
+ {
+  "id": "qingque",
+  "qid": "Q136526540",
+  "fame": 1,
+  "name": "Qingque",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   5,
+   6,
+   4,
+   7,
+   7
+  ],
+  "tags": [
+   "magic",
+   "psychic",
+   "tiny"
+  ],
+  "beats": [
+   "psychic"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Draws a perfect hand and fails to do her job.",
+  "weakness": "Too lazy to be the strongest.",
+  "move": "Mahjong Hand"
+ },
+ {
+  "id": "robin",
+  "qid": "Q131838591",
+  "fame": 4,
+  "name": "Robin",
+  "from": "Honkai: Star Rail",
+  "stats": [
+   3,
+   7,
+   4,
+   6,
+   9
+  ],
+  "tags": [
+   "magic",
+   "flying",
+   "holy"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Pop star whose concert raises morale and eardrums.",
+  "weakness": "Fans are a crowd, not a defence.",
+  "move": "Aria of Hope"
+ }
+]

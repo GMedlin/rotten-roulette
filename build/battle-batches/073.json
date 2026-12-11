@@ -1,0 +1,702 @@
+[
+ {
+  "id": "pan_yinhu",
+  "qid": "Q136509651",
+  "fame": 2,
+  "name": "Pan Yinhu",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   5,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "beast"
+  ],
+  "beats": [
+   "blade",
+   "tech"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Kung fu tiger who hits like a freight elevator.",
+  "weakness": "Prefers noodles to a long fight.",
+  "move": "Tiger Claw Fist"
+ },
+ {
+  "id": "piper_wheel",
+  "qid": "Q136337768",
+  "fame": 2,
+  "name": "Piper Wheel",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   4,
+   8,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "tech",
+   "speedster"
+  ],
+  "beats": [
+   "brawler",
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Delivery driver who never misses a shortcut.",
+  "weakness": "Her cargo is worth more than she is.",
+  "move": "Rush Hour"
+ },
+ {
+  "id": "promeia",
+  "qid": "Q141507799",
+  "fame": 2,
+  "name": "Promeia",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "magic",
+   "dark"
+  ],
+  "beats": [
+   "undead",
+   "psychic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Dark arts delivered with a straight face.",
+  "weakness": "Overthinks every incantation.",
+  "move": "Umbral Verdict"
+ },
+ {
+  "id": "pulchra_fellini",
+  "qid": "Q136335173",
+  "fame": 2,
+  "name": "Pulchra Fellini",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "beast"
+  ],
+  "beats": [
+   "stealth",
+   "tech"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Cat-eared fencer with excellent footwork.",
+  "weakness": "Gets distracted by shiny things.",
+  "move": "Cat Claw Flurry"
+ },
+ {
+  "id": "qingyi",
+  "qid": "Q136306642",
+  "fame": 2,
+  "name": "Qingyi",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   5,
+   7,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "electric",
+   "tech"
+  ],
+  "beats": [
+   "robot",
+   "tiny"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Stuns first and asks questions never.",
+  "weakness": "Stun baton runs out of charge.",
+  "move": "Shock Baton Rush"
+ },
+ {
+  "id": "remielle_dan",
+  "qid": "Q141507534",
+  "fame": 2,
+  "name": "Remielle Dan",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   5,
+   5,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "magic",
+   "ranged"
+  ],
+  "beats": [
+   "beast",
+   "undead"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Calm caster with a spell for each occasion.",
+  "weakness": "Needs three turns to wind up.",
+  "move": "Arcane Bloom"
+ },
+ {
+  "id": "roxy_ifrita_pryce",
+  "qid": "Q141636533",
+  "fame": 3,
+  "name": "Roxy Ifrita Pryce",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   6,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "fire",
+   "ranged"
+  ],
+  "beats": [
+   "ice",
+   "beast"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Fire in a very small, very loud package.",
+  "weakness": "Burns hotter than her patience.",
+  "move": "Ifrita Blaze"
+ },
+ {
+  "id": "seed_zzz",
+  "qid": "Q136525078",
+  "fame": 2,
+  "name": "Seed",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   8,
+   5,
+   7,
+   6,
+   6
+  ],
+  "tags": [
+   "robot",
+   "tech"
+  ],
+  "beats": [
+   "gun",
+   "brawler"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Armored frame built to be hit.",
+  "weakness": "Slow to turn around.",
+  "move": "Siege Cannon"
+ },
+ {
+  "id": "seth_lowell",
+  "qid": "Q136308926",
+  "fame": 2,
+  "name": "Seth Lowell",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   5,
+   7,
+   7,
+   5
+  ],
+  "tags": [
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "stealth",
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Disciplined guard who never leaves his post.",
+  "weakness": "Paperwork is his true enemy.",
+  "move": "Guard Protocol"
+ },
+ {
+  "id": "severian_lowell",
+  "qid": "Q141678142",
+  "fame": 2,
+  "name": "Severian Lowell",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   4,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "robot",
+   "giant"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Veteran who has seen every ambush twice.",
+  "weakness": "Gets lectured by his sibling.",
+  "move": "Heavy Volley"
+ },
+ {
+  "id": "sigrid_de_lazur",
+  "qid": "Q141647071",
+  "fame": 2,
+  "name": "Sigrid de L'Azur",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "holy"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Fencing lessons in the middle of a warzone.",
+  "weakness": "Impeccable manners, terrible timing.",
+  "move": "Azure Riposte"
+ },
+ {
+  "id": "soldier_11",
+  "qid": "Q136310346",
+  "fame": 2,
+  "name": "Soldier 11",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   6,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "fire",
+   "gun"
+  ],
+  "beats": [
+   "ice",
+   "robot"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Flamethrower and a very short temper.",
+  "weakness": "Lights up friendly fire too.",
+  "move": "Flame Sweep"
+ },
+ {
+  "id": "soukaku",
+  "qid": "Q136367194",
+  "fame": 2,
+  "name": "Soukaku",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   6,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "ice",
+   "blade"
+  ],
+  "beats": [
+   "fire",
+   "beast"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Frosty swordswoman who shatters what she freezes.",
+  "weakness": "Cold shoulder, short fuse.",
+  "move": "Frost Edge Dance"
+ },
+ {
+  "id": "sunbringer",
+  "qid": "Q142331231",
+  "fame": 1,
+  "name": "Sunbringer",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   5,
+   5,
+   5,
+   7
+  ],
+  "tags": [
+   "fire",
+   "holy"
+  ],
+  "beats": [
+   "undead",
+   "dark"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Shows up when the lights go out.",
+  "weakness": "Mostly a cutscene.",
+  "move": "Dawn Burst"
+ },
+ {
+  "id": "sunna",
+  "qid": "Q141636636",
+  "fame": 2,
+  "name": "Sunna",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   4,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "holy",
+   "flying"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Cheerful support who heals and hypes.",
+  "weakness": "Would rather hand out snacks.",
+  "move": "Sunny Side Up"
+ },
+ {
+  "id": "trigger_zzz",
+  "qid": "Q136479750",
+  "fame": 2,
+  "name": "Trigger",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   6,
+   5,
+   9,
+   6
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "robot",
+   "giant"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Hits what she aims at. Always.",
+  "weakness": "Shy until the safety is off.",
+  "move": "Silent Shot"
+ },
+ {
+  "id": "tsukishiro_yanagi",
+  "qid": "Q136365370",
+  "fame": 2,
+  "name": "Tsukishiro Yanagi",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   7,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "electric",
+   "blade"
+  ],
+  "beats": [
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Lightning draw, quiet apology after.",
+  "weakness": "Takes every duty far too seriously.",
+  "move": "Thunder Iaido"
+ },
+ {
+  "id": "ukinami_yuzuha",
+  "qid": "Q136514527",
+  "fame": 2,
+  "name": "Ukinami Yuzuha",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   4,
+   6,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "tiny",
+   "tech"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "gun",
+   "blade"
+  ],
+  "strength": "Snack-powered sticky-bomb chaos.",
+  "weakness": "Gets hungry mid-fight.",
+  "move": "Sticky Bomb"
+ },
+ {
+  "id": "velina_airgid",
+  "qid": "Q141579945",
+  "fame": 2,
+  "name": "Velina Airgid",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   5,
+   6,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "psychic",
+   "magic"
+  ],
+  "beats": [
+   "robot",
+   "beast"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Bends the battlefield around her whim.",
+  "weakness": "Zero patience for sequels.",
+  "move": "Mind Warp"
+ },
+ {
+  "id": "vivian_banshee",
+  "qid": "Q136480326",
+  "fame": 2,
+  "name": "Vivian Banshee",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   7,
+   4,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "flying"
+  ],
+  "beats": [
+   "ice",
+   "ranged"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Feather-light and cuttingly sharp.",
+  "weakness": "Loses it when her hair gets messed up.",
+  "move": "Banshee Wail"
+ },
+ {
+  "id": "von_lycaon",
+  "qid": "Q136260165",
+  "fame": 2,
+  "name": "Von Lycaon",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   6,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "beast",
+   "blade"
+  ],
+  "beats": [
+   "stealth",
+   "tiny"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Butler, wolf, and unbeaten in both roles.",
+  "weakness": "Tea time is non-negotiable.",
+  "move": "Wolf Fang Waltz"
+ },
+ {
+  "id": "wise_zzz",
+  "qid": "Q136269347",
+  "fame": 1,
+  "name": "Wise",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   4,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Knows every shortcut in the city.",
+  "weakness": "Zero combat training.",
+  "move": "Proxy Guidance"
+ },
+ {
+  "id": "ye_shunguang",
+  "qid": "Q141647290",
+  "fame": 2,
+  "name": "Ye Shunguang",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   6,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "gun",
+   "ranged"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "A swordsman with a gambler's calm.",
+  "weakness": "Always betting on the last second.",
+  "move": "Gilded Slash"
+ },
+ {
+  "id": "yidhari_murphy",
+  "qid": "Q136556375",
+  "fame": 2,
+  "name": "Yidhari Murphy",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   5,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "water",
+   "dark"
+  ],
+  "beats": [
+   "fire",
+   "beast"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Drowns opponents in a very tidy rhythm.",
+  "weakness": "Gets seasick on dry land.",
+  "move": "Tidal Hex"
+ },
+ {
+  "id": "yixuan",
+  "qid": "Q136504641",
+  "fame": 2,
+  "name": "Yixuan",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   9,
+   7,
+   7,
+   9,
+   9
+  ],
+  "tags": [
+   "godlike",
+   "magic",
+   "blade"
+  ],
+  "beats": [
+   "dark",
+   "undead",
+   "psychic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Master of a legendary art no one can match.",
+  "weakness": "Past debts always come due.",
+  "move": "Ink Cleaving Sword"
+ }
+]

@@ -1,0 +1,688 @@
+[
+ {
+  "qid": "Q107338103",
+  "id": "bill_l4d",
+  "name": "Bill",
+  "from": "Left 4 Dead",
+  "stats": [
+   6,
+   5,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "beast",
+   "giant"
+  ],
+  "strength": "Veteran who has fought one too many zombies.",
+  "weakness": "Cigarette in the rain.",
+  "move": "Pipe Bomb",
+  "fame": 2
+ },
+ {
+  "qid": "Q107338184",
+  "id": "david_king",
+  "name": "David King",
+  "from": "Dead by Daylight",
+  "stats": [
+   7,
+   6,
+   7,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "blade",
+   "giant"
+  ],
+  "strength": "A brawler that is hard to put down.",
+  "weakness": "Dead hard has a cooldown.",
+  "move": "Dead Hard",
+  "fame": 2
+ },
+ {
+  "qid": "Q115802510",
+  "id": "francis_l4d",
+  "name": "Francis",
+  "from": "Left 4 Dead",
+  "stats": [
+   6,
+   4,
+   6,
+   6,
+   4
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "giant",
+   "beast"
+  ],
+  "strength": "Hates everything, including the zombies.",
+  "weakness": "Complaint outweighs combat.",
+  "move": "Shotgun Blast",
+  "fame": 2
+ },
+ {
+  "qid": "Q121547951",
+  "id": "amy_doa",
+  "name": "Amy",
+  "from": "Dead or Alive",
+  "stats": [
+   4,
+   7,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "Vacation beach volleyball mascot.",
+  "weakness": "Mostly good at tanning.",
+  "move": "Beach Volley",
+  "fame": 1
+ },
+ {
+  "qid": "Q1076313",
+  "id": "ayane",
+  "name": "Ayane",
+  "from": "Dead or Alive",
+  "stats": [
+   7,
+   9,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "stealth",
+   "speedster"
+  ],
+  "beats": [
+   "gun",
+   "tech"
+  ],
+  "weak": [
+   "brawler",
+   "psychic"
+  ],
+  "strength": "Kunoichi who cuts through her enemy.",
+  "weakness": "Protective of Kasumi.",
+  "move": "Mugen Tenshin",
+  "fame": 12
+ },
+ {
+  "qid": "Q135036593",
+  "id": "azusa_doa",
+  "name": "Azusa",
+  "from": "Dead or Alive",
+  "stats": [
+   4,
+   6,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "Resort girl, no fighting required.",
+  "weakness": "Bikini fits no armor.",
+  "move": "Beach Pose",
+  "fame": 1
+ },
+ {
+  "qid": "Q105560306",
+  "id": "bayman",
+  "name": "Bayman",
+  "from": "Dead or Alive",
+  "stats": [
+   8,
+   6,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "brawler"
+  ],
+  "weak": [
+   "psychic",
+   "tech"
+  ],
+  "strength": "Russian assassin who is very calm.",
+  "weakness": "Pays the bill, with bullets.",
+  "move": "Assassin Strike",
+  "fame": 3
+ },
+ {
+  "qid": "Q16250530",
+  "id": "christie",
+  "name": "Christie",
+  "from": "Dead or Alive",
+  "stats": [
+   7,
+   8,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "stealth",
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "gun",
+   "tech"
+  ],
+  "weak": [
+   "brawler",
+   "holy"
+  ],
+  "strength": "Assassin who is a professional.",
+  "weakness": "Emotionless, it makes her predictable.",
+  "move": "Kill Kick",
+  "fame": 5
+ },
+ {
+  "qid": "Q108910144",
+  "id": "elise_doa",
+  "name": "Elise",
+  "from": "Dead or Alive",
+  "stats": [
+   4,
+   6,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "Rich, polite, and mostly harmless.",
+  "weakness": "Hair and tan lines.",
+  "move": "Shy Splash",
+  "fame": 1
+ },
+ {
+  "qid": "Q105597857",
+  "id": "fiona_doa",
+  "name": "Fiona",
+  "from": "Dead or Alive",
+  "stats": [
+   4,
+   7,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "Happy to hold a surfboard.",
+  "weakness": "Surfboard is not a weapon.",
+  "move": "Beach Wave",
+  "fame": 1
+ },
+ {
+  "qid": "Q12175798",
+  "id": "helena_douglas",
+  "name": "Helena Douglas",
+  "from": "Dead or Alive",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "blade"
+  ],
+  "beats": [
+   "blade",
+   "stealth"
+  ],
+  "weak": [
+   "gun",
+   "brawler"
+  ],
+  "strength": "Opera singer with a Chinese hammer kick.",
+  "weakness": "Business is the day job.",
+  "move": "Ballad Kick",
+  "fame": 6
+ },
+ {
+  "qid": "Q11682555",
+  "id": "hitomi",
+  "name": "Hitomi",
+  "from": "Dead or Alive",
+  "stats": [
+   6,
+   7,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "Karate student fighting for school.",
+  "weakness": "Lacks a signature flourish.",
+  "move": "Karate Kick",
+  "fame": 5
+ },
+ {
+  "qid": "Q105597669",
+  "id": "honoka",
+  "name": "Honoka",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   6,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "blade",
+   "gun"
+  ],
+  "strength": "Pink hair and a cheerful uppercut.",
+  "weakness": "Still carries a rice cooker.",
+  "move": "Rising Fist",
+  "fame": 3
+ },
+ {
+  "qid": "Q105576511",
+  "id": "jann_lee",
+  "name": "Jann Lee",
+  "from": "Dead or Alive",
+  "stats": [
+   8,
+   8,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "blade",
+   "tiny"
+  ],
+  "weak": [
+   "ranged",
+   "gun"
+  ],
+  "strength": "A Bruce Lee fan who fights like it.",
+  "weakness": "Spends more time posing than punching.",
+  "move": "Jeet Kune Do",
+  "fame": 2
+ },
+ {
+  "qid": "Q105597913",
+  "id": "kanna_doa",
+  "name": "Kanna",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "blade",
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "A swordswoman on vacation.",
+  "weakness": "Sword left at the hotel.",
+  "move": "Beach Slash",
+  "fame": 1
+ },
+ {
+  "qid": "Q2520527",
+  "id": "kasumi",
+  "name": "Kasumi",
+  "from": "Dead or Alive",
+  "stats": [
+   7,
+   9,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "blade",
+   "stealth",
+   "speedster"
+  ],
+  "beats": [
+   "gun",
+   "tech",
+   "blade"
+  ],
+  "weak": [
+   "brawler",
+   "psychic"
+  ],
+  "strength": "A runaway ninja who is on everyone's list.",
+  "weakness": "Hunted by her own clan.",
+  "move": "Raikou",
+  "fame": 12
+ },
+ {
+  "qid": "Q121547916",
+  "id": "koharu_doa",
+  "name": "Koharu",
+  "from": "Dead or Alive",
+  "stats": [
+   4,
+   7,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "Hardly dangerous, mostly pink.",
+  "weakness": "Her sword is borrowed.",
+  "move": "Pink Parasol",
+  "fame": 1
+ },
+ {
+  "qid": "Q105585119",
+  "id": "kokoro",
+  "name": "Kokoro",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   6,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "blade",
+   "gun"
+  ],
+  "strength": "A geisha who knows the right move.",
+  "weakness": "Lilting steps but little weight.",
+  "move": "Geisha Dance",
+  "fame": 2
+ },
+ {
+  "qid": "Q1040012",
+  "id": "kula_diamond",
+  "name": "Kula Diamond",
+  "from": "The King of Fighters",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   9
+  ],
+  "tags": [
+   "ice",
+   "brawler"
+  ],
+  "beats": [
+   "fire",
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "electric"
+  ],
+  "strength": "A girl who freezes with a touch.",
+  "weakness": "Everything about her is a bit cold.",
+  "move": "Diamond Breath",
+  "fame": 5
+ },
+ {
+  "qid": "Q9021234",
+  "id": "leifang",
+  "name": "Leifang",
+  "from": "Dead or Alive",
+  "stats": [
+   7,
+   8,
+   5,
+   9,
+   7
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "gun",
+   "ranged"
+  ],
+  "strength": "Tai chi master with a very straight stance.",
+  "weakness": "Cheerful, until she is not.",
+  "move": "Tai Chi Strike",
+  "fame": 6
+ },
+ {
+  "qid": "Q105597955",
+  "id": "lobelia_doa",
+  "name": "Lobelia",
+  "from": "Dead or Alive",
+  "stats": [
+   4,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "magic",
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "Magic girl who left the wand home.",
+  "weakness": "Trapped on the beach.",
+  "move": "Magic Splash",
+  "fame": 1
+ },
+ {
+  "qid": "Q105597844",
+  "id": "luna_doa",
+  "name": "Luna",
+  "from": "Dead or Alive",
+  "stats": [
+   4,
+   7,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "Resort girl with a smile.",
+  "weakness": "Sunscreen and a sandcastle.",
+  "move": "Sandcastle",
+  "fame": 1
+ },
+ {
+  "qid": "Q1317441",
+  "id": "mai_shiranui",
+  "name": "Mai Shiranui",
+  "from": "Fatal Fury",
+  "stats": [
+   6,
+   8,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "fire",
+   "brawler",
+   "stealth"
+  ],
+  "beats": [
+   "ice",
+   "tech"
+  ],
+  "weak": [
+   "water",
+   "giant"
+  ],
+  "strength": "Ninja with fans and a lot of fire.",
+  "weakness": "Distracts the opponent by distraction.",
+  "move": "Kachousen",
+  "fame": 11
+ },
+ {
+  "qid": "Q105595602",
+  "id": "marie_rose",
+  "name": "Marie Rose",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   7,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "tech",
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant",
+   "blade"
+  ],
+  "strength": "Gothic Lolita assassin.",
+  "weakness": "Shorter than her own umbrella.",
+  "move": "Parasol Strike",
+  "fame": 4
+ },
+ {
+  "qid": "Q130250250",
+  "id": "meg_doa",
+  "name": "Meg",
+  "from": "Dead or Alive",
+  "stats": [
+   4,
+   7,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "blade"
+  ],
+  "strength": "A resort girl, with a plan for lunch.",
+  "weakness": "Beach towel armor.",
+  "move": "Beach Towel",
+  "fame": 1
+ }
+]

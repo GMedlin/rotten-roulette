@@ -1,0 +1,587 @@
+[
+{
+"id": "seele",
+"qid": "Q136526544",
+"fame": 1,
+"name": "Seele",
+"from": "Honkai: Star Rail",
+"stats": [
+7,
+9,
+5,
+8,
+8
+],
+"tags": [
+"speedster",
+"blade",
+"dark"
+],
+"beats": [
+"giant",
+"brawler"
+],
+"weak": [
+"holy"
+],
+"strength": "Cuts you down before the echo of her steps.",
+"weakness": "Fragile once someone catches her.",
+"move": "Butterfly Flurry"
+},
+{
+"id": "silver_wolf",
+"qid": "Q123396142",
+"fame": 4,
+"name": "Silver Wolf",
+"from": "Honkai: Star Rail",
+"stats": [
+4,
+6,
+4,
+8,
+8
+],
+"tags": [
+"tech"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"brawler"
+],
+"strength": "Hacks reality like it is a game save.",
+"weakness": "Still needs a stable connection.",
+"move": "System Warning"
+},
+{
+"id": "sunday",
+"qid": "Q131457038",
+"fame": 3,
+"name": "Sunday",
+"from": "Honkai: Star Rail",
+"stats": [
+4,
+5,
+6,
+6,
+8
+],
+"tags": [
+"holy",
+"magic"
+],
+"beats": [
+"dark",
+"undead"
+],
+"weak": [
+"stealth",
+"tech"
+],
+"strength": "Conducts the choir and the choir is a weapon.",
+"weakness": "Utopia has terms and conditions.",
+"move": "Benediction"
+},
+{
+"id": "topaz",
+"qid": "Q136526550",
+"fame": 1,
+"name": "Topaz",
+"from": "Honkai: Star Rail",
+"stats": [
+5,
+6,
+5,
+7,
+7
+],
+"tags": [
+"fire",
+"gun"
+],
+"beats": [
+"ice",
+"undead"
+],
+"weak": [
+"water",
+"giant"
+],
+"strength": "Debt collection with a pig as backup.",
+"weakness": "Numby is the muscle and knows it.",
+"move": "Numby Rush"
+},
+{
+"id": "yanqing",
+"qid": "Q136526553",
+"fame": 1,
+"name": "Yanqing",
+"from": "Honkai: Star Rail",
+"stats": [
+7,
+8,
+5,
+8,
+6
+],
+"tags": [
+"blade",
+"ice"
+],
+"beats": [
+"fire",
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "Prodigy swordsman with a frozen blade.",
+"weakness": "Overconfidence comes with the sword.",
+"move": "Frost Swordplay"
+},
+{
+"id": "yao_guang",
+"qid": "Q139596801",
+"fame": 1,
+"name": "Yao Guang",
+"from": "Honkai: Star Rail",
+"stats": [
+4,
+5,
+5,
+6,
+7
+],
+"tags": [
+"magic",
+"holy"
+],
+"beats": [
+"dark"
+],
+"weak": [
+"brawler"
+],
+"strength": "Divination: she knew how this ends.",
+"weakness": "Knows the outcome and still loses.",
+"move": "Divination"
+},
+{
+"id": "yukong",
+"qid": "Q136526554",
+"fame": 1,
+"name": "Yukong",
+"from": "Honkai: Star Rail",
+"stats": [
+6,
+7,
+5,
+8,
+7
+],
+"tags": [
+"ranged",
+"flying"
+],
+"beats": [
+"giant",
+"flying"
+],
+"weak": [
+"stealth"
+],
+"strength": "An archer commander who never misses a formation.",
+"weakness": "Retired knees file complaints.",
+"move": "Sky Piercer"
+},
+{
+"id": "epona",
+"qid": "Q4120628",
+"fame": 7,
+"name": "Epona",
+"from": "The Legend of Zelda",
+"stats": [
+3,
+9,
+5,
+4,
+4
+],
+"tags": [
+"beast",
+"speedster"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"ranged"
+],
+"strength": "Outruns everything, including the plot.",
+"weakness": "Not a fighter, merely a very fast horse.",
+"move": "Hoof Dash"
+},
+{
+"id": "fi",
+"qid": "Q85845916",
+"fame": 2,
+"name": "Fi",
+"from": "The Legend of Zelda",
+"stats": [
+4,
+7,
+5,
+8,
+7
+],
+"tags": [
+"magic",
+"tech"
+],
+"beats": [
+"undead",
+"robot"
+],
+"weak": [
+"brawler"
+],
+"strength": "Calculates the odds, announces them anyway.",
+"weakness": "Helpfully reports a 90 percent chance of failure.",
+"move": "Sword Spirit Analysis"
+},
+{
+"id": "skull_kid",
+"qid": "Q64846334",
+"fame": 2,
+"name": "Skull Kid",
+"from": "The Legend of Zelda",
+"stats": [
+5,
+7,
+4,
+7,
+9
+],
+"tags": [
+"magic",
+"dark",
+"tiny"
+],
+"beats": [
+"giant",
+"beast"
+],
+"weak": [
+"holy",
+"ranged"
+],
+"strength": "Mask on, moon down. Problem solved.",
+"weakness": "One bad day and a borrowed mask.",
+"move": "Moon Drop"
+},
+{
+"id": "daruk",
+"qid": "Q73156204",
+"fame": 2,
+"name": "Daruk",
+"from": "The Legend of Zelda",
+"stats": [
+8,
+3,
+10,
+5,
+6
+],
+"tags": [
+"brawler",
+"giant",
+"fire"
+],
+"beats": [
+"blade",
+"gun"
+],
+"weak": [
+"ranged"
+],
+"strength": "A boulder with opinions and a protective barrier.",
+"weakness": "Slow, and the rolling ends at a wall.",
+"move": "Daruk's Protection"
+},
+{
+"id": "mipha",
+"qid": "Q73151293",
+"fame": 3,
+"name": "Mipha",
+"from": "The Legend of Zelda",
+"stats": [
+4,
+7,
+6,
+7,
+8
+],
+"tags": [
+"water",
+"magic"
+],
+"beats": [
+"fire"
+],
+"weak": [
+"electric"
+],
+"strength": "Heals what hurts, then pokes it with a trident.",
+"weakness": "Her fate was sealed by a Calamity.",
+"move": "Mipha's Grace"
+},
+{
+"id": "purah",
+"qid": "Q118496849",
+"fame": 2,
+"name": "Purah",
+"from": "The Legend of Zelda",
+"stats": [
+3,
+6,
+4,
+8,
+6
+],
+"tags": [
+"tech",
+"magic"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler"
+],
+"strength": "Research notes beat fists, mostly.",
+"weakness": "Reverse-aged and furious about it.",
+"move": "Remote Bomb"
+},
+{
+"id": "revali",
+"qid": "Q73154682",
+"fame": 2,
+"name": "Revali",
+"from": "The Legend of Zelda",
+"stats": [
+6,
+9,
+5,
+8,
+7
+],
+"tags": [
+"flying",
+"ranged"
+],
+"beats": [
+"giant",
+"beast"
+],
+"weak": [
+"electric"
+],
+"strength": "Best archer, ask him, he will tell you.",
+"weakness": "His ego outweighs the bow.",
+"move": "Revali's Gale"
+},
+{
+"id": "sidon",
+"qid": "Q73152840",
+"fame": 1,
+"name": "Sidon",
+"from": "The Legend of Zelda",
+"stats": [
+6,
+7,
+7,
+6,
+6
+],
+"tags": [
+"water",
+"brawler"
+],
+"beats": [
+"fire"
+],
+"weak": [
+"electric"
+],
+"strength": "Smiles at everyone, threats included.",
+"weakness": "Too polite to finish the job.",
+"move": "Lightscale Trident"
+},
+{
+"id": "urbosa",
+"qid": "Q70397061",
+"fame": 3,
+"name": "Urbosa",
+"from": "The Legend of Zelda",
+"stats": [
+8,
+6,
+7,
+8,
+8
+],
+"tags": [
+"electric",
+"blade"
+],
+"beats": [
+"robot",
+"water"
+],
+"weak": [
+"ranged"
+],
+"strength": "Thunder and a scimitar, chief of her people.",
+"weakness": "Her lightning has moods.",
+"move": "Urbosa's Fury"
+},
+{
+"id": "axel_blaze",
+"qid": "Q37709790",
+"fame": 6,
+"name": "Axel Blaze",
+"from": "Inazuma Eleven",
+"stats": [
+8,
+7,
+6,
+8,
+9
+],
+"tags": [
+"fire",
+"brawler"
+],
+"beats": [
+"ice",
+"undead"
+],
+"weak": [
+"water"
+],
+"strength": "Fire Tornado: soccer as arson.",
+"weakness": "Burns brightest, then out of breath.",
+"move": "Fire Tornado"
+},
+{
+"id": "mark_evans",
+"qid": "Q37708865",
+"fame": 6,
+"name": "Mark Evans",
+"from": "Inazuma Eleven",
+"stats": [
+6,
+6,
+7,
+7,
+8
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"ranged",
+"gun"
+],
+"weak": [
+"speedster"
+],
+"strength": "Never gives up, the ball tries anyway.",
+"weakness": "Gives up nothing, including bad ideas.",
+"move": "God Hand"
+},
+{
+"id": "yuuto_kidou",
+"qid": "Q37710695",
+"fame": 5,
+"name": "Yuuto Kidou",
+"from": "Inazuma Eleven",
+"stats": [
+5,
+7,
+5,
+9,
+7
+],
+"tags": [
+"psychic",
+"tech"
+],
+"beats": [
+"speedster",
+"ranged"
+],
+"weak": [
+"brawler"
+],
+"strength": "Plans fifteen moves before kickoff.",
+"weakness": "Needs a team, which hurts the plan.",
+"move": "Death Zone"
+},
+{
+"id": "meat_boy",
+"qid": "Q125941716",
+"fame": 1,
+"name": "Meat Boy",
+"from": "Super Meat Boy",
+"stats": [
+4,
+9,
+3,
+6,
+5
+],
+"tags": [
+"speedster",
+"tiny"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"blade"
+],
+"strength": "Dies three hundred times, then gets there.",
+"weakness": "A single saw blade ends it.",
+"move": "Wall Jump"
+},
+{
+"id": "abigail_walker",
+"qid": "Q111372486",
+"fame": 1,
+"name": "Abigail Walker",
+"from": "Infamous: Second Son",
+"stats": [
+5,
+7,
+4,
+6,
+8
+],
+"tags": [
+"electric",
+"ranged"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"water"
+],
+"strength": "Neon blasts and a bad attitude.",
+"weakness": "The power came with the bad decisions.",
+"move": "Neon Lightning"
+}
+]

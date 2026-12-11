@@ -1,0 +1,620 @@
+[
+{
+"id": "dixie_kong",
+"qid": "Q15230837",
+"fame": 9,
+"name": "Dixie Kong",
+"from": "Donkey Kong",
+"stats": [
+5,
+7,
+4,
+6,
+6
+],
+"tags": [
+"brawler",
+"flying"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"gun"
+],
+"strength": "Spins her ponytail like a helicopter.",
+"weakness": "Underpowered next to the Kongs.",
+"move": "Ponytail Twirl"
+},
+{
+"id": "tiny_kong",
+"qid": "Q10750490",
+"fame": 5,
+"name": "Tiny Kong",
+"from": "Donkey Kong",
+"stats": [
+5,
+8,
+3,
+6,
+6
+],
+"tags": [
+"tiny",
+"flying"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "Fast, pocket-sized, and gliding.",
+"weakness": "Not tough for her size.",
+"move": "Pony Twirl"
+},
+{
+"id": "izzy_izumi",
+"qid": "Q3432987",
+"fame": 9,
+"name": "Koushirou \"Izzy\" Izumi",
+"from": "Digimon",
+"stats": [
+4,
+4,
+4,
+8,
+5
+],
+"tags": [
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler"
+],
+"strength": "Hacks the problem before it hacks him.",
+"weakness": "Needs his Digimon for anything physical.",
+"move": "Laptop Scan"
+},
+{
+"id": "mimi_tachikawa",
+"qid": "Q2779377",
+"fame": 8,
+"name": "Mimi Tachikawa",
+"from": "Digimon",
+"stats": [
+4,
+5,
+5,
+6,
+6
+],
+"tags": [
+"beast"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"brawler"
+],
+"strength": "Pure positive energy, powered by snacks.",
+"weakness": "Complains before and after the fight.",
+"move": "Plant Whip"
+},
+{
+"id": "matt_ishida",
+"qid": "Q2332475",
+"fame": 8,
+"name": "Yamato \"Matt\" Ishida",
+"from": "Digimon",
+"stats": [
+5,
+5,
+5,
+6,
+6
+],
+"tags": [
+"brawler",
+"ranged"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"speedster"
+],
+"strength": "Cool-headed, armed with a harmonica.",
+"weakness": "Stubborn with his emotions.",
+"move": "Friendship Blast"
+},
+{
+"id": "joe_kido",
+"qid": "Q3283761",
+"fame": 9,
+"name": "Joe Kido",
+"from": "Digimon",
+"stats": [
+4,
+5,
+5,
+6,
+5
+],
+"tags": [
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler"
+],
+"strength": "Studied for the exam on fighting Digimon.",
+"weakness": "Gets nervous and turns to prayer.",
+"move": "Medical Exam"
+},
+{
+"id": "regina",
+"qid": "Q3931819",
+"fame": 8,
+"name": "Regina",
+"from": "Dino Crisis",
+"stats": [
+6,
+7,
+5,
+8,
+6
+],
+"tags": [
+"gun",
+"stealth"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"beast"
+],
+"strength": "A special-ops agent who shoots dinosaurs for a living.",
+"weakness": "Dinosaurs shoot back with teeth.",
+"move": "Tranquilizer Shot"
+},
+{
+"id": "chrome_dinosaur",
+"qid": "Q141938052",
+"fame": 2,
+"name": "Chrome Dinosaur",
+"from": "Dinosaur Game",
+"stats": [
+2,
+3,
+2,
+2,
+2
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"flying"
+],
+"strength": "Jumps cacti all day long.",
+"weakness": "Hit by a single pterodactyl.",
+"move": "Duck and Jump",
+"joke": true
+},
+{
+"id": "cuno",
+"qid": "Q138026920",
+"fame": 1,
+"name": "Cuno",
+"from": "Disco Elysium",
+"stats": [
+4,
+6,
+4,
+6,
+5
+],
+"tags": [
+"speedster"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"giant"
+],
+"strength": "A kid who rides in on a bike and a bad attitude.",
+"weakness": "Throws like a ten year old.",
+"move": "Paint Throw"
+},
+{
+"id": "etna",
+"qid": "Q16837364",
+"fame": 1,
+"name": "Etna",
+"from": "Disgaea",
+"stats": [
+8,
+7,
+7,
+7,
+7
+],
+"tags": [
+"dark",
+"blade",
+"ranged"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"holy"
+],
+"strength": "A demon vassal who has a short temper and a long spear.",
+"weakness": "Cannot stop shouting at her Prinnies.",
+"move": "Prinny Barrage"
+},
+{
+"id": "prinny",
+"qid": "Q3403683",
+"fame": 4,
+"name": "Prinny",
+"from": "Disgaea",
+"stats": [
+5,
+5,
+4,
+5,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"giant",
+"fire"
+],
+"strength": "Explodes when thrown, dood.",
+"weakness": "Is a penguin.",
+"move": "Prinny Bomb"
+},
+{
+"id": "emily_kaldwin",
+"qid": "Q24877471",
+"fame": 2,
+"name": "Emily Kaldwin",
+"from": "Dishonored",
+"stats": [
+7,
+8,
+6,
+8,
+8
+],
+"tags": [
+"stealth",
+"blade",
+"dark"
+],
+"beats": [
+"gun",
+"brawler"
+],
+"weak": [
+"psychic"
+],
+"strength": "A young empress with a mask and a Void-touched blade.",
+"weakness": "Her old royal manners.",
+"move": "Domino"
+},
+{
+"id": "gen_fu",
+"qid": "Q105560721",
+"fame": 2,
+"name": "Gen Fu",
+"from": "Dead or Alive",
+"stats": [
+6,
+5,
+6,
+9,
+8
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"psychic"
+],
+"strength": "A venerable master who lands one palm and wins.",
+"weakness": "Old bones, older stubbornness.",
+"move": "Xingyiquan Palm"
+},
+{
+"id": "monika",
+"qid": "Q65040154",
+"fame": 9,
+"name": "Monika",
+"from": "Doki Doki Literature Club",
+"stats": [
+3,
+5,
+3,
+7,
+10
+],
+"tags": [
+"psychic",
+"tech"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"brawler"
+],
+"strength": "Deletes files, rewrites the club, wins by editing reality.",
+"weakness": "Plain old Monika has no body.",
+"move": "Delete File"
+},
+{
+"id": "natsuki",
+"qid": "Q65040172",
+"fame": 4,
+"name": "Natsuki",
+"from": "Doki Doki Literature Club",
+"stats": [
+4,
+5,
+5,
+6,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "Bakes cupcakes and has opinions about manga.",
+"weakness": "Is not a cupcake critic.",
+"move": "Cupcake Throw"
+},
+{
+"id": "sayori",
+"qid": "Q65039853",
+"fame": 5,
+"name": "Sayori",
+"from": "Doki Doki Literature Club",
+"stats": [
+4,
+5,
+5,
+6,
+5
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "Wakes up late, cheerful as ever.",
+"weakness": "Rain cloud, always.",
+"move": "Sleepy Hug"
+},
+{
+"id": "yuri",
+"qid": "Q65040188",
+"fame": 4,
+"name": "Yuri",
+"from": "Doki Doki Literature Club",
+"stats": [
+5,
+5,
+4,
+6,
+6
+],
+"tags": [
+"blade",
+"dark"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"brawler"
+],
+"strength": "Keeps a very sharp knife near her book.",
+"weakness": "Gets obsessive about everything.",
+"move": "Knife Fixation"
+},
+{
+"id": "toro_inoue",
+"qid": "Q3274903",
+"fame": 8,
+"name": "Toro Inoue",
+"from": "Doko Demo Issyo",
+"stats": [
+4,
+5,
+5,
+6,
+5
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"brawler"
+],
+"strength": "A cat mascot who can charm anyone to a stalemate.",
+"weakness": "Is a cat mascot.",
+"move": "Cute Stare"
+},
+{
+"id": "pauline",
+"qid": "Q3103978",
+"fame": 13,
+"name": "Pauline",
+"from": "Donkey Kong",
+"stats": [
+4,
+5,
+5,
+6,
+6
+],
+"tags": [
+"ranged"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "Original damsel in distress, and now mayor.",
+"weakness": "Still keeps getting captured.",
+"move": "Hat Throw"
+},
+{
+"id": "chunky_kong",
+"qid": "Q5768524",
+"fame": 4,
+"name": "Chunky Kong",
+"from": "Donkey Kong",
+"stats": [
+8,
+3,
+8,
+5,
+6
+],
+"tags": [
+"brawler",
+"giant"
+],
+"beats": [
+"giant",
+"brawler"
+],
+"weak": [
+"speedster"
+],
+"strength": "The biggest of the Kongs and he knows it.",
+"weakness": "Slow, hungry, and easily distracted.",
+"move": "Primate Punch"
+},
+{
+"id": "king_k_rool",
+"qid": "Q3206515",
+"fame": 13,
+"name": "King K. Rool",
+"from": "Donkey Kong",
+"stats": [
+8,
+5,
+9,
+6,
+8
+],
+"tags": [
+"giant",
+"brawler"
+],
+"beats": [
+"brawler",
+"beast"
+],
+"weak": [
+"electric",
+"fire"
+],
+"strength": "A crocodile king with a crown and a blunderbuss.",
+"weakness": "Gets knocked out by barrels.",
+"move": "Blunderbuss"
+},
+{
+"id": "lanky_kong",
+"qid": "Q116168220",
+"fame": 4,
+"name": "Lanky Kong",
+"from": "Donkey Kong",
+"stats": [
+6,
+6,
+5,
+5,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "Long arms and a lazy attitude.",
+"weakness": "Spends the fight on a handstand.",
+"move": "Orangutan Stand"
+},
+{
+"id": "rambi",
+"qid": "Q140184276",
+"fame": 2,
+"name": "Rambi",
+"from": "Donkey Kong",
+"stats": [
+8,
+6,
+8,
+4,
+6
+],
+"tags": [
+"beast",
+"brawler"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"gun"
+],
+"strength": "A rhino who charges everything.",
+"weakness": "Has one speed and one direction.",
+"move": "Rhino Charge"
+}
+]

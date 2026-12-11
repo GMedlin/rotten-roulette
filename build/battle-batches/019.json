@@ -1,0 +1,610 @@
+[
+{
+"id": "princess_daphne",
+"qid": "Q18206255",
+"fame": 1,
+"name": "Princess Daphne",
+"from": "Dragon's Lair",
+"stats": [
+4,
+6,
+5,
+6,
+6
+],
+"tags": [
+"magic"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"giant",
+"beast"
+],
+"strength": "Looks great on every box and in every dungeon.",
+"weakness": "Spends most of the game waiting.",
+"move": "Damsel Distress"
+},
+{
+"id": "rynn",
+"qid": "Q21170298",
+"fame": 1,
+"name": "Rynn",
+"from": "Drakan: Order of the Flame",
+"stats": [
+6,
+6,
+6,
+7,
+6
+],
+"tags": [
+"blade",
+"flying"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"ranged",
+"magic"
+],
+"strength": "Warrior who rides a dragon like a horse.",
+"weakness": "Needs the dragon to do the real work.",
+"move": "Dragon Strike"
+},
+{
+"id": "zero_drakengard",
+"qid": "Q17050951",
+"fame": 1,
+"name": "Zero",
+"from": "Drakengard 3",
+"stats": [
+8,
+8,
+5,
+8,
+7
+],
+"tags": [
+"blade",
+"flying"
+],
+"beats": [
+"giant",
+"undead"
+],
+"weak": [
+"holy",
+"magic"
+],
+"strength": "Flower-eyed killer who eats gods for breakfast.",
+"weakness": "One more betrayal and she'll snap.",
+"move": "Flower Slash"
+},
+{
+"id": "april_ryan",
+"qid": "Q774143",
+"fame": 7,
+"name": "April Ryan",
+"from": "Dreamfall: The Longest Journey",
+"stats": [
+4,
+6,
+4,
+6,
+5
+],
+"tags": [
+"stealth"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Stumbles between two worlds with a chip on her shoulder.",
+"weakness": "Always one scene away from falling asleep.",
+"move": "Dream Walk"
+},
+{
+"id": "duke_nukem",
+"qid": "Q2722692",
+"fame": 11,
+"name": "Duke Nukem",
+"from": "Duke Nukem",
+"stats": [
+8,
+6,
+7,
+7,
+6
+],
+"tags": [
+"gun",
+"brawler"
+],
+"beats": [
+"beast",
+"robot"
+],
+"weak": [
+"psychic"
+],
+"strength": "Out of bubblegum, never out of one-liners.",
+"weakness": "His ego is bigger than the arsenal.",
+"move": "Mighty Foot"
+},
+{
+"id": "alma_wade",
+"qid": "Q4733617",
+"fame": 3,
+"name": "Alma Wade",
+"from": "F.E.A.R.",
+"stats": [
+8,
+7,
+5,
+7,
+9
+],
+"tags": [
+"psychic",
+"dark",
+"undead"
+],
+"beats": [
+"brawler",
+"gun"
+],
+"weak": [
+"holy"
+],
+"strength": "A little girl you do not want to hug.",
+"weakness": "Cannot outrun her own nightmares.",
+"move": "Psychic Blast"
+},
+{
+"id": "mr_house",
+"qid": "Q107468220",
+"fame": 1,
+"name": "Mr. House",
+"from": "Fallout",
+"stats": [
+4,
+3,
+5,
+8,
+9
+],
+"tags": [
+"tech",
+"robot"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"brawler",
+"stealth"
+],
+"strength": "Runs Vegas from a bottle, and a few big robots.",
+"weakness": "A mind stuck in a jar of fluid.",
+"move": "Securitron Army"
+},
+{
+"id": "piper_wright",
+"qid": "Q118875922",
+"fame": 2,
+"name": "Piper Wright",
+"from": "Fallout Shelter",
+"stats": [
+4,
+6,
+4,
+6,
+4
+],
+"tags": [
+"gun"
+],
+"beats": [
+"stealth"
+],
+"weak": [
+"brawler",
+"giant"
+],
+"strength": "Reporter who writes the headline before the fight.",
+"weakness": "Hates being told what to publish.",
+"move": "Publick Occurrences"
+},
+{
+"id": "doc_mitchell",
+"qid": "Q116423032",
+"fame": 1,
+"name": "Doc Mitchell",
+"from": "Fallout: New Vegas",
+"stats": [
+4,
+4,
+5,
+6,
+6
+],
+"tags": [
+"holy"
+],
+"beats": [
+"undead"
+],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Patches you up and sends you back out.",
+"weakness": "Believes in bedside manner over bullets.",
+"move": "Goodsprings Stitches"
+},
+{
+"id": "joshua_graham",
+"qid": "Q72714206",
+"fame": 2,
+"name": "Joshua Graham",
+"from": "Fallout: New Vegas",
+"stats": [
+8,
+5,
+8,
+8,
+6
+],
+"tags": [
+"brawler",
+"blade",
+"fire"
+],
+"beats": [
+"beast",
+"tiny"
+],
+"weak": [
+"ranged",
+"psychic"
+],
+"strength": "The Burned Man, back from a canyon.",
+"weakness": "Penance is a heavy habit.",
+"move": "Burned Man's Wrath"
+},
+{
+"id": "jack_carver",
+"qid": "Q3157142",
+"fame": 3,
+"name": "Jack Carver",
+"from": "Far Cry",
+"stats": [
+6,
+6,
+5,
+7,
+4
+],
+"tags": [
+"gun"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"stealth",
+"psychic"
+],
+"strength": "Boat captain turned one-man army on a jungle island.",
+"weakness": "Takes on a beast with a pistol.",
+"move": "Rocket Boat"
+},
+{
+"id": "vaas_montenegro",
+"qid": "Q35525972",
+"fame": 6,
+"name": "Vaas Montenegro",
+"from": "Far Cry",
+"stats": [
+7,
+7,
+5,
+8,
+6
+],
+"tags": [
+"blade",
+"psychic"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun",
+"holy"
+],
+"strength": "Has a speech about insanity, and a knife.",
+"weakness": "Definition of insanity: still talking.",
+"move": "Madman's Knife"
+},
+{
+"id": "citra_talugmai",
+"qid": "Q113501949",
+"fame": 1,
+"name": "Citra Talugmai",
+"from": "Far Cry 3",
+"stats": [
+4,
+5,
+4,
+7,
+8
+],
+"tags": [
+"magic",
+"psychic"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun"
+],
+"strength": "Priestess who can talk you into walking off a cliff.",
+"weakness": "Tends to call everything a ritual.",
+"move": "Ritual of Rakyat"
+},
+{
+"id": "hoyt_volker",
+"qid": "Q97997056",
+"fame": 1,
+"name": "Hoyt Volker",
+"from": "Far Cry 3",
+"stats": [
+5,
+4,
+5,
+6,
+5
+],
+"tags": [
+"gun"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"stealth",
+"blade"
+],
+"strength": "Slaver with an office and a grudge.",
+"weakness": "Dies by the hand he hired.",
+"move": "Slaver's Order"
+},
+{
+"id": "jason_brody",
+"qid": "Q30642231",
+"fame": 1,
+"name": "Jason Brody",
+"from": "Far Cry 3",
+"stats": [
+6,
+6,
+5,
+7,
+5
+],
+"tags": [
+"blade",
+"gun"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"psychic",
+"giant"
+],
+"strength": "Frat boy turned warrior, on island time.",
+"weakness": "Has a tattoo and a lot of regrets.",
+"move": "Tattooed Slash"
+},
+{
+"id": "ajay_ghale",
+"qid": "Q113510204",
+"fame": 1,
+"name": "Ajay Ghale",
+"from": "Far Cry 4",
+"stats": [
+6,
+6,
+5,
+7,
+4
+],
+"tags": [
+"gun"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"stealth",
+"psychic"
+],
+"strength": "Came to scatter his mother's ashes, stayed for a war.",
+"weakness": "Takes the wrong turn at every fork.",
+"move": "Kyrat Rebellion"
+},
+{
+"id": "pagan_min",
+"qid": "Q60573814",
+"fame": 3,
+"name": "Pagan Min",
+"from": "Far Cry 4",
+"stats": [
+5,
+5,
+5,
+7,
+6
+],
+"tags": [
+"gun",
+"psychic"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"stealth"
+],
+"strength": "Invites you to dinner and forgets he's a dictator.",
+"weakness": "Charm that wears thin with each crab rangoon.",
+"move": "Crab Rangoon"
+},
+{
+"id": "joseph_seed",
+"qid": "Q110904229",
+"fame": 2,
+"name": "Joseph Seed",
+"from": "Far Cry 5",
+"stats": [
+5,
+4,
+5,
+5,
+9
+],
+"tags": [
+"psychic",
+"holy"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"tech",
+"gun"
+],
+"strength": "A preacher who has a flock and a firing squad.",
+"weakness": "Everything is a sign, even defeat.",
+"move": "Sermon of Eden"
+},
+{
+"id": "anton_castillo",
+"qid": "Q107217889",
+"fame": 1,
+"name": "Antón Castillo",
+"from": "Far Cry 6",
+"stats": [
+6,
+4,
+6,
+7,
+6
+],
+"tags": [
+"gun",
+"psychic"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"stealth"
+],
+"strength": "El Presidente who believes his own speech.",
+"weakness": "Raises a son who has other plans.",
+"move": "Presidential Edict"
+},
+{
+"id": "diego_castillo",
+"qid": "Q107218044",
+"fame": 1,
+"name": "Diego Castillo",
+"from": "Far Cry 6",
+"stats": [
+5,
+5,
+5,
+6,
+5
+],
+"tags": [
+"gun"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"stealth"
+],
+"strength": "The dictator's son, trying hard to be tougher.",
+"weakness": "Still lives in his father's shadow.",
+"move": "Heir's Spite"
+},
+{
+"id": "yuri_kozukata",
+"qid": "Q75197468",
+"fame": 2,
+"name": "Yuri Kozukata",
+"from": "Fatal Frame",
+"stats": [
+3,
+5,
+3,
+8,
+7
+],
+"tags": [
+"psychic",
+"ranged"
+],
+"beats": [
+"undead"
+],
+"weak": [
+"giant",
+"brawler"
+],
+"strength": "Takes ghosts out with a camera.",
+"weakness": "Needs a flash and a clear shot.",
+"move": "Camera Obscura"
+},
+{
+"id": "andy_bogard",
+"qid": "Q3178108",
+"fame": 7,
+"name": "Andy Bogard",
+"from": "Fatal Fury",
+"stats": [
+7,
+8,
+6,
+8,
+7
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"ranged",
+"psychic"
+],
+"strength": "Hishoken shot with a brother's eyebrows.",
+"weakness": "Always in Terry's shadow.",
+"move": "Zan'ei Ken"
+}
+]

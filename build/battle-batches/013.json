@@ -1,0 +1,680 @@
+[
+ {
+  "id": "minato",
+  "qid": "Q141269491",
+  "fame": 1,
+  "name": "Minato",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   6,
+   4,
+   5,
+   4
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Fresh to the fight and eager.",
+  "weakness": "Eager is not the same as ready.",
+  "move": "Beach Rush"
+ },
+ {
+  "id": "misaki",
+  "qid": "Q105597835",
+  "fame": 1,
+  "name": "Misaki",
+  "from": "Dead or Alive",
+  "stats": [
+   4,
+   6,
+   4,
+   5,
+   5
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Quick feet and a sunny disposition.",
+  "weakness": "Brings a swimsuit to a knife fight.",
+  "move": "Poolside Kick"
+ },
+ {
+  "id": "momiji",
+  "qid": "Q16579252",
+  "fame": 6,
+  "name": "Momiji",
+  "from": "Dead or Alive",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "stealth",
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "giant",
+   "brawler"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "A kunoichi taught by Ryu Hayabusa himself.",
+  "weakness": "Still has a student's habit of overreaching.",
+  "move": "Dragon Sword Slash"
+ },
+ {
+  "id": "monica",
+  "qid": "Q105597944",
+  "fame": 2,
+  "name": "Monica",
+  "from": "Dead or Alive",
+  "stats": [
+   4,
+   5,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Keeps her cool when the bikini bottoms are on the line.",
+  "weakness": "A vacation-resort fighter in a real brawl.",
+  "move": "Resort Strike"
+ },
+ {
+  "id": "nagisa",
+  "qid": "Q105597859",
+  "fame": 1,
+  "name": "Nagisa",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   6,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Light on her feet, light on everything else.",
+  "weakness": "A strong wind and a strong hit both end her.",
+  "move": "Wave Kick"
+ },
+ {
+  "id": "nanami",
+  "qid": "Q107448033",
+  "fame": 1,
+  "name": "Nanami",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   6,
+   4,
+   5,
+   5
+  ],
+  "tags": [
+   "water"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Does her best, which is often enough for a pool party.",
+  "weakness": "Her best is not a fighting style.",
+  "move": "Splash Combo"
+ },
+ {
+  "id": "nozomi",
+  "qid": "Q138495807",
+  "fame": 1,
+  "name": "Nozomi",
+  "from": "Dead or Alive",
+  "stats": [
+   4,
+   5,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Hopeful, bouncy, and harder to hit than she looks.",
+  "weakness": "Hope does not block a haymaker.",
+  "move": "Hopeful Hook"
+ },
+ {
+  "id": "nyotengu",
+  "qid": "Q105595778",
+  "fame": 2,
+  "name": "Nyotengu",
+  "from": "Dead or Alive",
+  "stats": [
+   7,
+   8,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "flying",
+   "magic",
+   "dark"
+  ],
+  "beats": [
+   "tiny",
+   "brawler"
+  ],
+  "weak": [
+   "holy",
+   "ranged"
+  ],
+  "strength": "A tengu queen who glides over the problem and then drops on it.",
+  "weakness": "Her pride hangs out like her wings.",
+  "move": "Tengu Strike"
+ },
+ {
+  "id": "olivia",
+  "qid": "Q142384928",
+  "fame": 1,
+  "name": "Olivia",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   6,
+   4,
+   5,
+   5
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Soaks up the sun and the occasional kick.",
+  "weakness": "A resort tan is not armor.",
+  "move": "Sunbeam Spin"
+ },
+ {
+  "id": "patty",
+  "qid": "Q105597952",
+  "fame": 1,
+  "name": "Patty",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   6,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Will happily distract you with a story about shoes.",
+  "weakness": "Has never won a fight she started.",
+  "move": "Fashion Flurry"
+ },
+ {
+  "id": "rachel",
+  "qid": "Q13443199",
+  "fame": 4,
+  "name": "Rachel",
+  "from": "Dead or Alive",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "gun",
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "undead",
+   "beast"
+  ],
+  "weak": [
+   "stealth",
+   "speedster"
+  ],
+  "strength": "Former fiend hunter who hits hard and swears harder.",
+  "weakness": "Her warhammer is slow, her temper is not.",
+  "move": "Hammer Hurl"
+ },
+ {
+  "id": "raidou",
+  "qid": "Q105576522",
+  "fame": 2,
+  "name": "Raidou",
+  "from": "Dead or Alive",
+  "stats": [
+   8,
+   5,
+   8,
+   7,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "dark"
+  ],
+  "beats": [
+   "brawler",
+   "gun"
+  ],
+  "weak": [
+   "speedster",
+   "holy"
+  ],
+  "strength": "A mask, a mace, and an unclear moral compass.",
+  "weakness": "Big and loud, so not hard to find.",
+  "move": "Demon Mace Smash"
+ },
+ {
+  "id": "reika",
+  "qid": "Q126943928",
+  "fame": 1,
+  "name": "Reika",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   5,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Cool resort composure.",
+  "weakness": "Composure breaks the second the fight starts.",
+  "move": "Calm Counter"
+ },
+ {
+  "id": "ryu_hayabusa",
+  "qid": "Q1115836",
+  "fame": 10,
+  "name": "Ryu Hayabusa",
+  "from": "Dead or Alive",
+  "stats": [
+   9,
+   9,
+   7,
+   9,
+   8
+  ],
+  "tags": [
+   "blade",
+   "stealth",
+   "speedster"
+  ],
+  "beats": [
+   "blade",
+   "undead",
+   "brawler"
+  ],
+  "weak": [
+   "psychic",
+   "ranged"
+  ],
+  "strength": "The Dragon Ninja, who has killed gods and demons with a sword.",
+  "weakness": "Honor is a bad habit when your enemy cheats.",
+  "move": "Dragon Sword Izuna Drop"
+ },
+ {
+  "id": "sayuri",
+  "qid": "Q105597951",
+  "fame": 1,
+  "name": "Sayuri",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   6,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Has the willing smile of a good sport.",
+  "weakness": "Not a fighter by training.",
+  "move": "Lazy Kick"
+ },
+ {
+  "id": "shandy",
+  "qid": "Q121561094",
+  "fame": 1,
+  "name": "Shandy",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   6,
+   4,
+   5,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Plenty of energy, unclear direction.",
+  "weakness": "Gets bored of the fight halfway through.",
+  "move": "Energy Burst"
+ },
+ {
+  "id": "shizuku",
+  "qid": "Q123195216",
+  "fame": 1,
+  "name": "Shizuku",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   5,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "water"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Drops in at the right moment, like her name.",
+  "weakness": "Evaporates under pressure.",
+  "move": "Droplet Strike"
+ },
+ {
+  "id": "tamaki",
+  "qid": "Q105597756",
+  "fame": 3,
+  "name": "Tamaki",
+  "from": "Dead or Alive",
+  "stats": [
+   6,
+   7,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Spirited and plenty fast for a country girl.",
+  "weakness": "Overconfident about her own timing.",
+  "move": "Wind Palm"
+ },
+ {
+  "id": "tina_armstrong",
+  "qid": "Q9087729",
+  "fame": 5,
+  "name": "Tina Armstrong",
+  "from": "Dead or Alive",
+  "stats": [
+   8,
+   6,
+   8,
+   7,
+   7
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "giant",
+   "blade"
+  ],
+  "weak": [
+   "speedster",
+   "ranged"
+  ],
+  "strength": "Pro wrestler whose suplexes make the champion belt jealous.",
+  "weakness": "Cannot resist showing off for the crowd.",
+  "move": "Dynamite Suplex"
+ },
+ {
+  "id": "tsukushi",
+  "qid": "Q105597954",
+  "fame": 1,
+  "name": "Tsukushi",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   5,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Always ready for the next beach game.",
+  "weakness": "The next beach game is not a boss fight.",
+  "move": "Beach Spike"
+ },
+ {
+  "id": "yukino",
+  "qid": "Q121561202",
+  "fame": 1,
+  "name": "Yukino",
+  "from": "Dead or Alive",
+  "stats": [
+   5,
+   5,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "ice"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Cool as snow and twice as quiet.",
+  "weakness": "Melts quickly when pushed.",
+  "move": "Snow Strike"
+ },
+ {
+  "id": "zack",
+  "qid": "Q105553062",
+  "fame": 3,
+  "name": "Zack",
+  "from": "Dead or Alive",
+  "stats": [
+   7,
+   6,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "The DJ who beats you with a beat and a bad haircut.",
+  "weakness": "Skips the training montage for the afterparty.",
+  "move": "Bass Drop"
+ },
+ {
+  "id": "bass_armstrong",
+  "qid": "Q105576558",
+  "fame": 2,
+  "name": "Bass Armstrong",
+  "from": "Dead or Alive",
+  "stats": [
+   9,
+   4,
+   9,
+   6,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "giant",
+   "brawler"
+  ],
+  "weak": [
+   "speedster",
+   "ranged"
+  ],
+  "strength": "A pro wrestling legend who treats every fight as a title match.",
+  "weakness": "Slower than his daughter and prouder than both.",
+  "move": "Giant Swing"
+ },
+ {
+  "id": "leon_doa",
+  "qid": "Q105581746",
+  "fame": 2,
+  "name": "Leon",
+  "from": "Dead or Alive",
+  "stats": [
+   7,
+   6,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "An ex-mercenary with the discipline of a hit man.",
+  "weakness": "Will gladly fight for money rather than honor.",
+  "move": "Mercenary Strike"
+ },
+ {
+  "id": "brad_wong",
+  "qid": "Q105584525",
+  "fame": 2,
+  "name": "Brad Wong",
+  "from": "Dead or Alive",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "The best fighter in the bar, when drunk.",
+  "weakness": "Sobriety is a risk.",
+  "move": "Drunken Fist"
+ }
+]

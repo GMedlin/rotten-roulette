@@ -1,0 +1,706 @@
+[
+ {
+  "id": "cubone",
+  "qid": "Q2738893",
+  "fame": 15,
+  "name": "Cubone",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   6,
+   5,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "flying",
+   "beast"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Swings a dead mother's bone with real feeling.",
+  "weakness": "Still wearing the skull of its grief.",
+  "move": "Bonemerang"
+ },
+ {
+  "id": "cynthia",
+  "qid": "Q3651393",
+  "fame": 5,
+  "name": "Cynthia",
+  "from": "Pokemon",
+  "stats": [
+   7,
+   7,
+   7,
+   9,
+   7
+  ],
+  "tags": [
+   "psychic",
+   "dark"
+  ],
+  "beats": [
+   "beast",
+   "holy"
+  ],
+  "weak": [
+   "psychic",
+   "stealth"
+  ],
+  "strength": "Champion with a team that has no weak slot.",
+  "weakness": "Spends half the fight posing with a Garchomp.",
+  "move": "Garchomp Sweep"
+ },
+ {
+  "id": "cyrus",
+  "qid": "Q3699935",
+  "fame": 2,
+  "name": "Cyrus",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   5,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "psychic",
+   "dark"
+  ],
+  "beats": [
+   "tech",
+   "magic"
+  ],
+  "weak": [
+   "brawler",
+   "holy"
+  ],
+  "strength": "Wants to delete the universe and has a plan.",
+  "weakness": "Has no friends and no plan B.",
+  "move": "Red Chain"
+ },
+ {
+  "id": "delibird",
+  "qid": "Q2721181",
+  "fame": 9,
+  "name": "Delibird",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "flying",
+   "ice"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "fire",
+   "electric"
+  ],
+  "strength": "Brings presents to a fistfight.",
+  "weakness": "Its signature move is giving away its stuff.",
+  "move": "Present"
+ },
+ {
+  "id": "diglett",
+  "qid": "Q12128610",
+  "fame": 3,
+  "name": "Diglett",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   8,
+   4,
+   5,
+   5
+  ],
+  "tags": [
+   "beast",
+   "stealth"
+  ],
+  "beats": [
+   "electric",
+   "tech"
+  ],
+  "weak": [
+   "water",
+   "flying"
+  ],
+  "strength": "Pops out of the ground at the worst moment.",
+  "weakness": "Three heads, one body, zero reach.",
+  "move": "Earthquake"
+ },
+ {
+  "id": "ditto",
+  "qid": "Q3362536",
+  "fame": 16,
+  "name": "Ditto",
+  "from": "Pokemon",
+  "stats": [
+   4,
+   5,
+   6,
+   6,
+   9
+  ],
+  "tags": [
+   "psychic",
+   "stealth"
+  ],
+  "beats": [
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Becomes whatever you are, only slightly worse.",
+  "weakness": "The face never quite comes out right.",
+  "move": "Transform"
+ },
+ {
+  "id": "dragonite",
+  "qid": "Q1191234",
+  "fame": 15,
+  "name": "Dragonite",
+  "from": "Pokemon",
+  "stats": [
+   9,
+   7,
+   8,
+   7,
+   7
+  ],
+  "tags": [
+   "flying",
+   "beast"
+  ],
+  "beats": [
+   "brawler",
+   "giant"
+  ],
+  "weak": [
+   "ice"
+  ],
+  "strength": "Delivers mail and dents mountains.",
+  "weakness": "Ice makes it four times worse.",
+  "move": "Hyper Beam"
+ },
+ {
+  "id": "eevee",
+  "qid": "Q1263559",
+  "fame": 28,
+  "name": "Eevee",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   5,
+   5,
+   5,
+   7
+  ],
+  "tags": [
+   "beast"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "Eight futures in one fluffy body.",
+  "weakness": "Cannot pick just one.",
+  "move": "Adaptive Evolution"
+ },
+ {
+  "id": "popplio",
+  "qid": "Q27095641",
+  "fame": 3,
+  "name": "Popplio",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   5,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "water",
+   "magic"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Balances a bubble on its nose as a threat.",
+  "weakness": "A sea lion with a circus problem.",
+  "move": "Sparkling Aria"
+ },
+ {
+  "id": "sprigatito",
+  "qid": "Q130881976",
+  "fame": 3,
+  "name": "Sprigatito",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   8,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "beast",
+   "stealth"
+  ],
+  "beats": [
+   "water",
+   "magic"
+  ],
+  "weak": [
+   "fire",
+   "ice"
+  ],
+  "strength": "A cat that wants you to know it is cool.",
+  "weakness": "Immensely vain about its fur.",
+  "move": "Floral Claw"
+ },
+ {
+  "id": "flygon",
+  "qid": "Q1193213",
+  "fame": 7,
+  "name": "Flygon",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   8,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "flying",
+   "beast"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "ice",
+   "giant"
+  ],
+  "strength": "Desert spirit that rides its own sandstorm.",
+  "weakness": "Four times weak to ice.",
+  "move": "Dragon Breath"
+ },
+ {
+  "id": "fuecoco",
+  "qid": "Q111033346",
+  "fame": 11,
+  "name": "Fuecoco",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   5,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "fire",
+   "beast"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "A crocodile that eats everything and calls it fuel.",
+  "weakness": "Always hungry, never focused.",
+  "move": "Flamethrower"
+ },
+ {
+  "id": "garchomp",
+  "qid": "Q1074576",
+  "fame": 10,
+  "name": "Garchomp",
+  "from": "Pokemon",
+  "stats": [
+   9,
+   8,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "beast",
+   "flying",
+   "brawler"
+  ],
+  "beats": [
+   "electric",
+   "tech",
+   "giant"
+  ],
+  "weak": [
+   "ice"
+  ],
+  "strength": "Land shark that outruns a jet.",
+  "weakness": "Ice again, because of course.",
+  "move": "Earthquake"
+ },
+ {
+  "id": "gardevoir",
+  "qid": "Q2344718",
+  "fame": 17,
+  "name": "Gardevoir",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "psychic",
+   "magic",
+   "holy"
+  ],
+  "beats": [
+   "brawler",
+   "dark"
+  ],
+  "weak": [
+   "dark",
+   "stealth"
+  ],
+  "strength": "Would end the world to protect its trainer.",
+  "weakness": "Guards everyone's mind but its own.",
+  "move": "Moonblast"
+ },
+ {
+  "id": "gholdengo",
+  "qid": "Q115731517",
+  "fame": 3,
+  "name": "Gholdengo",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   7,
+   5,
+   7
+  ],
+  "tags": [
+   "robot",
+   "undead"
+  ],
+  "beats": [
+   "magic"
+  ],
+  "weak": [
+   "fire",
+   "brawler"
+  ],
+  "strength": "Made of coins and spite.",
+  "weakness": "Rust in the wallet.",
+  "move": "Make It Rain"
+ },
+ {
+  "id": "haunter",
+  "qid": "Q2264879",
+  "fame": 12,
+  "name": "Haunter",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   7,
+   3,
+   6,
+   6
+  ],
+  "tags": [
+   "undead",
+   "dark"
+  ],
+  "beats": [
+   "psychic",
+   "magic"
+  ],
+  "weak": [
+   "dark",
+   "holy"
+  ],
+  "strength": "Floats through walls and licks you to death.",
+  "weakness": "A gas cloud with a tongue.",
+  "move": "Shadow Ball"
+ },
+ {
+  "id": "heracross",
+  "qid": "Q2330420",
+  "fame": 11,
+  "name": "Heracross",
+  "from": "Pokemon",
+  "stats": [
+   8,
+   6,
+   6,
+   5,
+   4
+  ],
+  "tags": [
+   "brawler",
+   "beast"
+  ],
+  "beats": [
+   "giant",
+   "dark"
+  ],
+  "weak": [
+   "fire",
+   "flying"
+  ],
+  "strength": "One big horn and no fear.",
+  "weakness": "Weak to anything that can fly.",
+  "move": "Megahorn"
+ },
+ {
+  "id": "hex_maniac",
+  "qid": "Q137779323",
+  "fame": 1,
+  "name": "Hex Maniac",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   5,
+   4,
+   6,
+   7
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "psychic"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Curses you with a lot of eye contact.",
+  "weakness": "Passes out when you stare back.",
+  "move": "Hex"
+ },
+ {
+  "id": "hop",
+  "qid": "Q76988145",
+  "fame": 1,
+  "name": "Hop",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [],
+  "weak": [
+   "psychic",
+   "godlike"
+  ],
+  "strength": "Loyal rival who never stops trying.",
+  "weakness": "Always one step behind his brother.",
+  "move": "Rival Rush"
+ },
+ {
+  "id": "jessie",
+  "qid": "Q5369684",
+  "fame": 6,
+  "name": "Jessie",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tech",
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "electric",
+   "psychic"
+  ],
+  "strength": "Delivers the motto mid-explosion every time.",
+  "weakness": "Blasts off again every episode.",
+  "move": "Team Rocket Motto"
+ },
+ {
+  "id": "jynx",
+  "qid": "Q1744723",
+  "fame": 16,
+  "name": "Jynx",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   6,
+   4,
+   6,
+   7
+  ],
+  "tags": [
+   "ice",
+   "psychic"
+  ],
+  "beats": [
+   "beast",
+   "flying"
+  ],
+  "weak": [
+   "fire",
+   "dark"
+  ],
+  "strength": "Sings and the room freezes.",
+  "weakness": "Fashion choices that start incidents.",
+  "move": "Ice Punch"
+ },
+ {
+  "id": "kleavor",
+  "qid": "Q109278805",
+  "fame": 5,
+  "name": "Kleavor",
+  "from": "Pokemon",
+  "stats": [
+   9,
+   6,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "blade",
+   "beast",
+   "giant"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "flying"
+  ],
+  "strength": "Hatchet fists and ancient fury.",
+  "weakness": "Rock-type armor, fire-type problems.",
+  "move": "Stone Axe"
+ },
+ {
+  "id": "klefki",
+  "qid": "Q16203349",
+  "fame": 7,
+  "name": "Klefki",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   4,
+   6,
+   5,
+   7
+  ],
+  "tags": [
+   "magic",
+   "tech"
+  ],
+  "beats": [
+   "dark",
+   "stealth"
+  ],
+  "weak": [
+   "fire",
+   "brawler"
+  ],
+  "strength": "A key ring with a bad attitude.",
+  "weakness": "Melts right off the ring.",
+  "move": "Fairy Lock"
+ },
+ {
+  "id": "larry",
+  "qid": "Q123598154",
+  "fame": 1,
+  "name": "Larry",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "flying"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Plain office worker who hits like a salaryman.",
+  "weakness": "Overtime dulls his edge.",
+  "move": "Bird Strike"
+ },
+ {
+  "id": "lebanne",
+  "qid": "Q137800779",
+  "fame": 3,
+  "name": "Lebanne",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "brawler",
+   "dark"
+  ],
+  "strength": "Z-A rival with unmatched confidence.",
+  "weakness": "Hides behind a Pokemon.",
+  "move": "Kalos Kick"
+ }
+]

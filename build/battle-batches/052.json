@@ -1,0 +1,681 @@
+[
+ {
+  "id": "voltorb",
+  "qid": "Q2488127",
+  "fame": 12,
+  "name": "Voltorb",
+  "from": "Pokemon",
+  "stats": [
+   3,
+   9,
+   4,
+   4,
+   9
+  ],
+  "tags": [
+   "electric",
+   "tech"
+  ],
+  "beats": [
+   "water",
+   "flying"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "It is a Poke Ball that explodes.",
+  "weakness": "Gets picked up because it looks like loot.",
+  "move": "Explosion"
+ },
+ {
+  "id": "wallace",
+  "qid": "Q3605692",
+  "fame": 2,
+  "name": "Wallace",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "water",
+   "magic"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Champion with flair and a fish.",
+  "weakness": "More artist than fighter.",
+  "move": "Water Spout"
+ },
+ {
+  "id": "weezing",
+  "qid": "Q2632815",
+  "fame": 11,
+  "name": "Weezing",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   3,
+   6,
+   5,
+   8
+  ],
+  "tags": [
+   "dark",
+   "tech"
+  ],
+  "beats": [
+   "ice",
+   "beast"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Two heads, double the toxic gas.",
+  "weakness": "Smells before it attacks.",
+  "move": "Toxic Cloud"
+ },
+ {
+  "id": "whitney",
+  "qid": "Q3667460",
+  "fame": 2,
+  "name": "Whitney",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   5,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "beast"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Miltank is a roller you cannot beat.",
+  "weakness": "Cries when she loses.",
+  "move": "Miltank Roll"
+ },
+ {
+  "id": "wobbuffet",
+  "qid": "Q2265281",
+  "fame": 14,
+  "name": "Wobbuffet",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   4,
+   10,
+   4,
+   4
+  ],
+  "tags": [
+   "psychic"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Never attacks, only counters.",
+  "weakness": "Never attacks first.",
+  "move": "Counter"
+ },
+ {
+  "id": "wooloo",
+  "qid": "Q64431781",
+  "fame": 12,
+  "name": "Wooloo",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "beast",
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "fire"
+  ],
+  "strength": "The wool is a cushion.",
+  "weakness": "Fluff, not fight.",
+  "move": "Tackle"
+ },
+ {
+  "id": "wooper",
+  "qid": "Q2708013",
+  "fame": 7,
+  "name": "Wooper",
+  "from": "Pokemon",
+  "stats": [
+   2,
+   2,
+   3,
+   3,
+   2
+  ],
+  "tags": [
+   "water",
+   "beast",
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "electric"
+  ],
+  "strength": "A slime on legs.",
+  "weakness": "Cannot do much.",
+  "move": "Mud Slap",
+  "joke": true
+ },
+ {
+  "id": "zoroark",
+  "qid": "Q2426042",
+  "fame": 7,
+  "name": "Zoroark",
+  "from": "Pokemon",
+  "stats": [
+   7,
+   7,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "stealth",
+   "beast"
+  ],
+  "beats": [
+   "psychic",
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "holy"
+  ],
+  "strength": "Illusion makes you fight the wrong thing.",
+  "weakness": "Tails and pride show through.",
+  "move": "Night Daze"
+ },
+ {
+  "id": "sonny_bonds",
+  "qid": "Q135272558",
+  "fame": 2,
+  "name": "Sonny Bonds",
+  "from": "Police Quest",
+  "stats": [
+   6,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Dutiful cop with a rule book.",
+  "weakness": "Writes a ticket for the final boss.",
+  "move": "Service Revolver"
+ },
+ {
+  "id": "huggy_wuggy",
+  "qid": "Q111315224",
+  "fame": 8,
+  "name": "Huggy Wuggy",
+  "from": "Poppy Playtime",
+  "stats": [
+   8,
+   7,
+   6,
+   5,
+   7
+  ],
+  "tags": [
+   "giant",
+   "beast",
+   "dark"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "robot"
+  ],
+  "strength": "A hug that goes on a long time.",
+  "weakness": "Cannot shake the grin.",
+  "move": "Vent Chase"
+ },
+ {
+  "id": "weighted_companion_cube",
+  "qid": "Q111043175",
+  "fame": 4,
+  "name": "Weighted Companion Cube",
+  "from": "Portal",
+  "stats": [
+   2,
+   1,
+   10,
+   1,
+   2
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "fire",
+   "godlike"
+  ],
+  "strength": "Did nothing wrong. Will be avenged.",
+  "weakness": "Still gets incinerated.",
+  "move": "Emergency Intelligence Incinerator",
+  "joke": true
+ },
+ {
+  "id": "the_postal_dude",
+  "qid": "Q3141151",
+  "fame": 9,
+  "name": "The Postal Dude",
+  "from": "Postal 2",
+  "stats": [
+   6,
+   5,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Cat as a silencer. Taser, shovel, gas.",
+  "weakness": "Cannot get through a day of errands.",
+  "move": "Pee on Enemies"
+ },
+ {
+  "id": "kat_manx",
+  "qid": "Q133607404",
+  "fame": 1,
+  "name": "Kat Manx",
+  "from": "Power Rangers",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "gun",
+   "tech"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Support commander with a weapon.",
+  "weakness": "More desk than field.",
+  "move": "Cyber Cat Strike"
+ },
+ {
+  "id": "scarface",
+  "qid": "Q102347687",
+  "fame": 1,
+  "name": "Scarface",
+  "from": "Predator: Concrete Jungle",
+  "stats": [
+   6,
+   5,
+   6,
+   5,
+   5
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "tech",
+   "stealth"
+  ],
+  "strength": "Gangster in a concrete jungle.",
+  "weakness": "Picked the wrong city.",
+  "move": "Little Friend"
+ },
+ {
+  "id": "prince",
+  "qid": "Q2723736",
+  "fame": 8,
+  "name": "Prince",
+  "from": "Prince of Persia",
+  "stats": [
+   6,
+   8,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "speedster",
+   "magic"
+  ],
+  "beats": [
+   "undead",
+   "brawler"
+  ],
+  "weak": [
+   "dark",
+   "giant"
+  ],
+  "strength": "Rewinds time to cheat the fight.",
+  "weakness": "The dagger can only do so much.",
+  "move": "Sands of Time"
+ },
+ {
+  "id": "gold_ship",
+  "qid": "Q105998125",
+  "fame": 7,
+  "name": "Gold Ship",
+  "from": "Uma Musume Pretty Derby",
+  "stats": [
+   5,
+   8,
+   5,
+   4,
+   5
+  ],
+  "tags": [
+   "speedster",
+   "beast"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Wins whenever she feels like it.",
+  "weakness": "Mood controls her speed.",
+  "move": "Gold Ship Rush"
+ },
+ {
+  "id": "emmy_altava",
+  "qid": "Q3724734",
+  "fame": 4,
+  "name": "Emmy Altava",
+  "from": "Professor Layton",
+  "stats": [
+   5,
+   7,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "gun",
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant",
+   "brawler"
+  ],
+  "strength": "Assistant who fights with a camera and boomerang.",
+  "weakness": "Gets over-excited.",
+  "move": "Boomerang Throw"
+ },
+ {
+  "id": "luke_triton",
+  "qid": "Q3840559",
+  "fame": 5,
+  "name": "Luke Triton",
+  "from": "Professor Layton",
+  "stats": [
+   6,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Eager apprentice with a hat.",
+  "weakness": "Little gentleman, bigger puzzle.",
+  "move": "Gentleman Stare"
+ },
+ {
+  "id": "professor_hershel_layton",
+  "qid": "Q3922591",
+  "fame": 7,
+  "name": "Professor Hershel Layton",
+  "from": "Professor Layton",
+  "stats": [
+   4,
+   5,
+   6,
+   10,
+   6
+  ],
+  "tags": [
+   "psychic",
+   "tech"
+  ],
+  "beats": [
+   "tech",
+   "stealth"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Solves it and tips the hat.",
+  "weakness": "Never solves a punch.",
+  "move": "Hat Tip"
+ },
+ {
+  "id": "natsu_ayuhara",
+  "qid": "Q135208873",
+  "fame": 2,
+  "name": "Natsu Ayuhara",
+  "from": "Rival Schools",
+  "stats": [
+   6,
+   7,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "A school student with a hard kick.",
+  "weakness": "Fights on lunch break.",
+  "move": "Hyper Kick"
+ },
+ {
+  "id": "roberto_miura",
+  "qid": "Q14669591",
+  "fame": 3,
+  "name": "Roberto Miura",
+  "from": "Rival Schools",
+  "stats": [
+   7,
+   5,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Football player with real force.",
+  "weakness": "Stays on the pitch too long.",
+  "move": "Hurricane Tackle"
+ },
+ {
+  "id": "ling_xiaoyu",
+  "qid": "Q2337920",
+  "fame": 11,
+  "name": "Ling Xiaoyu",
+  "from": "Tekken",
+  "stats": [
+   6,
+   9,
+   4,
+   8,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Dances through a fight.",
+  "weakness": "Short on health.",
+  "move": "Phoenix Smasher"
+ },
+ {
+  "id": "bald_bull",
+  "qid": "Q4850286",
+  "fame": 1,
+  "name": "Bald Bull",
+  "from": "Punch-Out!!",
+  "stats": [
+   9,
+   4,
+   7,
+   6,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Bull Charge that one-shots rookies.",
+  "weakness": "Telegraphs the charge.",
+  "move": "Bull Charge"
+ },
+ {
+  "id": "glass_joe",
+  "qid": "Q5567057",
+  "fame": 2,
+  "name": "Glass Joe",
+  "from": "Punch-Out!!",
+  "stats": [
+   2,
+   3,
+   3,
+   2,
+   1
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "speedster"
+  ],
+  "strength": "Is the first boxer for a reason.",
+  "weakness": "The losing streak is canon.",
+  "move": "Glass Jab",
+  "joke": true
+ },
+ {
+  "id": "great_tiger",
+  "qid": "Q5600087",
+  "fame": 1,
+  "name": "Great Tiger",
+  "from": "Punch-Out!!",
+  "stats": [
+   6,
+   6,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "magic"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Teleports and throws magic punches.",
+  "weakness": "The jewels are a tell.",
+  "move": "Magic Punch"
+ }
+]

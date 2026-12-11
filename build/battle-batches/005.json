@@ -1,0 +1,31 @@
+[
+{
+"id": "arkham_knight",
+"qid": "Q19866817",
+"fame": 4,
+"name": "Arkham Knight",
+"from": "Batman",
+"stats": [
+7,
+6,
+7,
+8,
+7
+],
+"tags": [
+"tech",
+"gun"
+],
+"beats": [
+"robot",
+"brawler"
+],
+"weak": [
+"psychic",
+"stealth"
+],
+"strength": "Knows every Bat trick, built a tank for the rest.",
+"weakness": "Tanks do not climb stairs.",
+"move": "Cobra Strike"
+}
+]

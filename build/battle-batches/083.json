@@ -1,0 +1,381 @@
+[
+ {
+  "id": "wheatley",
+  "qid": "Q874152",
+  "fame": 8,
+  "name": "Wheatley",
+  "from": "Portal",
+  "stats": [
+   5,
+   5,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "robot",
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "psychic"
+  ],
+  "strength": "The world's least reliable core.",
+  "weakness": "Trusts himself, which is the problem.",
+  "move": "Core Swap"
+ },
+ {
+  "id": "widowmaker",
+  "qid": "Q25204967",
+  "fame": 5,
+  "name": "Widowmaker",
+  "from": "Overwatch",
+  "stats": [
+   8,
+   7,
+   5,
+   10,
+   8
+  ],
+  "tags": [
+   "gun",
+   "stealth",
+   "ranged"
+  ],
+  "beats": [
+   "flying",
+   "tech",
+   "giant"
+  ],
+  "weak": [
+   "speedster",
+   "brawler"
+  ],
+  "strength": "One bullet, one head.",
+  "weakness": "A spider who hates bright light and company.",
+  "move": "Widow's Kiss"
+ },
+ {
+  "id": "winston",
+  "qid": "Q25205980",
+  "fame": 4,
+  "name": "Winston",
+  "from": "Overwatch",
+  "stats": [
+   8,
+   5,
+   8,
+   6,
+   7
+  ],
+  "tags": [
+   "electric",
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "robot",
+   "gun"
+  ],
+  "weak": [
+   "stealth",
+   "ranged"
+  ],
+  "strength": "A scientist gorilla who throws lightning and tantrums.",
+  "weakness": "Primal rage ruins his focus.",
+  "move": "Tesla Cannon"
+ },
+ {
+  "id": "witch",
+  "qid": "Q134105270",
+  "fame": 2,
+  "name": "Witch",
+  "from": "Left 4 Dead",
+  "stats": [
+   9,
+   6,
+   3,
+   6,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "beast",
+   "dark"
+  ],
+  "beats": [
+   "tiny",
+   "brawler"
+  ],
+  "weak": [
+   "gun",
+   "ranged"
+  ],
+  "strength": "Sits in the dark, crying, and then ends your run.",
+  "weakness": "Do not look at her. Also do not shine a light.",
+  "move": "Rage Charge"
+ },
+ {
+  "id": "wrecking_ball",
+  "qid": "Q55284903",
+  "fame": 2,
+  "name": "Wrecking Ball",
+  "from": "Overwatch",
+  "stats": [
+   7,
+   7,
+   8,
+   5,
+   6
+  ],
+  "tags": [
+   "tiny",
+   "tech",
+   "brawler"
+  ],
+  "beats": [
+   "robot",
+   "stealth"
+  ],
+  "weak": [
+   "psychic",
+   "electric"
+  ],
+  "strength": "A hamster in a ball with a grappling hook.",
+  "weakness": "Easy to roll over; hard to slow down.",
+  "move": "Piledriver"
+ },
+ {
+  "id": "yasuke",
+  "qid": "Q132130707",
+  "fame": 3,
+  "name": "Yasuke",
+  "from": "Assassin's Creed",
+  "stats": [
+   8,
+   6,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "gun",
+   "tech"
+  ],
+  "weak": [
+   "ranged",
+   "stealth"
+  ],
+  "strength": "A samurai who brings a katana to every argument.",
+  "weakness": "Famous for being a footnote.",
+  "move": "Katana Strike"
+ },
+ {
+  "id": "yun_and_yang",
+  "qid": "Q2552447",
+  "fame": 3,
+  "name": "Yun and Yang",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   9,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "tiny",
+   "giant"
+  ],
+  "weak": [
+   "ranged",
+   "gun"
+  ],
+  "strength": "Twin Kung Fu brothers who act as one.",
+  "weakness": "They argue about who does the dishes.",
+  "move": "Genei Jin"
+ },
+ {
+  "id": "yusuke_kitagawa",
+  "qid": "Q65515855",
+  "fame": 3,
+  "name": "Yusuke Kitagawa",
+  "from": "Persona 5",
+  "stats": [
+   6,
+   6,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "tiny",
+   "undead"
+  ],
+  "weak": [
+   "gun",
+   "brawler"
+  ],
+  "strength": "An artist who brings a katana to a still life.",
+  "weakness": "Stops mid-fight to sketch.",
+  "move": "Goemon's Slash"
+ },
+ {
+  "id": "zasz",
+  "qid": "Q9097579",
+  "fame": 2,
+  "name": "Zasz",
+  "from": "StarCraft",
+  "stats": [
+   7,
+   5,
+   6,
+   6,
+   7
+  ],
+  "tags": [
+   "psychic",
+   "beast",
+   "dark"
+  ],
+  "beats": [
+   "tiny",
+   "stealth"
+  ],
+  "weak": [
+   "ranged",
+   "holy"
+  ],
+  "strength": "A Zerg cerebrate who does not need to ask.",
+  "weakness": "Reports to a bigger cerebrate.",
+  "move": "Cerebrate Command"
+ },
+ {
+  "id": "zenyatta",
+  "qid": "Q116240882",
+  "fame": 2,
+  "name": "Zenyatta",
+  "from": "Overwatch",
+  "stats": [
+   6,
+   5,
+   4,
+   8,
+   9
+  ],
+  "tags": [
+   "robot",
+   "psychic",
+   "ranged"
+  ],
+  "beats": [
+   "tech",
+   "dark"
+  ],
+  "weak": [
+   "stealth",
+   "speedster"
+  ],
+  "strength": "An Omnic monk who throws orbs of discord.",
+  "weakness": "He is a monk with a paper shield.",
+  "move": "Orb of Destruction"
+ },
+ {
+  "id": "zerg",
+  "qid": "Q845913",
+  "fame": 16,
+  "name": "Zerg",
+  "from": "StarCraft",
+  "stats": [
+   7,
+   8,
+   5,
+   3,
+   6
+  ],
+  "tags": [
+   "beast",
+   "tiny",
+   "flying"
+  ],
+  "beats": [
+   "robot",
+   "tech",
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "ranged"
+  ],
+  "strength": "Rushes you before you finish building.",
+  "weakness": "Dies in clumps to a single area effect.",
+  "move": "Zerg Rush"
+ },
+ {
+  "id": "zoe_baker",
+  "qid": "Q67929117",
+  "fame": 1,
+  "name": "Zoe Baker",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   5,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "gun",
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "undead",
+   "beast"
+  ],
+  "strength": "Survives long enough to say a line.",
+  "weakness": "A very capable bystander.",
+  "move": "Panic Shot"
+ },
+ {
+  "id": "zombies_resident_evil",
+  "qid": "Q11315615",
+  "fame": 7,
+  "name": "Zombies",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   5,
+   6,
+   4,
+   5
+  ],
+  "tags": [
+   "undead",
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "gun"
+  ],
+  "strength": "They always show up in bulk.",
+  "weakness": "Aim for the head.",
+  "move": "Zombie Horde"
+ }
+]

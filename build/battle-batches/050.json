@@ -1,0 +1,688 @@
+[
+ {
+  "id": "leon_pokemon",
+  "qid": "Q77148322",
+  "fame": 2,
+  "name": "Leon",
+  "from": "Pokemon",
+  "stats": [
+   8,
+   7,
+   8,
+   8,
+   8
+  ],
+  "tags": [
+   "fire",
+   "flying",
+   "giant"
+  ],
+  "beats": [
+   "beast",
+   "brawler"
+  ],
+  "weak": [
+   "water",
+   "ice"
+  ],
+  "strength": "Undefeated champion with a cape and a Charizard.",
+  "weakness": "Gets lost on the way to his own fights.",
+  "move": "Gigantamax Charizard"
+ },
+ {
+  "id": "lillie",
+  "qid": "Q30895985",
+  "fame": 7,
+  "name": "Lillie",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Carries a bag with a legendary in it.",
+  "weakness": "Faints when a Pokemon gets close.",
+  "move": "Bag Toss"
+ },
+ {
+  "id": "malamar",
+  "qid": "Q16575150",
+  "fame": 5,
+  "name": "Malamar",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   4,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "psychic",
+   "dark"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "tech",
+   "giant"
+  ],
+  "strength": "Flips the whole world upside down.",
+  "weakness": "A squid wearing its own face.",
+  "move": "Topsy-Turvy"
+ },
+ {
+  "id": "mawile",
+  "qid": "Q2739365",
+  "fame": 11,
+  "name": "Mawile",
+  "from": "Pokemon",
+  "stats": [
+   7,
+   5,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "magic",
+   "blade"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "fire",
+   "tech"
+  ],
+  "strength": "The cute head is the decoy for the jaws.",
+  "weakness": "Never uses the real mouth first.",
+  "move": "Iron Jaw"
+ },
+ {
+  "id": "maxie",
+  "qid": "Q30900477",
+  "fame": 2,
+  "name": "Maxie",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "fire",
+   "tech"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "psychic",
+   "brawler"
+  ],
+  "strength": "Wants more land and a lot less sea.",
+  "weakness": "The shirt does not fit the plan.",
+  "move": "Magma Eruption"
+ },
+ {
+  "id": "meltan",
+  "qid": "Q56747534",
+  "fame": 7,
+  "name": "Meltan",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "tech",
+   "tiny"
+  ],
+  "beats": [
+   "robot",
+   "electric"
+  ],
+  "weak": [
+   "fire",
+   "magic"
+  ],
+  "strength": "Eats metal and melts it into mush.",
+  "weakness": "It is a small metal bolt.",
+  "move": "Magnet Meltdown"
+ },
+ {
+  "id": "meowth",
+  "qid": "Q877650",
+  "fame": 27,
+  "name": "Meowth",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   7,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "beast",
+   "tiny"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "The only one who talks and haggles.",
+  "weakness": "Fell for a Team Rocket.",
+  "move": "Pay Day"
+ },
+ {
+  "id": "mew",
+  "qid": "Q12342580",
+  "fame": 32,
+  "name": "Mew",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   8,
+   6,
+   8,
+   9
+  ],
+  "tags": [
+   "psychic",
+   "godlike",
+   "flying"
+  ],
+  "beats": [
+   "brawler",
+   "giant"
+  ],
+  "weak": [
+   "dark",
+   "stealth"
+  ],
+  "strength": "Knows every move and hides in cute.",
+  "weakness": "So rare nobody has seen it fight.",
+  "move": "Transform"
+ },
+ {
+  "id": "mimikyu",
+  "qid": "Q25918172",
+  "fame": 14,
+  "name": "Mimikyu",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "undead",
+   "stealth",
+   "tiny"
+  ],
+  "beats": [
+   "brawler",
+   "giant"
+  ],
+  "weak": [
+   "holy",
+   "tech"
+  ],
+  "strength": "A rag in a Pikachu hat. Real horror.",
+  "weakness": "Seen Pikachu, wants to be Pikachu.",
+  "move": "Play Rough"
+ },
+ {
+  "id": "missingno",
+  "qid": "Q1070682",
+  "fame": 30,
+  "name": "MissingNo.",
+  "from": "Pokemon",
+  "stats": [
+   7,
+   4,
+   4,
+   3,
+   9
+  ],
+  "tags": [
+   "tech",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "robot",
+   "tech"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Corrupts your save and 128 of your items.",
+  "weakness": "No one can say what it is.",
+  "move": "Glitch"
+ },
+ {
+  "id": "misty",
+  "qid": "Q1057356",
+  "fame": 31,
+  "name": "Misty",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   6,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "water",
+   "brawler"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Gym leader who will fight over a bike.",
+  "weakness": "Hates bugs, loves ducks.",
+  "move": "Starmie Surf"
+ },
+ {
+  "id": "mr_mime",
+  "qid": "Q2720054",
+  "fame": 15,
+  "name": "Mr. Mime",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "psychic",
+   "magic"
+  ],
+  "beats": [
+   "gun",
+   "ranged"
+  ],
+  "weak": [
+   "dark",
+   "brawler"
+  ],
+  "strength": "Can wall off any attack and look smug.",
+  "weakness": "The invisible wall is only invisible.",
+  "move": "Barrier"
+ },
+ {
+  "id": "nemona",
+  "qid": "Q116771700",
+  "fame": 3,
+  "name": "Nemona",
+  "from": "Pokemon",
+  "stats": [
+   7,
+   8,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "beast"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Wants to fight everyone, all of the time.",
+  "weakness": "Hype first, plan never.",
+  "move": "Strong Rush"
+ },
+ {
+  "id": "nessa",
+  "qid": "Q116707789",
+  "fame": 1,
+  "name": "Nessa",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "water"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "A model who hits with the sea.",
+  "weakness": "Poses for the cameras mid-fight.",
+  "move": "Drizzle Gambit"
+ },
+ {
+  "id": "ninetales",
+  "qid": "Q2295359",
+  "fame": 15,
+  "name": "Ninetales",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   8,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "fire",
+   "magic",
+   "beast"
+  ],
+  "beats": [
+   "ice",
+   "undead"
+  ],
+  "weak": [
+   "water",
+   "dark"
+  ],
+  "strength": "Nine tails and a thousand years of grudge.",
+  "weakness": "Lives for revenge.",
+  "move": "Will-O-Wisp"
+ },
+ {
+  "id": "pachirisu",
+  "qid": "Q6498629",
+  "fame": 13,
+  "name": "Pachirisu",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "electric",
+   "tiny"
+  ],
+  "beats": [
+   "flying",
+   "water"
+  ],
+  "weak": [
+   "beast"
+  ],
+  "strength": "Tiny cheek battery with big feelings.",
+  "weakness": "The cheeks are the only weapon.",
+  "move": "Nuzzle"
+ },
+ {
+  "id": "parasect",
+  "qid": "Q2632395",
+  "fame": 10,
+  "name": "Parasect",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "beast",
+   "blade"
+  ],
+  "beats": [
+   "water",
+   "dark"
+  ],
+  "weak": [
+   "fire",
+   "flying"
+  ],
+  "strength": "The mushroom drives the body.",
+  "weakness": "Has not made a decision in years.",
+  "move": "Spore"
+ },
+ {
+  "id": "pinsir",
+  "qid": "Q2485612",
+  "fame": 12,
+  "name": "Pinsir",
+  "from": "Pokemon",
+  "stats": [
+   8,
+   5,
+   6,
+   6,
+   3
+  ],
+  "tags": [
+   "beast",
+   "blade",
+   "giant"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "flying"
+  ],
+  "strength": "Tongs that crush trees.",
+  "weakness": "Burns like paper.",
+  "move": "Guillotine"
+ },
+ {
+  "id": "professor_aurea_juniper",
+  "qid": "Q3922598",
+  "fame": 2,
+  "name": "Professor Aurea Juniper",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Studies Pokemon so the Pokemon do not have to.",
+  "weakness": "Lab coat, no combat training.",
+  "move": "Research Report"
+ },
+ {
+  "id": "professor_birch",
+  "qid": "Q3922587",
+  "fame": 2,
+  "name": "Professor Birch",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "beast",
+   "brawler"
+  ],
+  "strength": "Was literally chased by a Zigzagoon.",
+  "weakness": "Gets mugged by a Poochyena.",
+  "move": "Field Study"
+ },
+ {
+  "id": "professor_elm",
+  "qid": "Q12174503",
+  "fame": 2,
+  "name": "Professor Elm",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Asks you to run an errand.",
+  "weakness": "Never leaves his lab.",
+  "move": "Egg Delivery"
+ },
+ {
+  "id": "professor_kukui",
+  "qid": "Q30895964",
+  "fame": 2,
+  "name": "Professor Kukui",
+  "from": "Pokemon",
+  "stats": [
+   7,
+   6,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "A professor who punches Pokemon for science.",
+  "weakness": "The mask hides everything, including the plan.",
+  "move": "Masked Royal"
+ },
+ {
+  "id": "professor_oak",
+  "qid": "Q957692",
+  "fame": 14,
+  "name": "Professor Oak",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Hands children a monster and no supervision.",
+  "weakness": "Remembers the wrong name for the rival.",
+  "move": "Starter Pokemon"
+ },
+ {
+  "id": "professor_rowan",
+  "qid": "Q3922596",
+  "fame": 3,
+  "name": "Professor Rowan",
+  "from": "Pokemon",
+  "stats": [
+   6,
+   5,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Strict teacher with an actual lecture.",
+  "weakness": "Trainers hear his dog bark.",
+  "move": "Evolution Lecture"
+ },
+ {
+  "id": "psyduck",
+  "qid": "Q2089060",
+  "fame": 24,
+  "name": "Psyduck",
+  "from": "Pokemon",
+  "stats": [
+   5,
+   5,
+   5,
+   4,
+   8
+  ],
+  "tags": [
+   "water",
+   "psychic"
+  ],
+  "beats": [
+   "fire",
+   "brawler"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Mind blast when the headache peaks.",
+  "weakness": "Has a constant headache.",
+  "move": "Confusion"
+ }
+]

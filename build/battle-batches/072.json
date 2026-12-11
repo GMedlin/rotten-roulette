@@ -1,0 +1,684 @@
+[
+ {
+  "id": "ben_bigger",
+  "qid": "Q136294378",
+  "fame": 2,
+  "name": "Ben Bigger",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   8,
+   3,
+   9,
+   5,
+   6
+  ],
+  "tags": [
+   "giant",
+   "brawler"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "A bear of a man who hugs through a wall.",
+  "weakness": "Cannot reach the top shelf of the snack bar.",
+  "move": "Bear Hug"
+ },
+ {
+  "id": "billy_kid",
+  "qid": "Q136276681",
+  "fame": 2,
+  "name": "Billy Kid",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   5,
+   8,
+   4,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "speedster"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Twin pistols and a cowboy sneer.",
+  "weakness": "Reload is his weakness.",
+  "move": "Double Shot"
+ },
+ {
+  "id": "burnice_white",
+  "qid": "Q136312355",
+  "fame": 3,
+  "name": "Burnice White",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   7,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "fire",
+   "tech"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Flamethrower and a very big grin.",
+  "weakness": "Burns her own supplies.",
+  "move": "Scorching Flame"
+ },
+ {
+  "id": "caesar_king",
+  "qid": "Q136326577",
+  "fame": 2,
+  "name": "Caesar King",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   5,
+   8,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "electric"
+  ],
+  "beats": [
+   "water"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "A shield and a sense of responsibility.",
+  "weakness": "Refuses to fight a smaller opponent.",
+  "move": "Shield Bash"
+ },
+ {
+  "id": "cissia",
+  "qid": "Q141514337",
+  "fame": 2,
+  "name": "Cissia",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   5,
+   6,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "ranged",
+   "ice"
+  ],
+  "beats": [
+   "fire"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Cool-headed with a very quiet aim.",
+  "weakness": "Shy until the shooting starts.",
+  "move": "Frost Arrow"
+ },
+ {
+  "id": "claret_flint",
+  "qid": "Q141636513",
+  "fame": 3,
+  "name": "Claret Flint",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "fire",
+   "gun"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "A pirate-themed arsonist with a theme.",
+  "weakness": "Doesn’t like the dock rules.",
+  "move": "Cannon Barrage"
+ },
+ {
+  "id": "corin_wickes",
+  "qid": "Q136260130",
+  "fame": 2,
+  "name": "Corin Wickes",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Maid with a mop and a murderous side.",
+  "weakness": "Gets distracted by dust.",
+  "move": "Mop Smash"
+ },
+ {
+  "id": "dialyn",
+  "qid": "Q136911998",
+  "fame": 2,
+  "name": "Dialyn",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "dark"
+  ],
+  "beats": [
+   "holy"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Heavy punches from a rather quiet fighter.",
+  "weakness": "Takes a long time to say anything.",
+  "move": "Rumble Punch"
+ },
+ {
+  "id": "dracaene_sunbringer",
+  "qid": "Q142090047",
+  "fame": 1,
+  "name": "Dracaene Sunbringer",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   5,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "holy",
+   "magic"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Last of a line that insists on a legacy.",
+  "weakness": "Insists on titles.",
+  "move": "Sunbringer Rite"
+ },
+ {
+  "id": "eldreda_sunbringer",
+  "qid": "Q142090031",
+  "fame": 1,
+  "name": "Eldreda Sunbringer",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   5,
+   5,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "holy",
+   "magic"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Matriarch of the family. Has opinions.",
+  "weakness": "Rules out every plan before hearing it.",
+  "move": "Sunlit Decree"
+ },
+ {
+  "id": "evelyn_chevalier",
+  "qid": "Q136463270",
+  "fame": 2,
+  "name": "Evelyn Chevalier",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   6,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "fire",
+   "blade"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "A whip, a vendetta, a very tidy coat.",
+  "weakness": "Mean to subordinates.",
+  "move": "Fire Whip"
+ },
+ {
+  "id": "grace_howard",
+  "qid": "Q136281798",
+  "fame": 2,
+  "name": "Grace Howard",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   5,
+   6,
+   6,
+   7
+  ],
+  "tags": [
+   "electric",
+   "tech",
+   "gun"
+  ],
+  "beats": [
+   "water"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Brings her own lightning and her own mech.",
+  "weakness": "Forgets to charge it.",
+  "move": "Thunder Cannon"
+ },
+ {
+  "id": "hoshimi_miyabi",
+  "qid": "Q136384124",
+  "fame": 6,
+  "name": "Hoshimi Miyabi",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   8,
+   8,
+   6,
+   9,
+   8
+  ],
+  "tags": [
+   "ice",
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "fire",
+   "robot"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Draws, slashes, and sheathes before you blink.",
+  "weakness": "Her cold approach costs her allies.",
+  "move": "Frost Iaido"
+ },
+ {
+  "id": "hugo_vlad",
+  "qid": "Q136484604",
+  "fame": 2,
+  "name": "Hugo Vlad",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   6,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "dark",
+   "brawler"
+  ],
+  "beats": [
+   "holy"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Vampire-themed with a sense of timing.",
+  "weakness": "Cannot pass a mirror.",
+  "move": "Crimson Kick"
+ },
+ {
+  "id": "jane_doe",
+  "qid": "Q136309476",
+  "fame": 4,
+  "name": "Jane Doe",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   8,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "stealth",
+   "blade"
+  ],
+  "beats": [
+   "holy"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Fights on all fours and eats fallen foes.",
+  "weakness": "Hungry, always hungry.",
+  "move": "Predator Pounce"
+ },
+ {
+  "id": "ju_fufu",
+  "qid": "Q136514400",
+  "fame": 2,
+  "name": "Ju Fufu",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   4,
+   7,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "A small tiger who fights like a large one.",
+  "weakness": "Needs a nap after every round.",
+  "move": "Tiger Claw"
+ },
+ {
+  "id": "koleda_belobog",
+  "qid": "Q136281841",
+  "fame": 2,
+  "name": "Koleda Belobog",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   8,
+   5,
+   8,
+   6,
+   6
+  ],
+  "tags": [
+   "fire",
+   "brawler"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Bear-sized furnace of a hero.",
+  "weakness": "Prone to stoking the fire too much.",
+  "move": "Blazing Anvil"
+ },
+ {
+  "id": "komano_manato",
+  "qid": "Q136556378",
+  "fame": 2,
+  "name": "Komano Manato",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   6,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Cool blade from the back row.",
+  "weakness": "Cannot choose a side.",
+  "move": "Silent Blade"
+ },
+ {
+  "id": "lindverne_sunbringer",
+  "qid": "Q142089998",
+  "fame": 1,
+  "name": "Lindverne Sunbringer",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   5,
+   6,
+   6,
+   6
+  ],
+  "tags": [
+   "holy",
+   "magic"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "A third Sunbringer, equally sure of himself.",
+  "weakness": "Just as stubborn as the others.",
+  "move": "Sunbringer Rite"
+ },
+ {
+  "id": "lucia_elowen",
+  "qid": "Q136556344",
+  "fame": 2,
+  "name": "Lucia Elowen",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   5,
+   6,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "magic",
+   "holy",
+   "ranged"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Sings the enemy to a halt.",
+  "weakness": "Gets stage fright in an actual fight.",
+  "move": "Hymn of Light"
+ },
+ {
+  "id": "luciana_de_montefio",
+  "qid": "Q136346373",
+  "fame": 2,
+  "name": "Luciana de Montefio",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "gun",
+   "ranged"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Pistols and perfect timing.",
+  "weakness": "Always late to a meal.",
+  "move": "Rapid Fire"
+ },
+ {
+  "id": "nekomiya_mana",
+  "qid": "Q136278183",
+  "fame": 2,
+  "name": "Nekomiya Mana",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   5,
+   8,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "beast",
+   "speedster"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A cat girl who knows the shortcuts.",
+  "weakness": "Claws are not always out.",
+  "move": "Pounce"
+ },
+ {
+  "id": "nicole_demara",
+  "qid": "Q136275619",
+  "fame": 2,
+  "name": "Nicole Demara",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   5,
+   5,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "tech",
+   "electric",
+   "gun"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Runs the whole show for a fee.",
+  "weakness": "Never fights for free.",
+  "move": "Bomb Mist"
+ },
+ {
+  "id": "norma_hollowell",
+  "qid": "Q141580094",
+  "fame": 2,
+  "name": "Norma Hollowell",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "tech",
+   "ranged"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Quiet specialist with a handy gadget.",
+  "weakness": "Overthinks every plan.",
+  "move": "Gadget Burst"
+ },
+ {
+  "id": "orphie_magnusson",
+  "qid": "Q136556314",
+  "fame": 2,
+  "name": "Orphie Magnusson",
+  "from": "Zenless Zone Zero",
+  "stats": [
+   7,
+   5,
+   7,
+   6,
+   7
+  ],
+  "tags": [
+   "fire",
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "ice"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "A flamethrower and a lot of ambition.",
+  "weakness": "Goes too far, burns the notes.",
+  "move": "Scorch Stream"
+ }
+]

@@ -1,0 +1,699 @@
+[
+ {
+  "id": "rains_fall",
+  "qid": "Q127645281",
+  "fame": 1,
+  "name": "Rains Fall",
+  "from": "Red Dead Redemption 2",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "tech",
+   "brawler"
+  ],
+  "strength": "Quiet, loyal, and watching the horizon.",
+  "weakness": "A calm voice in a loud camp.",
+  "move": "Quiet Rifle"
+ },
+ {
+  "id": "reverend_swanson",
+  "qid": "Q127657228",
+  "fame": 1,
+  "name": "Reverend Swanson",
+  "from": "Red Dead Redemption 2",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Drunk, grim, and surprisingly steady with a rifle.",
+  "weakness": "Prone to drink and prone to despair.",
+  "move": "Whiskey Sermon"
+ },
+ {
+  "id": "thomas_downes",
+  "qid": "Q127657762",
+  "fame": 1,
+  "name": "Thomas Downes",
+  "from": "Red Dead Redemption 2",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Farmer who will defend his land if pushed.",
+  "weakness": "Pushed too far, too late.",
+  "move": "Farmer's Stand"
+ },
+ {
+  "id": "nilin",
+  "qid": "Q17008412",
+  "fame": 3,
+  "name": "Nilin",
+  "from": "Remember Me",
+  "stats": [
+   7,
+   8,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "psychic",
+   "tech"
+  ],
+  "beats": [
+   "robot",
+   "gun"
+  ],
+  "weak": [
+   "psychic",
+   "giant"
+  ],
+  "strength": "Steals and rewrites memories mid-fight.",
+  "weakness": "Her own memories are the first thing to go.",
+  "move": "Memory Remix"
+ },
+ {
+  "id": "ada_wong",
+  "qid": "Q1145624",
+  "fame": 30,
+  "name": "Ada Wong",
+  "from": "Resident Evil",
+  "stats": [
+   5,
+   8,
+   5,
+   9,
+   7
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "tech",
+   "giant",
+   "robot"
+  ],
+  "weak": [
+   "brawler",
+   "beast"
+  ],
+  "strength": "Never leaves a trace, apart from the red dress.",
+  "weakness": "Her loyalty is always for hire.",
+  "move": "Grappling Hook"
+ },
+ {
+  "id": "albert_wesker",
+  "qid": "Q1146291",
+  "fame": 20,
+  "name": "Albert Wesker",
+  "from": "Resident Evil",
+  "stats": [
+   9,
+   10,
+   7,
+   8,
+   8
+  ],
+  "tags": [
+   "speedster",
+   "dark",
+   "brawler"
+  ],
+  "beats": [
+   "gun",
+   "brawler",
+   "ranged"
+  ],
+  "weak": [
+   "fire",
+   "holy"
+  ],
+  "strength": "Dodges bullets in sunglasses.",
+  "weakness": "Monologues like the world is a stage.",
+  "move": "Super Speed Punch"
+ },
+ {
+  "id": "alexander_ashford",
+  "qid": "Q5940257",
+  "fame": 2,
+  "name": "Alexander Ashford",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Scientist with a legacy and a very big mansion.",
+  "weakness": "Not a fighter, just an aristocrat.",
+  "move": "Aristocrat's Wrath"
+ },
+ {
+  "id": "barry_burton",
+  "qid": "Q2540796",
+  "fame": 8,
+  "name": "Barry Burton",
+  "from": "Resident Evil",
+  "stats": [
+   8,
+   4,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "gun",
+   "giant"
+  ],
+  "beats": [
+   "undead",
+   "beast"
+  ],
+  "weak": [
+   "psychic",
+   "speedster"
+  ],
+  "strength": "Carries a magnum and a dad joke in the same hand.",
+  "weakness": "Always says he is about to say something.",
+  "move": "Colt Python"
+ },
+ {
+  "id": "bitores_mendez",
+  "qid": "Q5643964",
+  "fame": 3,
+  "name": "Bitores Mendez",
+  "from": "Resident Evil",
+  "stats": [
+   8,
+   3,
+   8,
+   4,
+   6
+  ],
+  "tags": [
+   "giant",
+   "dark",
+   "brawler"
+  ],
+  "beats": [
+   "tiny",
+   "blade"
+  ],
+  "weak": [
+   "fire",
+   "ranged"
+  ],
+  "strength": "Village chief with a gigantic frame and a bad attitude.",
+  "weakness": "Too big to hide, too slow to catch.",
+  "move": "Giant Rampage"
+ },
+ {
+  "id": "brian_irons",
+  "qid": "Q8252010",
+  "fame": 1,
+  "name": "Brian Irons",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "undead"
+  ],
+  "strength": "A corrupt police chief with a fancy office.",
+  "weakness": "Spends more on taxidermy than on training.",
+  "move": "Chief's Handgun"
+ },
+ {
+  "id": "chris_redfield",
+  "qid": "Q587387",
+  "fame": 22,
+  "name": "Chris Redfield",
+  "from": "Resident Evil",
+  "stats": [
+   9,
+   6,
+   8,
+   8,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "gun"
+  ],
+  "beats": [
+   "giant",
+   "undead",
+   "beast"
+  ],
+  "weak": [
+   "psychic",
+   "dark"
+  ],
+  "strength": "Punches boulders and his career is still ongoing.",
+  "weakness": "Ignores his own team's advice.",
+  "move": "Boulder Punch"
+ },
+ {
+  "id": "claire_redfield",
+  "qid": "Q615565",
+  "fame": 22,
+  "name": "Claire Redfield",
+  "from": "Resident Evil",
+  "stats": [
+   5,
+   7,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "undead",
+   "beast"
+  ],
+  "weak": [
+   "giant",
+   "dark"
+  ],
+  "strength": "Looks for her brother and survives every outbreak.",
+  "weakness": "Always in the wrong place at the wrong time.",
+  "move": "Grenade Launcher"
+ },
+ {
+  "id": "forest_speyer",
+  "qid": "Q95946345",
+  "fame": 1,
+  "name": "Forest Speyer",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "undead",
+   "brawler"
+  ],
+  "strength": "A rookie with a good heart and a worse fate.",
+  "weakness": "Doesn't last long, to put it kindly.",
+  "move": "Rookie Shot"
+ },
+ {
+  "id": "helena_harper",
+  "qid": "Q2758129",
+  "fame": 5,
+  "name": "Helena Harper",
+  "from": "Resident Evil",
+  "stats": [
+   5,
+   7,
+   5,
+   7,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "Secret Service agent with real aim.",
+  "weakness": "Her loyalty is split.",
+  "move": "Cover Fire"
+ },
+ {
+  "id": "hunk",
+  "qid": "Q978517",
+  "fame": 2,
+  "name": "HUNK",
+  "from": "Resident Evil",
+  "stats": [
+   8,
+   8,
+   7,
+   9,
+   6
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "tech",
+   "gun",
+   "undead"
+  ],
+  "weak": [
+   "psychic",
+   "fire"
+  ],
+  "strength": "Mr. Death: the last man to come back from a mission.",
+  "weakness": "Never shows his face, even in a pinch.",
+  "move": "Mr. Death"
+ },
+ {
+  "id": "lisa_trevor",
+  "qid": "Q14414372",
+  "fame": 2,
+  "name": "Lisa Trevor",
+  "from": "Resident Evil",
+  "stats": [
+   7,
+   5,
+   8,
+   3,
+   7
+  ],
+  "tags": [
+   "undead",
+   "dark",
+   "giant"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "holy"
+  ],
+  "strength": "A tragic horror stitched together from pain.",
+  "weakness": "Barely coherent and very sad.",
+  "move": "Flesh Mask Rampage"
+ },
+ {
+  "id": "merchant_re4",
+  "qid": "Q118945330",
+  "fame": 2,
+  "name": "Merchant",
+  "from": "Resident Evil",
+  "stats": [
+   5,
+   5,
+   6,
+   6,
+   8
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "brawler",
+   "holy"
+  ],
+  "strength": "Sells weapons from a mysterious cloak.",
+  "weakness": "Always wants to buy something.",
+  "move": "Stranger's Deal"
+ },
+ {
+  "id": "parker_luciani",
+  "qid": "Q16587251",
+  "fame": 2,
+  "name": "Parker Luciani",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "stealth",
+   "brawler"
+  ],
+  "strength": "A veteran agent who knows his guns.",
+  "weakness": "Gets sold out by his own partner.",
+  "move": "Heavy Pistol"
+ },
+ {
+  "id": "rebecca_chambers",
+  "qid": "Q1340530",
+  "fame": 13,
+  "name": "Rebecca Chambers",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "gun",
+   "holy"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "beast",
+   "giant"
+  ],
+  "strength": "Medic of S.T.A.R.S. and the team's glue.",
+  "weakness": "Fresh out of academy and in way over her head.",
+  "move": "Herb Mix"
+ },
+ {
+  "id": "richard_aiken",
+  "qid": "Q6108600",
+  "fame": 1,
+  "name": "Richard Aiken",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "beast",
+   "giant"
+  ],
+  "strength": "Radio operator who gets a gun and a snake.",
+  "weakness": "Snake bite is the first trouble.",
+  "move": "Radio Check"
+ },
+ {
+  "id": "sherry_birkin",
+  "qid": "Q3267089",
+  "fame": 6,
+  "name": "Sherry Birkin",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "beast",
+   "brawler"
+  ],
+  "strength": "Small kid with a very big virus inside.",
+  "weakness": "Easily frightened and easily caught.",
+  "move": "Hide and Seek"
+ },
+ {
+  "id": "sheva_alomar",
+  "qid": "Q2985760",
+  "fame": 10,
+  "name": "Sheva Alomar",
+  "from": "Resident Evil",
+  "stats": [
+   6,
+   7,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "undead",
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "psychic",
+   "fire"
+  ],
+  "strength": "A sharpshooter who watches the partner's back.",
+  "weakness": "Her AI partner never aims right.",
+  "move": "Partner Fire"
+ },
+ {
+  "id": "william_birkin",
+  "qid": "Q3088727",
+  "fame": 7,
+  "name": "William Birkin",
+  "from": "Resident Evil",
+  "stats": [
+   9,
+   5,
+   9,
+   4,
+   8
+  ],
+  "tags": [
+   "giant",
+   "beast",
+   "dark"
+  ],
+  "beats": [
+   "gun",
+   "tiny",
+   "blade"
+  ],
+  "weak": [
+   "fire",
+   "electric"
+  ],
+  "strength": "Injects himself with G-virus and becomes one big mess.",
+  "weakness": "Chases only the next mutation.",
+  "move": "G-Virus Mutation"
+ },
+ {
+  "id": "annette_birkin",
+  "qid": "Q5672358",
+  "fame": 3,
+  "name": "Annette Birkin",
+  "from": "Resident Evil 2",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun",
+   "tech"
+  ],
+  "beats": [],
+  "weak": [
+   "beast",
+   "giant"
+  ],
+  "strength": "Scientist who's scared of her own husband's mutations.",
+  "weakness": "Her research is her downfall.",
+  "move": "Lab Pistol"
+ },
+ {
+  "id": "marvin_branagh",
+  "qid": "Q10327023",
+  "fame": 2,
+  "name": "Marvin Branagh",
+  "from": "Resident Evil 2",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [],
+  "weak": [
+   "undead",
+   "beast"
+  ],
+  "strength": "A veteran cop who has seen too much.",
+  "weakness": "Bleeds out in the police station.",
+  "move": "Police Handgun"
+ }
+]

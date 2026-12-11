@@ -1,0 +1,709 @@
+[
+ {
+  "id": "raine_sage",
+  "qid": "Q11701904",
+  "fame": 2,
+  "name": "Raine Sage",
+  "from": "Tales of Symphonia",
+  "stats": [
+   4,
+   4,
+   4,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "holy"
+  ],
+  "beats": [
+   "undead",
+   "dark"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Heals the party, then lectures it.",
+  "weakness": "Faints at the sight of ruins.",
+  "move": "Ray"
+ },
+ {
+  "id": "marta_lualdi",
+  "qid": "Q123528065",
+  "fame": 2,
+  "name": "Marta Lualdi",
+  "from": "Tales of Symphonia",
+  "stats": [
+   4,
+   6,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "ranged",
+   "magic"
+  ],
+  "beats": [
+   "flying"
+  ],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "Fires with total sincerity.",
+  "weakness": "Her heart outguns her aim.",
+  "move": "Maximum Dive"
+ },
+ {
+  "id": "yuri_lowell",
+  "qid": "Q17022667",
+  "fame": 1,
+  "name": "Yuri Lowell",
+  "from": "Tales of Vesperia",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "magic",
+   "gun"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Ex-knight who fights dirty and well.",
+  "weakness": "Cannot stop breaking laws for good reasons.",
+  "move": "Azure Edge"
+ },
+ {
+  "id": "demoman",
+  "qid": "Q56363367",
+  "fame": 2,
+  "name": "Demoman",
+  "from": "Team Fortress 2",
+  "stats": [
+   7,
+   4,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "ranged",
+   "fire",
+   "blade"
+  ],
+  "beats": [
+   "tech",
+   "robot",
+   "giant"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Sticky bombs and a Scottish temper.",
+  "weakness": "Blind in one eye, drunk in both.",
+  "move": "Eyelander"
+ },
+ {
+  "id": "engineer",
+  "qid": "Q56363390",
+  "fame": 2,
+  "name": "Engineer",
+  "from": "Team Fortress 2",
+  "stats": [
+   5,
+   4,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "tech",
+   "gun"
+  ],
+  "beats": [
+   "brawler",
+   "speedster"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "The turret does the fighting.",
+  "weakness": "Sentries do not watch their own backs.",
+  "move": "Sentry Gun"
+ },
+ {
+  "id": "medic",
+  "qid": "Q56363406",
+  "fame": 2,
+  "name": "Medic",
+  "from": "Team Fortress 2",
+  "stats": [
+   4,
+   5,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "tech",
+   "blade"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "speedster",
+   "stealth"
+  ],
+  "strength": "Ubercharge makes two people invincible.",
+  "weakness": "Heals everyone except his conscience.",
+  "move": "Ubercharge"
+ },
+ {
+  "id": "pyro",
+  "qid": "Q56363359",
+  "fame": 2,
+  "name": "Pyro",
+  "from": "Team Fortress 2",
+  "stats": [
+   6,
+   5,
+   5,
+   4,
+   7
+  ],
+  "tags": [
+   "fire"
+  ],
+  "beats": [
+   "ice",
+   "stealth",
+   "tiny"
+  ],
+  "weak": [
+   "water",
+   "ranged"
+  ],
+  "strength": "Sets everything on fire and hums happily.",
+  "weakness": "Mumbles. Nobody knows what he wants.",
+  "move": "Flamethrower"
+ },
+ {
+  "id": "scout",
+  "qid": "Q56363333",
+  "fame": 2,
+  "name": "Scout",
+  "from": "Team Fortress 2",
+  "stats": [
+   4,
+   9,
+   3,
+   6,
+   5
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [
+   "ranged",
+   "giant"
+  ],
+  "weak": [
+   "gun",
+   "blade"
+  ],
+  "strength": "Runs circles and tells you about it.",
+  "weakness": "Boston accent, paper-thin health.",
+  "move": "Bonk! Atomic Punch"
+ },
+ {
+  "id": "sniper",
+  "qid": "Q56363410",
+  "fame": 2,
+  "name": "Sniper",
+  "from": "Team Fortress 2",
+  "stats": [
+   8,
+   4,
+   3,
+   9,
+   6
+  ],
+  "tags": [
+   "gun",
+   "ranged",
+   "stealth"
+  ],
+  "beats": [
+   "giant",
+   "flying"
+  ],
+  "weak": [
+   "speedster",
+   "stealth"
+  ],
+  "strength": "One shot, one jar of tea.",
+  "weakness": "Mum still hates the job.",
+  "move": "Headshot"
+ },
+ {
+  "id": "soldier",
+  "qid": "Q56363347",
+  "fame": 2,
+  "name": "Soldier",
+  "from": "Team Fortress 2",
+  "stats": [
+   7,
+   4,
+   7,
+   5,
+   6
+  ],
+  "tags": [
+   "gun",
+   "ranged"
+  ],
+  "beats": [
+   "flying",
+   "tiny"
+  ],
+  "weak": [
+   "stealth",
+   "speedster"
+  ],
+  "strength": "Rocket launcher and unearned confidence.",
+  "weakness": "Never graduated, never will.",
+  "move": "Rocket Jump"
+ },
+ {
+  "id": "spy",
+  "qid": "Q56363422",
+  "fame": 2,
+  "name": "Spy",
+  "from": "Team Fortress 2",
+  "stats": [
+   5,
+   8,
+   3,
+   8,
+   7
+  ],
+  "tags": [
+   "stealth",
+   "blade",
+   "gun"
+  ],
+  "beats": [
+   "tech",
+   "ranged",
+   "gun"
+  ],
+  "weak": [
+   "fire",
+   "beast"
+  ],
+  "strength": "He is behind you. He always is.",
+  "weakness": "Pyro knows.",
+  "move": "Backstab"
+ },
+ {
+  "id": "armor_king",
+  "qid": "Q3287589",
+  "fame": 6,
+  "name": "Armor King",
+  "from": "Tekken",
+  "stats": [
+   8,
+   5,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "beast"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Jaguar-masked wrestler with a crushing hold.",
+  "weakness": "Mourns his mentor mid-match.",
+  "move": "Muscle Buster"
+ },
+ {
+  "id": "bruce_irvin",
+  "qid": "Q3296063",
+  "fame": 7,
+  "name": "Bruce Irvin",
+  "from": "Tekken",
+  "stats": [
+   7,
+   7,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "Muay Thai in a bomber jacket.",
+  "weakness": "Outshone by cooler friends.",
+  "move": "Kick Combo"
+ },
+ {
+  "id": "feng_wei",
+  "qid": "Q1141284",
+  "fame": 4,
+  "name": "Feng Wei",
+  "from": "Tekken",
+  "stats": [
+   7,
+   7,
+   6,
+   9,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "gun",
+   "ranged"
+  ],
+  "strength": "A dozen kung fu styles at once.",
+  "weakness": "Misses the one book he chased.",
+  "move": "Dragon Fist"
+ },
+ {
+  "id": "ganryu",
+  "qid": "Q10746706",
+  "fame": 3,
+  "name": "Ganryu",
+  "from": "Tekken",
+  "stats": [
+   9,
+   3,
+   8,
+   5,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "tiny",
+   "brawler"
+  ],
+  "weak": [
+   "speedster",
+   "ranged"
+  ],
+  "strength": "Sumo with a pompadour and a thunderclap.",
+  "weakness": "The hair slows him down.",
+  "move": "Thunder Clap"
+ },
+ {
+  "id": "jinpachi_mishima",
+  "qid": "Q2450668",
+  "fame": 8,
+  "name": "Jinpachi Mishima",
+  "from": "Tekken",
+  "stats": [
+   9,
+   6,
+   8,
+   8,
+   9
+  ],
+  "tags": [
+   "dark",
+   "brawler",
+   "godlike"
+  ],
+  "beats": [
+   "brawler",
+   "magic"
+  ],
+  "weak": [
+   "holy",
+   "tech"
+  ],
+  "strength": "Patriarch back from the dead and unhappy.",
+  "weakness": "Decades in chains killed his cardio.",
+  "move": "Demonic Blast"
+ },
+ {
+  "id": "jun_kazama",
+  "qid": "Q2720164",
+  "fame": 10,
+  "name": "Jun Kazama",
+  "from": "Tekken",
+  "stats": [
+   5,
+   7,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "holy"
+  ],
+  "beats": [
+   "dark",
+   "beast"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Gentle fighter who can still floor devils.",
+  "weakness": "Vanishes whenever the plot needs her.",
+  "move": "Divine Light"
+ },
+ {
+  "id": "king_tekken",
+  "qid": "Q2452963",
+  "fame": 10,
+  "name": "King",
+  "from": "Tekken",
+  "stats": [
+   8,
+   6,
+   7,
+   7,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "beast"
+  ],
+  "beats": [
+   "brawler",
+   "giant"
+  ],
+  "weak": [
+   "gun",
+   "ranged"
+  ],
+  "strength": "Wrestling holds that end careers.",
+  "weakness": "Falls apart over a lost friend.",
+  "move": "Giant Swing"
+ },
+ {
+  "id": "kunimitsu",
+  "qid": "Q3317983",
+  "fame": 5,
+  "name": "Kunimitsu",
+  "from": "Tekken",
+  "stats": [
+   6,
+   9,
+   4,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "ranged",
+   "gun"
+  ],
+  "weak": [
+   "fire",
+   "brawler"
+  ],
+  "strength": "Masked ninja with a taste for stolen relics.",
+  "weakness": "The mask is her whole personality.",
+  "move": "Shadow Blade"
+ },
+ {
+  "id": "lee_chaolan",
+  "qid": "Q2035958",
+  "fame": 12,
+  "name": "Lee Chaolan",
+  "from": "Tekken",
+  "stats": [
+   6,
+   8,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "tech",
+   "robot"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "Silver-haired playboy CEO who also kicks.",
+  "weakness": "Brother issues beat his bank balance.",
+  "move": "Drift Kick"
+ },
+ {
+  "id": "michelle_and_julia_chang",
+  "qid": "Q2260675",
+  "fame": 6,
+  "name": "Michelle and Julia Chang",
+  "from": "Tekken",
+  "stats": [
+   5,
+   8,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "gun"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Mother-daughter act with real grit.",
+  "weakness": "Family business, family drama.",
+  "move": "Tag Combo"
+ },
+ {
+  "id": "reina",
+  "qid": "Q123418008",
+  "fame": 2,
+  "name": "Reina",
+  "from": "Tekken",
+  "stats": [
+   7,
+   8,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "dark",
+   "electric"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Electric Wind God Fist, with extra devil.",
+  "weakness": "Mishima trauma, unlimited.",
+  "move": "Electric Wind God Fist"
+ },
+ {
+  "id": "sergei_dragunov",
+  "qid": "Q2529544",
+  "fame": 3,
+  "name": "Sergei Dragunov",
+  "from": "Tekken",
+  "stats": [
+   8,
+   7,
+   7,
+   9,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "stealth"
+  ],
+  "beats": [
+   "brawler",
+   "gun"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Elite soldier who fights with efficiency.",
+  "weakness": "A temper that outranks his training.",
+  "move": "Dragunov Elbow"
+ },
+ {
+  "id": "shaheen",
+  "qid": "Q20398025",
+  "fame": 3,
+  "name": "Shaheen",
+  "from": "Tekken",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Fights exactly like the manual says.",
+  "weakness": "You can read the manual too.",
+  "move": "Rapid Jab"
+ },
+ {
+  "id": "tetsujin",
+  "qid": "Q3985317",
+  "fame": 4,
+  "name": "Tetsujin",
+  "from": "Tekken",
+  "stats": [
+   8,
+   3,
+   9,
+   4,
+   5
+  ],
+  "tags": [
+   "robot",
+   "tech"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "electric",
+   "water"
+  ],
+  "strength": "Iron-clad machine built for smacking.",
+  "weakness": "Rusts if it rains.",
+  "move": "Iron Hammer"
+ }
+]

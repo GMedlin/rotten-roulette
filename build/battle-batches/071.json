@@ -1,0 +1,655 @@
+[
+{
+"id": "aiden_pearce",
+"qid": "Q106017782",
+"fame": 3,
+"name": "Aiden Pearce",
+"from": "Watch Dogs",
+"stats": [
+6,
+5,
+6,
+7,
+8
+],
+"tags": [
+"tech",
+"gun",
+"stealth"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"psychic"
+],
+"strength": "Hacks the whole city from a phone.",
+"weakness": "Needs a signal and a vendetta.",
+"move": "City Hack"
+},
+{
+"id": "marcus_holloway",
+"qid": "Q106018150",
+"fame": 3,
+"name": "Marcus Holloway",
+"from": "Watch Dogs",
+"stats": [
+5,
+7,
+5,
+7,
+8
+],
+"tags": [
+"tech",
+"gun",
+"stealth"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"giant"
+],
+"strength": "A hacker with a quadcopter and a smile.",
+"weakness": "Overconfident that a joke solves it.",
+"move": "RC Jumper"
+},
+{
+"id": "rika_furude",
+"qid": "Q3935793",
+"fame": 4,
+"name": "Rika Furude",
+"from": "Higurashi",
+"stats": [
+3,
+5,
+4,
+7,
+6
+],
+"tags": [
+"psychic",
+"holy"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"brawler"
+],
+"strength": "Has lived this exact summer a hundred times.",
+"weakness": "Cannot stop the ending she remembers.",
+"move": "Reset"
+},
+{
+"id": "christopher_blair",
+"qid": "Q5111956",
+"fame": 1,
+"name": "Christopher Blair",
+"from": "Wing Commander",
+"stats": [
+5,
+7,
+5,
+8,
+5
+],
+"tags": [
+"flying",
+"gun"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"giant"
+],
+"strength": "Space pilot who treats the cockpit as a second home.",
+"weakness": "Has to be told which way is up.",
+"move": "Dogfight"
+},
+{
+"id": "sirona_ryan",
+"qid": "Q116762518",
+"fame": 1,
+"name": "Sirona Ryan",
+"from": "Hogwarts Legacy",
+"stats": [
+4,
+5,
+4,
+6,
+6
+],
+"tags": [
+"magic",
+"tiny"
+],
+"beats": [
+"dark"
+],
+"weak": [
+"brawler"
+],
+"strength": "A competent witch who will not be rushed.",
+"weakness": "No one remembers her in the sequel.",
+"move": "Wand Flick"
+},
+{
+"id": "deathshead",
+"qid": "Q24763899",
+"fame": 2,
+"name": "Wilhelm \"Deathshead\" Strasse",
+"from": "Wolfenstein",
+"stats": [
+6,
+4,
+6,
+7,
+8
+],
+"tags": [
+"tech",
+"robot",
+"dark"
+],
+"beats": [
+"holy"
+],
+"weak": [
+"gun"
+],
+"strength": "Mad scientist whose experiments outlast the Reich.",
+"weakness": "Too fond of his own inventions.",
+"move": "Mech Surgery"
+},
+{
+"id": "frau_engel",
+"qid": "Q109237033",
+"fame": 2,
+"name": "Frau Engel",
+"from": "Wolfenstein",
+"stats": [
+7,
+6,
+7,
+7,
+7
+],
+"tags": [
+"gun",
+"brawler"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"ranged"
+],
+"strength": "Scarred villain with the sort of fury that sets a mood.",
+"weakness": "Her family trauma gives her away.",
+"move": "Sadist’s Rage"
+},
+{
+"id": "lin_lee",
+"qid": "Q28127242",
+"fame": 1,
+"name": "Lin Lee",
+"from": "Xenoblade Chronicles X",
+"stats": [
+3,
+5,
+4,
+6,
+6
+],
+"tags": [
+"tiny",
+"tech"
+],
+"beats": [],
+"weak": [
+"giant"
+],
+"strength": "The brain of BLADE with a perfect head for a crisis.",
+"weakness": "A genius who is loud about it.",
+"move": "Quick Wit"
+},
+{
+"id": "kos_mos",
+"qid": "Q2247980",
+"fame": 7,
+"name": "KOS-MOS",
+"from": "Xenosaga",
+"stats": [
+9,
+7,
+9,
+8,
+9
+],
+"tags": [
+"robot",
+"tech",
+"gun",
+"ranged"
+],
+"beats": [
+"beast",
+"undead"
+],
+"weak": [
+"electric"
+],
+"strength": "Anti-Gnosis weapons and a monotone threat.",
+"weakness": "Always one EMP away from standby.",
+"move": "X-Buster"
+},
+{
+"id": "shion_uzuki",
+"qid": "Q857098",
+"fame": 4,
+"name": "Shion Uzuki",
+"from": "Xenosaga",
+"stats": [
+4,
+6,
+4,
+7,
+6
+],
+"tags": [
+"tech",
+"gun"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"giant"
+],
+"strength": "Engineer who bought KOS-MOS and then built her a tutorial.",
+"weakness": "Overthinks the bad news.",
+"move": "Gun Burst"
+},
+{
+"id": "goro_majima",
+"qid": "Q17222235",
+"fame": 4,
+"name": "Goro Majima",
+"from": "Yakuza",
+"stats": [
+8,
+8,
+7,
+8,
+7
+],
+"tags": [
+"blade",
+"brawler",
+"speedster"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"gun"
+],
+"strength": "Mad Dog, a bat, and a sword in one outfit.",
+"weakness": "Cannot stop spiraling about one man.",
+"move": "Mad Dog Dance"
+},
+{
+"id": "haruka_sawamura",
+"qid": "Q17209671",
+"fame": 3,
+"name": "Haruka Sawamura",
+"from": "Yakuza",
+"stats": [
+4,
+6,
+5,
+5,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"gun"
+],
+"strength": "A kid who gets more done than most yakuza.",
+"weakness": "Takes a hostage position too often.",
+"move": "Kid Hug"
+},
+{
+"id": "shun_akiyama",
+"qid": "Q17191083",
+"fame": 2,
+"name": "Shun Akiyama",
+"from": "Yakuza",
+"stats": [
+6,
+6,
+5,
+8,
+6
+],
+"tags": [
+"gun",
+"brawler"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"ranged"
+],
+"strength": "Loan shark who gives you money and then a speech.",
+"weakness": "Cares too much for a debt collector.",
+"move": "Boxer Combo"
+},
+{
+"id": "ryuji_goda",
+"qid": "Q17218699",
+"fame": 2,
+"name": "Ryuji Goda",
+"from": "Yakuza",
+"stats": [
+9,
+5,
+8,
+6,
+7
+],
+"tags": [
+"brawler",
+"giant",
+"fire"
+],
+"beats": [
+"gun",
+"stealth"
+],
+"weak": [
+"ice"
+],
+"strength": "Dragon of Kansai with a dragon on his back.",
+"weakness": "Pride is the only thing he cannot knock out.",
+"move": "Dragon Fist"
+},
+{
+"id": "jibanyan",
+"qid": "Q24837041",
+"fame": 6,
+"name": "Jibanyan",
+"from": "Yo-kai Watch",
+"stats": [
+4,
+7,
+4,
+5,
+6
+],
+"tags": [
+"beast",
+"undead",
+"tiny"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"holy"
+],
+"strength": "A cat ghost who fights trucks as a hobby.",
+"weakness": "Very sensitive about the truck.",
+"move": "Paws of Fury"
+},
+{
+"id": "adol_christin",
+"qid": "Q115792110",
+"fame": 2,
+"name": "Adol Christin",
+"from": "Ys",
+"stats": [
+7,
+7,
+6,
+9,
+7
+],
+"tags": [
+"blade",
+"speedster"
+],
+"beats": [
+"beast",
+"giant"
+],
+"weak": [
+"ranged"
+],
+"strength": "Red-haired adventurer who has saved more worlds than he can count.",
+"weakness": "Cannot stay on one island.",
+"move": "Sword Skill"
+},
+{
+"id": "madotsuki",
+"qid": "Q135618039",
+"fame": 1,
+"name": "Madotsuki",
+"from": "Yume Nikki",
+"stats": [
+4,
+5,
+5,
+6,
+7
+],
+"tags": [
+"psychic",
+"tiny"
+],
+"beats": [],
+"weak": [
+"beast"
+],
+"strength": "Wakes up to nothing, and uses a knife only on dreams.",
+"weakness": "Never leaves her room.",
+"move": "Effect Collection"
+},
+{
+"id": "alexandrina_sebastiane",
+"qid": "Q136259894",
+"fame": 2,
+"name": "Alexandrina Sebastiane",
+"from": "Zenless Zone Zero",
+"stats": [
+6,
+6,
+5,
+8,
+7
+],
+"tags": [
+"gun",
+"ranged"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"brawler"
+],
+"strength": "Yacht-class elegance with a sniper’s patience.",
+"weakness": "Spends too long on poses.",
+"move": "Gilded Shot"
+},
+{
+"id": "alice_thymefield",
+"qid": "Q136515548",
+"fame": 2,
+"name": "Alice Thymefield",
+"from": "Zenless Zone Zero",
+"stats": [
+7,
+6,
+5,
+7,
+7
+],
+"tags": [
+"blade",
+"magic"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"ranged"
+],
+"strength": "Hunts Ethereals with a heavy sword.",
+"weakness": "Has a nap schedule.",
+"move": "Night Cat Slash"
+},
+{
+"id": "anby_demara",
+"qid": "Q136276618",
+"fame": 2,
+"name": "Anby Demara",
+"from": "Zenless Zone Zero",
+"stats": [
+6,
+9,
+4,
+8,
+6
+],
+"tags": [
+"electric",
+"blade",
+"speedster"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"giant"
+],
+"strength": "Katana in one hand, no questions in the other.",
+"weakness": "Few words, fewer options.",
+"move": "Lightning Slash"
+},
+{
+"id": "anton_ivanov",
+"qid": "Q136296874",
+"fame": 2,
+"name": "Anton Ivanov",
+"from": "Zenless Zone Zero",
+"stats": [
+6,
+4,
+6,
+6,
+5
+],
+"tags": [
+"electric",
+"tech",
+"brawler"
+],
+"beats": [
+"water"
+],
+"weak": [
+"stealth"
+],
+"strength": "Industrial-grade worker with industrial-grade shocks.",
+"weakness": "Union rules about overtime.",
+"move": "Shock Wrench"
+},
+{
+"id": "asaba_harumasa",
+"qid": "Q136378383",
+"fame": 2,
+"name": "Asaba Harumasa",
+"from": "Zenless Zone Zero",
+"stats": [
+7,
+7,
+4,
+9,
+7
+],
+"tags": [
+"ranged",
+"stealth",
+"gun"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler"
+],
+"strength": "Bow in hand, fox smile on face.",
+"weakness": "Betrays the team for fun.",
+"move": "Sniper Shot"
+},
+{
+"id": "banyue",
+"qid": "Q141678198",
+"fame": 2,
+"name": "Banyue",
+"from": "Zenless Zone Zero",
+"stats": [
+7,
+5,
+7,
+6,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"stealth"
+],
+"strength": "A fighting-spirit rookie with fists and stew.",
+"weakness": "Gets lost on the way to the fight.",
+"move": "Iron Fist"
+},
+{
+"id": "belle",
+"qid": "Q136270717",
+"fame": 1,
+"name": "Belle",
+"from": "Zenless Zone Zero",
+"stats": [
+4,
+6,
+5,
+7,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Runs the video store and the whole operation.",
+"weakness": "Not built for a fistfight.",
+"move": "Proxy Call"
+}
+]

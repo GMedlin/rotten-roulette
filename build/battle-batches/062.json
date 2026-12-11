@@ -1,0 +1,705 @@
+[
+ {
+  "id": "dhalsim",
+  "qid": "Q383759",
+  "fame": 16,
+  "name": "Dhalsim",
+  "from": "Street Fighter",
+  "stats": [
+   5,
+   4,
+   5,
+   9,
+   9
+  ],
+  "tags": [
+   "fire",
+   "psychic",
+   "ranged"
+  ],
+  "beats": [
+   "brawler",
+   "giant"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Stretches limbs and breathes fire from a distance.",
+  "weakness": "Fights for peace, loses focus up close.",
+  "move": "Yoga Fire"
+ },
+ {
+  "id": "e_honda",
+  "qid": "Q2300080",
+  "fame": 12,
+  "name": "E. Honda",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   5,
+   8,
+   6,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "blade",
+   "beast"
+  ],
+  "weak": [
+   "speedster",
+   "ranged"
+  ],
+  "strength": "Sumo hundred-hand slap.",
+  "weakness": "Won't be told to lose weight.",
+  "move": "Hundred Hand Slap"
+ },
+ {
+  "id": "guile",
+  "qid": "Q601244",
+  "fame": 15,
+  "name": "Guile",
+  "from": "Street Fighter",
+  "stats": [
+   7,
+   6,
+   7,
+   8,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "ranged"
+  ],
+  "beats": [
+   "flying",
+   "speedster"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Sonic Boom and a hairdo that defies gravity.",
+  "weakness": "Holds the position until you stand up.",
+  "move": "Flash Kick"
+ },
+ {
+  "id": "vega",
+  "qid": "Q1901282",
+  "fame": 18,
+  "name": "Vega",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   9,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "stealth",
+   "speedster"
+  ],
+  "beats": [
+   "brawler",
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Claw, mask, wall climbing, terrible vanity.",
+  "weakness": "Hates blood on his face.",
+  "move": "Rolling Crystal Flash"
+ },
+ {
+  "id": "alex",
+  "qid": "Q4388160",
+  "fame": 5,
+  "name": "Alex",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   6,
+   7,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "beast",
+   "giant"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Wrestling holds with a cowboy heart.",
+  "weakness": "Always looks for a rematch with Ken.",
+  "move": "Flash Chop"
+ },
+ {
+  "id": "dudley",
+  "qid": "Q3267101",
+  "fame": 4,
+  "name": "Dudley",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   7,
+   6,
+   8,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny",
+   "blade"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "A British gentleman with a boxer's jab.",
+  "weakness": "Fights with manners, and loses with them.",
+  "move": "Rose Bomb"
+ },
+ {
+  "id": "elena",
+  "qid": "Q4384968",
+  "fame": 3,
+  "name": "Elena",
+  "from": "Street Fighter",
+  "stats": [
+   5,
+   9,
+   4,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "giant",
+   "blade"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Capoeira kicks from a lioness of Kenya.",
+  "weakness": "Wins on rhythm, not on weight.",
+  "move": "Scratch Wheel"
+ },
+ {
+  "id": "gill",
+  "qid": "Q4385636",
+  "fame": 4,
+  "name": "Gill",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   6,
+   7,
+   7,
+   9
+  ],
+  "tags": [
+   "fire",
+   "ice",
+   "godlike"
+  ],
+  "beats": [
+   "undead",
+   "brawler"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Half fire, half ice, all ego.",
+  "weakness": "Believes his own prophecy.",
+  "move": "Resurrection"
+ },
+ {
+  "id": "ibuki",
+  "qid": "Q2048657",
+  "fame": 5,
+  "name": "Ibuki",
+  "from": "Street Fighter",
+  "stats": [
+   5,
+   9,
+   4,
+   8,
+   5
+  ],
+  "tags": [
+   "blade",
+   "stealth",
+   "speedster"
+  ],
+  "beats": [
+   "gun",
+   "giant"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A teen ninja with kunai and homework.",
+  "weakness": "Fails at being serious.",
+  "move": "Kunai Throw"
+ },
+ {
+  "id": "kolin",
+  "qid": "Q55522322",
+  "fame": 2,
+  "name": "Kolin",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "ice",
+   "psychic"
+  ],
+  "beats": [
+   "fire",
+   "brawler"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Cold as the Arctic and half as warm.",
+  "weakness": "Her focus on Gill is practically obsessive.",
+  "move": "Ice Spear"
+ },
+ {
+  "id": "necro",
+  "qid": "Q2728819",
+  "fame": 5,
+  "name": "Necro",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   7,
+   6,
+   6,
+   8
+  ],
+  "tags": [
+   "electric",
+   "brawler"
+  ],
+  "beats": [
+   "tech",
+   "robot"
+  ],
+  "weak": [
+   "water",
+   "blade"
+  ],
+  "strength": "Elastic limbs and a lightning charge.",
+  "weakness": "Those limbs were not built for combat.",
+  "move": "Electric Blast"
+ },
+ {
+  "id": "oro",
+  "qid": "Q5408919",
+  "fame": 3,
+  "name": "Oro",
+  "from": "Street Fighter",
+  "stats": [
+   7,
+   6,
+   8,
+   10,
+   8
+  ],
+  "tags": [
+   "magic",
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "beast"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Fights with one arm and a lot of experience.",
+  "weakness": "Plays with his food for centuries.",
+  "move": "Tengu Stone"
+ },
+ {
+  "id": "sean_matsuda",
+  "qid": "Q3274551",
+  "fame": 5,
+  "name": "Sean Matsuda",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   7,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "Ken's student, a ball-bouncing Brazilian.",
+  "weakness": "Learned from Ken, who is not great at teaching.",
+  "move": "Dragon Smash"
+ },
+ {
+  "id": "twelve",
+  "qid": "Q4387629",
+  "fame": 5,
+  "name": "Twelve",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   6,
+   6,
+   6,
+   8
+  ],
+  "tags": [
+   "psychic",
+   "stealth",
+   "tech"
+  ],
+  "beats": [
+   "brawler",
+   "gun"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Morphs into anything it just fought.",
+  "weakness": "Isn't actually Twelve, just a box of parts.",
+  "move": "Metamorphosis"
+ },
+ {
+  "id": "yang",
+  "qid": "Q4380738",
+  "fame": 5,
+  "name": "Yang",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   9,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "tiny",
+   "blade"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Kung fu twin who skips lunch for training.",
+  "weakness": "Rarely wins against his brother.",
+  "move": "Senkyutai"
+ },
+ {
+  "id": "yun",
+  "qid": "Q11705451",
+  "fame": 8,
+  "name": "Yun",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   9,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "tiny",
+   "blade"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Kung fu twin who wins fights and stores.",
+  "weakness": "Hot-headed, runs ahead of himself.",
+  "move": "Genei Jin"
+ },
+ {
+  "id": "urien",
+  "qid": "Q4925814",
+  "fame": 6,
+  "name": "Urien",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   6,
+   8,
+   7,
+   8
+  ],
+  "tags": [
+   "godlike",
+   "electric",
+   "brawler"
+  ],
+  "beats": [
+   "flying",
+   "brawler"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Aegis Reflector turns away anything thrown.",
+  "weakness": "Always second to his brother Gill.",
+  "move": "Aegis Reflector"
+ },
+ {
+  "id": "makoto",
+  "qid": "Q3182188",
+  "fame": 6,
+  "name": "Makoto",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   6,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "giant",
+   "tech"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Karate hits with the weight of a dojo.",
+  "weakness": "The headband is her best defense.",
+  "move": "Fukiage"
+ },
+ {
+  "id": "q",
+  "qid": "Q2080323",
+  "fame": 4,
+  "name": "Q",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   4,
+   10,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "giant",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "brawler"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Absorbs anything. Says nothing.",
+  "weakness": "No one knows what's under the coat.",
+  "move": "Dashing Head Attack"
+ },
+ {
+  "id": "remy",
+  "qid": "Q11702722",
+  "fame": 3,
+  "name": "Remy",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "ranged"
+  ],
+  "beats": [
+   "tiny",
+   "gun"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Sonic Boom from a brooding Frenchman.",
+  "weakness": "A bit too angsty to focus.",
+  "move": "Light of Virtue"
+ },
+ {
+  "id": "abel",
+  "qid": "Q3261720",
+  "fame": 3,
+  "name": "Abel",
+  "from": "Street Fighter",
+  "stats": [
+   7,
+   6,
+   7,
+   8,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "giant"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "MMA grappler with no memory, only moves.",
+  "weakness": "Can't remember his own name.",
+  "move": "Wheel Kick"
+ },
+ {
+  "id": "crimson_viper",
+  "qid": "Q4383562",
+  "fame": 5,
+  "name": "Crimson Viper",
+  "from": "Street Fighter",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "fire",
+   "tech",
+   "brawler"
+  ],
+  "beats": [
+   "robot",
+   "tiny"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Gadget gloves that burn what they hit.",
+  "weakness": "Spent her paycheck on the gadgets.",
+  "move": "Burning Kick"
+ },
+ {
+  "id": "el_fuerte",
+  "qid": "Q5821973",
+  "fame": 3,
+  "name": "El Fuerte",
+  "from": "Street Fighter",
+  "stats": [
+   5,
+   8,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "speedster"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Luchador who is also a chef.",
+  "weakness": "Often pauses mid-fight for a recipe.",
+  "move": "Fajita Buster"
+ },
+ {
+  "id": "rufus",
+  "qid": "Q2355125",
+  "fame": 4,
+  "name": "Rufus",
+  "from": "Street Fighter",
+  "stats": [
+   7,
+   7,
+   6,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "beast"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Overweight, overconfident, and very quick.",
+  "weakness": "Calls himself the best, can't prove it.",
+  "move": "Messiah Kick"
+ },
+ {
+  "id": "seth",
+  "qid": "Q2602235",
+  "fame": 5,
+  "name": "Seth",
+  "from": "Street Fighter",
+  "stats": [
+   8,
+   7,
+   8,
+   8,
+   9
+  ],
+  "tags": [
+   "tech",
+   "psychic",
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "magic"
+  ],
+  "weak": [
+   "tech"
+  ],
+  "strength": "Copies every move he's ever seen.",
+  "weakness": "A body that's never really his own.",
+  "move": "Tandem Engine"
+ }
+]

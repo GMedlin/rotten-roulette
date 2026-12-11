@@ -1,0 +1,650 @@
+[
+{
+"id": "sweet_tooth",
+"qid": "Q16238428",
+"fame": 2,
+"name": "Sweet Tooth",
+"from": "Twisted Metal",
+"stats": [
+8,
+5,
+7,
+5,
+7
+],
+"tags": [
+"fire",
+"brawler"
+],
+"beats": [
+"tech",
+"tiny"
+],
+"weak": [
+"water"
+],
+"strength": "A clown with a flaming head and an ice cream truck.",
+"weakness": "Anger management is a footnote.",
+"move": "Ice Cream Truck Inferno"
+},
+{
+"id": "lord_british",
+"qid": "Q2402460",
+"fame": 5,
+"name": "Lord British",
+"from": "Ultima",
+"stats": [
+5,
+4,
+6,
+6,
+7
+],
+"tags": [
+"magic",
+"godlike"
+],
+"beats": [
+"dark"
+],
+"weak": [
+"stealth"
+],
+"strength": "The king who sends heroes to do his fighting.",
+"weakness": "Sometimes gets killed by his own player.",
+"move": "Royal Decree"
+},
+{
+"id": "maya_fey",
+"qid": "Q5370036",
+"fame": 5,
+"name": "Maya Fey",
+"from": "Ace Attorney",
+"stats": [
+3,
+5,
+4,
+6,
+8
+],
+"tags": [
+"psychic",
+"holy"
+],
+"beats": [
+"dark"
+],
+"weak": [
+"brawler"
+],
+"strength": "Channels spirits when the court needs a ghost.",
+"weakness": "Burger-fueled and reckless.",
+"move": "Spirit Channeling"
+},
+{
+"id": "dantsu_flame",
+"qid": "Q138002817",
+"fame": 1,
+"name": "Dantsu Flame",
+"from": "Uma Musume Pretty Derby",
+"stats": [
+4,
+9,
+5,
+5,
+5
+],
+"tags": [
+"speedster"
+],
+"beats": [],
+"weak": [
+"stealth"
+],
+"strength": "Always out front, then gone.",
+"weakness": "Cannot hold a lead on the final straight.",
+"move": "Front Runner Dash"
+},
+{
+"id": "haru_urara",
+"qid": "Q106002270",
+"fame": 4,
+"name": "Haru Urara",
+"from": "Uma Musume Pretty Derby",
+"stats": [
+5,
+6,
+6,
+4,
+5
+],
+"tags": [
+"speedster",
+"tiny"
+],
+"beats": [],
+"weak": [
+"giant"
+],
+"strength": "Has never won, still shows up every race.",
+"weakness": "Has never won.",
+"move": "Never Give Up"
+},
+{
+"id": "jungle_pocket",
+"qid": "Q126888875",
+"fame": 1,
+"name": "Jungle Pocket",
+"from": "Uma Musume Pretty Derby",
+"stats": [
+4,
+8,
+5,
+5,
+5
+],
+"tags": [
+"speedster"
+],
+"beats": [],
+"weak": [
+"stealth"
+],
+"strength": "Wins races by running first and thinking later.",
+"weakness": "Burns out when pace-pushed.",
+"move": "Jungle Sprint"
+},
+{
+"id": "matikanetannhauser",
+"qid": "Q106001671",
+"fame": 1,
+"name": "Matikanetannhauser",
+"from": "Uma Musume Pretty Derby",
+"stats": [
+4,
+8,
+5,
+5,
+5
+],
+"tags": [
+"speedster"
+],
+"beats": [],
+"weak": [
+"giant"
+],
+"strength": "The name alone is tough to fight.",
+"weakness": "Her name takes longer than her race.",
+"move": "Wagner Dash"
+},
+{
+"id": "tokai_teio",
+"qid": "Q105998106",
+"fame": 2,
+"name": "Tokai Teio",
+"from": "Uma Musume Pretty Derby",
+"stats": [
+5,
+9,
+5,
+6,
+7
+],
+"tags": [
+"speedster"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"stealth"
+],
+"strength": "The Emperor, undefeated in spirit and in leaping.",
+"weakness": "Injuries keep her out of the big one.",
+"move": "Emperor Leap"
+},
+{
+"id": "chloe_frazer",
+"qid": "Q431166",
+"fame": 7,
+"name": "Chloe Frazer",
+"from": "Uncharted",
+"stats": [
+5,
+7,
+5,
+8,
+6
+],
+"tags": [
+"gun",
+"stealth"
+],
+"beats": [
+"tech",
+"beast"
+],
+"weak": [
+"brawler"
+],
+"strength": "Wisecracking thief who is better with a gun than Nate.",
+"weakness": "Trusts the wrong people for money.",
+"move": "Smoke and Dagger"
+},
+{
+"id": "victor_sullivan",
+"qid": "Q847222",
+"fame": 4,
+"name": "Victor Sullivan",
+"from": "Uncharted",
+"stats": [
+6,
+3,
+7,
+7,
+5
+],
+"tags": [
+"gun",
+"brawler"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"ranged"
+],
+"strength": "Cigar, mustache and a lifetime of bad ideas.",
+"weakness": "His knees are older than the treasure.",
+"move": "Sully’s Pistol Whip"
+},
+{
+"id": "elena_fisher",
+"qid": "Q730496",
+"fame": 8,
+"name": "Elena Fisher",
+"from": "Uncharted",
+"stats": [
+5,
+6,
+5,
+7,
+5
+],
+"tags": [
+"gun",
+"ranged"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"brawler"
+],
+"strength": "Reporter with a camera and a pistol, and better aim than either.",
+"weakness": "Perpetually mid-interview when things explode.",
+"move": "Handheld Camera Shot"
+},
+{
+"id": "nadine_ross",
+"qid": "Q48894160",
+"fame": 2,
+"name": "Nadine Ross",
+"from": "Uncharted",
+"stats": [
+8,
+7,
+7,
+8,
+6
+],
+"tags": [
+"brawler",
+"gun"
+],
+"beats": [
+"tiny",
+"tech"
+],
+"weak": [
+"ranged"
+],
+"strength": "Mercenary boss who punches through walls.",
+"weakness": "Her pride loses her the final fight every time.",
+"move": "Mercenary Haymaker"
+},
+{
+"id": "samuel_drake",
+"qid": "Q48836608",
+"fame": 3,
+"name": "Samuel Drake",
+"from": "Uncharted",
+"stats": [
+6,
+6,
+6,
+7,
+5
+],
+"tags": [
+"gun",
+"stealth"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"ranged"
+],
+"strength": "Nate’s older brother, back from the dead and talking too much.",
+"weakness": "Cannot stay out of trouble.",
+"move": "Prison Break"
+},
+{
+"id": "chara",
+"qid": "Q116252417",
+"fame": 3,
+"name": "Chara",
+"from": "Undertale",
+"stats": [
+8,
+6,
+5,
+7,
+9
+],
+"tags": [
+"dark",
+"blade"
+],
+"beats": [
+"holy",
+"tiny"
+],
+"weak": [
+"godlike"
+],
+"strength": "Erases the world and asks if you are proud.",
+"weakness": "Needs a partner to be anything.",
+"move": "Knife Slash"
+},
+{
+"id": "flowey",
+"qid": "Q55611818",
+"fame": 10,
+"name": "Flowey",
+"from": "Undertale",
+"stats": [
+6,
+5,
+4,
+8,
+9
+],
+"tags": [
+"dark",
+"magic",
+"psychic"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"fire",
+"brawler"
+],
+"strength": "Friendliness pellets, with a free soul reset.",
+"weakness": "Not a real friend.",
+"move": "Friendliness Pellets"
+},
+{
+"id": "frisk",
+"qid": "Q116252369",
+"fame": 2,
+"name": "Frisk",
+"from": "Undertale",
+"stats": [
+3,
+6,
+4,
+7,
+8
+],
+"tags": [
+"holy",
+"tiny"
+],
+"beats": [
+"dark"
+],
+"weak": [
+"giant"
+],
+"strength": "A child who just wants to be friends.",
+"weakness": "Cannot actually fight.",
+"move": "Mercy"
+},
+{
+"id": "muffet",
+"qid": "Q116258898",
+"fame": 2,
+"name": "Muffet",
+"from": "Undertale",
+"stats": [
+4,
+6,
+4,
+6,
+6
+],
+"tags": [
+"dark",
+"beast"
+],
+"beats": [
+"tiny",
+"tech"
+],
+"weak": [
+"fire"
+],
+"strength": "A spider with a bakery and a lot of cousins.",
+"weakness": "Only wants your money.",
+"move": "Spider Bake Sale"
+},
+{
+"id": "papyrus",
+"qid": "Q116240825",
+"fame": 7,
+"name": "Papyrus",
+"from": "Undertale",
+"stats": [
+5,
+5,
+5,
+5,
+6
+],
+"tags": [
+"undead",
+"brawler"
+],
+"beats": [
+"stealth"
+],
+"weak": [
+"dark",
+"holy"
+],
+"strength": "The Great Papyrus never skips a puzzle.",
+"weakness": "Too nice to finish the fight.",
+"move": "Blue Attack"
+},
+{
+"id": "w_d_gaster",
+"qid": "Q116254229",
+"fame": 4,
+"name": "W. D. Gaster",
+"from": "Undertale",
+"stats": [
+8,
+5,
+6,
+9,
+10
+],
+"tags": [
+"dark",
+"godlike",
+"psychic"
+],
+"beats": [],
+"weak": [
+"holy"
+],
+"strength": "Does not exist, so it does not matter.",
+"weakness": "A voice in the static, not a body.",
+"move": "Gaster Blaster"
+},
+{
+"id": "q_bee",
+"qid": "Q17212723",
+"fame": 3,
+"name": "Q-Bee",
+"from": "Darkstalkers",
+"stats": [
+6,
+8,
+3,
+6,
+7
+],
+"tags": [
+"flying",
+"beast",
+"dark"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"brawler"
+],
+"strength": "Swarm of killer bees with a queen attitude.",
+"weakness": "Fragile once the bees run out.",
+"move": "Bee Swarm"
+},
+{
+"id": "jeanette_voerman",
+"qid": "Q130537386",
+"fame": 1,
+"name": "Jeanette Voerman",
+"from": "Vampire: The Masquerade",
+"stats": [
+5,
+6,
+4,
+6,
+6
+],
+"tags": [
+"dark",
+"undead"
+],
+"beats": [
+"holy"
+],
+"weak": [
+"gun"
+],
+"strength": "Unstable and charming, as vampires go.",
+"weakness": "Her split personality is a split second behind.",
+"move": "Madness Frenzy"
+},
+{
+"id": "therese_voerman",
+"qid": "Q130550978",
+"fame": 1,
+"name": "Therese Voerman",
+"from": "Vampire: The Masquerade",
+"stats": [
+4,
+5,
+4,
+7,
+6
+],
+"tags": [
+"dark",
+"psychic",
+"undead"
+],
+"beats": [
+"psychic"
+],
+"weak": [
+"gun"
+],
+"strength": "Plays the room like a bartender and a manipulator.",
+"weakness": "Lets her emotions steer the conversation.",
+"move": "Dominate"
+},
+{
+"id": "christof_romuald",
+"qid": "Q135550296",
+"fame": 1,
+"name": "Christof Romuald",
+"from": "Vampire: The Masquerade",
+"stats": [
+7,
+6,
+6,
+7,
+6
+],
+"tags": [
+"dark",
+"undead",
+"blade"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"holy"
+],
+"strength": "A Brujah with a sword and a sense of duty.",
+"weakness": "Takes loyalty too seriously.",
+"move": "Blood Sword"
+},
+{
+"id": "viewtiful_joe",
+"qid": "Q7928834",
+"fame": 1,
+"name": "Viewtiful Joe",
+"from": "Viewtiful Joe",
+"stats": [
+7,
+9,
+6,
+8,
+8
+],
+"tags": [
+"speedster",
+"brawler",
+"tech"
+],
+"beats": [
+"robot",
+"giant"
+],
+"weak": [
+"stealth"
+],
+"strength": "Slows time and punches the world into place.",
+"weakness": "VFX power drains if he gets hit.",
+"move": "Slow and Mach Speed"
+}
+]

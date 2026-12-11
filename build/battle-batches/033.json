@@ -1,0 +1,668 @@
+[
+{
+"id": "alleria_windrunner",
+"qid": "Q91243889",
+"fame": 3,
+"name": "Alleria Windrunner",
+"from": "Warcraft",
+"stats": [
+6,
+8,
+5,
+9,
+7
+],
+"tags": [
+"ranged",
+"magic"
+],
+"beats": [
+"flying",
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "Never misses, and the Void is only a hobby.",
+"weakness": "Family reunions are a combat penalty.",
+"move": "Multi-Shot"
+},
+{
+"id": "anduin_wrynn",
+"qid": "Q84607917",
+"fame": 3,
+"name": "Anduin Wrynn",
+"from": "Warcraft",
+"stats": [
+6,
+5,
+6,
+7,
+8
+],
+"tags": [
+"holy",
+"blade",
+"magic"
+],
+"beats": [
+"undead",
+"dark"
+],
+"weak": [
+"stealth"
+],
+"strength": "King, priest and sword-wielder, all before breakfast.",
+"weakness": "Keeps getting possessed by the plot.",
+"move": "Light's Judgment"
+},
+{
+"id": "chogall",
+"qid": "Q819369",
+"fame": 1,
+"name": "Cho'gall",
+"from": "Warcraft",
+"stats": [
+7,
+3,
+8,
+5,
+8
+],
+"tags": [
+"dark",
+"magic",
+"giant"
+],
+"beats": [
+"holy"
+],
+"weak": [
+"speedster",
+"ranged"
+],
+"strength": "Two heads, one opinion: doom.",
+"weakness": "Argues with himself mid-spell.",
+"move": "Twisting Nether"
+},
+{
+"id": "garona_halforcen",
+"qid": "Q819449",
+"fame": 3,
+"name": "Garona Halforcen",
+"from": "Warcraft",
+"stats": [
+6,
+8,
+5,
+8,
+6
+],
+"tags": [
+"stealth",
+"blade"
+],
+"beats": [
+"magic",
+"ranged"
+],
+"weak": [
+"brawler",
+"holy"
+],
+"strength": "Assassin who has already finished the job.",
+"weakness": "Cannot decide whose side she is on.",
+"move": "Shadow Strike"
+},
+{
+"id": "garrosh_hellscream",
+"qid": "Q2566378",
+"fame": 5,
+"name": "Garrosh Hellscream",
+"from": "Warcraft",
+"stats": [
+9,
+5,
+8,
+6,
+6
+],
+"tags": [
+"brawler",
+"blade",
+"giant"
+],
+"beats": [
+"blade",
+"stealth"
+],
+"weak": [
+"magic",
+"ranged"
+],
+"strength": "Axe first, diplomacy never.",
+"weakness": "Has been put on trial. Repeatedly.",
+"move": "Heroic Leap"
+},
+{
+"id": "guldan",
+"qid": "Q819519",
+"fame": 5,
+"name": "Gul'dan",
+"from": "Warcraft",
+"stats": [
+7,
+4,
+5,
+7,
+9
+],
+"tags": [
+"dark",
+"magic",
+"fire"
+],
+"beats": [
+"holy",
+"undead"
+],
+"weak": [
+"stealth",
+"speedster"
+],
+"strength": "Trades everyone's life force for power.",
+"weakness": "Lasting consequences, mostly his own.",
+"move": "Fel Fire"
+},
+{
+"id": "madison_paige",
+"qid": "Q17006037",
+"fame": 3,
+"name": "Madison Paige",
+"from": "Heavy Rain",
+"stats": [
+4,
+6,
+5,
+7,
+5
+],
+"tags": [
+"stealth"
+],
+"beats": [],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "Insomniac with a very good sense for trouble.",
+"weakness": "Struggles to finish a fight, and a shower.",
+"move": "Quick-Time Event"
+},
+{
+"id": "alexstrasza",
+"qid": "Q91252936",
+"fame": 3,
+"name": "Alexstrasza",
+"from": "Warcraft",
+"stats": [
+7,
+7,
+7,
+6,
+9
+],
+"tags": [
+"fire",
+"flying",
+"giant",
+"godlike"
+],
+"beats": [
+"ice",
+"beast"
+],
+"weak": [
+"magic",
+"ranged"
+],
+"strength": "Queen of the Dragons and everything they breathe.",
+"weakness": "Gets captured an awful lot for a dragon queen.",
+"move": "Life-Binder's Breath"
+},
+{
+"id": "ana",
+"qid": "Q56818571",
+"fame": 4,
+"name": "Ana",
+"from": "Overwatch",
+"stats": [
+4,
+5,
+4,
+10,
+6
+],
+"tags": [
+"ranged",
+"gun"
+],
+"beats": [
+"giant",
+"flying"
+],
+"weak": [
+"stealth",
+"speedster"
+],
+"strength": "Sniper who heals you and shoots you in the same hour.",
+"weakness": "Retirement was supposed to be easier.",
+"move": "Biotic Grenade"
+},
+{
+"id": "dva",
+"qid": "Q25204472",
+"fame": 12,
+"name": "D.Va",
+"from": "Overwatch",
+"stats": [
+6,
+8,
+6,
+8,
+6
+],
+"tags": [
+"robot",
+"tech",
+"flying"
+],
+"beats": [
+"gun",
+"ranged"
+],
+"weak": [
+"electric",
+"psychic"
+],
+"strength": "Pro gamer in a mech, with a self-destruct button.",
+"weakness": "The mech is the only thing she can be killed through.",
+"move": "Self-Destruct"
+},
+{
+"id": "genji",
+"qid": "Q60740335",
+"fame": 6,
+"name": "Genji",
+"from": "Overwatch",
+"stats": [
+7,
+9,
+5,
+8,
+8
+],
+"tags": [
+"blade",
+"robot",
+"speedster"
+],
+"beats": [
+"ranged",
+"gun"
+],
+"weak": [
+"electric"
+],
+"strength": "Deflects bullets, then returns them.",
+"weakness": "Cyborg ninjas dislike water and rust.",
+"move": "Dragonblade"
+},
+{
+"id": "hanzo",
+"qid": "Q28434578",
+"fame": 8,
+"name": "Hanzo",
+"from": "Overwatch",
+"stats": [
+7,
+6,
+5,
+9,
+8
+],
+"tags": [
+"ranged",
+"blade",
+"beast"
+],
+"beats": [
+"stealth",
+"flying"
+],
+"weak": [
+"brawler"
+],
+"strength": "Arrow sees through walls and a dragon gets involved.",
+"weakness": "Brother issues. Never solved.",
+"move": "Dragonstrike"
+},
+{
+"id": "jim_raynor",
+"qid": "Q2622279",
+"fame": 13,
+"name": "Jim Raynor",
+"from": "StarCraft",
+"stats": [
+6,
+5,
+6,
+7,
+5
+],
+"tags": [
+"gun",
+"tech"
+],
+"beats": [
+"beast",
+"stealth"
+],
+"weak": [
+"psychic",
+"dark"
+],
+"strength": "Outlaw marine with a lot of heart and a bad bar tab.",
+"weakness": "Every Zerg in the sector has a grudge.",
+"move": "Gauss Rifle"
+},
+{
+"id": "junkrat",
+"qid": "Q56709667",
+"fame": 2,
+"name": "Junkrat",
+"from": "Overwatch",
+"stats": [
+7,
+6,
+3,
+5,
+8
+],
+"tags": [
+"tech",
+"fire",
+"gun"
+],
+"beats": [
+"tiny",
+"giant"
+],
+"weak": [
+"ranged"
+],
+"strength": "Blows things up and himself, often by accident.",
+"weakness": "Last in the squad to remember a plan.",
+"move": "RIP-Tire"
+},
+{
+"id": "lucio",
+"qid": "Q90042778",
+"fame": 3,
+"name": "Lúcio",
+"from": "Overwatch",
+"stats": [
+3,
+8,
+4,
+6,
+7
+],
+"tags": [
+"electric",
+"speedster",
+"tech"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"gun"
+],
+"strength": "Wall-rides in at speed while the bass drops.",
+"weakness": "The playlist is stronger than the DJ.",
+"move": "Sound Barrier"
+},
+{
+"id": "medivh",
+"qid": "Q819868",
+"fame": 8,
+"name": "Medivh",
+"from": "Warcraft",
+"stats": [
+6,
+5,
+5,
+7,
+10
+],
+"tags": [
+"magic",
+"dark",
+"godlike"
+],
+"beats": [
+"tech",
+"blade"
+],
+"weak": [
+"psychic"
+],
+"strength": "Guardian of Tirisfal, opens portals for fun.",
+"weakness": "A demon in a robe; always has been.",
+"move": "Portal Opening"
+},
+{
+"id": "nova",
+"qid": "Q24817330",
+"fame": 3,
+"name": "Nova",
+"from": "StarCraft",
+"stats": [
+6,
+7,
+5,
+9,
+7
+],
+"tags": [
+"psychic",
+"stealth",
+"gun",
+"ranged"
+],
+"beats": [
+"tech",
+"ranged"
+],
+"weak": [
+"psychic"
+],
+"strength": "Ghost assassin, you only hear the click.",
+"weakness": "Her mind is not entirely her own.",
+"move": "Snipe"
+},
+{
+"id": "tyrande_whisperwind",
+"qid": "Q820696",
+"fame": 7,
+"name": "Tyrande Whisperwind",
+"from": "Warcraft",
+"stats": [
+6,
+6,
+6,
+8,
+8
+],
+"tags": [
+"holy",
+"ranged",
+"magic",
+"beast"
+],
+"beats": [
+"undead",
+"dark"
+],
+"weak": [
+"stealth"
+],
+"strength": "High priestess of the moon, owl cavalry included.",
+"weakness": "Mourns for a while after every defeat.",
+"move": "Starfall"
+},
+{
+"id": "zarya",
+"qid": "Q72922180",
+"fame": 2,
+"name": "Zarya",
+"from": "Overwatch",
+"stats": [
+9,
+3,
+9,
+7,
+6
+],
+"tags": [
+"brawler",
+"gun",
+"giant"
+],
+"beats": [
+"blade",
+"brawler"
+],
+"weak": [
+"stealth",
+"flying"
+],
+"strength": "Lifts heavy things, then fires a particle cannon.",
+"weakness": "Bad to be around when she is angry.",
+"move": "Graviton Surge"
+},
+{
+"id": "zeratul",
+"qid": "Q611963",
+"fame": 9,
+"name": "Zeratul",
+"from": "StarCraft",
+"stats": [
+8,
+7,
+6,
+8,
+8
+],
+"tags": [
+"blade",
+"stealth",
+"psychic"
+],
+"beats": [
+"tech",
+"gun"
+],
+"weak": [
+"psychic"
+],
+"strength": "Dark Templar who chose the harder path.",
+"weakness": "Dies a lot, always for the greater good.",
+"move": "Void Prison"
+},
+{
+"id": "aunn_komano",
+"qid": "Q118255378",
+"fame": 3,
+"name": "Aunn Komano",
+"from": "Touhou",
+"stats": [
+4,
+6,
+5,
+5,
+5
+],
+"tags": [
+"beast",
+"tiny"
+],
+"beats": [
+"dark"
+],
+"weak": [
+"giant"
+],
+"strength": "Guardian dog, loyal to the point of staring.",
+"weakness": "A statue first, a fighter second.",
+"move": "Komainu Stomp"
+},
+{
+"id": "doremy_sweet",
+"qid": "Q119440307",
+"fame": 2,
+"name": "Doremy Sweet",
+"from": "Touhou",
+"stats": [
+3,
+5,
+5,
+7,
+8
+],
+"tags": [
+"psychic",
+"magic",
+"beast"
+],
+"beats": [
+"dark"
+],
+"weak": [
+"brawler"
+],
+"strength": "Eats nightmares so you don't have to.",
+"weakness": "Sleeps on the job. Literally.",
+"move": "Dream Eater"
+},
+{
+"id": "kaguya_houraisan",
+"qid": "Q117772375",
+"fame": 3,
+"name": "Kaguya Houraisan",
+"from": "Touhou",
+"stats": [
+5,
+6,
+6,
+8,
+9
+],
+"tags": [
+"magic",
+"godlike",
+"ranged"
+],
+"beats": [
+"tech",
+"fire"
+],
+"weak": [
+"brawler"
+],
+"strength": "Immortal princess with a very patient shut-in lifestyle.",
+"weakness": "Hates leaving the house.",
+"move": "Five Impossible Requests"
+}
+]

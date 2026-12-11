@@ -57,7 +57,8 @@ EXISTING_QIDS = {
     "zelda": "Q1067046", "ganondorf": "Q545044", "magikarp": "Q12357580", "sonic": "Q191626",
     "knuckles": "Q904189", "tails": "Q194135", "doom_slayer": "Q730684", "raiden_mgs": "Q2007514",
     "raiden_mk": "Q1245404", "noctis": "Q24204127", "ezio": "Q994344", "arthas": "Q819198",
-    "illidan": "Q819544", "sylvanas": "Q820011",
+    "illidan": "Q819544", "sylvanas": "Q820011", "shadow": "Q1136987", "ratchet": "Q2721772",
+    "banjo": "Q7880555", "duck_hunt_dog": "Q56350537",
 }
 WIKI_API = "https://en.wikipedia.org/w/api.php"
 YEARS_CAT = "Category:Video game characters by year of introduction"

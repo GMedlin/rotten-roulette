@@ -1,0 +1,690 @@
+[
+ {
+  "id": "eurydice",
+  "qid": "Q136717446",
+  "fame": 1,
+  "name": "Eurydice",
+  "stats": [
+   3,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "giant",
+   "beast"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Sings and the dead listen.",
+  "weakness": "Keeps getting kidnapped by the underworld.",
+  "move": "Underworld Song",
+  "from": "Hades"
+ },
+ {
+  "id": "eve_stellar_blade",
+  "qid": "Q125366783",
+  "fame": 4,
+  "name": "Eve",
+  "stats": [
+   8,
+   8,
+   6,
+   9,
+   7
+  ],
+  "tags": [
+   "blade",
+   "gun",
+   "speedster"
+  ],
+  "beats": [
+   "brawler",
+   "stealth",
+   "flying"
+  ],
+  "weak": [
+   "giant",
+   "robot"
+  ],
+  "strength": "Parry, dodge, slash, repeat.",
+  "weakness": "Brought a blade to a beta-gauge fight.",
+  "move": "Beta Burst",
+  "from": "Stellar Blade"
+ },
+ {
+  "id": "evie",
+  "qid": "Q140076671",
+  "fame": 1,
+  "name": "Evie",
+  "stats": [
+   5,
+   7,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [
+   "brawler",
+   "beast"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Fights smart with whatever is lying around.",
+  "weakness": "A spin-off character with a lot to prove.",
+  "move": "Blood Rain Strike",
+  "from": "Stellar Blade"
+ },
+ {
+  "id": "faith_connors",
+  "qid": "Q18354693",
+  "fame": 2,
+  "name": "Faith Connors",
+  "stats": [
+   5,
+   9,
+   4,
+   8,
+   5
+  ],
+  "tags": [
+   "speedster",
+   "brawler"
+  ],
+  "beats": [
+   "giant",
+   "ranged",
+   "blade"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Never touches the ground twice.",
+  "weakness": "Bullets are faster than parkour.",
+  "move": "Runner Vault",
+  "from": "Mirror's Edge"
+ },
+ {
+  "id": "felyne",
+  "qid": "Q11282487",
+  "fame": 2,
+  "name": "Felyne",
+  "stats": [
+   4,
+   8,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny",
+   "beast"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Cooks, carries and drops bombs for you.",
+  "weakness": "Knee-high and holding a boomerang.",
+  "move": "Boomerang Throw",
+  "from": "Monster Hunter"
+ },
+ {
+  "id": "fenix",
+  "qid": "Q11682010",
+  "fame": 3,
+  "name": "Fenix",
+  "stats": [
+   8,
+   6,
+   7,
+   8,
+   7
+  ],
+  "tags": [
+   "tech",
+   "blade",
+   "ranged"
+  ],
+  "beats": [
+   "brawler",
+   "beast",
+   "stealth"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Dragoon, Zealot, and a grudge.",
+  "weakness": "Dies heroically, repeatedly.",
+  "move": "Dragoon Barrage",
+  "from": "StarCraft"
+ },
+ {
+  "id": "flint",
+  "qid": "Q5862600",
+  "fame": 2,
+  "name": "Flint",
+  "stats": [
+   6,
+   4,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "gun",
+   "ranged",
+   "blade"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "A dad who will not stop walking toward you.",
+  "weakness": "Stops to grieve at the worst moments.",
+  "move": "Dad Punch",
+  "from": "Mother 3"
+ },
+ {
+  "id": "flood",
+  "qid": "Q3363652",
+  "fame": 7,
+  "name": "Flood",
+  "stats": [
+   6,
+   5,
+   6,
+   3,
+   6
+  ],
+  "tags": [
+   "undead",
+   "beast"
+  ],
+  "beats": [
+   "psychic",
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "tech"
+  ],
+  "strength": "Infects the whole base, then your armor.",
+  "weakness": "Needs a host; the host needs a flamethrower.",
+  "move": "Infection Form",
+  "from": "Halo"
+ },
+ {
+  "id": "frank_west",
+  "qid": "Q16237500",
+  "fame": 1,
+  "name": "Frank West",
+  "stats": [
+   6,
+   6,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "gun",
+   "ranged",
+   "blade"
+  ],
+  "weak": [
+   "undead"
+  ],
+  "strength": "Wins a fight with a photo op and a lawnmower.",
+  "weakness": "Mostly here for the photos.",
+  "move": "Camera Combo",
+  "from": "Dead Rising"
+ },
+ {
+  "id": "fuel",
+  "qid": "Q5870074",
+  "fame": 1,
+  "name": "Fuel",
+  "stats": [
+   4,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Small, determined, and fiercely loyal.",
+  "weakness": "Very small.",
+  "move": "Little Dash",
+  "from": "Mother 3"
+ },
+ {
+  "id": "futaba_sakura",
+  "qid": "Q65515926",
+  "fame": 4,
+  "name": "Futaba Sakura",
+  "stats": [
+   3,
+   6,
+   4,
+   8,
+   7
+  ],
+  "tags": [
+   "psychic",
+   "tech"
+  ],
+  "beats": [
+   "giant",
+   "blade",
+   "beast"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Navigates from the back with a laptop.",
+  "weakness": "Prefers to fight from a bedroom.",
+  "move": "Persona Navigation",
+  "from": "Persona 5"
+ },
+ {
+  "id": "genis_sage",
+  "qid": "Q11682066",
+  "fame": 2,
+  "name": "Genis Sage",
+  "stats": [
+   6,
+   6,
+   4,
+   6,
+   7
+  ],
+  "tags": [
+   "magic"
+  ],
+  "beats": [
+   "giant",
+   "beast"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "A kid who out-casts the adults.",
+  "weakness": "Needs a long wind-up.",
+  "move": "Indignation",
+  "from": "Tales of Symphonia"
+ },
+ {
+  "id": "gerard_dugalle",
+  "qid": "Q8963878",
+  "fame": 3,
+  "name": "Gerard DuGalle",
+  "stats": [
+   5,
+   3,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "ranged",
+   "tech"
+  ],
+  "beats": [
+   "giant",
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "An admiral with a whole fleet behind him.",
+  "weakness": "The fleet was behind him; the Overmind was inside.",
+  "move": "Yamato Cannon",
+  "from": "StarCraft"
+ },
+ {
+  "id": "giygas",
+  "qid": "Q9302554",
+  "fame": 9,
+  "name": "Giygas",
+  "stats": [
+   8,
+   5,
+   9,
+   6,
+   10
+  ],
+  "tags": [
+   "psychic",
+   "dark",
+   "godlike"
+  ],
+  "beats": [
+   "brawler",
+   "giant",
+   "blade"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Cosmic evil that makes players stop playing.",
+  "weakness": "Defeated by prayer.",
+  "move": "Cosmic Horror",
+  "from": "EarthBound"
+ },
+ {
+  "id": "grace_ashcroft",
+  "qid": "Q138356081",
+  "fame": 5,
+  "name": "Grace Ashcroft",
+  "stats": [
+   4,
+   6,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "flying",
+   "brawler"
+  ],
+  "weak": [
+   "undead",
+   "beast"
+  ],
+  "strength": "Survives on nerve and a half-empty magazine.",
+  "weakness": "Panics, reasonably.",
+  "move": "Handgun Shot",
+  "from": "Resident Evil"
+ },
+ {
+  "id": "grace_nakimura",
+  "qid": "Q3113006",
+  "fame": 2,
+  "name": "Grace Nakimura",
+  "stats": [
+   3,
+   6,
+   5,
+   8,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Researches the monster before meeting it.",
+  "weakness": "Fights are done with a notepad.",
+  "move": "Research Notes",
+  "from": "Gabriel Knight"
+ },
+ {
+  "id": "grand_mother_silk",
+  "qid": "Q136713996",
+  "fame": 1,
+  "name": "Grand Mother Silk",
+  "stats": [
+   7,
+   6,
+   7,
+   7,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "flying"
+  ],
+  "beats": [
+   "giant",
+   "beast",
+   "psychic"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "The thread that holds a kingdom together.",
+  "weakness": "Needs a very large needle.",
+  "move": "Silk Weave",
+  "from": "Hollow Knight"
+ },
+ {
+  "id": "grant_danasty",
+  "qid": "Q126946436",
+  "fame": 1,
+  "name": "Grant Danasty",
+  "stats": [
+   6,
+   9,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth",
+   "speedster"
+  ],
+  "beats": [
+   "brawler",
+   "ranged",
+   "psychic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Walks on the ceiling with knives.",
+  "weakness": "Gets cursed by the family business.",
+  "move": "Wall-Climb Slash",
+  "from": "Castlevania"
+ },
+ {
+  "id": "gravemind",
+  "qid": "Q3107878",
+  "fame": 5,
+  "name": "Gravemind",
+  "stats": [
+   7,
+   2,
+   10,
+   5,
+   8
+  ],
+  "tags": [
+   "psychic",
+   "giant",
+   "beast"
+  ],
+  "beats": [
+   "brawler",
+   "blade",
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "tech"
+  ],
+  "strength": "Talks to you while it eats the ship.",
+  "weakness": "Cannot move out of its own cavern.",
+  "move": "Tentacle Smash",
+  "from": "Halo"
+ },
+ {
+  "id": "harue_shigima",
+  "qid": "Q125895257",
+  "fame": 1,
+  "name": "Harue Shigima",
+  "stats": [
+   3,
+   6,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "psychic"
+  ],
+  "beats": [
+   "giant",
+   "blade"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Sees what the dead are doing.",
+  "weakness": "Holds a notebook, not a weapon.",
+  "move": "Seven Mysteries",
+  "from": "Paranormasight"
+ },
+ {
+  "id": "hazard",
+  "qid": "Q131449476",
+  "fame": 2,
+  "name": "Hazard",
+  "stats": [
+   8,
+   4,
+   9,
+   6,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "giant",
+   "ice"
+  ],
+  "beats": [
+   "gun",
+   "blade",
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "ranged"
+  ],
+  "strength": "A walking wall of spikes and frost.",
+  "weakness": "Everyone is already too far away.",
+  "move": "Spike Wall",
+  "from": "Overwatch"
+ },
+ {
+  "id": "herobrine",
+  "qid": "Q14920256",
+  "fame": 21,
+  "name": "Herobrine",
+  "stats": [
+   7,
+   6,
+   6,
+   6,
+   10
+  ],
+  "tags": [
+   "dark",
+   "stealth",
+   "godlike"
+  ],
+  "beats": [
+   "psychic",
+   "ranged",
+   "gun"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Does not exist, and still got your base.",
+  "weakness": "Never confirmed to exist.",
+  "move": "Lightning Strike",
+  "from": "Minecraft"
+ },
+ {
+  "id": "hildibrand_manderville",
+  "qid": "Q125688959",
+  "fame": 1,
+  "name": "Hildibrand Manderville",
+  "stats": [
+   3,
+   6,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "stealth"
+  ],
+  "beats": [
+   "ranged",
+   "psychic",
+   "gun"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A self-styled gentleman detective.",
+  "weakness": "Solves nothing and loses his hat.",
+  "move": "Gentlemanly Gambit",
+  "from": "Final Fantasy XIV"
+ },
+ {
+  "id": "hinako_shimizu",
+  "qid": "Q137288980",
+  "fame": 2,
+  "name": "Hinako Shimizu",
+  "stats": [
+   6,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "gun",
+   "ranged",
+   "blade"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Fights fog monsters with her bare fists.",
+  "weakness": "Fog is not a fair fight.",
+  "move": "Karate Combo",
+  "from": "Silent Hill"
+ }
+]

@@ -1,0 +1,615 @@
+[
+{
+"id": "haruna_sairenji",
+"qid": "Q3783568",
+"fame": 6,
+"name": "Haruna Sairenji",
+"from": "To Love Ru",
+"stats": [
+5,
+6,
+5,
+5,
+6
+],
+"tags": [
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler"
+],
+"strength": "Sweet enough to disarm anyone who is not a plot device.",
+"weakness": "Cannot say a sentence without blushing.",
+"move": "Confession"
+},
+{
+"id": "thatcher",
+"qid": "Q105564046",
+"fame": 1,
+"name": "Thatcher",
+"from": "Rainbow Six Siege",
+"stats": [
+5,
+4,
+6,
+8,
+7
+],
+"tags": [
+"tech",
+"gun"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"stealth"
+],
+"strength": "His EMP grenade turns every gadget into a paperweight.",
+"weakness": "Relies on teammates to finish the job.",
+"move": "EMP Grenade"
+},
+{
+"id": "alice_margatroid",
+"qid": "Q18237323",
+"fame": 3,
+"name": "Alice Margatroid",
+"from": "Touhou",
+"stats": [
+6,
+5,
+4,
+8,
+8
+],
+"tags": [
+"magic",
+"ranged"
+],
+"beats": [
+"beast",
+"giant"
+],
+"weak": [
+"holy"
+],
+"strength": "Fights with a small army of puppets.",
+"weakness": "Prefers reading to fighting.",
+"move": "Doll Corps"
+},
+{
+"id": "reisen_udongein_inaba",
+"qid": "Q131657016",
+"fame": 5,
+"name": "Reisen Udongein Inaba",
+"from": "Touhou",
+"stats": [
+5,
+7,
+4,
+8,
+7
+],
+"tags": [
+"psychic",
+"ranged",
+"gun"
+],
+"beats": [
+"psychic"
+],
+"weak": [
+"stealth"
+],
+"strength": "Madness-inducing red eyes and a rabbit-ear antenna.",
+"weakness": "Panics easily under pressure.",
+"move": "Lunatic Gun"
+},
+{
+"id": "komeiji_koishi",
+"qid": "Q109594219",
+"fame": 2,
+"name": "Komeiji Koishi",
+"from": "Touhou",
+"stats": [
+5,
+6,
+4,
+7,
+9
+],
+"tags": [
+"psychic",
+"stealth"
+],
+"beats": [
+"psychic",
+"brawler"
+],
+"weak": [
+"holy"
+],
+"strength": "You cannot dodge what you do not notice.",
+"weakness": "Does not know what she will do next either.",
+"move": "Subconscious Strike"
+},
+{
+"id": "rin_kaenbyou",
+"qid": "Q121435525",
+"fame": 2,
+"name": "Rin Kaenbyou",
+"from": "Touhou",
+"stats": [
+6,
+8,
+4,
+6,
+7
+],
+"tags": [
+"fire",
+"undead",
+"beast"
+],
+"beats": [
+"ice"
+],
+"weak": [
+"water"
+],
+"strength": "A cat who pushes carts of corpses and fireballs alike.",
+"weakness": "Easily distracted by anything shiny.",
+"move": "Cat Walk Hellfire"
+},
+{
+"id": "eirin_yagokoro",
+"qid": "Q131703839",
+"fame": 4,
+"name": "Eirin Yagokoro",
+"from": "Touhou",
+"stats": [
+6,
+6,
+7,
+9,
+8
+],
+"tags": [
+"magic",
+"ranged"
+],
+"beats": [
+"psychic",
+"tech"
+],
+"weak": [
+"stealth"
+],
+"strength": "A pharmacist-genius who has outlived most of her patients.",
+"weakness": "Her cures cost a fortune.",
+"move": "Divine Radiance"
+},
+{
+"id": "kanako_yasaka",
+"qid": "Q131607986",
+"fame": 4,
+"name": "Kanako Yasaka",
+"from": "Touhou",
+"stats": [
+8,
+6,
+8,
+7,
+9
+],
+"tags": [
+"godlike",
+"magic"
+],
+"beats": [
+"beast",
+"giant",
+"undead"
+],
+"weak": [
+"electric"
+],
+"strength": "A literal god with a literal pillar.",
+"weakness": "Needs believers to stay in power.",
+"move": "Onbashira"
+},
+{
+"id": "momiji_inubashiri",
+"qid": "Q141034676",
+"fame": 2,
+"name": "Momiji Inubashiri",
+"from": "Touhou",
+"stats": [
+6,
+6,
+6,
+7,
+4
+],
+"tags": [
+"blade",
+"beast"
+],
+"beats": [
+"stealth"
+],
+"weak": [
+"ranged"
+],
+"strength": "Wolf tengu with a huge sword and keen eyes.",
+"weakness": "Her post is guard duty and she takes it too seriously.",
+"move": "Wolf Tengu Slash"
+},
+{
+"id": "nitori_kawashiro",
+"qid": "Q10337050",
+"fame": 3,
+"name": "Nitori Kawashiro",
+"from": "Touhou",
+"stats": [
+4,
+5,
+5,
+6,
+7
+],
+"tags": [
+"tech",
+"water",
+"tiny"
+],
+"beats": [
+"fire"
+],
+"weak": [
+"electric"
+],
+"strength": "A kappa with a gadget for every problem.",
+"weakness": "Gadgets are mostly untested.",
+"move": "Optical Camouflage"
+},
+{
+"id": "sanae_kochiya",
+"qid": "Q97378672",
+"fame": 5,
+"name": "Sanae Kochiya",
+"from": "Touhou",
+"stats": [
+6,
+6,
+5,
+7,
+8
+],
+"tags": [
+"magic",
+"holy"
+],
+"beats": [
+"undead",
+"dark"
+],
+"weak": [
+"tech"
+],
+"strength": "A shrine maiden who actually works miracles.",
+"weakness": "Her wonders are sometimes accidental.",
+"move": "Miracle Fruit"
+},
+{
+"id": "toyosatomimi_no_miko",
+"qid": "Q65095648",
+"fame": 3,
+"name": "Toyosatomimi no Miko",
+"from": "Touhou",
+"stats": [
+7,
+7,
+7,
+8,
+9
+],
+"tags": [
+"holy",
+"magic",
+"psychic"
+],
+"beats": [
+"psychic",
+"dark"
+],
+"weak": [
+"stealth"
+],
+"strength": "Can hear ten people at once and answers all of them.",
+"weakness": "Wants every single vote.",
+"move": "Ten Desires"
+},
+{
+"id": "ran_yakumo",
+"qid": "Q121435510",
+"fame": 3,
+"name": "Ran Yakumo",
+"from": "Touhou",
+"stats": [
+7,
+8,
+6,
+8,
+8
+],
+"tags": [
+"magic",
+"beast",
+"speedster"
+],
+"beats": [
+"tech",
+"brawler"
+],
+"weak": [
+"holy"
+],
+"strength": "A nine-tailed fox who does her master’s paperwork.",
+"weakness": "Always working for someone else.",
+"move": "Fox-Tail Barrage"
+},
+{
+"id": "patchouli_knowledge",
+"qid": "Q41560892",
+"fame": 3,
+"name": "Patchouli Knowledge",
+"from": "Touhou",
+"stats": [
+7,
+2,
+3,
+8,
+9
+],
+"tags": [
+"magic",
+"fire",
+"water"
+],
+"beats": [
+"undead",
+"giant"
+],
+"weak": [
+"brawler",
+"speedster"
+],
+"strength": "Casts all five elements from a library chair.",
+"weakness": "Asthma. Cannot finish an incantation.",
+"move": "Royal Flare"
+},
+{
+"id": "angela_trials_of_mana",
+"qid": "Q110938299",
+"fame": 2,
+"name": "Angela",
+"from": "Trials of Mana",
+"stats": [
+5,
+5,
+4,
+6,
+9
+],
+"tags": [
+"magic"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"brawler"
+],
+"strength": "A magician princess with all the spells.",
+"weakness": "Hates being told she is doing it wrong.",
+"move": "Rainbow Lightning"
+},
+{
+"id": "charlotte",
+"qid": "Q110938451",
+"fame": 2,
+"name": "Charlotte",
+"from": "Trials of Mana",
+"stats": [
+4,
+5,
+5,
+6,
+9
+],
+"tags": [
+"holy",
+"magic"
+],
+"beats": [
+"undead",
+"dark"
+],
+"weak": [
+"brawler"
+],
+"strength": "Cleric-in-training with a half-elf’s smile.",
+"weakness": "Cannot say no to a fight.",
+"move": "Holy Light"
+},
+{
+"id": "riesz",
+"qid": "Q110938353",
+"fame": 2,
+"name": "Riesz",
+"from": "Trials of Mana",
+"stats": [
+7,
+7,
+5,
+8,
+6
+],
+"tags": [
+"flying",
+"blade"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"ranged"
+],
+"strength": "Amazon princess with a spear and a soft side.",
+"weakness": "Falls for anyone who is kind to her.",
+"move": "Spear Dive"
+},
+{
+"id": "akiha_tohno",
+"qid": "Q5687168",
+"fame": 2,
+"name": "Akiha Tohno",
+"from": "Tsukihime",
+"stats": [
+7,
+7,
+5,
+7,
+8
+],
+"tags": [
+"dark",
+"fire"
+],
+"beats": [
+"brawler",
+"beast"
+],
+"weak": [
+"holy"
+],
+"strength": "Steals heat from whatever she touches.",
+"weakness": "Hates losing and hates showing it.",
+"move": "Plunder"
+},
+{
+"id": "ciel",
+"qid": "Q8346129",
+"fame": 1,
+"name": "Ciel",
+"from": "Tsukihime",
+"stats": [
+8,
+7,
+7,
+9,
+8
+],
+"tags": [
+"holy",
+"blade",
+"undead"
+],
+"beats": [
+"undead",
+"dark"
+],
+"weak": [
+"stealth"
+],
+"strength": "Seventh Holy Scripture, the Church’s favorite exorcist.",
+"weakness": "Heavy-handed with the curry.",
+"move": "Black Keys"
+},
+{
+"id": "kohaku",
+"qid": "Q2860686",
+"fame": 1,
+"name": "Kohaku",
+"from": "Tsukihime",
+"stats": [
+4,
+6,
+5,
+7,
+5
+],
+"tags": [
+"tiny"
+],
+"beats": [
+"stealth"
+],
+"weak": [
+"brawler"
+],
+"strength": "Cheerful maid with a very long memory.",
+"weakness": "Her smile hides a lot.",
+"move": "Broom Sweep"
+},
+{
+"id": "michael_roa_valdamjong",
+"qid": "Q6833882",
+"fame": 1,
+"name": "Michael Roa Valdamjong",
+"from": "Tsukihime",
+"stats": [
+9,
+5,
+10,
+6,
+9
+],
+"tags": [
+"dark",
+"magic",
+"undead"
+],
+"beats": [
+"brawler",
+"blade"
+],
+"weak": [
+"holy"
+],
+"strength": "A walking pit of nothingness and a magnificent coat.",
+"weakness": "Anything it eats it needs to find again.",
+"move": "Void Maw"
+},
+{
+"id": "shiki_tohno",
+"qid": "Q5407189",
+"fame": 1,
+"name": "Shiki Tohno",
+"from": "Tsukihime",
+"stats": [
+5,
+7,
+4,
+10,
+8
+],
+"tags": [
+"blade",
+"stealth"
+],
+"beats": [
+"undead",
+"robot"
+],
+"weak": [
+"ranged"
+],
+"strength": "Can cut anything he can see a line on.",
+"weakness": "Terrible stamina and worse headaches.",
+"move": "Direct Death Perception"
+}
+]

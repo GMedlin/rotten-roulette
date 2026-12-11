@@ -1,0 +1,431 @@
+[
+{
+"id": "james_vega",
+"qid": "Q102348425",
+"fame": 1,
+"name": "James Vega",
+"from": "Mass Effect",
+"stats": [
+7,
+4,
+7,
+5,
+4
+],
+"tags": [
+"brawler",
+"gun"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"ranged"
+],
+"strength": "Punches problems before asking what they are.",
+"weakness": "The biggest gun in the squad still runs out of ammo.",
+"move": "Vega Charge"
+},
+{
+"id": "ashley_williams",
+"qid": "Q16528918",
+"fame": 2,
+"name": "Ashley Williams",
+"from": "Mass Effect",
+"stats": [
+6,
+5,
+6,
+7,
+4
+],
+"tags": [
+"gun"
+],
+"beats": [
+"tiny",
+"beast"
+],
+"weak": [
+"ranged"
+],
+"strength": "Reads Tennyson, shoots straight, distrusts everything alien.",
+"weakness": "Will quote poetry at you mid-firefight.",
+"move": "Marksman Burst"
+},
+{
+"id": "edi",
+"qid": "Q140073387",
+"fame": 1,
+"name": "EDI",
+"from": "Mass Effect",
+"stats": [
+4,
+5,
+5,
+8,
+7
+],
+"tags": [
+"robot",
+"tech",
+"ranged"
+],
+"beats": [
+"gun",
+"tech"
+],
+"weak": [
+"electric"
+],
+"strength": "Hacks your gear while politely asking about humans.",
+"weakness": "Needs a body, and a body can be shot.",
+"move": "Combat Drone"
+},
+{
+"id": "garrus_vakarian",
+"qid": "Q5524087",
+"fame": 4,
+"name": "Garrus Vakarian",
+"from": "Mass Effect",
+"stats": [
+7,
+6,
+6,
+9,
+7
+],
+"tags": [
+"gun",
+"ranged",
+"tech"
+],
+"beats": [
+"stealth",
+"flying",
+"tiny"
+],
+"weak": [
+"giant"
+],
+"strength": "Never misses a shot. Never stops calibrating.",
+"weakness": "Has been calibrating since Tuesday.",
+"move": "Concussive Shot"
+},
+{
+"id": "grunt",
+"qid": "Q140421452",
+"fame": 1,
+"name": "Grunt",
+"from": "Mass Effect",
+"stats": [
+9,
+4,
+9,
+4,
+5
+],
+"tags": [
+"brawler",
+"beast"
+],
+"beats": [
+"gun",
+"tiny"
+],
+"weak": [
+"ranged"
+],
+"strength": "A tank-bred krogan who just wants a good fight.",
+"weakness": "Subtlety is a foreign concept.",
+"move": "Krogan Charge"
+},
+{
+"id": "illusive_man",
+"qid": "Q16237699",
+"fame": 1,
+"name": "Illusive Man",
+"from": "Mass Effect",
+"stats": [
+4,
+4,
+5,
+8,
+7
+],
+"tags": [
+"tech",
+"gun"
+],
+"beats": [
+"stealth"
+],
+"weak": [
+"brawler"
+],
+"strength": "Owns the cigarette, the star, and your funding.",
+"weakness": "Has never met a plan he could not over-complicate.",
+"move": "Cerberus Strike Team"
+},
+{
+"id": "jack_me2",
+"qid": "Q96383968",
+"fame": 1,
+"name": "Jack",
+"from": "Mass Effect",
+"stats": [
+8,
+5,
+6,
+6,
+9
+],
+"tags": [
+"psychic",
+"brawler",
+"dark"
+],
+"beats": [
+"gun",
+"tech",
+"robot"
+],
+"weak": [
+"ranged"
+],
+"strength": "A convict biotic with a lot of unresolved feelings.",
+"weakness": "Hates everyone equally, including the helpful ones.",
+"move": "Biotic Warp"
+},
+{
+"id": "joker_me2",
+"qid": "Q109638096",
+"fame": 1,
+"name": "Joker",
+"from": "Mass Effect",
+"stats": [
+3,
+5,
+4,
+7,
+5
+],
+"tags": [
+"gun"
+],
+"beats": [
+"flying"
+],
+"weak": [
+"brawler",
+"blade"
+],
+"strength": "Can fly through a collector swarm. Walking is hard.",
+"weakness": "Bones like glass.",
+"move": "Evasive Maneuvers"
+},
+{
+"id": "kaidan_alenko",
+"qid": "Q16568495",
+"fame": 2,
+"name": "Kaidan Alenko",
+"from": "Mass Effect",
+"stats": [
+6,
+5,
+6,
+6,
+8
+],
+"tags": [
+"psychic",
+"gun",
+"tech"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"brawler"
+],
+"strength": "A sentinel with biotics, tech, and migraines.",
+"weakness": "Sulks beautifully.",
+"move": "Biotic Barrier"
+},
+{
+"id": "legion",
+"qid": "Q89018989",
+"fame": 2,
+"name": "Legion",
+"from": "Mass Effect",
+"stats": [
+5,
+5,
+7,
+8,
+7
+],
+"tags": [
+"robot",
+"tech",
+"gun"
+],
+"beats": [
+"tech",
+"gun",
+"robot"
+],
+"weak": [
+"electric",
+"psychic"
+],
+"strength": "One geth platform with 1,183 programs running.",
+"weakness": "Shares a hole in the armor and a piece of N7 plating.",
+"move": "Geth Pulse Rifle"
+},
+{
+"id": "liara_tsoni",
+"qid": "Q16572370",
+"fame": 3,
+"name": "Liara T'Soni",
+"from": "Mass Effect",
+"stats": [
+4,
+5,
+5,
+7,
+9
+],
+"tags": [
+"psychic",
+"magic"
+],
+"beats": [
+"stealth",
+"dark"
+],
+"weak": [
+"gun",
+"brawler"
+],
+"strength": "Biotic stasis and the Shadow Broker's inbox.",
+"weakness": "A scholar first, a bruiser maybe never.",
+"move": "Singularity"
+},
+{
+"id": "miranda_lawson",
+"qid": "Q18345485",
+"fame": 2,
+"name": "Miranda Lawson",
+"from": "Mass Effect",
+"stats": [
+6,
+6,
+6,
+8,
+8
+],
+"tags": [
+"psychic",
+"gun"
+],
+"beats": [
+"stealth",
+"tech"
+],
+"weak": [
+"brawler"
+],
+"strength": "Genetically perfect and will mention it.",
+"weakness": "Her father is a bigger problem than any enemy.",
+"move": "Overload Warp"
+},
+{
+"id": "mordin_solus",
+"qid": "Q17007565",
+"fame": 2,
+"name": "Mordin Solus",
+"from": "Mass Effect",
+"stats": [
+5,
+8,
+5,
+8,
+7
+],
+"tags": [
+"tech",
+"gun",
+"speedster"
+],
+"beats": [
+"beast",
+"tiny"
+],
+"weak": [
+"giant"
+],
+"strength": "Sings Gilbert and Sullivan while burning you with plasma.",
+"weakness": "Speaks faster than he can explain.",
+"move": "Incinerate"
+},
+{
+"id": "samara",
+"qid": "Q107133468",
+"fame": 1,
+"name": "Samara",
+"from": "Mass Effect",
+"stats": [
+7,
+6,
+7,
+8,
+9
+],
+"tags": [
+"psychic",
+"magic"
+],
+"beats": [
+"dark",
+"undead",
+"stealth"
+],
+"weak": [
+"gun",
+"ranged"
+],
+"strength": "An asari justicar who lives by an unbending code.",
+"weakness": "Her code has a very long list of exceptions.",
+"move": "Biotic Pull"
+},
+{
+"id": "talizorah",
+"qid": "Q13584579",
+"fame": 4,
+"name": "Tali'Zorah",
+"from": "Mass Effect",
+"stats": [
+5,
+6,
+5,
+8,
+7
+],
+"tags": [
+"tech",
+"gun"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"brawler"
+],
+"strength": "Sends a drone, keeps the mask on, wins by hacking.",
+"weakness": "One suit leak and she is done.",
+"move": "Combat Drone"
+}
+]

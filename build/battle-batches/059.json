@@ -1,0 +1,534 @@
+[
+{
+"id": "ajunta_pall",
+"qid": "Q3503755",
+"fame": 4,
+"name": "Ajunta Pall",
+"from": "Star Wars",
+"stats": [
+8,
+4,
+7,
+6,
+9
+],
+"tags": [
+"undead",
+"dark",
+"magic"
+],
+"beats": [
+"blade",
+"brawler"
+],
+"weak": [
+"holy"
+],
+"strength": "A Sith lord dead for thousands of years.",
+"weakness": "Stuck in a tomb, and in the past.",
+"move": "Sith Lightning"
+},
+{
+"id": "atton_rand",
+"qid": "Q16529784",
+"fame": 2,
+"name": "Atton Rand",
+"from": "Star Wars",
+"stats": [
+5,
+6,
+5,
+7,
+5
+],
+"tags": [
+"gun",
+"stealth"
+],
+"beats": [
+"tech"
+],
+"weak": [
+"psychic"
+],
+"strength": "Smuggler with a pistol and a bad past.",
+"weakness": "Never as tough as he pretends.",
+"move": "Dirty Trick"
+},
+{
+"id": "bao_dur",
+"qid": "Q2248654",
+"fame": 3,
+"name": "Bao-Dur",
+"from": "Star Wars",
+"stats": [
+5,
+4,
+5,
+8,
+6
+],
+"tags": [
+"tech",
+"gun"
+],
+"beats": [
+"robot",
+"tech"
+],
+"weak": [
+"stealth"
+],
+"strength": "Engineer with a deadly invention.",
+"weakness": "Haunted by a weapon he built.",
+"move": "Ion Pulse"
+},
+{
+"id": "bastila_shan",
+"qid": "Q51721",
+"fame": 9,
+"name": "Bastila Shan",
+"from": "Star Wars",
+"stats": [
+6,
+7,
+5,
+8,
+9
+],
+"tags": [
+"psychic",
+"blade",
+"holy"
+],
+"beats": [
+"dark",
+"undead"
+],
+"weak": [
+"psychic"
+],
+"strength": "Battle Meditation turns the tide.",
+"weakness": "Falls for a stranger and a Sith.",
+"move": "Battle Meditation"
+},
+{
+"id": "cal_kestis",
+"qid": "Q63581338",
+"fame": 6,
+"name": "Cal Kestis",
+"from": "Star Wars",
+"stats": [
+6,
+8,
+6,
+8,
+7
+],
+"tags": [
+"blade",
+"psychic"
+],
+"beats": [
+"robot",
+"gun"
+],
+"weak": [
+"dark"
+],
+"strength": "A Padawan who survived the purge, barely.",
+"weakness": "Short on training and patience.",
+"move": "Double-Bladed Spin"
+},
+{
+"id": "canderous_ordo",
+"qid": "Q2248601",
+"fame": 4,
+"name": "Canderous Ordo",
+"from": "Star Wars",
+"stats": [
+8,
+4,
+8,
+6,
+5
+],
+"tags": [
+"gun",
+"brawler"
+],
+"beats": [
+"beast",
+"gun"
+],
+"weak": [
+"psychic"
+],
+"strength": "Mandalorian with a war hammer and a rifle.",
+"weakness": "Fights like a man out of time.",
+"move": "Mandalorian Blast"
+},
+{
+"id": "carth_onasi",
+"qid": "Q13582266",
+"fame": 3,
+"name": "Carth Onasi",
+"from": "Star Wars",
+"stats": [
+5,
+5,
+5,
+7,
+4
+],
+"tags": [
+"gun"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"psychic",
+"magic"
+],
+"strength": "Republic pilot with trust issues.",
+"weakness": "Trust issues, then everyone leaves.",
+"move": "Blaster Barrage"
+},
+{
+"id": "darth_malak",
+"qid": "Q2704488",
+"fame": 8,
+"name": "Darth Malak",
+"from": "Star Wars",
+"stats": [
+9,
+5,
+8,
+7,
+8
+],
+"tags": [
+"blade",
+"dark",
+"psychic"
+],
+"beats": [
+"brawler",
+"gun"
+],
+"weak": [
+"holy"
+],
+"strength": "A Sith with a jaw built for brutality.",
+"weakness": "Overreliant on a mechanical jaw.",
+"move": "Sith Slash"
+},
+{
+"id": "darth_sion",
+"qid": "Q51767",
+"fame": 6,
+"name": "Darth Sion",
+"from": "Star Wars",
+"stats": [
+8,
+5,
+10,
+5,
+7
+],
+"tags": [
+"undead",
+"dark"
+],
+"beats": [
+"blade",
+"brawler"
+],
+"weak": [
+"holy"
+],
+"strength": "Held together by pain and refusing to die.",
+"weakness": "Dying would be a relief.",
+"move": "Lord of Pain"
+},
+{
+"id": "darth_traya",
+"qid": "Q2250762",
+"fame": 8,
+"name": "Darth Traya",
+"from": "Star Wars",
+"stats": [
+6,
+5,
+6,
+8,
+9
+],
+"tags": [
+"dark",
+"psychic"
+],
+"beats": [
+"brawler",
+"gun"
+],
+"weak": [
+"holy"
+],
+"strength": "Drains the Force from everyone nearby.",
+"weakness": "A master manipulator with no friends.",
+"move": "Force Drain"
+},
+{
+"id": "demetrius_zaarin",
+"qid": "Q5802197",
+"fame": 2,
+"name": "Demetrius Zaarin",
+"from": "Star Wars",
+"stats": [
+5,
+6,
+5,
+7,
+5
+],
+"tags": [
+"flying",
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"gun"
+],
+"strength": "A starfighter ace from the Old Republic.",
+"weakness": "Pilots don't win without a ship.",
+"move": "Dogfight Dive"
+},
+{
+"id": "eno_cordova",
+"qid": "Q121661272",
+"fame": 1,
+"name": "Eno Cordova",
+"from": "Star Wars",
+"stats": [
+4,
+4,
+5,
+7,
+7
+],
+"tags": [
+"psychic",
+"holy"
+],
+"beats": [
+"dark"
+],
+"weak": [
+"gun"
+],
+"strength": "A Jedi who keeps ancient secrets.",
+"weakness": "Wisdom with no gun.",
+"move": "Force Memory"
+},
+{
+"id": "gizor_dellso",
+"qid": "Q5397806",
+"fame": 3,
+"name": "Gizor Dellso",
+"from": "Star Wars",
+"stats": [
+5,
+4,
+5,
+8,
+8
+],
+"tags": [
+"tech",
+"dark"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler",
+"gun"
+],
+"strength": "A Sith scientist who builds deadly creatures.",
+"weakness": "His creations always turn on him.",
+"move": "Rage Virus"
+},
+{
+"id": "hanharr",
+"qid": "Q3783032",
+"fame": 2,
+"name": "Hanharr",
+"from": "Star Wars",
+"stats": [
+8,
+6,
+6,
+5,
+5
+],
+"tags": [
+"beast",
+"brawler"
+],
+"beats": [
+"tech",
+"robot"
+],
+"weak": [
+"gun"
+],
+"strength": "A Wookiee bounty hunter with a hunter's grin.",
+"weakness": "Brute force is his entire plan.",
+"move": "Vibroaxe Rampage"
+},
+{
+"id": "hk_47",
+"qid": "Q51786",
+"fame": 7,
+"name": "HK-47",
+"from": "Star Wars",
+"stats": [
+7,
+6,
+6,
+9,
+8
+],
+"tags": [
+"robot",
+"gun",
+"tech"
+],
+"beats": [
+"beast",
+"brawler"
+],
+"weak": [
+"electric",
+"water"
+],
+"strength": "Assassin droid with a sense of humor.",
+"weakness": "Calls humans 'meatbags' once too often.",
+"move": "Blaster Barrage"
+},
+{
+"id": "iden_versio",
+"qid": "Q48732458",
+"fame": 1,
+"name": "Iden Versio",
+"from": "Star Wars",
+"stats": [
+6,
+6,
+6,
+7,
+5
+],
+"tags": [
+"gun",
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"psychic"
+],
+"strength": "An Imperial commando who changes sides.",
+"weakness": "Torn between two sides and one blaster.",
+"move": "Inferno Strike"
+},
+{
+"id": "jaden_korr",
+"qid": "Q3160424",
+"fame": 5,
+"name": "Jaden Korr",
+"from": "Star Wars",
+"stats": [
+7,
+7,
+6,
+8,
+7
+],
+"tags": [
+"blade",
+"psychic"
+],
+"beats": [
+"robot",
+"gun"
+],
+"weak": [
+"dark"
+],
+"strength": "Custom Jedi with a custom lightsaber.",
+"weakness": "Whichever side the player chose.",
+"move": "Saber Throw"
+},
+{
+"id": "jan_ors",
+"qid": "Q2252308",
+"fame": 3,
+"name": "Jan Ors",
+"from": "Star Wars",
+"stats": [
+4,
+6,
+4,
+7,
+5
+],
+"tags": [
+"gun",
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"brawler"
+],
+"strength": "Rebel agent who gets the job done.",
+"weakness": "Not a Jedi, and never pretends to be.",
+"move": "Blaster Shot"
+},
+{
+"id": "jerec",
+"qid": "Q1061698",
+"fame": 2,
+"name": "Jerec",
+"from": "Star Wars",
+"stats": [
+8,
+6,
+7,
+8,
+8
+],
+"tags": [
+"blade",
+"dark",
+"psychic"
+],
+"beats": [
+"blade",
+"brawler"
+],
+"weak": [
+"holy"
+],
+"strength": "Dark Jedi with a taste for ancient power.",
+"weakness": "Wants the Valley of the Jedi, then loses it.",
+"move": "Dark Side Surge"
+}
+]

@@ -1,0 +1,643 @@
+[
+ {
+  "id": "samuel_rodrigues",
+  "qid": "Q16567267",
+  "fame": 3,
+  "name": "Samuel Rodrigues",
+  "from": "Metal Gear",
+  "stats": [
+   7,
+   8,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "speedster",
+   "tech"
+  ],
+  "beats": [
+   "gun",
+   "robot"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Cuts through a Metal Gear and the speaker.",
+  "weakness": "Does not do subtlety, rarely does subtext.",
+  "move": "Sam's Blade Mode"
+ },
+ {
+  "id": "steven_armstrong",
+  "qid": "Q18552266",
+  "fame": 4,
+  "name": "Steven Armstrong",
+  "from": "Metal Gear",
+  "stats": [
+   9,
+   6,
+   8,
+   6,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "blade",
+   "brawler",
+   "giant"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Nanomachines, son. Armstrong needs a senator.",
+  "weakness": "Nanomachines, son, they crash.",
+  "move": "Nanomachine Surge"
+ },
+ {
+  "id": "the_boss",
+  "qid": "Q3058775",
+  "fame": 8,
+  "name": "The Boss",
+  "from": "Metal Gear",
+  "stats": [
+   8,
+   7,
+   7,
+   9,
+   8
+  ],
+  "tags": [
+   "gun",
+   "brawler",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "brawler",
+   "stealth",
+   "blade"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "The mother of special forces and a cruel patriot.",
+  "weakness": "Dies on a lie, for a country.",
+  "move": "Close Quarters Combat"
+ },
+ {
+  "id": "sniper_wolf",
+  "qid": "Q1056368",
+  "fame": 7,
+  "name": "Sniper Wolf",
+  "from": "Metal Gear Solid",
+  "stats": [
+   5,
+   6,
+   5,
+   10,
+   6
+  ],
+  "tags": [
+   "gun",
+   "ranged",
+   "beast"
+  ],
+  "beats": [
+   "ranged",
+   "flying",
+   "tiny"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Tranquilizer rifle, wolf dogs, and a lot of regret.",
+  "weakness": "Bleeds out slowly and poetically.",
+  "move": "Sniper Duel"
+ },
+ {
+  "id": "the_end",
+  "qid": "Q3986784",
+  "fame": 3,
+  "name": "The End",
+  "from": "Metal Gear Solid 3",
+  "stats": [
+   4,
+   2,
+   5,
+   9,
+   7
+  ],
+  "tags": [
+   "ranged",
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "flying",
+   "tiny",
+   "gun"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Hundred-year sniper who photosynthesizes.",
+  "weakness": "Dies of old age if you wait. Or change the clock.",
+  "move": "Parrot Sniper"
+ },
+ {
+  "id": "venom_snake",
+  "qid": "Q21083289",
+  "fame": 9,
+  "name": "Venom Snake",
+  "from": "Metal Gear Solid V",
+  "stats": [
+   7,
+   7,
+   7,
+   8,
+   7
+  ],
+  "tags": [
+   "gun",
+   "brawler",
+   "tech"
+  ],
+  "beats": [
+   "robot",
+   "gun",
+   "beast"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Prosthetic arm, a horn, a sheep, and a plan.",
+  "weakness": "Does not exist, officially.",
+  "move": "Fulton Recovery"
+ },
+ {
+  "id": "louis_guiabern",
+  "qid": "Q130709813",
+  "fame": 1,
+  "name": "Louis Guiabern",
+  "from": "Metaphor: ReFantazio",
+  "stats": [
+   4,
+   4,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "dark",
+   "magic"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "A prince with a very long grudge.",
+  "weakness": "The grudge lasts longer than the plan.",
+  "move": "Royal Decree"
+ },
+ {
+  "id": "adam_malkovich",
+  "qid": "Q126740500",
+  "fame": 1,
+  "name": "Adam Malkovich",
+  "from": "Metroid",
+  "stats": [
+   5,
+   5,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "tech",
+   "robot"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Samus's commander, now a ship computer with opinions.",
+  "weakness": "Sarcasm only. No weapons.",
+  "move": "Navigation Override"
+ },
+ {
+  "id": "dark_samus",
+  "qid": "Q11317615",
+  "fame": 2,
+  "name": "Dark Samus",
+  "from": "Metroid",
+  "stats": [
+   8,
+   7,
+   7,
+   7,
+   8
+  ],
+  "tags": [
+   "dark",
+   "tech",
+   "ranged",
+   "flying"
+  ],
+  "beats": [
+   "robot",
+   "tech",
+   "gun"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Phazon-born clone with all the arm cannon and no grace.",
+  "weakness": "Fully reliant on a glowing rock.",
+  "move": "Phazon Beam"
+ },
+ {
+  "id": "kraid",
+  "qid": "Q3109316",
+  "fame": 2,
+  "name": "Kraid",
+  "from": "Metroid",
+  "stats": [
+   9,
+   3,
+   9,
+   4,
+   5
+  ],
+  "tags": [
+   "giant",
+   "beast"
+  ],
+  "beats": [
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "ranged",
+   "speedster"
+  ],
+  "strength": "A mountain with spikes and a very bad attitude.",
+  "weakness": "Loses to rockets in the belly.",
+  "move": "Belly Spikes"
+ },
+ {
+  "id": "mother_brain",
+  "qid": "Q2738109",
+  "fame": 6,
+  "name": "Mother Brain",
+  "from": "Metroid",
+  "stats": [
+   4,
+   1,
+   9,
+   7,
+   9
+  ],
+  "tags": [
+   "tech",
+   "psychic",
+   "robot"
+  ],
+  "beats": [
+   "robot",
+   "tech",
+   "gun"
+  ],
+  "weak": [
+   "electric",
+   "speedster"
+  ],
+  "strength": "A brain in a jar with a laser cannon.",
+  "weakness": "Is literally a brain in a jar.",
+  "move": "Rinka Cannon"
+ },
+ {
+  "id": "raven_beak",
+  "qid": "Q117840949",
+  "fame": 1,
+  "name": "Raven Beak",
+  "from": "Metroid",
+  "stats": [
+   8,
+   6,
+   7,
+   7,
+   9
+  ],
+  "tags": [
+   "psychic",
+   "magic",
+   "blade"
+  ],
+  "beats": [
+   "gun",
+   "robot",
+   "brawler"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Chozo warrior who stole the monster and the crown.",
+  "weakness": "Seems to be the villain of his own tragedy.",
+  "move": "Chozo Pulse"
+ },
+ {
+  "id": "sa_x",
+  "qid": "Q3943381",
+  "fame": 1,
+  "name": "SA-X",
+  "from": "Metroid",
+  "stats": [
+   7,
+   6,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "stealth",
+   "tech",
+   "ranged"
+  ],
+  "beats": [
+   "brawler",
+   "tech"
+  ],
+  "weak": [
+   "ice"
+  ],
+  "strength": "Samus, minus the restraint, plus the entire armor.",
+  "weakness": "One freeze ray from ruin.",
+  "move": "Beam Mimic"
+ },
+ {
+  "id": "sylux",
+  "qid": "Q126728555",
+  "fame": 1,
+  "name": "Sylux",
+  "from": "Metroid",
+  "stats": [
+   7,
+   7,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "gun",
+   "tech",
+   "ranged",
+   "stealth"
+  ],
+  "beats": [
+   "gun",
+   "robot",
+   "ranged"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "A bounty hunter with a grudge and a Dread.",
+  "weakness": "Grudges are the only thing he stores.",
+  "move": "Volt Driver"
+ },
+ {
+  "id": "mii",
+  "qid": "Q4252",
+  "fame": 26,
+  "name": "Mii",
+  "from": "Nintendo",
+  "stats": [
+   5,
+   5,
+   5,
+   5,
+   6
+  ],
+  "tags": [
+   "brawler",
+   "gun",
+   "blade"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Whoever you made it. Brawler, swordfighter, or gunner.",
+  "weakness": "Has your face and your skills. Sorry.",
+  "move": "Mii Fighter Combo"
+ },
+ {
+  "id": "alex_minecraft",
+  "qid": "Q110917977",
+  "fame": 8,
+  "name": "Alex",
+  "from": "Minecraft",
+  "stats": [
+   6,
+   5,
+   6,
+   6,
+   4
+  ],
+  "tags": [
+   "blade",
+   "brawler"
+  ],
+  "beats": [
+   "beast",
+   "undead"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Mines, crafts, and hits with a diamond sword.",
+  "weakness": "Blocks the sun and herself.",
+  "move": "Diamond Sword"
+ },
+ {
+  "id": "enderman",
+  "qid": "Q25591435",
+  "fame": 7,
+  "name": "Enderman",
+  "from": "Minecraft",
+  "stats": [
+   7,
+   8,
+   5,
+   5,
+   7
+  ],
+  "tags": [
+   "dark",
+   "stealth",
+   "speedster"
+  ],
+  "beats": [
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "water"
+  ],
+  "strength": "Teleports behind you and stares you down.",
+  "weakness": "Rain is a very real problem.",
+  "move": "Enderport"
+ },
+ {
+  "id": "elaine_marley",
+  "qid": "Q1047834",
+  "fame": 10,
+  "name": "Elaine Marley",
+  "from": "Monkey Island",
+  "stats": [
+   4,
+   5,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "undead"
+  ],
+  "strength": "Governor, swordfighter, and unimpressed by pirates.",
+  "weakness": "Gets kidnapped on a regular basis.",
+  "move": "Governor's Cutlass"
+ },
+ {
+  "id": "guybrush_threepwood",
+  "qid": "Q914655",
+  "fame": 19,
+  "name": "Guybrush Threepwood",
+  "from": "Monkey Island",
+  "stats": [
+   4,
+   5,
+   5,
+   6,
+   8
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Mighty pirate. Can hold his breath for ten minutes.",
+  "weakness": "Wins by insult swordfighting. Only.",
+  "move": "Insult Swordfighting"
+ },
+ {
+  "id": "lechuck",
+  "qid": "Q430040",
+  "fame": 11,
+  "name": "LeChuck",
+  "from": "Monkey Island",
+  "stats": [
+   7,
+   4,
+   8,
+   5,
+   8
+  ],
+  "tags": [
+   "undead",
+   "dark",
+   "magic"
+  ],
+  "beats": [
+   "blade",
+   "gun",
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Ghost pirate with a bad habit of coming back.",
+  "weakness": "Root beer. Specifically root beer.",
+  "move": "Voodoo Curse"
+ },
+ {
+  "id": "amaterasu",
+  "qid": "Q16154143",
+  "fame": 1,
+  "name": "Amaterasu",
+  "from": "Okami",
+  "stats": [
+   8,
+   8,
+   7,
+   8,
+   9
+  ],
+  "tags": [
+   "holy",
+   "godlike",
+   "beast",
+   "fire"
+  ],
+  "beats": [
+   "dark",
+   "undead",
+   "beast"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "The sun goddess as a white wolf with a paintbrush.",
+  "weakness": "Gets distracted feeding every animal.",
+  "move": "Celestial Brush"
+ },
+ {
+  "id": "baraka",
+  "qid": "Q15022291",
+  "fame": 16,
+  "name": "Baraka",
+  "from": "Mortal Kombat",
+  "stats": [
+   8,
+   6,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "brawler",
+   "undead"
+  ],
+  "beats": [
+   "brawler",
+   "tiny"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Nomad blades out of his arms, teeth out of his face.",
+  "weakness": "Sharp everywhere except the argument.",
+  "move": "Blade Spin"
+ }
+]

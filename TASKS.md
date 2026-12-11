@@ -3,8 +3,8 @@
 ## Now
 
 Goal: Battle Sim roster version 2: every game character with an English Wikipedia article (about 2,000), each a hand-quality card (Garett, 2026-12-10, after "why is Waluigi not available?"). Plan: `docs/briefs/battle-roster-v2.md`.
-Next action: once every slice has a batch file, run `python3 build/merge_battle_batches.py --write`, then the plan's final batch.
-Waiting: 21 card-writing subagents (83 slices); engine work is committed but held from push until the roster lands.
+Next action: Garett plays Battle Sim version 2 with the crew and reports cards that read wrong.
+Waiting: crew game night (Garett)
 Also waiting: crew game night for NBA Salaries and NBA Fantasy (Garett). Earlier history (movie versions 1-4, NBA landing): `_archive/now-history.md`.
 Hub name (Garett, 2026-12-07): **Code Monkey Arcade**, a joke on the crew using him as their AI game-making monkey. Home-screen label "Code Monkey" on every page, monkey-with-headset icon; the movie game keeps the name Rotten Roulette, page titles read "<game> - Code Monkey Arcade". Repo and URL unchanged. New variants follow the same title and label pattern.
 The crew has played the movie game and given feedback (Garett, 2026-12-03); versions 2-4 and the NBA variants are that feedback.
@@ -30,6 +30,7 @@ Open: the same person can land twice in a lineup as two different team-decade li
 Brief: `docs/briefs/battle-sim.md` (two fable-advisor passes before any code: the first draft's math made 62% of matchups 90/10 or worse; retuned, now 13%).
 Status: live 2026-12-09 at https://gmedlin.github.io/rotten-roulette/battle.html (main 942a909, deploy green; the same quick fight and 3-player 2-round match replayed on the live page at 390px with no console errors). Next: Garett plays it with the crew. 119 hand-authored fighters (8 joke picks), five stats, 22 matchup tags. Crew Battle: bracket shown first, snake draft on one phone, relay crew battles (winner stays on, +20% HP), champion 1 point or 2 if flawless, draft order rotates each round. Quick Fight: any two fighters, odds shown after. Links carry `v=1` plus seed, so a quick fight or a whole round replays exactly; older-version links say so.
 Checked: 49 tests (16 battle: tuning bands at 4,000 seeds, roster balance, golden fights, bracket 2-8, link tampering); a quick fight and a 3-player 2-round match played headless at 390px (draft, bye, skip and sim-the-rest, reload mid-match, results-link replay, stale link), no console errors, no horizontal scroll.
+Version 2 (2026-12-10, Garett: "why is Waluigi not available?"): 1,957 fighters, every game-born character with an English Wikipedia article (plan `docs/briefs/battle-roster-v2.md`). 1,838 new cards written by 21 parallel subagents and checked per batch; 227 candidates skipped with reasons (film/TV/comics/anime origin, species, groups, list pages, duplicates). Crew draft deals from the 300 best-known; a Deep cuts toggle deals from everyone. 62 tests; quick fight (Waluigi vs Wario) and a 3-player deal both ways checked at 390px with no overflow and no console errors.
 Stated exception to "touch only your own files": one nav line in index/salary/fantasy.html and one CLAUDE.md bullet, since the variant rule requires the switcher link. The score variant's session adds its own link to battle.html if it lands second.
 
 ## Video game variant (worktree session video-games)

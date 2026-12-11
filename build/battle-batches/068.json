@@ -1,0 +1,623 @@
+[
+ {
+  "id": "nagase",
+  "qid": "Q9048478",
+  "fame": 2,
+  "name": "Nagase",
+  "from": "The King of Fighters",
+  "stats": [
+   7,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Fast hands from Maximum Impact.",
+  "weakness": "Bounced off the main roster.",
+  "move": "Impact Strike"
+ },
+ {
+  "id": "nakoruru",
+  "qid": "Q6579411",
+  "fame": 8,
+  "name": "Nakoruru",
+  "from": "The King of Fighters",
+  "stats": [
+   5,
+   9,
+   4,
+   8,
+   8
+  ],
+  "tags": [
+   "blade",
+   "beast"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Ainu warrior whose hawk judges you.",
+  "weakness": "Needs the hawk too much.",
+  "move": "Annu Mutsube"
+ },
+ {
+  "id": "orochi",
+  "qid": "Q10341589",
+  "fame": 2,
+  "name": "Orochi",
+  "from": "The King of Fighters",
+  "stats": [
+   10,
+   6,
+   9,
+   7,
+   9
+  ],
+  "tags": [
+   "godlike",
+   "dark",
+   "beast"
+  ],
+  "beats": [
+   "brawler",
+   "giant",
+   "magic"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "The eight-headed serpent god himself.",
+  "weakness": "Gets sealed away every other sequel.",
+  "move": "Eight Heads Roar"
+ },
+ {
+  "id": "ralf_jones",
+  "qid": "Q4387528",
+  "fame": 4,
+  "name": "Ralf Jones",
+  "from": "The King of Fighters",
+  "stats": [
+   8,
+   5,
+   8,
+   6,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "gun"
+  ],
+  "beats": [
+   "tech",
+   "giant"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Cigar, vulcan punch, no regrets.",
+  "weakness": "Forever in his pal Clark's shadow.",
+  "move": "Vulcan Punch"
+ },
+ {
+  "id": "rugal_bernstein",
+  "qid": "Q1038239",
+  "fame": 6,
+  "name": "Rugal Bernstein",
+  "from": "The King of Fighters",
+  "stats": [
+   9,
+   6,
+   8,
+   8,
+   9
+  ],
+  "tags": [
+   "dark",
+   "godlike",
+   "brawler"
+  ],
+  "beats": [
+   "brawler",
+   "blade"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Genocide Cutter and an arena of trophies.",
+  "weakness": "Boasts before the finish.",
+  "move": "Genocide Cutter"
+ },
+ {
+  "id": "shermie",
+  "qid": "Q3275171",
+  "fame": 4,
+  "name": "Shermie",
+  "from": "The King of Fighters",
+  "stats": [
+   5,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Orochi grappler with a flirting problem.",
+  "weakness": "Loyal to the wrong team.",
+  "move": "Shermie Spin"
+ },
+ {
+  "id": "shion_kof",
+  "qid": "Q105448344",
+  "fame": 1,
+  "name": "Shion",
+  "from": "The King of Fighters",
+  "stats": [
+   6,
+   7,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Fresh recruit with a hidden agenda.",
+  "weakness": "Few fans can name the game.",
+  "move": "Recruit Rush"
+ },
+ {
+  "id": "shunei",
+  "qid": "Q48761057",
+  "fame": 3,
+  "name": "Shun'ei",
+  "from": "The King of Fighters",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   7
+  ],
+  "tags": [
+   "psychic",
+   "brawler"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Young psycho with big potential.",
+  "weakness": "Still waiting for it.",
+  "move": "Psycho Ball"
+ },
+ {
+  "id": "vanessa",
+  "qid": "Q4384212",
+  "fame": 2,
+  "name": "Vanessa",
+  "from": "The King of Fighters",
+  "stats": [
+   7,
+   6,
+   6,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Boxing hooks that end arguments.",
+  "weakness": "Boxing rules, KOF scenery.",
+  "move": "Vanessa Hook"
+ },
+ {
+  "id": "zero_kof",
+  "qid": "Q11314987",
+  "fame": 2,
+  "name": "Zero",
+  "from": "The King of Fighters",
+  "stats": [
+   8,
+   7,
+   7,
+   8,
+   8
+  ],
+  "tags": [
+   "tech",
+   "brawler"
+  ],
+  "beats": [
+   "robot",
+   "brawler"
+  ],
+  "weak": [
+   "electric"
+  ],
+  "strength": "Cold, steely, built to fight.",
+  "weakness": "Cannot take a joke.",
+  "move": "Crushing Blow"
+ },
+ {
+  "id": "angel_kof",
+  "qid": "Q3107057",
+  "fame": 4,
+  "name": "Ángel",
+  "from": "The King of Fighters",
+  "stats": [
+   6,
+   7,
+   5,
+   8,
+   8
+  ],
+  "tags": [
+   "brawler",
+   "stealth"
+  ],
+  "beats": [
+   "blade"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Snaps a whip and a bad attitude.",
+  "weakness": "Whip hits her friends too.",
+  "move": "Whip Lash"
+ },
+ {
+  "id": "anju_and_kafei",
+  "qid": "Q124173178",
+  "fame": 2,
+  "name": "Anju and Kafei",
+  "from": "The Legend of Zelda",
+  "stats": [
+   3,
+   5,
+   4,
+   6,
+   6
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "giant"
+  ],
+  "strength": "The longest engagement in Termina.",
+  "weakness": "Keeps missing each other.",
+  "move": "Reunion"
+ },
+ {
+  "id": "hylia",
+  "qid": "Q137887405",
+  "fame": 1,
+  "name": "Hylia",
+  "from": "The Legend of Zelda",
+  "stats": [
+   7,
+   6,
+   8,
+   8,
+   10
+  ],
+  "tags": [
+   "godlike",
+   "holy",
+   "magic"
+  ],
+  "beats": [
+   "dark",
+   "undead",
+   "godlike"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "The goddess herself; assigns heroes.",
+  "weakness": "Never turns up in person.",
+  "move": "Divine Light"
+ },
+ {
+  "id": "linkle",
+  "qid": "Q85776768",
+  "fame": 1,
+  "name": "Linkle",
+  "from": "The Legend of Zelda",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "ranged",
+   "blade"
+  ],
+  "beats": [
+   "flying",
+   "tiny"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Dual crossbows and a dream of Link.",
+  "weakness": "Got the map wrong.",
+  "move": "Crossbow Spin"
+ },
+ {
+  "id": "midna",
+  "qid": "Q1200192",
+  "fame": 13,
+  "name": "Midna",
+  "from": "The Legend of Zelda",
+  "stats": [
+   6,
+   7,
+   6,
+   7,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark"
+  ],
+  "beats": [
+   "beast",
+   "tech"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Twilight imp who rides Link like a wolf.",
+  "weakness": "Cranky when Link wanders.",
+  "move": "Fused Shadow"
+ },
+ {
+  "id": "navi",
+  "qid": "Q6039019",
+  "fame": 8,
+  "name": "Navi",
+  "from": "The Legend of Zelda: Ocarina of Time",
+  "stats": [
+   3,
+   9,
+   3,
+   6,
+   5
+  ],
+  "tags": [
+   "flying",
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "ranged",
+   "brawler"
+  ],
+  "strength": "Cannot be ignored.",
+  "weakness": "\"Hey! Listen!\" every time.",
+  "move": "Hey! Listen!"
+ },
+ {
+  "id": "cate_archer",
+  "qid": "Q647550",
+  "fame": 5,
+  "name": "Cate Archer",
+  "from": "The Operative: No One Lives Forever",
+  "stats": [
+   5,
+   8,
+   5,
+   8,
+   6
+  ],
+  "tags": [
+   "gun",
+   "stealth"
+  ],
+  "beats": [
+   "tech",
+   "robot"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Catsuit, gadgets, lipstick bomb.",
+  "weakness": "Her file is classified. Who read it?",
+  "move": "Lipstick Explosive"
+ },
+ {
+  "id": "parvati_holcomb",
+  "qid": "Q75943047",
+  "fame": 1,
+  "name": "Parvati Holcomb",
+  "from": "The Outer Worlds",
+  "stats": [
+   3,
+   5,
+   4,
+   7,
+   6
+  ],
+  "tags": [
+   "tech"
+  ],
+  "beats": [
+   "robot"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Great engineer, even better banter.",
+  "weakness": "Hates her job, loves her girlfriend.",
+  "move": "Overclock Pep Talk"
+ },
+ {
+  "id": "christa_telltale",
+  "qid": "Q113133308",
+  "fame": 1,
+  "name": "Christa (Telltale)",
+  "from": "The Walking Dead",
+  "stats": [
+   4,
+   5,
+   4,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [],
+  "weak": [
+   "gun",
+   "giant"
+  ],
+  "strength": "Never gets used to the apocalypse.",
+  "weakness": "Hope makes her loud.",
+  "move": "Walkie Talkie"
+ },
+ {
+  "id": "clementine",
+  "qid": "Q5131493",
+  "fame": 3,
+  "name": "Clementine",
+  "from": "The Walking Dead",
+  "stats": [
+   5,
+   8,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "gun",
+   "tiny"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "giant"
+  ],
+  "strength": "Learned survival from the worst teachers.",
+  "weakness": "Grew up too fast.",
+  "move": "Zombie Headshot"
+ },
+ {
+  "id": "kenny",
+  "qid": "Q113577450",
+  "fame": 2,
+  "name": "Kenny (The Walking Dead)",
+  "from": "The Walking Dead",
+  "stats": [
+   7,
+   5,
+   6,
+   6,
+   5
+  ],
+  "tags": [
+   "gun"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Hard-nosed dad with a shotgun.",
+  "weakness": "Self-destructs every other chapter.",
+  "move": "Boat Gun"
+ },
+ {
+  "id": "lee_everett",
+  "qid": "Q6513575",
+  "fame": 7,
+  "name": "Lee Everett",
+  "from": "The Walking Dead",
+  "stats": [
+   6,
+   5,
+   7,
+   7,
+   5
+  ],
+  "tags": [
+   "gun",
+   "brawler"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Teaches a child to shoot and survive.",
+  "weakness": "Gets bitten, as promised.",
+  "move": "Crowbar Swing"
+ },
+ {
+  "id": "garrett_thief",
+  "qid": "Q5523865",
+  "fame": 4,
+  "name": "Garrett",
+  "from": "Thief",
+  "stats": [
+   5,
+   9,
+   4,
+   9,
+   7
+  ],
+  "tags": [
+   "stealth",
+   "blade",
+   "ranged"
+  ],
+  "beats": [
+   "gun",
+   "tech"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "strength": "Master thief with a blackjack and manners.",
+  "weakness": "Does not care about anything but profit.",
+  "move": "Blackjack Takedown"
+ }
+]

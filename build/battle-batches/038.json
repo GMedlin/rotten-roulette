@@ -1,0 +1,581 @@
+[
+ {
+  "id": "takayuki_yagami",
+  "qid": "Q69044384",
+  "fame": 3,
+  "name": "Takayuki Yagami",
+  "from": "Judgment",
+  "stats": [
+   6,
+   6,
+   6,
+   8,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "gun",
+   "ranged"
+  ],
+  "weak": [
+   "blade"
+  ],
+  "strength": "An ex-lawyer detective who throws a crane kick.",
+  "weakness": "Takes every case far too personally.",
+  "move": "Tiger Drop"
+ },
+ {
+  "id": "ayu_tsukimiya",
+  "qid": "Q4073739",
+  "fame": 5,
+  "name": "Ayu Tsukimiya",
+  "from": "Kanon",
+  "stats": [
+   4,
+   8,
+   3,
+   6,
+   6
+  ],
+  "tags": [
+   "speedster"
+  ],
+  "beats": [],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Taiyaki-fueled sprint through the shopping district.",
+  "weakness": "Steals taiyaki, bumps into people.",
+  "move": "Taiyaki Dash"
+ },
+ {
+  "id": "eggplant_wizard",
+  "qid": "Q5820357",
+  "fame": 1,
+  "name": "Eggplant Wizard",
+  "from": "Kid Icarus",
+  "stats": [
+   4,
+   4,
+   4,
+   4,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Turns heroes into produce.",
+  "weakness": "The cure is a hospital visit.",
+  "move": "Eggplant Curse"
+ },
+ {
+  "id": "palutena",
+  "qid": "Q10343913",
+  "fame": 5,
+  "name": "Palutena",
+  "from": "Kid Icarus",
+  "stats": [
+   7,
+   7,
+   7,
+   8,
+   9
+  ],
+  "tags": [
+   "godlike",
+   "holy",
+   "magic"
+  ],
+  "beats": [
+   "dark",
+   "undead"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Goddess of light, backseat gamer.",
+  "weakness": "Cheeky chatter during the boss fight.",
+  "move": "Auto-Reticle"
+ },
+ {
+  "id": "black_orchid",
+  "qid": "Q5715535",
+  "fame": 4,
+  "name": "Black Orchid",
+  "from": "Killer Instinct",
+  "stats": [
+   7,
+   8,
+   5,
+   8,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "stealth"
+  ],
+  "beats": [
+   "ranged"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "A cat-quick martial artist with a lethal edge.",
+  "weakness": "Needs to close the distance first.",
+  "move": "Orchid Strike"
+ },
+ {
+  "id": "fulgore",
+  "qid": "Q16992553",
+  "fame": 3,
+  "name": "Fulgore",
+  "from": "Killer Instinct",
+  "stats": [
+   8,
+   5,
+   8,
+   7,
+   7
+  ],
+  "tags": [
+   "robot",
+   "tech",
+   "blade"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "electric",
+   "magic"
+  ],
+  "strength": "Cyborg killing machine from Ultratech.",
+  "weakness": "Property of a corporation with grudges.",
+  "move": "Laser Storm"
+ },
+ {
+  "id": "jago",
+  "qid": "Q16237757",
+  "fame": 4,
+  "name": "Jago",
+  "from": "Killer Instinct",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "brawler",
+   "holy"
+  ],
+  "beats": [
+   "undead",
+   "dark"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Warrior monk, the fists are the sermon.",
+  "weakness": "Sermons need a quiet room.",
+  "move": "Endokuken"
+ },
+ {
+  "id": "aqua",
+  "qid": "Q2859118",
+  "fame": 6,
+  "name": "Aqua",
+  "from": "Kingdom Hearts",
+  "stats": [
+   6,
+   7,
+   6,
+   8,
+   8
+  ],
+  "tags": [
+   "magic",
+   "blade",
+   "water"
+  ],
+  "beats": [
+   "fire",
+   "dark"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Keyblade master with patient, precise spells.",
+  "weakness": "Stuck in the dark for a decade.",
+  "move": "Spellweaver"
+ },
+ {
+  "id": "kairi_kh",
+  "qid": "Q2418696",
+  "fame": 9,
+  "name": "Kairi",
+  "from": "Kingdom Hearts",
+  "stats": [
+   5,
+   6,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "magic",
+   "blade",
+   "holy"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "magic"
+  ],
+  "strength": "Princess of Heart who can swing a Keyblade.",
+  "weakness": "Kidnapped as a hobby.",
+  "move": "Destiny's Embrace"
+ },
+ {
+  "id": "namine",
+  "qid": "Q2261059",
+  "fame": 4,
+  "name": "Naminé",
+  "from": "Kingdom Hearts",
+  "stats": [
+   3,
+   5,
+   3,
+   6,
+   7
+  ],
+  "tags": [
+   "psychic",
+   "magic"
+  ],
+  "beats": [
+   "psychic"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Redraws your memory with a pencil.",
+  "weakness": "A sketchbook against a Keyblade.",
+  "move": "Memory Edit"
+ },
+ {
+  "id": "riku",
+  "qid": "Q2360231",
+  "fame": 9,
+  "name": "Riku",
+  "from": "Kingdom Hearts",
+  "stats": [
+   7,
+   7,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "dark",
+   "blade"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Walked into darkness and came back with better hair.",
+  "weakness": "Doubt, and the darkness is persuasive.",
+  "move": "Dark Aura"
+ },
+ {
+  "id": "roxas",
+  "qid": "Q11145920",
+  "fame": 8,
+  "name": "Roxas",
+  "from": "Kingdom Hearts",
+  "stats": [
+   7,
+   8,
+   6,
+   8,
+   7
+  ],
+  "tags": [
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "ranged",
+   "undead"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Wields two Keyblades at once.",
+  "weakness": "Technically not a real person.",
+  "move": "Duality"
+ },
+ {
+  "id": "terra",
+  "qid": "Q3518513",
+  "fame": 6,
+  "name": "Terra",
+  "from": "Kingdom Hearts",
+  "stats": [
+   8,
+   5,
+   8,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "dark"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Hits like a truck made of Keyblade.",
+  "weakness": "The darkness is a poor roommate.",
+  "move": "Dark Impulse"
+ },
+ {
+  "id": "ventus",
+  "qid": "Q3555658",
+  "fame": 7,
+  "name": "Ventus",
+  "from": "Kingdom Hearts",
+  "stats": [
+   6,
+   8,
+   5,
+   7,
+   7
+  ],
+  "tags": [
+   "blade",
+   "speedster"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "dark"
+  ],
+  "strength": "Quick enough to keep up with himself.",
+  "weakness": "Half a heart in a full fight.",
+  "move": "Keyblade Glide"
+ },
+ {
+  "id": "xion",
+  "qid": "Q18285504",
+  "fame": 4,
+  "name": "Xion",
+  "from": "Kingdom Hearts",
+  "stats": [
+   6,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "ranged"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Copies the best Keyblade wielders.",
+  "weakness": "Copies fade, and so does she.",
+  "move": "Replica Strike"
+ },
+ {
+  "id": "neku_sakuraba",
+  "qid": "Q6989902",
+  "fame": 1,
+  "name": "Neku Sakuraba",
+  "from": "The World Ends with You",
+  "stats": [
+   5,
+   7,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "psychic",
+   "brawler"
+  ],
+  "beats": [
+   "robot",
+   "ranged"
+  ],
+  "weak": [
+   "tech"
+  ],
+  "strength": "Pins, psychic powers, and noise-cancelling headphones.",
+  "weakness": "Music on, the world off.",
+  "move": "Psych Pins"
+ },
+ {
+  "id": "xehanort",
+  "qid": "Q2265837",
+  "fame": 4,
+  "name": "Xehanort",
+  "from": "Kingdom Hearts",
+  "stats": [
+   8,
+   6,
+   7,
+   9,
+   9
+  ],
+  "tags": [
+   "dark",
+   "magic",
+   "blade"
+  ],
+  "beats": [
+   "brawler",
+   "holy"
+  ],
+  "weak": [
+   "psychic"
+  ],
+  "strength": "Plans fourteen versions of himself.",
+  "weakness": "Always one Xehanort too many.",
+  "move": "Keyblade War"
+ },
+ {
+  "id": "waddle_dee",
+  "qid": "Q10751211",
+  "fame": 5,
+  "name": "Waddle Dee",
+  "from": "Kirby",
+  "stats": [
+   5,
+   4,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "tiny",
+   "brawler"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "fire",
+   "giant"
+  ],
+  "strength": "An army of one thousand, one at a time.",
+  "weakness": "Dies in one hit and sulks.",
+  "move": "Waddle Charge"
+ },
+ {
+  "id": "klonoa",
+  "qid": "Q39271288",
+  "fame": 6,
+  "name": "Klonoa",
+  "from": "Klonoa",
+  "stats": [
+   5,
+   7,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "beast",
+   "flying"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "gun"
+  ],
+  "strength": "Wind Bullets and a hat that is not a weapon.",
+  "weakness": "Mostly just a hat.",
+  "move": "Wind Bullet"
+ },
+ {
+  "id": "vector_the_crocodile",
+  "qid": "Q2530993",
+  "fame": 5,
+  "name": "Vector the Crocodile",
+  "from": "Sonic the Hedgehog",
+  "stats": [
+   7,
+   4,
+   7,
+   6,
+   5
+  ],
+  "tags": [
+   "beast",
+   "brawler"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Detective with headphones and a bite.",
+  "weakness": "Bills pile up faster than clues.",
+  "move": "Chomp"
+ },
+ {
+  "id": "lux",
+  "qid": "Q100255030",
+  "fame": 2,
+  "name": "Lux",
+  "from": "League of Legends",
+  "stats": [
+   4,
+   5,
+   4,
+   7,
+   9
+  ],
+  "tags": [
+   "magic",
+   "holy",
+   "ranged"
+  ],
+  "beats": [
+   "dark"
+  ],
+  "weak": [
+   "stealth"
+  ],
+  "strength": "Cheerful beams, then Final Spark.",
+  "weakness": "A glass cannon, mostly glass.",
+  "move": "Final Spark"
+ }
+]

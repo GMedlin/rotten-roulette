@@ -1,0 +1,613 @@
+[
+{
+"id": "sheeva",
+"qid": "Q2488334",
+"fame": 11,
+"name": "Sheeva",
+"from": "Mortal Kombat",
+"stats": [
+8,
+4,
+8,
+6,
+6
+],
+"tags": [
+"brawler",
+"giant"
+],
+"beats": [
+"tiny",
+"blade"
+],
+"weak": [
+"speedster",
+"ranged"
+],
+"strength": "Four arms, and all of them hit.",
+"weakness": "Turning around takes a while with that many elbows.",
+"move": "Shokan Stomp"
+},
+{
+"id": "shinnok",
+"qid": "Q2727803",
+"fame": 14,
+"name": "Shinnok",
+"from": "Mortal Kombat",
+"stats": [
+8,
+6,
+7,
+7,
+9
+],
+"tags": [
+"dark",
+"magic",
+"godlike"
+],
+"beats": [
+"undead",
+"magic"
+],
+"weak": [
+"holy"
+],
+"strength": "A fallen elder god with a grudge and an amulet.",
+"weakness": "Keeps losing to mortals he calls beneath him.",
+"move": "Amulet Blast"
+},
+{
+"id": "sindel",
+"qid": "Q2478051",
+"fame": 12,
+"name": "Sindel",
+"from": "Mortal Kombat",
+"stats": [
+6,
+6,
+6,
+6,
+9
+],
+"tags": [
+"magic",
+"flying"
+],
+"beats": [
+"ranged",
+"tiny"
+],
+"weak": [
+"brawler"
+],
+"strength": "Her scream is a weapon and a hairstyle.",
+"weakness": "Died once already and did not learn from it.",
+"move": "Banshee Scream"
+},
+{
+"id": "skarlet",
+"qid": "Q3962457",
+"fame": 11,
+"name": "Skarlet",
+"from": "Mortal Kombat",
+"stats": [
+7,
+7,
+5,
+7,
+7
+],
+"tags": [
+"dark",
+"blade"
+],
+"beats": [
+"brawler",
+"tiny"
+],
+"weak": [
+"water",
+"holy"
+],
+"strength": "Turns your blood into her armor.",
+"weakness": "Needs you to bleed first.",
+"move": "Blood Blade"
+},
+{
+"id": "smoke",
+"qid": "Q2478434",
+"fame": 14,
+"name": "Smoke",
+"from": "Mortal Kombat",
+"stats": [
+6,
+8,
+5,
+8,
+6
+],
+"tags": [
+"stealth",
+"tech"
+],
+"beats": [
+"gun",
+"ranged"
+],
+"weak": [
+"psychic"
+],
+"strength": "Vanishes mid-fight and reappears behind you.",
+"weakness": "Half the time he is a palette swap.",
+"move": "Smoke Bomb"
+},
+{
+"id": "sonya_blade",
+"qid": "Q1653903",
+"fame": 18,
+"name": "Sonya Blade",
+"from": "Mortal Kombat",
+"stats": [
+6,
+7,
+6,
+8,
+6
+],
+"tags": [
+"gun",
+"brawler"
+],
+"beats": [
+"stealth",
+"beast"
+],
+"weak": [
+"magic"
+],
+"strength": "Special Forces training and a legendary leg grab.",
+"weakness": "Sorcery is not in the field manual.",
+"move": "Leg Grab Takedown"
+},
+{
+"id": "tanya",
+"qid": "Q3769293",
+"fame": 8,
+"name": "Tanya",
+"from": "Mortal Kombat",
+"stats": [
+5,
+6,
+5,
+6,
+5
+],
+"tags": [
+"blade",
+"flying"
+],
+"beats": [
+"tiny"
+],
+"weak": [
+"gun"
+],
+"strength": "Switches sides faster than the scoreboard updates.",
+"weakness": "Nobody trusts her after the second betrayal.",
+"move": "Boomerang Blades"
+},
+{
+"id": "claus",
+"qid": "Q5772185",
+"fame": 1,
+"name": "Claus",
+"from": "Mother 3",
+"stats": [
+7,
+8,
+5,
+7,
+6
+],
+"tags": [
+"psychic",
+"blade",
+"speedster"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"tech"
+],
+"strength": "Masked, sad, and faster than the sequel's budget.",
+"weakness": "Still sorry about his mother.",
+"move": "PK Lifeup Gone Wrong"
+},
+{
+"id": "lucas",
+"qid": "Q3838346",
+"fame": 6,
+"name": "Lucas",
+"from": "Mother 3",
+"stats": [
+4,
+5,
+5,
+5,
+8
+],
+"tags": [
+"psychic"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"stealth"
+],
+"strength": "Psychic powers and a very, very good heart.",
+"weakness": "Cries a lot, then wins anyway.",
+"move": "PK Love"
+},
+{
+"id": "porky_minch",
+"qid": "Q3259165",
+"fame": 3,
+"name": "Porky Minch",
+"from": "Mother 3",
+"stats": [
+4,
+3,
+8,
+5,
+8
+],
+"tags": [
+"psychic",
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"speedster"
+],
+"strength": "Hides inside a time-proof capsule and a spider robot.",
+"weakness": "Still the brat from next door.",
+"move": "Absolutely Safe Capsule"
+},
+{
+"id": "ms_pac_man",
+"qid": "Q15713517",
+"fame": 2,
+"name": "Ms. Pac-Man",
+"from": "Ms. Pac-Man",
+"stats": [
+4,
+7,
+4,
+6,
+6
+],
+"tags": [
+"tiny",
+"speedster"
+],
+"beats": [
+"undead"
+],
+"weak": [
+"giant",
+"brawler"
+],
+"strength": "Same chomp as Pac-Man, with a bow and better mazes.",
+"weakness": "The ghosts are still faster in the corners.",
+"move": "Power Pellet"
+},
+{
+"id": "kazuya_mishima",
+"qid": "Q1992933",
+"fame": 16,
+"name": "Kazuya Mishima",
+"from": "Tekken",
+"stats": [
+9,
+7,
+8,
+8,
+8
+],
+"tags": [
+"brawler",
+"dark"
+],
+"beats": [
+"brawler",
+"giant"
+],
+"weak": [
+"speedster"
+],
+"strength": "Threw his own son off a cliff; the Devil Gene did the rest.",
+"weakness": "Family dinners always end in a tournament.",
+"move": "Electric Wind God Fist"
+},
+{
+"id": "mokujin",
+"qid": "Q2609028",
+"fame": 9,
+"name": "Mokujin",
+"from": "Tekken",
+"stats": [
+6,
+5,
+7,
+5,
+6
+],
+"tags": [
+"brawler"
+],
+"beats": [
+"brawler",
+"blade"
+],
+"weak": [
+"fire",
+"electric"
+],
+"strength": "Copies the moves of whoever is closest.",
+"weakness": "A wooden dummy. Burns.",
+"move": "Mimic Moves"
+},
+{
+"id": "aribeth_de_tylmarande",
+"qid": "Q18235887",
+"fame": 2,
+"name": "Aribeth de Tylmarande",
+"from": "Neverwinter Nights",
+"stats": [
+7,
+5,
+7,
+7,
+6
+],
+"tags": [
+"blade",
+"holy"
+],
+"beats": [
+"undead",
+"dark"
+],
+"weak": [
+"dark"
+],
+"strength": "A paladin who still has her sword after the fall.",
+"weakness": "Trust issues, in a plate-armor sort of way.",
+"move": "Smite"
+},
+{
+"id": "nasher_alagondar",
+"qid": "Q6679806",
+"fame": 1,
+"name": "Nasher Alagondar",
+"from": "Neverwinter Nights",
+"stats": [
+5,
+4,
+6,
+6,
+3
+],
+"tags": [
+"blade"
+],
+"beats": [
+"beast"
+],
+"weak": [
+"magic",
+"stealth"
+],
+"strength": "Lord of Neverwinter, and he will tell you.",
+"weakness": "Rules a city, not a plague.",
+"move": "Royal Decree"
+},
+{
+"id": "deekin_scalesinger",
+"qid": "Q16971604",
+"fame": 1,
+"name": "Deekin Scalesinger",
+"from": "Neverwinter Nights",
+"stats": [
+4,
+5,
+4,
+5,
+6
+],
+"tags": [
+"magic",
+"tiny"
+],
+"beats": [],
+"weak": [
+"brawler",
+"fire"
+],
+"strength": "A kobold bard who rhymes while others fight.",
+"weakness": "Deekin is small. Deekin is nervous.",
+"move": "Deekin's Ballad"
+},
+{
+"id": "nabbit",
+"qid": "Q106691342",
+"fame": 5,
+"name": "Nabbit",
+"from": "Mario",
+"stats": [
+3,
+9,
+5,
+7,
+5
+],
+"tags": [
+"stealth",
+"speedster",
+"tiny"
+],
+"beats": [
+"giant"
+],
+"weak": [
+"gun",
+"brawler"
+],
+"strength": "Steals the item, then the show.",
+"weakness": "Cannot be hurt in his own game; here he can.",
+"move": "Item Heist"
+},
+{
+"id": "kaine",
+"qid": "Q110906062",
+"fame": 2,
+"name": "Kaine",
+"from": "NieR",
+"stats": [
+8,
+7,
+5,
+7,
+6
+],
+"tags": [
+"blade",
+"dark"
+],
+"beats": [
+"magic",
+"beast"
+],
+"weak": [
+"holy"
+],
+"strength": "Dual blades and a vocabulary of unprintable words.",
+"weakness": "Shares her body with a god-eating shade.",
+"move": "Possessed Slash"
+},
+{
+"id": "9s",
+"qid": "Q65924065",
+"fame": 4,
+"name": "9S",
+"from": "NieR",
+"stats": [
+4,
+7,
+4,
+8,
+8
+],
+"tags": [
+"robot",
+"tech"
+],
+"beats": [
+"robot"
+],
+"weak": [
+"blade"
+],
+"strength": "Hacks the robot, then the robot's friends.",
+"weakness": "Dies. Often. Heartbreakingly.",
+"move": "Hacking"
+},
+{
+"id": "nights",
+"qid": "Q3875779",
+"fame": 4,
+"name": "Nights",
+"from": "NiGHTS into Dreams",
+"stats": [
+5,
+10,
+4,
+6,
+7
+],
+"tags": [
+"flying",
+"speedster"
+],
+"beats": [
+"giant",
+"beast"
+],
+"weak": [
+"ranged"
+],
+"strength": "The jester of Nightopia, not bound by gravity.",
+"weakness": "Only free at night.",
+"move": "Paraloop"
+},
+{
+"id": "travis_touchdown",
+"qid": "Q7836386",
+"fame": 2,
+"name": "Travis Touchdown",
+"from": "No More Heroes",
+"stats": [
+8,
+6,
+6,
+7,
+7
+],
+"tags": [
+"blade",
+"tech"
+],
+"beats": [
+"robot",
+"brawler"
+],
+"weak": [
+"gun"
+],
+"strength": "Beam katana, wrestling moves, and a ranking to climb.",
+"weakness": "Would rather skip a boss than skip anime.",
+"move": "Dark Step"
+},
+{
+"id": "primrose_azelhart",
+"qid": "Q72223446",
+"fame": 1,
+"name": "Primrose Azelhart",
+"from": "Octopath Traveler",
+"stats": [
+4,
+6,
+4,
+7,
+7
+],
+"tags": [
+"dark",
+"blade"
+],
+"beats": [
+"brawler"
+],
+"weak": [
+"holy"
+],
+"strength": "A dancer who dances for revenge.",
+"weakness": "Runs on a vendetta and not much else.",
+"move": "Dark Dance"
+}
+]

@@ -1,0 +1,675 @@
+[
+ {
+  "id": "candy_kong",
+  "qid": "Q4354397",
+  "fame": 5,
+  "name": "Candy Kong",
+  "from": "Donkey Kong Country",
+  "stats": [
+   4,
+   7,
+   5,
+   6,
+   5
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "giant",
+   "gun"
+  ],
+  "strength": "Runs the save point and the only clean towel.",
+  "weakness": "Her fight plan is a kiss on the cheek.",
+  "move": "Candy's Save Point"
+ },
+ {
+  "id": "cranky_kong",
+  "qid": "Q3207535",
+  "fame": 7,
+  "name": "Cranky Kong",
+  "from": "Donkey Kong Country",
+  "stats": [
+   4,
+   3,
+   5,
+   7,
+   6
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "speedster",
+   "stealth"
+  ],
+  "strength": "Was a champion before your parents' cartridges.",
+  "weakness": "Back in my day is not a combat style.",
+  "move": "Cane Whack"
+ },
+ {
+  "id": "klaptrap",
+  "qid": "Q116685435",
+  "fame": 1,
+  "name": "Klaptrap",
+  "from": "Donkey Kong Country",
+  "stats": [
+   5,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "beast"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "fire",
+   "brawler"
+  ],
+  "strength": "A snapping crocodile you step on for fun.",
+  "weakness": "Dies to a jump. Every jump.",
+  "move": "Snap Bite"
+ },
+ {
+  "id": "kritter",
+  "qid": "Q11299376",
+  "fame": 2,
+  "name": "Kritter",
+  "from": "Donkey Kong Country",
+  "stats": [
+   6,
+   6,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "beast"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "brawler",
+   "fire"
+  ],
+  "strength": "Bounces in packs and hits harder than he looks.",
+  "weakness": "Rolls into barrels like they were friends.",
+  "move": "Kremling Hop"
+ },
+ {
+  "id": "krusha",
+  "qid": "Q2798054",
+  "fame": 2,
+  "name": "Krusha",
+  "from": "Donkey Kong Country",
+  "stats": [
+   8,
+   4,
+   7,
+   5,
+   5
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "beast",
+   "tiny"
+  ],
+  "weak": [
+   "electric",
+   "magic"
+  ],
+  "strength": "Bulging Kremling muscle that Kongs cannot jump on.",
+  "weakness": "Muscle, but only one trick.",
+  "move": "Kremling Crush"
+ },
+ {
+  "id": "swanky_kong",
+  "qid": "Q116679786",
+  "fame": 4,
+  "name": "Swanky Kong",
+  "from": "Donkey Kong Country 2: Diddy's Kong Quest",
+  "stats": [
+   4,
+   5,
+   5,
+   6,
+   6
+  ],
+  "tags": [
+   "tiny"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "brawler",
+   "gun"
+  ],
+  "strength": "Runs a quiz show where you can lose a life.",
+  "weakness": "Better at the podium than the punch.",
+  "move": "Swanky's Bonus Bonanza"
+ },
+ {
+  "id": "wrinkly_kong",
+  "qid": "Q116679788",
+  "fame": 5,
+  "name": "Wrinkly Kong",
+  "from": "Donkey Kong Country 2: Diddy's Kong Quest",
+  "stats": [
+   4,
+   4,
+   6,
+   7,
+   7
+  ],
+  "tags": [
+   "holy"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "stealth"
+  ],
+  "strength": "Tutors the young and haunts the old.",
+  "weakness": "Speaks in lectures, not punches.",
+  "move": "Save Lecture"
+ },
+ {
+  "id": "kiddy_kong",
+  "qid": "Q21451623",
+  "fame": 4,
+  "name": "Kiddy Kong",
+  "from": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+  "stats": [
+   7,
+   3,
+   7,
+   3,
+   4
+  ],
+  "tags": [
+   "brawler",
+   "giant"
+  ],
+  "beats": [
+   "stealth"
+  ],
+  "weak": [
+   "speedster",
+   "ranged"
+  ],
+  "strength": "A baby in a diaper who flattens things by rolling.",
+  "weakness": "Needs a nap and a bottle.",
+  "move": "Baby Roll"
+ },
+ {
+  "id": "cyberdemon",
+  "qid": "Q4219956",
+  "fame": 5,
+  "name": "Cyberdemon",
+  "from": "Doom",
+  "stats": [
+   9,
+   3,
+   9,
+   5,
+   8
+  ],
+  "tags": [
+   "giant",
+   "tech",
+   "dark"
+  ],
+  "beats": [
+   "gun",
+   "brawler",
+   "flying"
+  ],
+  "weak": [
+   "holy",
+   "electric"
+  ],
+  "strength": "A rocket launcher for an arm, a hoof for a foot.",
+  "weakness": "Wanders in plain sight until you strafe.",
+  "move": "Rocket Barrage"
+ },
+ {
+  "id": "marian",
+  "qid": "Q111041637",
+  "fame": 1,
+  "name": "Marian",
+  "from": "Double Dragon",
+  "stats": [
+   5,
+   7,
+   4,
+   7,
+   5
+  ],
+  "tags": [
+   "brawler"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "giant",
+   "gun"
+  ],
+  "strength": "Gets kidnapped, then comes back with a minigun.",
+  "weakness": "Still always the one getting kidnapped.",
+  "move": "Gatling Gun"
+ },
+ {
+  "id": "komeiji_satori",
+  "qid": "Q110909080",
+  "fame": 2,
+  "name": "Komeiji Satori",
+  "from": "Double Spoiler ~ Touhou Bunkachou",
+  "stats": [
+   4,
+   5,
+   4,
+   8,
+   8
+  ],
+  "tags": [
+   "psychic",
+   "magic"
+  ],
+  "beats": [
+   "brawler",
+   "stealth"
+  ],
+  "weak": [
+   "speedster"
+  ],
+  "strength": "Reads your mind and then your trauma.",
+  "weakness": "Hates fights, has to be talked into them.",
+  "move": "Terrifying Hypnosis"
+ },
+ {
+  "id": "nazrin",
+  "qid": "Q118287762",
+  "fame": 2,
+  "name": "Nazrin",
+  "from": "Double Spoiler ~ Touhou Bunkachou",
+  "stats": [
+   4,
+   6,
+   3,
+   7,
+   5
+  ],
+  "tags": [
+   "tiny",
+   "psychic"
+  ],
+  "beats": [
+   "tech"
+  ],
+  "weak": [
+   "brawler",
+   "giant"
+  ],
+  "strength": "Dowsing rods that find anything but a fight plan.",
+  "weakness": "A mouse, and everyone knows it.",
+  "move": "Pendulum Dowsing"
+ },
+ {
+  "id": "utsuho_reiuji",
+  "qid": "Q118464719",
+  "fame": 2,
+  "name": "Utsuho Reiuji",
+  "from": "Double Spoiler ~ Touhou Bunkachou",
+  "stats": [
+   9,
+   5,
+   6,
+   4,
+   9
+  ],
+  "tags": [
+   "fire",
+   "flying"
+  ],
+  "beats": [
+   "ice",
+   "undead"
+  ],
+  "weak": [
+   "water",
+   "ice"
+  ],
+  "strength": "A tiny crow carrying a small sun.",
+  "weakness": "Forgot why she has the power at all.",
+  "move": "Nuclear Fusion"
+ },
+ {
+  "id": "alistair",
+  "qid": "Q4727253",
+  "fame": 2,
+  "name": "Alistair",
+  "from": "Dragon Age II",
+  "stats": [
+   6,
+   5,
+   8,
+   6,
+   5
+  ],
+  "tags": [
+   "blade",
+   "holy"
+  ],
+  "beats": [
+   "magic",
+   "undead"
+  ],
+  "weak": [
+   "ranged",
+   "stealth"
+  ],
+  "strength": "Shield bash from a Grey Warden with a cheese habit.",
+  "weakness": "Hates being king, so he'll never use it.",
+  "move": "Templar Smite"
+ },
+ {
+  "id": "anders",
+  "qid": "Q96372053",
+  "fame": 1,
+  "name": "Anders",
+  "from": "Dragon Age II",
+  "stats": [
+   6,
+   5,
+   3,
+   6,
+   8
+  ],
+  "tags": [
+   "magic",
+   "fire"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "giant",
+   "gun"
+  ],
+  "strength": "Carries a spirit of Justice and a grudge.",
+  "weakness": "His revolution has a body count.",
+  "move": "Chain Lightning"
+ },
+ {
+  "id": "cassandra_pentaghast",
+  "qid": "Q19867550",
+  "fame": 2,
+  "name": "Cassandra Pentaghast",
+  "from": "Dragon Age II",
+  "stats": [
+   7,
+   5,
+   8,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "holy"
+  ],
+  "beats": [
+   "magic",
+   "stealth"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "Seeker with a sword and a stern face.",
+  "weakness": "Reads romances in secret.",
+  "move": "Shield Bash"
+ },
+ {
+  "id": "flemeth",
+  "qid": "Q102109813",
+  "fame": 2,
+  "name": "Flemeth",
+  "from": "Dragon Age II",
+  "stats": [
+   7,
+   6,
+   6,
+   9,
+   9
+  ],
+  "tags": [
+   "magic",
+   "dark",
+   "flying"
+  ],
+  "beats": [
+   "brawler",
+   "beast"
+  ],
+  "weak": [
+   "holy"
+  ],
+  "strength": "Witch of the Wilds, dragon on request.",
+  "weakness": "You never get a straight answer from her.",
+  "move": "Dragon Form"
+ },
+ {
+  "id": "hawke",
+  "qid": "Q108857472",
+  "fame": 1,
+  "name": "Hawke",
+  "from": "Dragon Age II",
+  "stats": [
+   6,
+   6,
+   6,
+   7,
+   6
+  ],
+  "tags": [
+   "blade",
+   "magic"
+  ],
+  "beats": [
+   "brawler"
+  ],
+  "weak": [
+   "ranged"
+  ],
+  "strength": "A refugee who rose to Champion of Kirkwall.",
+  "weakness": "Says only what you pick on the wheel.",
+  "move": "Champion's Blow"
+ },
+ {
+  "id": "isabela",
+  "qid": "Q140354273",
+  "fame": 1,
+  "name": "Isabela",
+  "from": "Dragon Age II",
+  "stats": [
+   5,
+   8,
+   4,
+   8,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "giant"
+  ],
+  "weak": [
+   "ranged",
+   "magic"
+  ],
+  "strength": "Pirate captain with a dagger and a smile.",
+  "weakness": "Will rob you before fighting you.",
+  "move": "Dirty Fighting"
+ },
+ {
+  "id": "leliana",
+  "qid": "Q56324424",
+  "fame": 2,
+  "name": "Leliana",
+  "from": "Dragon Age II",
+  "stats": [
+   5,
+   8,
+   4,
+   9,
+   6
+  ],
+  "tags": [
+   "stealth",
+   "ranged"
+  ],
+  "beats": [
+   "giant",
+   "magic"
+  ],
+  "weak": [
+   "brawler"
+  ],
+  "strength": "Spymaster who always has a bow ready.",
+  "weakness": "Her songs are somehow worse than her aim.",
+  "move": "Bard's Barrage"
+ },
+ {
+  "id": "varric_tethras",
+  "qid": "Q85812805",
+  "fame": 1,
+  "name": "Varric Tethras",
+  "from": "Dragon Age II",
+  "stats": [
+   6,
+   5,
+   5,
+   9,
+   7
+  ],
+  "tags": [
+   "gun",
+   "ranged"
+  ],
+  "beats": [
+   "tiny",
+   "flying"
+  ],
+  "weak": [
+   "brawler",
+   "magic"
+  ],
+  "strength": "Bianca the crossbow never misses.",
+  "weakness": "Will narrate his own death.",
+  "move": "Bianca's Bolt"
+ },
+ {
+  "id": "zevran_arainai",
+  "qid": "Q140669351",
+  "fame": 1,
+  "name": "Zevran Arainai",
+  "from": "Dragon Age II",
+  "stats": [
+   6,
+   9,
+   4,
+   9,
+   6
+  ],
+  "tags": [
+   "blade",
+   "stealth"
+  ],
+  "beats": [
+   "giant",
+   "gun"
+  ],
+  "weak": [
+   "brawler",
+   "holy"
+  ],
+  "strength": "Antivan Crow assassin who flirts as he stabs.",
+  "weakness": "Always comes back to the contract.",
+  "move": "Crow's Kiss"
+ },
+ {
+  "id": "dorian_pavus",
+  "qid": "Q85757460",
+  "fame": 3,
+  "name": "Dorian Pavus",
+  "from": "Dragon Age: Inquisition",
+  "stats": [
+   6,
+   5,
+   5,
+   7,
+   8
+  ],
+  "tags": [
+   "magic",
+   "fire",
+   "dark"
+  ],
+  "beats": [
+   "undead"
+  ],
+  "weak": [
+   "brawler",
+   "ranged"
+  ],
+  "strength": "Tevinter mage who has style and spells.",
+  "weakness": "Will duel over a compliment.",
+  "move": "Mind Blast"
+ },
+ {
+  "id": "krem",
+  "qid": "Q89019190",
+  "fame": 1,
+  "name": "Krem",
+  "from": "Dragon Age: Inquisition",
+  "stats": [
+   5,
+   6,
+   6,
+   6,
+   4
+  ],
+  "tags": [
+   "blade"
+  ],
+  "beats": [
+   "tiny"
+  ],
+  "weak": [
+   "giant",
+   "magic"
+  ],
+  "strength": "Leads the Chargers' squad of blades for hire.",
+  "weakness": "Does all the work while the Bull takes credit.",
+  "move": "Chargers' Charge"
+ }
+]
