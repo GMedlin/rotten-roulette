@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@500;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fx.css">
 <link rel="stylesheet" href="battle.css">
 </head>
 <body>
@@ -25,6 +26,7 @@
       <h1>Battle Sim</h1>
       <p class="tag">Draft a squad. The sim settles the argument.</p>
     </div>
+    <button id="mute" class="fx-mute" type="button" aria-pressed="true">Sound on</button>
   </header>
 
   <nav class="games" aria-label="Games">
@@ -33,6 +35,7 @@
     <a href="fantasy.html">NBA Fantasy</a>
     <a href="battle.html" class="on" aria-current="page">Battle Sim</a>
     <a href="videogames.html">Video Games</a>
+    <a href="capclash.html">Cap Clash</a>
   </nav>
 
   <!-- Setup -->
@@ -191,6 +194,7 @@
     <path d="M36 8 18 36h12l-4 20 20-30H34z" fill="#e8b33d" stroke="#3a1a08" stroke-width="2.5" stroke-linejoin="round"/>
   </symbol>
 </svg>
+<script type="module">import { mountMuteToggle } from "./fx.js"; mountMuteToggle(document.getElementById("mute"));</script>
 <script type="module" src="battle.js"></script>
 </body>
 </html>

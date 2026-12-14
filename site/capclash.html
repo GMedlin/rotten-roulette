@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14110f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Code Monkey">
+<title>Cap Clash - Code Monkey Arcade</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fx.css">
+</head>
+<body>
+<main id="app">
+  <header class="masthead">
+    <div>
+      <h1>Cap Clash</h1>
+      <p class="tag">Eight players. One cap. Settle it tonight.</p>
+    </div>
+    <button id="mute" class="fx-mute" type="button" aria-pressed="true">Sound on</button>
+  </header>
+
+  <nav class="games" aria-label="Games">
+    <a href="./">Movies</a>
+    <a href="salary.html">NBA Salaries</a>
+    <a href="fantasy.html">NBA Fantasy</a>
+    <a href="battle.html">Battle Sim</a>
+    <a href="videogames.html">Video Games</a>
+    <a href="capclash.html" class="on" aria-current="page">Cap Clash</a>
+  </nav>
+
+  <section class="panel">
+    <p>Coming soon: build a lineup under the cap, then watch the night play out.</p>
+  </section>
+</main>
+<script type="module">import { mountMuteToggle } from "./fx.js"; mountMuteToggle(document.getElementById("mute"));</script>
+</body>
+</html>

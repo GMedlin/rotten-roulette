@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@500;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fx.css">
 <link rel="stylesheet" href="salary.css">
 </head>
 <body>
@@ -25,6 +26,7 @@
       <h1>Salary Roulette</h1>
       <p class="tag">Pick a starting five. Add up the paychecks. Don't go over.</p>
     </div>
+    <button id="mute" class="fx-mute" type="button" aria-pressed="true">Sound on</button>
   </header>
 
   <nav class="games" aria-label="Games">
@@ -33,6 +35,7 @@
     <a href="fantasy.html">NBA Fantasy</a>
     <a href="battle.html">Battle Sim</a>
     <a href="videogames.html">Video Games</a>
+    <a href="capclash.html">Cap Clash</a>
   </nav>
 
   <!-- Setup -->
@@ -157,6 +160,7 @@
     </g>
   </symbol>
 </svg>
+<script type="module">import { mountMuteToggle } from "./fx.js"; mountMuteToggle(document.getElementById("mute"));</script>
 <script type="module" src="salary.js"></script>
 </body>
 </html>

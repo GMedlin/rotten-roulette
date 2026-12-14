@@ -2,7 +2,10 @@
 
 ## Now
 
-Goal: Battle Sim roster version 2: every game character with an English Wikipedia article (about 2,000), each a hand-quality card (Garett, 2026-12-10, after "why is Waluigi not available?"). Plan: `docs/briefs/battle-roster-v2.md`.
+Goal: Flashy update (Garett, 2026-12-13: "Yes to all"): Battle Sim arena, effects and betting; slot-machine reveals across the score games; Cap Clash, our salary-cap daily fantasy game with play chips. Plan `docs/briefs/flashy-v1.md`, design `docs/briefs/flashy-design.md` (Codex gpt-6.3-astra), reviewed by fable-advisor. Shared layer (`site/fx.js`, `site/fx.css`, `site/chips.js`) is on main and frozen.
+Next action: three parallel worktree sessions build streams A (`flashy-battle`), B (`flashy-reveals`) and C (`flashy-dfs`) and merge to main; after the last merge, replay all six live pages at 390px.
+
+Previous goal: Battle Sim roster version 2: every game character with an English Wikipedia article (about 2,000), each a hand-quality card (Garett, 2026-12-10, after "why is Waluigi not available?"). Plan: `docs/briefs/battle-roster-v2.md`.
 Next action: Garett plays Battle Sim version 2 with the crew and reports cards that read wrong.
 Waiting: crew game night (Garett)
 Also waiting: crew game night for NBA Salaries and NBA Fantasy (Garett). Earlier history (movie versions 1-4, NBA landing): `_archive/now-history.md`.

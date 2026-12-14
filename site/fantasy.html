@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@500;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fx.css">
 <link rel="stylesheet" href="fantasy.css">
 </head>
 <body>
@@ -28,6 +29,7 @@
       <h1>Fantasy Draft</h1>
       <p class="tag">Spin a team and a decade. Draft five under the cap. Simulate 82 games.</p>
     </div>
+    <button id="mute" class="fx-mute" type="button" aria-pressed="true">Sound on</button>
   </header>
 
   <nav class="games" aria-label="Games">
@@ -36,6 +38,7 @@
     <a href="fantasy.html" class="on" aria-current="page">NBA Fantasy</a>
     <a href="battle.html">Battle Sim</a>
     <a href="videogames.html">Video Games</a>
+    <a href="capclash.html">Cap Clash</a>
   </nav>
 
   <!-- Setup -->
@@ -144,6 +147,7 @@
 </main>
 
 <div id="toast" class="toast" hidden></div>
+<script type="module">import { mountMuteToggle } from "./fx.js"; mountMuteToggle(document.getElementById("mute"));</script>
 <script type="module" src="fantasy.js"></script>
 </body>
 </html>
