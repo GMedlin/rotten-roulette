@@ -57,6 +57,12 @@ Status: built and merged (plan `docs/briefs/flashy-v1.md` stream B). New `site/r
 Checked: suite green (97 after rebasing on A and C; 6 new in `tests/reveal.test.mjs`; the Fantasy reload tests now press Skip). agent-browser at 390px on all four pages: a 2-player round to the reveal (count-up, dead on, bust, all-bust, skip, 2x) and a 2-round match to the champion; reduced motion; battle.html and capclash.html still render. No console errors, scrollWidth 390 throughout.
 Open: shared-layer note for the orchestrator: `fx.countUp` ticks on every value change rather than the doc's six ticks (reveal passes `tick: false` and schedules its own).
 
+## Neon Nerve (worktree session neonnerve)
+
+Status: built and merged 2026-12-13 (brief `docs/briefs/runner-build.md`, design `docs/briefs/runner-design.md`). Tap/hold band retuned per the brief: held gravity 6, 30-tick boost window; bridge takes 0-18 boosted ticks (150ms), tower and gap need 27+ (225ms), tower top (131u) sits above the bridge's safe ceiling so no hold clears both; minimum centre gap 120 ticks past 1,000m; speed ramps to 720u/s at 2,800m. Main's top bar adopted (sun icon), home tile badge New.
+Checked: suite green (29 Neon Nerve tests, incl. 1,000 seeds x 500 encounters x 7 schedules: 0 deaths, 0 buffered jumps, every recommended spark collected; negative controls fail); one-off exhaustive window check, every encounter tick 240-9,000: 11,170,275 combinations, 0 failures. agent-browser at 390x844 and 390x430: 2 players through countdown, run, crash ticket, flag pass (NEW LEAD), round results, 3-round match to tied co-champions; reloads on results, mid-run (interrupted run recorded once) and after the final crash (no second point); share link on a clean profile replays the same crash tick (1,762); reduced motion (no shake, slow parallax); Space and Arrow Up jump, never click a focused Ready or Pause, never scroll; pause holds the tick and shows on the ticket; no console errors, scrollWidth 390.
+Open: needs Garett's thumb on a real phone: tap durations against the 150ms bridge ceiling and 225ms tower floor, the hold feel, and frame pacing at 90/120Hz.
+
 ## Later (feedback-driven)
 
 - Salary game: add NFL, MLB, NHL once the NBA version has been played (Garett chose NBA first, 2026-12-03).

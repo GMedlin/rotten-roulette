@@ -58,7 +58,7 @@
   <!-- Setup -->
   <section id="setup" class="panel nn-panel" hidden>
     <canvas id="preview" class="nn-preview" aria-hidden="true"></canvas>
-    <p class="nn-howto"><strong>Tap</strong> to jump. <strong>Hold</strong> to go higher. Beat the gold flag.</p>
+    <p class="nn-howto"><strong>Tap</strong> to jump. <strong>Hold</strong> to go higher.<br>Beat the gold flag.</p>
 
     <div class="field">
       <span class="label">The crew</span>
@@ -79,7 +79,7 @@
       </div>
     </div>
 
-    <p class="nn-copy">One run each. Same track. Farthest wins the round.</p>
+    <p class="nn-copy center">One run each. Same track. Farthest wins.</p>
     <button id="start" class="big" type="button">Hit the streets</button>
     <button id="share-setup" class="ghost wide" type="button">Share this course</button>
   </section>
@@ -126,7 +126,7 @@
       </div>
       <div id="ticket" class="nn-overlay nn-ticket-wrap" hidden>
         <div class="nn-ticket" role="status">
-          <p class="nn-out">The light's out</p>
+          <p id="t-out" class="nn-out">The light's out</p>
           <h2 id="t-name" class="nn-player"></h2>
           <p id="t-dist" class="nn-dist"></p>
           <p id="t-rank" class="nn-rank"></p>
@@ -186,7 +186,7 @@
   </div>
   <p id="toast" class="toast" hidden></p>
 
-  <p class="foot">No accounts, nothing uploaded. Names and scores stay on this phone.</p>
+  <p class="foot">No accounts, nothing uploaded. Scores stay on this phone.</p>
 </main>
 <script type="module" src="neonnerve.js"></script>
 </body>
