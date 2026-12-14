@@ -3,7 +3,9 @@
 ## Now
 
 Goal: Flashy update (Garett, 2026-12-13: "Yes to all"): Battle Sim arena, effects and betting; slot-machine reveals across the score games; Cap Clash, our salary-cap daily fantasy game with play chips. Plan `docs/briefs/flashy-v1.md`, design `docs/briefs/flashy-design.md` (Codex gpt-6.3-astra), reviewed by fable-advisor. Shared layer (`site/fx.js`, `site/fx.css`, `site/chips.js`) is on main and frozen.
-Next action: three parallel worktree sessions build streams A (`flashy-battle`), B (`flashy-reveals`) and C (`flashy-dfs`) and merge to main; after the last merge, replay all six live pages at 390px.
+Streams A, B and C are merged and live (2026-12-13), plus fixes: name-only Battle Sim search with a list sized above the phone keyboard (works on Garett's phone), KO nameplates, Cap Clash How to play.
+Neon Nerve (Garett, 2026-12-13): neon synthwave one-tap runner, same-seed crew challenge. Design `docs/briefs/runner-design.md` (Codex gpt-6.3-astra), build brief `docs/briefs/runner-build.md` (fable-advisor fixes; wins where they differ). Stub page and nav link on main.
+Next action: worktree session `neonnerve` builds Neon Nerve and merges to main; then replay all seven live pages at 390x844 and 390x430, and Garett tests the tap/hold feel on his phone.
 
 Previous goal: Battle Sim roster version 2: every game character with an English Wikipedia article (about 2,000), each a hand-quality card (Garett, 2026-12-10, after "why is Waluigi not available?"). Plan: `docs/briefs/battle-roster-v2.md`.
 Next action: Garett plays Battle Sim version 2 with the crew and reports cards that read wrong.
