@@ -2,20 +2,12 @@
 
 ## Now
 
-Goal: Flashy update (Garett, 2026-12-13: "Yes to all"): Battle Sim arena, effects and betting; slot-machine reveals across the score games; Cap Clash, our salary-cap daily fantasy game with play chips. Plan `docs/briefs/flashy-v1.md`, design `docs/briefs/flashy-design.md` (Codex gpt-6.3-astra), reviewed by fable-advisor. Shared layer (`site/fx.js`, `site/fx.css`, `site/chips.js`) is on main and frozen.
-Streams A, B and C are merged and live (2026-12-13), plus fixes: name-only Battle Sim search with a list sized above the phone keyboard (works on Garett's phone), KO nameplates, Cap Clash How to play.
-Neon Nerve (Garett, 2026-12-13): neon synthwave one-tap runner, same-seed crew challenge. Design `docs/briefs/runner-design.md` (Codex gpt-6.3-astra), build brief `docs/briefs/runner-build.md` (fable-advisor fixes; wins where they differ). Stub page and nav link on main.
-Arcade home screen live 2026-12-13 (main 9ec147a): `site/index.html` is the lobby with a tile per game, Movies moved to `movies.html` (query-string links redirect), every game page has the same 52px top bar (Arcade, icon, name, sound) from `fx.css`. Garett confirmed the name-only Battle Sim search works on his phone.
-Next action: background session `neonnerve` (claude id 7281ad6c, worktree `.claude/worktrees/neonnerve`) is mid-build (engine and tests written, renderer not yet) and was told to finish, adopt the new top bar, flip its tile badge from Soon to New, merge and deploy. When it reports: read its diff (`git log -p main` for its commits), re-run `node --test tests/*.test.mjs`, play https://gmedlin.github.io/rotten-roulette/neonnerve.html headless at 390x844 and 390x430 (two players, crash, results, share link), replay the home screen and all seven game pages at 390px, then send Garett the link and ask him to judge the tap/hold feel on his phone.
-
-Previous goal: Battle Sim roster version 2: every game character with an English Wikipedia article (about 2,000), each a hand-quality card (Garett, 2026-12-10, after "why is Waluigi not available?"). Plan: `docs/briefs/battle-roster-v2.md`.
-Next action: Garett plays Battle Sim version 2 with the crew and reports cards that read wrong.
-Waiting: crew game night (Garett)
-Also waiting: crew game night for NBA Salaries and NBA Fantasy (Garett). Earlier history (movie versions 1-4, NBA landing): `_archive/now-history.md`.
-Hub name (Garett, 2026-12-07): **Code Monkey Arcade**, a joke on the crew using him as their AI game-making monkey. Home-screen label "Code Monkey" on every page, monkey-with-headset icon; the movie game keeps the name Rotten Roulette, page titles read "<game> - Code Monkey Arcade". Repo and URL unchanged. New variants follow the same title and label pattern.
-The crew has played the movie game and given feedback (Garett, 2026-12-03); versions 2-4 and the NBA variants are that feedback.
-After game night: Garett plays NBA Salaries and NBA Fantasy with the crew from the game switcher at https://gmedlin.github.io/rotten-roulette/ and brings back their feedback.
-NBA row parked 2026-12-09 (Garett's call). To resume after game night, add this line back: `Registry: rotten-roulette/version-1`
+Goal: Flashy update and Neon Nerve (Garett, 2026-12-13). Plans `docs/briefs/flashy-v1.md`, `docs/briefs/runner-build.md`; history `_archive/now-history.md`.
+Next action: Verify the Neon Nerve merge from session `neonnerve`, then send Garett the link.
+Verify steps: read its commits, `node --test tests/*.test.mjs`, play neonnerve.html headless at 390x844 and 390x430 (two players, crash, results, share link), replay the home screen and seven game pages at 390px, ask Garett to judge tap/hold feel on his phone.
+Live 2026-12-13: streams A, B, C; arcade home screen (Movies at `movies.html`, one 52px top bar); name-only Battle Sim search (works on Garett's phone).
+Waiting: crew game night feedback on Battle Sim version 2, NBA Salaries and NBA Fantasy (Garett). NBA row parked; to resume add `Registry: rotten-roulette/version-1`.
+Hub name: **Code Monkey Arcade**; page titles "<game> - Code Monkey Arcade", home-screen label "Code Monkey".
 
 ## NBA Salary variant (worktree session nba-salary)
 
