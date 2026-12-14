@@ -247,3 +247,9 @@ body.cc-playing .masthead h1 { font-size: 30px; }
   .cc-filter select { flex: 1 1 100%; }
   .cc-tray .big.slim { font-size: 22px; white-space: nowrap; padding-left: 8px; padding-right: 8px; }
 }
+
+/* How to play: open by default; a tap on the heading folds it. */
+.cc-howto { margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--gold-dark); border-radius: var(--r-control); background: var(--panel-2); }
+.cc-howto summary { cursor: pointer; font: 400 20px/1 var(--display); letter-spacing: .5px; color: var(--gold); }
+.cc-howto ol { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; font-size: 14px; }
+.cc-howto strong { color: var(--cream); }
