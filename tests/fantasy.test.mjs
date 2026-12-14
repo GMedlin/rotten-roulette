@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { rngFrom } from "../site/game.js";
+import { skip } from "../site/fx.js";
 import {
   POSITIONS, BUDGETS, RESERVE, MAX_RESPINS, AVAIL_MIN, AVAIL_MAX, price, buildPool, spinQueue, roundSeed,
   newDraft, draftPick, respin, legalPicks, blocked, lineup, spent, remaining, draftDone, openSlots,
@@ -182,6 +183,13 @@ class FakeEl {
   querySelector(tag) { for (const c of this.children) { if (c.tag === tag) return c; const d = c.querySelector(tag); if (d) return d; } return null; }
   setAttribute() {}
   scrollIntoView() {}
+  before() {}
+  after() {}
+  remove() {}
+  closest() { return null; }
+  querySelectorAll() { return []; }
+  getBoundingClientRect() { return { top: 0 }; }
+  get style() { return { setProperty() {} }; }
 }
 
 const page = { els: new Map(), storage: new Map(), search: "", loads: 0 };
@@ -190,8 +198,11 @@ g("document", {
   getElementById: (id) => page.els.get(id) ?? page.els.set(id, new FakeEl()).get(id),
   createElement: (tag) => new FakeEl(tag),
   querySelectorAll: () => [],
+  addEventListener() {},
+  documentElement: { style: { setProperty() {} } },
 });
 g("window", { scrollTo() {}, matchMedia: () => ({ matches: true }) });
+g("matchMedia", () => ({ matches: true }));
 g("localStorage", {
   getItem: (k) => page.storage.get(k) ?? null,
   setItem: (k, v) => page.storage.set(k, String(v)),
@@ -222,6 +233,7 @@ async function playRound() {
     }
     $("pick").click(); // lock in
   }
+  skip(); // what the reveal's Skip button does
   await settle(() => $("verdict").hidden === false);
 }
 

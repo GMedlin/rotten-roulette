@@ -3,6 +3,7 @@ import {
   ruleText, headline, encodeRound, decodeRound, MAX_PICKS,
   MAX_ROUNDS, newMatch, recordRound, matchOver, matchTable, validMatch,
 } from "./game.js";
+import { playReveal, celebrate } from "./reveal.js";
 
 const $ = (id) => document.getElementById(id);
 const PLAYERS_KEY = "rr.players";
@@ -82,7 +83,6 @@ function show(id) {
   for (const s of ["setup", "turn", "handoff", "reveal"]) $(s).hidden = s !== id;
   window.scrollTo({ top: 0 });
 }
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---------- setup ----------
 
@@ -297,50 +297,41 @@ function lockIn() {
 async function runReveal() {
   const r = state.round;
   setTicket("r", r);
+  // Results first: standings (and the match points they earn) are settled before playback.
   const result = standings(state.index, r, state.hands);
   const byName = new Map(result.rows.map((row) => [row.name, row]));
-  const list = $("hands");
-  list.replaceChildren();
+  const points = state.match ? recordRound(state.match, result).last : {};
   $("verdict").hidden = true;
   show("reveal");
-  // Reveal in the order people played, then re-sort into standings.
-  for (const h of state.hands) {
+  const hands = state.hands.map((h) => {
     const row = byName.get(h.name);
-    const card = el("li", "hand");
-    const head = el("div", "hand-head");
-    const total = el("span", "total", "0");
-    head.append(el("strong", null, h.name), total);
-    const films = el("ul", "hand-films");
-    card.append(head, films);
-    list.append(card);
-    card.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    let sum = 0;
-    for (const id of h.hand) {
-      const f = state.index.byId.get(id);
-      sum += f.score;
-      const li = el("li", "hf");
-      li.append(icon(f.score >= 60 ? "tomato" : "splat"), el("span", "hf-title", `${f.title} (${f.year})`),
-        el("span", f.score >= 60 ? "hf-score fresh" : "hf-score rotten", `${f.score}`));
-      films.append(li);
-      total.textContent = `${sum} / ${r.target}`;
-      await sleep(state.hands.length > 3 ? 220 : 380);
-    }
-    const tag = row.bust ? el("span", "stamp bust", line(BUST_LINES))
-      : el("span", "stamp", row.off === 0 ? "Dead on." : row.diff < 0 ? `${row.off} under` : `${row.off} over`);
-    card.append(tag);
-    if (row.bust) card.classList.add("busted");
-    await sleep(450);
-  }
-  // Final standings order
-  const cards = [...list.children];
-  const order = result.rows.map((row) => state.hands.findIndex((h) => h.name === row.name));
-  list.replaceChildren(...order.map((i) => cards[i]));
-  for (const card of list.children) {
-    const name = card.querySelector("strong").textContent;
-    if (result.winners.includes(name)) card.classList.add("winner");
-  }
+    return {
+      name: h.name,
+      bust: row.bust,
+      deadOn: row.off === 0 && !row.bust,
+      points: points[h.name] || 0,
+      stamp: row.bust ? { text: line(BUST_LINES), bust: true }
+        : { text: row.off === 0 ? "Dead on." : row.diff < 0 ? `${row.off} under` : `${row.off} over` },
+      picks: h.hand.map((id) => {
+        const f = state.index.byId.get(id);
+        const fresh = f.score >= 60;
+        return {
+          value: f.score,
+          title: `${f.title} (${f.year})`,
+          tone: fresh ? "fresh" : "rotten",
+          lead: (locked) => (locked ? icon(fresh ? "tomato" : "splat") : el("span", "rv-icon-wait")),
+        };
+      }),
+    };
+  });
+  await playReveal({ list: $("hands"), hands, target: r.target, binding: r.priceIsRight, result });
   showVerdict(result);
 }
+
+// Short title for a champion fan card.
+const shortTitle = (t) => (t.length > 18 ? `${t.slice(0, 17).trim()}...` : t);
+const fanCards = (ids) => ids.map((id) => state.index.byId.get(id)).filter(Boolean)
+  .map((f) => ({ value: String(f.score), label: shortTitle(f.title) }));
 
 function showVerdict(result) {
   const solo = state.hands.length === 1;
@@ -357,8 +348,12 @@ function showVerdict(result) {
     + (winners.length > 1 ? "Tied. Either of you picks from your hand." : line(WIN_LINES));
   $("w-board").hidden = true;
   $("again").textContent = "New round";
-  offerFilms([...new Set(result.rows.filter((r) => winners.includes(r.name)).flatMap((r) => r.hand))]);
+  const winningIds = [...new Set(result.rows.filter((r) => winners.includes(r.name)).flatMap((r) => r.hand))];
+  offerFilms(winningIds);
   finishVerdict();
+  celebrate($("verdict"), solo
+    ? { kind: row.off === 0 && !row.bust ? "solo-dead" : "solo" }
+    : { kind: "champion", cards: fanCards(winningIds) });
 }
 
 function showMatchVerdict(result, solo) {
@@ -386,6 +381,9 @@ function showMatchVerdict(result, solo) {
     offerFilms([...new Set(leaders.flatMap((n) => m.hands[n] || []))]);
   }
   finishVerdict();
+  celebrate($("verdict"), over
+    ? { kind: "champion", cards: fanCards([...new Set(leaders.flatMap((n) => m.hands[n] || []))]), note: "Every film played this match" }
+    : { kind: "round" });
 }
 
 function offerFilms(ids) {

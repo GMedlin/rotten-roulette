@@ -56,6 +56,12 @@ Status: Cap Clash built on branch `flashy-dfs` (salary-cap builder, pass-one-pho
 Checked: `node --test tests/*.test.mjs` green (11 Cap Clash tests: fillable slates, mispricing bounds, lineup rules, night determinism, golden nights, payouts, settle-once, link tamper); agent-browser at 390px: 3-player slate and builds, reload after lock (no double pay), tip-off at 1x, 2x and Skip, tap-to-skip, 4-player 60/30/10 settlement under reduced motion, box scores pause, replay link (no pay), stale and tampered links; no console errors, scrollWidth 390 (and 320 at 320px).
 Open: FP per game is hidden in the builder (plan's rule) though the design doc showed it with a Value sort; say the word to show it.
 
+## Flashy stream B (worktree session flashy-reveals)
+
+Status: built and merged (plan `docs/briefs/flashy-v1.md` stream B). New `site/reveal.js` gives Movies, NBA Salaries, NBA Fantasy and Video Games one reveal: per-card count-up with neutral colour until lock, target meter (line at 80%, coral bust crack, cyan overflow, "Score to beat" for Fantasy), BUST stamp, dead-on stinger (+2 only when the match awards it), Skip all, tap-to-skip, 1x/2x, collapsed finished hands, 300ms reorder into standings, champion fan (Movies/VG: every title played this match; Salaries/Fantasy: "Final round lineup") with corner confetti.
+Checked: suite green (97 after rebasing on A and C; 6 new in `tests/reveal.test.mjs`; the Fantasy reload tests now press Skip). agent-browser at 390px on all four pages: a 2-player round to the reveal (count-up, dead on, bust, all-bust, skip, 2x) and a 2-round match to the champion; reduced motion; battle.html and capclash.html still render. No console errors, scrollWidth 390 throughout.
+Open: shared-layer note for the orchestrator: `fx.countUp` ticks on every value change rather than the doc's six ticks (reveal passes `tick: false` and schedules its own).
+
 ## Later (feedback-driven)
 
 - Salary game: add NFL, MLB, NHL once the NBA version has been played (Garett chose NBA first, 2026-12-03).

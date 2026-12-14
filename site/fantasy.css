@@ -63,3 +63,8 @@
 .sim-line { flex: 1; color: var(--muted); font-size: 13px; }
 .season .hf-score { color: var(--cream); }
 .season .sim + .sim { border-top: 1px solid var(--line); padding-top: 4px; }
+/* Reveal (site/reveal.js): name on its own line, stat line and score underneath once locked. */
+#hands .rv-pick { flex-wrap: wrap; row-gap: 0; }
+#hands .rv-pick .hf-title { flex: 1 1 100%; overflow-wrap: anywhere; }
+#hands .rv-pick .hf-score { margin-left: auto; color: var(--cream); }
+#hands .rv-pick + .rv-pick { border-top: 1px solid var(--line); padding-top: 4px; }

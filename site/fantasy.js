@@ -4,6 +4,7 @@ import {
   standings, perGame, newMatch, recordRound, matchOver, matchTable, validMatch,
   encodeSetup, decodeSetup, newSeed,
 } from "./fantasy-game.js";
+import { playReveal, celebrate } from "./reveal.js";
 
 const $ = (id) => document.getElementById(id);
 const PLAYERS_KEY = "rr.players"; // shared with the movie game
@@ -270,46 +271,44 @@ function lockIn() {
 // ---------- reveal ----------
 
 async function runReveal() {
+  // Results first: the simulated season is settled before playback.
   const result = standings(state.entries, state.round.seed);
   const byName = new Map(result.rows.map((r) => [r.name, r]));
   $("r-label").textContent = state.match ? `Round ${state.match.played + 1} of ${state.match.rounds}` : "The season";
-  const list = $("hands");
-  list.replaceChildren();
   $("verdict").hidden = true;
   show("reveal");
-  const fast = reduced() ? 0 : 1;
-  for (const e of state.entries) {
+  const hands = state.entries.map((e) => {
     const row = byName.get(e.name);
-    const card = el("li", "hand");
-    const head = el("div", "hand-head");
-    const total = el("span", "total", "0");
-    head.append(el("strong", null, e.name), total);
-    const lines = el("ul", "hand-films season");
-    card.append(head, lines);
-    list.append(card);
-    card.scrollIntoView({ behavior: fast ? "smooth" : "auto", block: "nearest" });
-    let sum = 0;
-    for (const p of row.players) {
-      const pg = perGame(p);
-      sum += p.pra;
-      const li = el("li", "hf sim");
-      const who = el("span", "hf-title");
-      who.append(el("strong", null, `${p.line.pos} ${p.line.name}`), el("span", "sub", ` ${p.line.label}`));
-      const stat = el("span", "sim-line", `${p.games} games · ${one(pg.ppg)} ppg · ${one(pg.rpg)} rpg · ${one(pg.apg)} apg`);
-      li.append(who, stat, el("span", "hf-score", p.pra.toLocaleString()));
-      lines.append(li);
-      total.textContent = sum.toLocaleString();
-      await sleep(fast * (state.entries.length > 3 ? 260 : 420));
-    }
-    card.append(el("span", "stamp", `Season PRA ${row.total.toLocaleString()}`));
-    await sleep(fast * 450);
-  }
-  const cards = [...list.children];
-  list.replaceChildren(...result.rows.map((r) => cards[state.entries.findIndex((e) => e.name === r.name)]));
-  for (const card of list.children) {
-    if (result.winners.includes(card.querySelector("strong").textContent)) card.classList.add("winner");
-  }
+    return {
+      name: e.name,
+      bust: false,
+      deadOn: false,
+      stamp: { text: `Season PRA ${row.total.toLocaleString()}` },
+      picks: row.players.map((p) => {
+        const pg = perGame(p);
+        return {
+          value: p.pra,
+          title: `${p.line.pos} ${p.line.name}`,
+          sub: p.line.label,
+          detail: () => el("span", "sim-line", `${p.games} games · ${one(pg.ppg)} ppg · ${one(pg.rpg)} rpg · ${one(pg.apg)} apg`),
+        };
+      }),
+    };
+  });
+  await playReveal({
+    list: $("hands"), hands, target: "best", binding: false, meterLabel: "Score to beat",
+    format: (n) => n.toLocaleString(), result,
+  });
+  lastResult = result;
   showVerdict(result);
+}
+
+// The winners' rosters from this round, for the champion fan.
+let lastResult = null;
+function fanCards(names) {
+  if (!lastResult) return [];
+  return lastResult.rows.filter((r) => names.includes(r.name)).flatMap((r) => r.players)
+    .map((p) => ({ value: p.pra.toLocaleString(), label: p.line.name.split(" ").slice(-1)[0] }));
 }
 
 function showVerdict(result) {
@@ -343,6 +342,11 @@ function showVerdict(result) {
   }
   $("verdict").hidden = false;
   $("verdict").scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "nearest" });
+  if (state.match && !matchOver(state.match)) celebrate($("verdict"), { kind: "round" });
+  else if (state.match) {
+    const { leaders } = matchTable(state.match);
+    celebrate($("verdict"), { kind: "champion", cards: fanCards(leaders), note: "Final round lineup" });
+  } else celebrate($("verdict"), solo ? { kind: "solo" } : { kind: "champion", cards: fanCards(winners) });
 }
 
 // ---------- share ----------

@@ -29,3 +29,6 @@ body {
 .catalog .meta .plats { color: var(--muted); }
 /* Five era chips on one line at 390px */
 [data-group="era"] .chip { padding-inline: 11px; }
+/* Shared action colour, violet for this page (design doc section 1). */
+:root { --action: #6335ba; }
+.tier:not(.hi):not(.mid):not(.lo) { background: transparent; box-shadow: inset 0 0 0 1px var(--line-strong); }

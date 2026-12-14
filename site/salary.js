@@ -4,6 +4,7 @@ import {
   money, millions, ruleText, offText, encodeRound, decodeRound, POSITIONS, POSITION_NAMES,
   MAX_ROUNDS, MAX_TARGET,
 } from "./salary-game.js";
+import { playReveal, celebrate } from "./reveal.js";
 
 const $ = (id) => document.getElementById(id);
 const PLAYERS_KEY = "rr.players"; // shared with the movie game so the crew's names carry over
@@ -58,7 +59,6 @@ function show(id) {
   for (const s of ["setup", "turn", "handoff", "reveal"]) $(s).hidden = s !== id;
   window.scrollTo({ top: 0 });
 }
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const pool = () => state.pools[state.round ? state.round.decade : state.decade];
 
 function renderBoard(list, match, pts = {}) {
@@ -255,45 +255,45 @@ async function runReveal() {
   const r = state.round;
   const p = pool();
   setTicket("r", r);
+  // Results first: standings (and the match points they earn) are settled before playback.
   const result = standings(p, r, state.hands);
   const byName = new Map(result.rows.map((row) => [row.name, row]));
-  const list = $("hands");
-  list.replaceChildren();
+  const points = state.match ? recordRound(state.match, result).last : {};
+  const target = r.target * 1e6;
+  const dollars = (n) => `$${Math.round(n).toLocaleString("en-US")}`;
   $("verdict").hidden = true;
   show("reveal");
-  for (const h of state.hands) {
+  const hands = state.hands.map((h) => {
     const row = byName.get(h.name);
-    const card = el("li", "hand");
-    const head = el("div", "hand-head");
-    const total = el("span", "total", `$0 / ${millions(r.target)}`);
-    head.append(el("strong", null, h.name), total);
-    const rows = el("ul", "hand-films");
-    card.append(head, rows);
-    list.append(card);
-    card.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    let sum = 0;
-    for (const id of h.hand) {
-      const pl = p.byId.get(id);
-      sum += pl.salary;
-      const li = el("li", "hf");
-      const who = el("span", "hf-title", pl.name);
-      who.append(el("span", "hf-season", ` ${pl.season}`));
-      li.append(el("span", "pos", pl.pos), who, el("span", "hf-score pay", money(pl.salary)));
-      rows.append(li);
-      total.textContent = `${money(sum)} / ${millions(r.target)}`;
-      await sleep(state.hands.length > 3 ? 220 : 380);
-    }
-    card.append(row.bust ? el("span", "stamp bust", line(BUST_LINES)) : el("span", "stamp", offText(row)));
-    if (row.bust) card.classList.add("busted");
-    await sleep(450);
-  }
-  const cards = [...list.children];
-  const order = result.rows.map((row) => state.hands.findIndex((h) => h.name === row.name));
-  list.replaceChildren(...order.map((i) => cards[i]));
-  for (const card of list.children) {
-    if (result.winners.includes(card.querySelector("strong").textContent)) card.classList.add("winner");
-  }
+    const gap = row.total - target;
+    return {
+      name: h.name,
+      bust: row.bust,
+      deadOn: row.deadOn,
+      points: points[h.name] || 0,
+      stamp: {
+        text: row.bust ? line(BUST_LINES) : offText(row),
+        bust: row.bust,
+        detail: `Payroll ${dollars(row.total)}, ${gap === 0 ? "exactly on" : `${dollars(Math.abs(gap))} ${gap < 0 ? "under" : "over"}`}.`,
+      },
+      picks: h.hand.map((id) => {
+        const pl = p.byId.get(id);
+        return { value: pl.salary, title: pl.name, sub: pl.season, tone: "pay", lead: () => el("span", "pos", pl.pos) };
+      }),
+    };
+  });
+  await playReveal({ list: $("hands"), hands, target, binding: r.priceIsRight, format: money, result });
+  lastRound = { result, pool: p };
   showVerdict(result);
+}
+
+// The winners' lineups from this round, for the champion fan.
+let lastRound = null;
+function fanCards(names) {
+  if (!lastRound) return [];
+  const rows = lastRound.result.rows.filter((row) => names.includes(row.name));
+  return rows.flatMap((row) => row.hand).map((id) => lastRound.pool.byId.get(id)).filter(Boolean)
+    .map((pl) => ({ value: money(pl.salary), label: pl.name.split(" ").slice(-1)[0] }));
 }
 
 function showVerdict(result) {
@@ -328,6 +328,12 @@ function showVerdict(result) {
   }
   $("verdict").hidden = false;
   $("verdict").scrollIntoView({ behavior: "smooth", block: "nearest" });
+  if (state.match && !matchOver(state.match)) celebrate($("verdict"), { kind: "round" });
+  else if (state.match) {
+    const { leaders } = matchTable(state.match);
+    celebrate($("verdict"), { kind: "champion", cards: fanCards(leaders), note: "Final round lineup" });
+  } else if (solo) celebrate($("verdict"), { kind: result.rows[0].deadOn ? "solo-dead" : "solo" });
+  else celebrate($("verdict"), { kind: "champion", cards: fanCards(result.winners) });
 }
 
 // ---------- share ----------
