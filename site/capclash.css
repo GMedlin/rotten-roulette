@@ -13,12 +13,7 @@
 .chip.on { background: var(--broadcast-action); border-color: var(--broadcast-live); }
 
 .masthead .cc-mark { width: 56px; height: 56px; flex: none; filter: drop-shadow(0 3px 0 #000); }
-/* During the draft and the broadcast: a compact header that keeps the mute button, no game switcher */
-body.cc-playing .games, body.cc-playing .masthead .tag { display: none; }
-body.cc-playing .masthead { margin-bottom: 8px; min-height: 44px; }
-body.cc-playing .masthead .cc-mark { width: 36px; height: 36px; }
 body.cc-playing .foot { padding-bottom: 84px; }
-body.cc-playing .masthead h1 { font-size: 30px; }
 
 .cc-num { font: 400 34px/1 var(--display); letter-spacing: .5px; font-variant-numeric: tabular-nums; }
 .cc-brand { font: 400 20px/1 var(--display); letter-spacing: 1px; color: var(--gold); }

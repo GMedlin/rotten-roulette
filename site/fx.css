@@ -385,4 +385,24 @@ button, .games a {
   html { scroll-behavior: auto; }
 }
 
-.masthead .fx-mute { margin-left: auto; align-self: flex-start; white-space: nowrap; flex: none; }
+/* One top bar on every game page, identical height and layout: back to the arcade, the
+   game's icon and name on one line, sound. Taglines live on the arcade's game tiles. */
+.masthead {
+  display: flex; align-items: center; gap: 8px;
+  height: 52px; margin: 0 0 14px; padding: 0 0 10px;
+  border-bottom: 1px solid var(--line);
+}
+.masthead > svg, .masthead > img { width: 32px !important; height: 32px !important; flex: none; filter: drop-shadow(0 2px 0 #000); }
+.masthead > div { min-width: 0; flex: 1; }
+.masthead h1 {
+  font-size: 26px; line-height: 1; letter-spacing: .5px; text-shadow: 2px 2px 0 var(--red-dark);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.masthead .home {
+  flex: none; display: inline-flex; align-items: center; gap: 4px; min-height: 36px; padding: 0 10px 0 8px;
+  border: 1px solid var(--line); border-radius: var(--r-pill); background: var(--panel);
+  color: var(--cream); text-decoration: none; font: 400 16px/1 var(--display); letter-spacing: .5px;
+}
+.masthead .home::before { content: ""; width: 7px; height: 7px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); margin-right: 2px; }
+.masthead .home:active { transform: translateY(1px); }
+.masthead .fx-mute { flex: none; white-space: nowrap; min-height: 36px; padding: 0 10px; font-size: 14px; }

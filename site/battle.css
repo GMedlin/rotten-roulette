@@ -111,10 +111,6 @@
 
 /* Broadcast header */
 .bcast-row { display: flex; justify-content: space-between; gap: 8px; }
-body.is-playing .games, body.is-playing .masthead .tag { display: none; }
-body.is-playing .masthead { margin-bottom: 8px; }
-body.is-playing .masthead .bolt { width: 40px; height: 40px; }
-body.is-playing .masthead h1 { font-size: 32px; }
 
 /* HUD (doc section 3) */
 .hud { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 0 0 8px; }

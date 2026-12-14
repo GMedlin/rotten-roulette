@@ -7,7 +7,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Code Monkey">
-<title>Rotten Roulette - Code Monkey Arcade</title>
+<title>Code Monkey Arcade</title>
+<script>
+  // Movie challenge links from before the arcade had a home screen pointed here: send them on.
+  if (location.search) location.replace("movies.html" + location.search);
+</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-180.png">
@@ -16,183 +20,152 @@
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@500;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="fx.css">
+<style>
+  .lobby-head { display: flex; align-items: center; gap: 12px; margin: 0 0 6px; }
+  .lobby-head img { width: 58px; height: 58px; border-radius: 16px; flex: none; box-shadow: 0 3px 0 #000, var(--glow-gold); }
+  .lobby-head h1 { font-size: 40px; line-height: .9; }
+  .lobby-head .fx-mute { margin-left: auto; align-self: flex-start; flex: none; white-space: nowrap; min-height: 36px; padding: 0 10px; font-size: 14px; }
+  .lobby-sub { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
+  .tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tile {
+    position: relative; display: grid; align-content: start; gap: 6px; height: 100%; min-height: 168px;
+    padding: 14px 12px 12px; border: 1px solid var(--line); border-radius: var(--r-card);
+    background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 22%, var(--panel)) 0%, var(--panel) 62%);
+    box-shadow: var(--shadow-card), inset 0 1px 0 #ffffff12;
+    color: var(--cream); text-decoration: none; overflow: hidden;
+    transition: transform var(--t-tap) var(--ease-out);
+  }
+  .tile::after { content: ""; position: absolute; inset: auto 0 0 0; height: 3px; background: var(--accent); opacity: .85; }
+  .tile:active { transform: translateY(2px) scale(.99); }
+  @media (hover: hover) and (pointer: fine) { .tile:hover { transform: translateY(-2px); border-color: var(--accent); } }
+  .tile svg { width: 46px; height: 46px; filter: drop-shadow(0 3px 0 #000); }
+  .tile strong { font: 400 26px/1 var(--display); letter-spacing: .5px; }
+  .tile span { color: var(--muted); font-size: 13px; line-height: 1.3; }
+  .tile .badge {
+    position: absolute; top: 10px; right: 10px; padding: 3px 8px; border-radius: var(--r-pill);
+    background: var(--accent); color: var(--ink); font: 400 13px/1 var(--display); letter-spacing: .5px;
+  }
+  .tiles li.wide { grid-column: 1 / -1; }
+  .tile.wide { min-height: 124px; grid-template-columns: 72px 1fr; column-gap: 14px; align-content: center; }
+  .tile.wide svg { width: 72px; height: 72px; grid-row: 1 / span 2; }
+  .tile.wide strong { font-size: 34px; align-self: end; }
+  .tile.wide span { align-self: start; font-size: 14px; }
+  .lobby-foot { margin: 18px 0 0; color: var(--muted); font-size: 12px; text-align: center; }
+  @media (prefers-reduced-motion: reduce) { .tile, .tile:active, .tile:hover { transform: none; transition: none; } }
+</style>
 </head>
 <body>
 <main id="app">
-  <header class="masthead">
-    <svg class="tomato" viewBox="0 0 64 64" aria-hidden="true"><use href="#tomato"/></svg>
-    <div>
-      <h1>Rotten Roulette</h1>
-      <p class="tag">Add up the Tomatometer. Don't go over. Winner picks the movie.</p>
-    </div>
+  <header class="lobby-head">
+    <img src="icon-180.png" alt="">
+    <h1>Code Monkey Arcade</h1>
     <button id="mute" class="fx-mute" type="button" aria-pressed="true">Sound on</button>
   </header>
+  <p class="lobby-sub">Pick a game. Pass the phone.</p>
 
-  <nav class="games" aria-label="Games">
-    <a href="./" class="on" aria-current="page">Movies</a>
-    <a href="salary.html">NBA Salaries</a>
-    <!-- keep this separator line so the two variant lines merge cleanly -->
-    <a href="fantasy.html">NBA Fantasy</a>
-    <a href="battle.html">Battle Sim</a>
-    <a href="videogames.html">Video Games</a>
-    <a href="capclash.html">Cap Clash</a>
-    <a href="neonnerve.html">Neon Nerve</a>
-  </nav>
+  <ul class="tiles">
+    <li class="wide">
+      <a class="tile wide" href="neonnerve.html" style="--accent: #ff4fd8">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#sun"/></svg>
+        <strong>Neon Nerve</strong>
+        <span>One track. One thumb. Who cracks first?</span>
+        <b class="badge">Soon</b>
+      </a>
+    </li>
+    <li>
+      <a class="tile" href="battle.html" style="--accent: var(--red)">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#bolt"/></svg>
+        <strong>Battle Sim</strong>
+        <span>Draft a squad. The sim settles the argument.</span>
+      </a>
+    </li>
+    <li>
+      <a class="tile" href="capclash.html" style="--accent: var(--cyan)">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#cap"/></svg>
+        <strong>Cap Clash</strong>
+        <span>Eight players. One cap. Settle it tonight.</span>
+        <b class="badge">New</b>
+      </a>
+    </li>
+    <li>
+      <a class="tile" href="movies.html" style="--accent: var(--red)">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#tomato"/></svg>
+        <strong>Rotten Roulette</strong>
+        <span>Add up the Tomatometer. Winner picks the movie.</span>
+      </a>
+    </li>
+    <li>
+      <a class="tile" href="videogames.html" style="--accent: #8f5cf7">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#pad"/></svg>
+        <strong>Video Games</strong>
+        <span>Add up the critic scores. Winner picks the game.</span>
+      </a>
+    </li>
+    <li>
+      <a class="tile" href="salary.html" style="--accent: #e07a2c">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#ball"/></svg>
+        <strong>NBA Salaries</strong>
+        <span>Pick a starting five. Add up the paychecks.</span>
+      </a>
+    </li>
+    <li>
+      <a class="tile" href="fantasy.html" style="--accent: var(--gold)">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#ball"/></svg>
+        <strong>NBA Fantasy</strong>
+        <span>Draft five under the cap. Simulate 82 games.</span>
+      </a>
+    </li>
+  </ul>
 
-  <!-- Setup -->
-  <section id="setup" class="panel">
-    <p id="from-link" class="hint" hidden>Someone in the crew sent this round. Add your names and start.</p>
-    <div id="match-card" class="match-card" hidden>
-      <div class="match-head">
-        <span id="m-label" class="label"></span>
-        <button id="end-match" class="ghost small">End match</button>
-      </div>
-      <ol id="m-board" class="scoreboard"></ol>
-    </div>
-    <div class="field">
-      <span class="label">The lineup</span>
-      <div class="category">
-        <div>
-          <span id="cat-label" class="sub">Rolling...</span>
-          <strong id="cat-value">&nbsp;</strong>
-          <span id="cat-count" class="sub"></span>
-        </div>
-        <button id="roll-cat" class="ghost small" disabled>Spin</button>
-      </div>
-      <div class="chips" data-group="mode">
-        <button class="chip on" data-v="surprise">Surprise me</button>
-        <button class="chip" data-v="actor">Actor</button>
-        <button class="chip" data-v="director">Director</button>
-        <button class="chip" data-v="genre">Genre</button>
-      </div>
-      <div class="search-wrap">
-        <input id="name" type="search" placeholder="Or search: Brad Pitt, Miyazaki, Western..." autocomplete="off" autocorrect="off" autocapitalize="words" enterkeyhint="search">
-        <ul id="suggest" class="suggest" hidden></ul>
-      </div>
-    </div>
-
-    <div class="field">
-      <span class="label">Nothing older than</span>
-      <div class="chips" data-group="era">
-        <button class="chip" data-v="any">Any era</button>
-        <button class="chip on" data-v="1980">1980</button>
-        <button class="chip" data-v="1990">1990</button>
-        <button class="chip" data-v="2000">2000</button>
-      </div>
-    </div>
-
-    <div class="two">
-      <div class="field">
-        <label class="label" for="target">Target total</label>
-        <div class="stepper">
-          <input id="target" type="number" inputmode="numeric" min="1" max="1000" value="250">
-          <button id="roll-target" class="ghost small" aria-label="Random target">Dice</button>
-        </div>
-      </div>
-      <div class="field">
-        <span class="label">Films per player</span>
-        <div class="stepper">
-          <button id="picks-down" class="ghost small" aria-label="Fewer">-</button>
-          <span id="picks" class="count">5</span>
-          <button id="picks-up" class="ghost small" aria-label="More">+</button>
-        </div>
-      </div>
-    </div>
-
-    <div id="rounds-field" class="field">
-      <span class="label">Rounds</span>
-      <div class="stepper rounds">
-        <button id="rounds-down" class="ghost small" aria-label="Fewer rounds">-</button>
-        <span id="rounds" class="count">1</span>
-        <button id="rounds-up" class="ghost small" aria-label="More rounds">+</button>
-      </div>
-      <p id="rounds-note" class="sub"></p>
-    </div>
-
-    <div class="field toggles">
-      <label class="toggle"><input id="any" type="checkbox"><span>Any number of films</span></label>
-      <label class="toggle"><input id="pir" type="checkbox" checked><span>Price Is Right rules (over = bust)</span></label>
-    </div>
-
-    <div class="field">
-      <span class="label">Who's playing (pass the phone)</span>
-      <div id="players" class="chips"></div>
-      <div class="stepper add">
-        <input id="new-player" placeholder="Add a name" autocomplete="off" autocapitalize="words">
-        <button id="add-player" class="ghost small">Add</button>
-      </div>
-    </div>
-
-    <p id="rule-preview" class="rule-preview"></p>
-    <button id="start" class="big" disabled>Loading the reels...</button>
-    <button id="share" class="ghost wide">Send this round to the crew</button>
-    <p id="error" class="error" hidden></p>
-  </section>
-
-  <!-- A player's turn -->
-  <section id="turn" hidden>
-    <div class="ticket">
-      <span id="t-label" class="label"></span>
-      <h2 id="t-value"></h2>
-      <p id="t-rule" class="rule"></p>
-    </div>
-    <h3 id="t-player" class="player-up"></h3>
-    <input id="search" type="search" placeholder="Search the filmography" autocomplete="off">
-    <ul id="catalog" class="catalog"></ul>
-    <div class="tray">
-      <span id="tray-count"></span>
-      <button id="lock" class="big slim" disabled>Lock it in</button>
-    </div>
-  </section>
-
-  <!-- Hand-off between players -->
-  <section id="handoff" class="panel center" hidden>
-    <span class="label">No peeking</span>
-    <h2 id="h-next" class="huge"></h2>
-    <p class="hint">Hand the phone over. Picks so far stay hidden.</p>
-    <button id="ready" class="big"></button>
-  </section>
-
-  <!-- Reveal -->
-  <section id="reveal" hidden>
-    <div class="ticket">
-      <span id="r-label" class="label"></span>
-      <h2 id="r-value"></h2>
-      <p id="r-rule" class="rule"></p>
-    </div>
-    <ol id="hands" class="hands"></ol>
-    <div id="verdict" class="verdict" hidden>
-      <span class="label" id="w-label"></span>
-      <h2 id="w-name"></h2>
-      <p id="w-line"></p>
-      <ol id="w-board" class="scoreboard" hidden></ol>
-      <div id="w-choose" class="choose"></div>
-      <div id="w-links" hidden>
-        <h3 id="w-title" class="feature"></h3>
-        <div class="row"><a id="w-watch" class="big link" target="_blank" rel="noopener">Where to stream it</a></div>
-        <div class="row"><a id="w-rt" class="ghost link" target="_blank" rel="noopener">Rotten Tomatoes page</a></div>
-      </div>
-      <div class="row"><button id="again" class="ghost">New round</button></div>
-    </div>
-  </section>
-
-  <footer class="foot">Tomatometer scores from Rotten Tomatoes via Wikidata, snapshot <span id="built"></span>. Not affiliated with Rotten Tomatoes.<br><strong class="ver">Version 4: Matches + scoreboard</strong></footer>
+  <p class="lobby-foot">Fan-made party games. Not affiliated with any studio, league, publisher or review site. Play chips have no cash value.</p>
 </main>
 
-<div id="toast" class="toast" hidden></div>
-
-<svg width="0" height="0" style="position:absolute">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="tomato" viewBox="0 0 64 64">
     <circle cx="32" cy="36" r="24" fill="#e0362c"/>
     <ellipse cx="23" cy="28" rx="6" ry="4" fill="#ff7a5c" opacity=".55"/>
     <path d="M32 14 l-10 -4 6 8 -10 2 11 2 -3 8 6 -7 6 7 -3 -8 11 -2 -10 -2 6 -8z" fill="#4f9a3a"/>
   </symbol>
-  <symbol id="splat" viewBox="0 0 64 64">
-    <path d="M32 8c4 9 9 4 12 1-1 8 5 11 13 9-6 6-3 11 3 16-8 1-9 6-6 14-7-4-11 0-14 8-3-8-8-11-15-6 2-8-1-12-10-13 7-4 7-10 1-16 8 2 12-1 11-9 3 4 7 6 5-4z" fill="#6aa33f"/>
-    <circle cx="27" cy="31" r="3" fill="#3f6b22"/><circle cx="38" cy="38" r="2" fill="#3f6b22"/>
+  <symbol id="ball" viewBox="0 0 64 64">
+    <circle cx="32" cy="32" r="26" fill="#e07a2c"/>
+    <g fill="none" stroke="#3a1a08" stroke-width="2.5">
+      <circle cx="32" cy="32" r="26"/>
+      <path d="M32 6v52M6 32h52"/>
+      <path d="M14 13c8 8 8 30 0 38M50 13c-8 8-8 30 0 38"/>
+    </g>
+  </symbol>
+  <symbol id="bolt" viewBox="0 0 64 64">
+    <circle cx="32" cy="32" r="28" fill="#e0362c"/>
+    <path d="M36 8 18 36h12l-4 20 20-30H34z" fill="#e8b33d" stroke="#3a1a08" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="pad" viewBox="0 0 64 64">
+    <path d="M18 20h28c8 0 13 6 14 15l1 9c1 6-5 10-10 6l-7-6H20l-7 6c-5 4-11 0-10-6l1-9c1-9 6-15 14-15z" fill="#8f5cf7"/>
+    <rect x="15" y="29" width="12" height="4" rx="1.5" fill="#1b1430"/>
+    <rect x="19" y="25" width="4" height="12" rx="1.5" fill="#1b1430"/>
+    <circle cx="44" cy="28" r="3" fill="#3fd8e8"/><circle cx="50" cy="34" r="3" fill="#3fd8e8"/>
+    <circle cx="38" cy="34" r="3" fill="#1b1430"/><circle cx="44" cy="40" r="3" fill="#1b1430"/>
+  </symbol>
+  <symbol id="cap" viewBox="0 0 64 64">
+    <g transform="rotate(-8 32 32)">
+      <rect x="9" y="7" width="46" height="50" rx="7" fill="#13212d" stroke="#e8b33d" stroke-width="2.5"/>
+      <g fill="#8fe4ff">
+        <rect x="24" y="14" width="16" height="4.5" rx="2"/><rect x="24" y="29.75" width="16" height="4.5" rx="2"/><rect x="24" y="45.5" width="16" height="4.5" rx="2"/>
+        <rect x="19" y="18.5" width="4.5" height="11" rx="2"/><rect x="40.5" y="18.5" width="4.5" height="11" rx="2"/>
+        <rect x="19" y="34.25" width="4.5" height="11" rx="2"/><rect x="40.5" y="34.25" width="4.5" height="11" rx="2"/>
+      </g>
+      <g fill="#e8b33d"><circle cx="14" cy="12" r="1.8"/><circle cx="50" cy="12" r="1.8"/><circle cx="14" cy="52" r="1.8"/><circle cx="50" cy="52" r="1.8"/></g>
+    </g>
+  </symbol>
+  <symbol id="sun" viewBox="0 0 64 64">
+    <defs>
+      <linearGradient id="sun-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe395"/><stop offset=".55" stop-color="#ff7a5c"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
+      <clipPath id="sun-c"><circle cx="32" cy="30" r="20"/></clipPath>
+    </defs>
+    <circle cx="32" cy="30" r="20" fill="url(#sun-g)"/>
+    <g clip-path="url(#sun-c)" fill="#14110f"><rect x="8" y="33" width="48" height="2"/><rect x="8" y="38" width="48" height="3"/><rect x="8" y="44" width="48" height="4"/></g>
+    <g stroke="#8fe4ff" stroke-width="1.6" fill="none"><path d="M4 50h56"/><path d="M32 50 18 62M32 50 46 62M32 50v12M32 50 6 60M32 50 58 60"/><path d="M10 55h44"/></g>
   </symbol>
 </svg>
 <script type="module">import { mountMuteToggle } from "./fx.js"; mountMuteToggle(document.getElementById("mute"));</script>
-<script type="module" src="app.js"></script>
 </body>
 </html>
