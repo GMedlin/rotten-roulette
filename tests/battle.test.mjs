@@ -201,3 +201,14 @@ test("search and text", () => {
   assert.ok(callouts(a, b).some((l) => l.includes(a.strength)));
   assert.match(eventLine({ by: 0, kind: "sig", dmg: 30 }, a, b), /Holy Water/);
 });
+
+test("search puts the character you typed ahead of the rest of their series", () => {
+  const { list: L } = buildRoster(JSON.parse(readFileSync(new URL("../site/battle-roster.json", import.meta.url))));
+  for (const [q, id] of [["Mario", "mario"], ["mario", "mario"], ["Zelda", null], ["Link", null], ["Sonic", null], ["Kirby", null]]) {
+    const top = search(L, q)[0];
+    assert.ok(top, q);
+    if (id) assert.equal(top.id, id, q);
+    else assert.equal(top.name.toLowerCase().startsWith(q.toLowerCase()), true, `${q} -> ${top.name}`);
+  }
+  assert.ok(search(L, "Zelda").findIndex((f) => /epona/i.test(f.name)) > 0, "Epona still findable by series, just not first");
+});

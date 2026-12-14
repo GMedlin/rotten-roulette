@@ -1,7 +1,7 @@
 // Pure game logic for the video game variant: no DOM. Imported by videogames.js and
 // tests/videogames.test.mjs. Scoring, matches and the dice RNG come from the movie game.
 
-import { rngFrom, fold, validPickCount, MAX_PICKS } from "./game.js";
+import { rngFrom, fold, nameTier, validPickCount, MAX_PICKS } from "./game.js";
 
 export {
   standings, handReady, MAX_PICKS, MAX_ROUNDS, newMatch, recordRound, matchOver, matchTable, validMatch, fold,
@@ -113,7 +113,7 @@ export function searchNames(index, query, limit = 8) {
       }
     }
   }
-  return out.sort((a, b) => b.rank - a.rank || a.name.localeCompare(b.name)).slice(0, limit);
+  return out.sort((a, b) => nameTier(b.name, words) - nameTier(a.name, words) || b.rank - a.rank || a.name.localeCompare(b.name)).slice(0, limit);
 }
 
 // The sum of a random hand of best-known games, rounded up to 5: some hand is always at or

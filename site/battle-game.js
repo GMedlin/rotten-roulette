@@ -253,11 +253,28 @@ export function validMatch(m) {
 
 export const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
+// Every typed word must start a word of the name or the series. Ranked so the character you
+// typed beats the rest of their series: exact name, then name prefix, then a match on the name
+// alone, then series-only matches; best-known first within each tier.
 export function search(list, query) {
-  const words = fold(query).split(/\s+/).filter(Boolean);
+  const q = fold(query).trim().replace(/\s+/g, " ");
+  const words = q.split(" ").filter(Boolean);
+  if (!words.length) return [];
+  const split = (s) => fold(s).split(/[\s.\-'*:]+/);
+  const tier = (f) => {
+    const name = fold(f.name);
+    if (name === q) return 4;
+    if (name.startsWith(q)) return 3;
+    const parts = split(f.name);
+    if (words.every((w) => parts.some((p) => p.startsWith(w)))) return 2;
+    const all = split(`${f.name} ${f.from}`);
+    return words.every((w) => all.some((p) => p.startsWith(w))) ? 1 : 0;
+  };
   return list
-    .filter((f) => words.every((w) => fold(`${f.name} ${f.from}`).split(/[\s.\-'*:]+/).some((part) => part.startsWith(w))))
-    .sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+    .map((f) => ({ f, t: tier(f) }))
+    .filter((x) => x.t > 0)
+    .sort((a, b) => b.t - a.t || b.f.fame - a.f.fame || (a.f.name < b.f.name ? -1 : a.f.name > b.f.name ? 1 : 0))
+    .map((x) => x.f);
 }
 
 // ---------- text ----------

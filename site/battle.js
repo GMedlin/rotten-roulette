@@ -214,18 +214,26 @@ function wireSearch(side) {
     for (const f of hits) {
       const h = el("div", "hit");
       h.append(el("span", "hit-name", f.name), el("span", "hit-kind", f.from));
-      h.addEventListener("pointerdown", (e) => {
-        e.preventDefault();
-        state.quick[side] = f.id;
-        input.value = f.name;
-        close();
-        renderSetup();
-      });
+      // pointerdown only keeps the input focused; the pick happens on click, which a
+      // scroll or a touch that dismisses the keyboard never fires.
+      h.addEventListener("pointerdown", (e) => e.preventDefault());
+      h.addEventListener("click", () => choose(f));
       list.append(h);
     }
     list.hidden = false;
   });
   input.addEventListener("blur", () => setTimeout(close, 150));
+  input.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter") return;
+    const [top] = search(state.roster.list, input.value);
+    if (top) { e.preventDefault(); choose(top); input.blur(); }
+  });
+  function choose(f) {
+    state.quick[side] = f.id;
+    input.value = f.name;
+    close();
+    renderSetup();
+  }
 }
 
 function randomPair() {

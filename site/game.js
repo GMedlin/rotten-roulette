@@ -88,6 +88,12 @@ export function kindOf(index, name) {
 
 export const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
+// What you typed exactly beats a longer name that merely contains it.
+export function nameTier(name, words) {
+  const n = fold(name), q = words.join(" ");
+  return n === q ? 2 : n.startsWith(q) ? 1 : 0;
+}
+
 // Autocomplete over actors, directors and genres. Every typed word must start a word
 // in the name ("miyaz", "hayao miy", "de niro"), accents ignored; best-known first.
 export function searchNames(index, query, limit = 8) {
@@ -110,7 +116,7 @@ export function searchNames(index, query, limit = 8) {
     const prev = best.get(o.name);
     if (!prev || (o.films ?? 0) > (prev.films ?? 0)) best.set(o.name, o);
   }
-  return [...best.values()].sort((a, b) => b.rank - a.rank).slice(0, limit);
+  return [...best.values()].sort((a, b) => nameTier(b.name, words) - nameTier(a.name, words) || b.rank - a.rank).slice(0, limit);
 }
 
 export function randomCategory(index, { mode = "surprise", era = "1980", seed = newSeed() } = {}) {

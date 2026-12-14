@@ -177,8 +177,10 @@ function renderSuggest() {
     const li = el("li", "hit");
     li.append(el("span", "hit-name", hit.name),
       el("span", "hit-kind", hit.kind === "genre" ? "Genre" : `${hit.kind === "actor" ? "Actor" : "Director"} · ${hit.films} films`));
-    // pointerdown beats the input's blur, so the tap lands before the list hides
-    li.addEventListener("pointerdown", (ev) => { ev.preventDefault(); chooseName(hit); });
+    // pointerdown only keeps the input focused; the pick happens on click, which a
+    // scroll or a touch that dismisses the keyboard never fires.
+    li.addEventListener("pointerdown", (ev) => ev.preventDefault());
+    li.addEventListener("click", () => chooseName(hit));
     list.append(li);
   }
   list.hidden = false;
