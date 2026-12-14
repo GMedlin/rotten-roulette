@@ -16,10 +16,26 @@
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@500;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="fx.css">
+<link rel="stylesheet" href="capclash.css">
 </head>
 <body>
 <main id="app">
   <header class="masthead">
+    <svg class="cc-mark" viewBox="0 0 64 64" aria-hidden="true">
+      <g transform="rotate(-8 32 32)">
+        <rect x="9" y="7" width="46" height="50" rx="7" fill="#13212d" stroke="#e8b33d" stroke-width="2.5"/>
+        <g fill="#8fe4ff">
+          <rect x="24" y="14" width="16" height="4.5" rx="2"/>
+          <rect x="24" y="29.75" width="16" height="4.5" rx="2"/>
+          <rect x="24" y="45.5" width="16" height="4.5" rx="2"/>
+          <rect x="19" y="18.5" width="4.5" height="11" rx="2"/>
+          <rect x="40.5" y="18.5" width="4.5" height="11" rx="2"/>
+          <rect x="19" y="34.25" width="4.5" height="11" rx="2"/>
+          <rect x="40.5" y="34.25" width="4.5" height="11" rx="2"/>
+        </g>
+        <g fill="#e8b33d"><circle cx="14" cy="12" r="1.8"/><circle cx="50" cy="12" r="1.8"/><circle cx="14" cy="52" r="1.8"/><circle cx="50" cy="52" r="1.8"/></g>
+      </g>
+    </svg>
     <div>
       <h1>Cap Clash</h1>
       <p class="tag">Eight players. One cap. Settle it tonight.</p>
@@ -36,10 +52,169 @@
     <a href="capclash.html" class="on" aria-current="page">Cap Clash</a>
   </nav>
 
-  <section class="panel">
-    <p>Coming soon: build a lineup under the cap, then watch the night play out.</p>
+  <!-- Setup -->
+  <section id="setup" class="panel cc-panel">
+    <p id="from-link" class="hint" hidden>Someone in the crew sent this slate. Same teams, same salaries, same night. Add your names and spin it.</p>
+    <p id="stale" class="error" hidden></p>
+
+    <div class="field">
+      <span class="label">Tonight's slate</span>
+      <div id="eras" class="chips"></div>
+      <label class="toggle cc-deep"><input id="deep" type="checkbox"> Deep cuts: add the 1960s and 1970s</label>
+      <dl class="cc-facts">
+        <div><dt>8 teams</dt><dd>top 10 each</dd></div>
+        <div><dt>$50,000</dt><dd>salary cap</dd></div>
+        <div><dt>8 slots</dt><dd>PG SG SF PF C G F UTIL</dd></div>
+        <div><dt>1 night</dt><dd>simulated</dd></div>
+      </dl>
+    </div>
+
+    <div class="field">
+      <span class="label">The crew (pass the phone)</span>
+      <div id="players" class="chips"></div>
+      <div class="stepper add">
+        <input id="new-player" placeholder="Add a name" autocomplete="off" autocapitalize="words" maxlength="20">
+        <button id="add-player" class="ghost small">Add</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <span class="label">Entry</span>
+      <div id="fees" class="chips"></div>
+      <p id="pot-line" class="cc-pot"></p>
+      <p id="fee-note" class="sub"></p>
+    </div>
+
+    <button id="spin" class="big" disabled>Loading the rosters...</button>
+    <p class="sub cc-nocash">Play chips have no cash value.</p>
+    <p id="error" class="error" hidden></p>
   </section>
+
+  <!-- The slate, before the first lineup -->
+  <section id="slate" class="panel cc-panel" hidden>
+    <div class="ticket">
+      <span class="label">Tonight's slate</span>
+      <h2 id="slate-era"></h2>
+      <ol id="slate-teams" class="cc-teams"></ol>
+    </div>
+    <div class="cc-scoring">
+      <span class="label">How it scores</span>
+      <p><strong>Fantasy points = points + 1.25 x rebounds + 1.5 x assists.</strong></p>
+      <p class="sub">Salaries come from each player's averages with that team, but the front office misjudged some by up to 20%, and the stats stay hidden until tip-off. Know your history, find the bargains. Fill all eight slots under $50,000; the night is simulated from real averages, with hot and cold nights.</p>
+    </div>
+    <button id="slate-go" class="big"></button>
+    <button id="share-slate" class="ghost wide">Send this slate to the crew</button>
+    <button id="slate-back" class="ghost wide">Back to setup</button>
+  </section>
+
+  <!-- Lineup builder -->
+  <section id="build" hidden>
+    <div class="cc-board">
+      <div class="cc-board-top">
+        <span class="cc-brand">Cap Clash</span>
+        <strong id="b-player"></strong>
+        <span id="b-turn"></span>
+      </div>
+      <div class="cc-capline">
+        <div><span class="label">Cap left</span><strong id="b-cap" class="cc-num"></strong></div>
+        <div class="right"><span class="label">Avg / open</span><strong id="b-avg" class="cc-num"></strong></div>
+      </div>
+      <div class="cc-bar"><i id="b-bar"></i></div>
+      <span id="b-filled" class="cc-filled"></span>
+    </div>
+    <div id="slots" class="cc-slots"></div>
+    <div class="cc-tools">
+      <input id="search" type="search" placeholder="Search players" autocomplete="off">
+      <div class="cc-filter">
+        <div id="posf" class="chips"></div>
+        <select id="sort" aria-label="Sort players">
+          <option value="salary">Salary: high</option>
+          <option value="cheap">Salary: low</option>
+          <option value="name">Name</option>
+        </select>
+      </div>
+      <p id="slot-hint" class="cc-slot-hint"></p>
+    </div>
+    <ul id="list" class="cc-list"></ul>
+    <div class="tray cc-tray">
+      <button id="open-sheet" class="ghost small"></button>
+      <button id="lock" class="big slim" disabled>Lock my eight</button>
+    </div>
+  </section>
+
+  <!-- Hand-off between players -->
+  <section id="handoff" class="panel center" hidden>
+    <span class="label">No peeking</span>
+    <h2 id="h-next" class="huge"></h2>
+    <p id="h-locked" class="hint"></p>
+    <button id="h-ready" class="big"></button>
+  </section>
+
+  <!-- Every lineup is locked -->
+  <section id="ready" class="panel center cc-panel" hidden>
+    <span class="label">Lineups locked</span>
+    <h2 class="huge">Gather round</h2>
+    <p id="r-replay" class="hint" hidden></p>
+    <div class="cc-potbox">
+      <span class="label">The pot</span>
+      <strong id="r-pot" class="cc-num"></strong>
+      <p id="r-rule" class="sub"></p>
+    </div>
+    <ul id="r-entrants" class="cc-entrants"></ul>
+    <p class="sub">A simulated night from real per-game averages. Not real games.</p>
+    <button id="tipoff" class="big">Tip off</button>
+  </section>
+
+  <!-- The broadcast -->
+  <section id="broadcast" hidden>
+    <div id="stage" class="cc-stage fx-stage">
+      <div class="cc-bhead">
+        <span class="cc-brand">Cap Clash</span>
+        <span id="live" class="cc-live">Sim live</span>
+        <button id="speed" class="ghost small cc-speed" type="button">1x</button>
+      </div>
+      <div class="cc-clockrow">
+        <strong id="q" class="cc-q">Q1</strong>
+        <strong id="clock" class="cc-clock">12:00</strong>
+        <span id="b-pot" class="cc-bpot"></span>
+      </div>
+      <div id="segs" class="cc-segs" aria-hidden="true"></div>
+      <div class="cc-lbhead"><span>Rank</span><span>The crew</span><span>FP</span></div>
+      <ol id="lb" class="cc-lb"></ol>
+      <div id="ticker" class="cc-ticker" aria-live="polite"></div>
+    </div>
+    <div id="final" class="cc-final" hidden>
+      <span class="label">Final</span>
+      <h2 id="f-champ" class="cc-champ"></h2>
+      <p id="f-margin" class="cc-margin"></p>
+      <ul id="f-chips" class="cc-settle"></ul>
+      <p id="f-note" class="sub"></p>
+      <div class="row">
+        <button id="again" class="big">New slate</button>
+      </div>
+      <button id="share-night" class="ghost wide">Send the results</button>
+    </div>
+    <div class="tray cc-tray">
+      <button id="box-open" class="ghost small">Box scores</button>
+      <button id="skip" class="big slim">Skip to end</button>
+    </div>
+  </section>
+
+  <footer class="foot">Simulated fantasy basketball using historical statistics from Basketball-Reference, seasons <span id="seasons"></span>, snapshot <span id="built"></span>. Fan-made and unaffiliated with the NBA or its teams. Play chips have no cash value.<br><strong class="ver">Cap Clash night version <span id="nv"></span></strong></footer>
 </main>
+
+<dialog id="sheet" class="cc-sheet">
+  <div class="cc-sheet-head"><strong id="sheet-title">My lineup</strong><button id="sheet-close" class="ghost small">Close</button></div>
+  <ul id="sheet-list" class="cc-sheet-list"></ul>
+</dialog>
+
+<dialog id="box" class="cc-sheet">
+  <div class="cc-sheet-head"><strong id="box-title">Box scores</strong><button id="box-close" class="ghost small">Close</button></div>
+  <div id="box-body"></div>
+</dialog>
+
+<div id="toast" class="toast" hidden></div>
 <script type="module">import { mountMuteToggle } from "./fx.js"; mountMuteToggle(document.getElementById("mute"));</script>
+<script type="module" src="capclash.js"></script>
 </body>
 </html>
