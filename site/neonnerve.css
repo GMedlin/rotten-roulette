@@ -1,0 +1,192 @@
+/* Neon Nerve: variant colours, stage geometry, HUD and screens. Tokens come from fx.css. */
+.nn {
+  --nn-sky: #090923;
+  --nn-violet: #38135d;
+  --nn-rose: #d44288;
+  --nn-turq: #54f5ed;
+  --nn-coral: #ff637d;
+  --nn-pink: #ff4fd8;
+  --nn-thumb: 64px;
+}
+
+.nn-note { margin: -6px 0 10px; color: var(--danger); font-size: 13px; text-align: center; }
+.nn-panel { position: relative; overflow: hidden; }
+.nn-panel h2 { margin: 0; }
+.nn-big { font: 400 34px/1 var(--display); letter-spacing: .5px; margin: 4px 0 8px; }
+.nn-copy { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+.nn-a { display: block; text-align: center; text-decoration: none; }
+.nn-linkback { text-align: center; text-decoration: none; display: grid; place-items: center; }
+.nn-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Setup */
+.nn-preview {
+  display: block; width: 100%; height: 112px; margin: -2px 0 12px;
+  border-radius: 12px; background: var(--nn-sky);
+  box-shadow: 0 0 0 1px #ff4fd833, 0 10px 30px -12px #ff4fd866;
+}
+.nn-howto { margin: 0 0 16px; text-align: center; font-size: 15px; }
+.nn-howto strong { color: var(--gold-hi); }
+.nn-crew { list-style: none; padding: 0; margin: 0 0 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+.nn-crew li {
+  display: flex; align-items: center; gap: 2px; max-width: 100%;
+  padding: 0 0 0 12px; border: 1px solid var(--line-strong); border-radius: var(--r-pill);
+  background: var(--panel-2); font-weight: 800;
+}
+.nn-crew li span { overflow-wrap: anywhere; padding: 8px 0; }
+.nn-crew li button {
+  flex: none; min-width: 40px; min-height: 40px; border: 0; background: none; color: var(--muted);
+  font: 400 22px/1 var(--display); border-radius: var(--r-pill);
+}
+.nn-crew .nn-empty { border-style: dashed; color: var(--muted); font-weight: 500; padding: 8px 12px; }
+
+/* Handoff */
+.nn-handoff { text-align: center; }
+.nn-player { font: 400 52px/1 var(--display); letter-spacing: 1px; margin: 6px 0 0; overflow-wrap: anywhere; color: var(--white); }
+.nn-up { font: 400 22px/1 var(--display); letter-spacing: 2px; color: var(--cyan); margin: 4px 0 16px; }
+.nn-target { margin: 0 0 18px; }
+.nn-target p { margin: 0; }
+.nn-mark { font: 400 34px/1.05 var(--display); color: var(--gold); margin: 2px 0 0; }
+.nn-legend { list-style: none; padding: 0; margin: 0 auto 18px; display: grid; gap: 10px; text-align: left; width: max-content; max-width: 100%; }
+.nn-legend li { display: flex; align-items: center; gap: 12px; font-size: 15px; }
+.cue { display: inline-block; flex: none; width: 34px; height: 12px; position: relative; }
+.cue::before, .cue::after { content: ""; position: absolute; top: 4px; height: 4px; border-radius: 2px; }
+.cue.tap::before { left: 6px; width: 22px; background: var(--white); }
+.cue.hold::before { left: 0; width: 15px; background: var(--nn-turq); }
+.cue.hold::after { left: 13px; width: 21px; background: var(--nn-turq); box-shadow: 0 0 8px var(--nn-turq); }
+.cue.short::before { left: 4px; width: 18px; background: var(--white); }
+.cue.short::after { left: 20px; top: 4px; width: 4px; height: 10px; background: var(--white); }
+
+/* Run */
+#play { touch-action: manipulation; }
+.nn-hud {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 8px;
+  height: 48px; margin: -4px 0 8px;
+}
+.nn-hud-who { min-width: 0; display: flex; flex-direction: column; line-height: 1.1; }
+.nn-hud-who strong { font: 400 24px/1 var(--display); letter-spacing: .5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nn-hud-who span { font-size: 12px; color: var(--muted); }
+.nn-hud-flag { text-align: right; font: 400 18px/1.05 var(--display); letter-spacing: .5px; color: var(--gold); white-space: nowrap; }
+.nn-hud-flag small { display: block; font: 500 11px/1.2 var(--slab); color: var(--muted); letter-spacing: 0; }
+.nn-hud-flag.passed { color: var(--gold-hi); text-decoration: underline 2px var(--gold); text-underline-offset: 4px; }
+.nn-pause { min-height: 44px; padding: 0 12px; }
+
+.nn-surface {
+  position: relative; display: grid; place-items: center;
+  border-radius: 18px; background: #05040f; overflow: hidden;
+  touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  box-shadow: 0 0 0 1px #ff4fd82e, 0 18px 40px -18px #ff4fd855;
+}
+.nn-shaker { line-height: 0; }
+.nn-stage { display: block; border-radius: 18px; }
+.nn-callouts { position: absolute; inset: 0; pointer-events: none; }
+
+.nn-count {
+  position: absolute; left: 0; right: 0; top: 30%; text-align: center;
+  font: 400 100px/1 var(--display); color: var(--white);
+  text-shadow: 0 0 18px #ff4fd8aa, 0 4px 0 #2a0b3c;
+  animation: nn-num 120ms var(--ease-out) both;
+}
+.nn-count.go { color: var(--gold-hi); }
+@keyframes nn-num { from { opacity: .4; transform: scale(.94); } to { opacity: 1; transform: none; } }
+
+.nn-stinger {
+  position: absolute; left: 10%; right: 10%; top: 9%; padding: 6px 0 8px;
+  display: grid; justify-items: center; gap: 2px;
+  background: #0b0820cc; border-top: 2px solid var(--gold); border-bottom: 2px solid var(--gold);
+  animation: nn-stinger 800ms linear both;
+}
+.nn-stinger b { font: 400 32px/1 var(--display); color: var(--gold-hi); letter-spacing: 1px; }
+.nn-stinger span { font: 800 13px/1 var(--slab); color: var(--cream); letter-spacing: 1.5px; }
+@keyframes nn-stinger {
+  0% { opacity: 0; transform: translateY(-8px); }
+  12.5%, 81% { opacity: 1; transform: none; }
+  100% { opacity: 0; transform: translateY(-4px); }
+}
+
+.nn-close, .nn-newlead {
+  position: absolute; left: 0; right: 0; top: 46%; text-align: center;
+  font: 400 24px/1 var(--display); letter-spacing: 2px; color: var(--cream);
+  animation: nn-callout 400ms var(--ease-out) both;
+}
+.nn-close::before, .nn-close::after { content: ""; display: inline-block; width: 18px; height: 2px; background: var(--nn-coral); vertical-align: middle; margin: 0 8px 4px; }
+.nn-newlead { top: 38%; color: var(--gold-hi); font-size: 30px; text-shadow: 0 0 14px #e8b33d99; animation-duration: 600ms; }
+@keyframes nn-callout { 0% { opacity: 0; transform: scale(.9); } 25%, 80% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+.nn-thumb {
+  height: var(--nn-thumb); margin-top: 8px; display: grid; place-items: center;
+  border-radius: 14px; border: 1px solid #54f5ed33; background: linear-gradient(180deg, #0c0a1f, #070614);
+  font: 400 18px/1 var(--display); letter-spacing: 3px; color: #8ff7f1aa; text-transform: uppercase;
+  touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  box-shadow: inset 0 1px 0 #54f5ed22;
+}
+.nn-thumb.down { background: linear-gradient(180deg, #11273a, #08101e); border-color: #54f5ed88; }
+.nn-thumb.quiet span { visibility: hidden; }
+
+.nn-overlay {
+  position: absolute; inset: 0; display: grid; place-items: center; align-content: center; gap: 4px;
+  padding: 16px; text-align: center; background: #07061aa8;
+}
+.nn-ticket-wrap { background: #07061acc; animation: nn-fade 180ms linear both; overflow-y: auto; }
+@keyframes nn-fade { from { opacity: 0; } to { opacity: 1; } }
+.nn-ticket {
+  width: 100%; max-width: 330px; padding: 16px 16px 14px;
+  border: 2px dashed var(--gold); border-radius: 14px;
+  background: linear-gradient(180deg, #2a1d14, var(--panel));
+  box-shadow: 0 18px 40px -10px #000;
+  animation: nn-ticket 260ms var(--ease-slam) both;
+}
+@keyframes nn-ticket { from { opacity: 0; transform: translateY(14px) scale(.96); } to { opacity: 1; transform: none; } }
+.nn-ticket p { margin: 0; }
+.nn-out { font: 400 18px/1 var(--display); letter-spacing: 3px; color: var(--nn-coral); }
+.nn-ticket .nn-player { font-size: 40px; margin-top: 6px; }
+.nn-dist { font: 400 48px/1 var(--display); color: var(--gold-hi); margin: 2px 0 8px !important; }
+.nn-rank { font: 400 20px/1.1 var(--display); letter-spacing: 1px; }
+.nn-vs { color: var(--muted); font-size: 13px; margin: 2px 0 10px !important; }
+.nn-what { font-weight: 800; font-size: 15px; }
+.nn-tip { color: var(--cream); font-size: 14px; margin-bottom: 8px !important; }
+.nn-extra { color: var(--gold); font-size: 13px; margin-bottom: 12px !important; }
+.nn-ticket .big { margin-top: 0; }
+
+/* Results and champion */
+.nn-win { font: 400 44px/1 var(--display); text-align: center; color: var(--gold-hi); letter-spacing: 1px; overflow-wrap: anywhere; margin-top: 6px !important; }
+.nn-runs { list-style: none; padding: 0; margin: 14px 0 6px; display: grid; gap: 6px; }
+.nn-runs li {
+  display: grid; grid-template-columns: 2ch minmax(0, 1fr) auto; align-items: baseline; gap: 10px;
+  padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel-2);
+}
+.nn-runs li.top { border-color: var(--gold); background: linear-gradient(90deg, #3a2a12, var(--panel-2)); }
+.nn-runs .rk { font: 400 22px/1 var(--display); color: var(--muted); }
+.nn-runs li.top .rk { color: var(--gold); }
+.nn-runs .nm { font-weight: 800; overflow-wrap: anywhere; }
+.nn-runs .ds { font: 400 24px/1 var(--display); color: var(--cream); }
+.nn-runs .ds small { font-size: 16px; color: var(--muted); }
+.nn-margin { text-align: center; font: 400 20px/1 var(--display); letter-spacing: 1.5px; color: var(--cyan); margin: 8px 0 16px; }
+.scoreboard li { transition: transform 300ms var(--ease-smooth); }
+.sb-gain.pulse { animation: fx-count-pulse var(--t-count) var(--ease-slam); display: inline-block; color: var(--gold-hi); }
+
+.nn-champ { text-align: center; }
+.nn-emblem { display: block; width: 120px; height: 120px; margin: 4px auto 0; }
+.nn-champ-names { font: 400 52px/1 var(--display); color: var(--gold-hi); letter-spacing: 1px; overflow-wrap: anywhere;
+  padding-bottom: 8px; border-bottom: 3px solid var(--gold); display: inline-block; max-width: 100%; }
+.nn-champ .nn-runs, .nn-champ .match-card { text-align: left; }
+.nn-longest { font-weight: 800; margin: 0 0 16px; }
+.nn-longest b { font: 400 26px/1 var(--display); color: var(--gold); margin-left: 8px; font-weight: 400; }
+
+.nn-sharebox { position: fixed; left: 16px; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 30; max-width: 488px; margin: 0 auto; }
+.nn-sharebox input { width: 100%; padding: 10px; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--well); color: var(--cream); margin-bottom: 10px; }
+
+/* While running, the page never scrolls and the foot stays out of the way. */
+body.nn-running { overflow: hidden; overscroll-behavior: none; }
+body.nn-running .foot { display: none; }
+
+@media (max-height: 700px) {
+  .nn { --nn-thumb: 48px; }
+  .nn-hud { height: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nn-count, .nn-stinger, .nn-close, .nn-newlead, .nn-ticket, .nn-ticket-wrap, .scoreboard li, .sb-gain.pulse {
+    animation: fx-fade var(--t-fade) linear both !important;
+    transition: none !important;
+  }
+}

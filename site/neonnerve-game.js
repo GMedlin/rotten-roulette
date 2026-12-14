@@ -1,0 +1,549 @@
+// Neon Nerve: pure game logic. No DOM, no clock, no Math.random.
+// Seeded course, integer fixed-timestep physics, scoring, match and share links.
+// Design: docs/briefs/runner-design.md; build brief docs/briefs/runner-build.md wins where they differ.
+// Bump RUN_VERSION whenever a change could alter the outcome of an existing challenge.
+
+export const RUN_VERSION = 1;
+export const HZ = 120;
+export const Q = 120; // position units per world unit (u)
+export const UNITS_PER_METRE = 12;
+export const RUNNER_X = 88;
+export const HIT_W = 18;
+export const HIT_H = 38;
+export const CHAMBER_Y = 27; // lantern chamber centre above the feet, for sparks and the trail
+
+// Jump, retuned per the build brief: taps (0-18 boosted ticks) fit under the bridge,
+// the tower needs 27+, and the tower top sits above the bridge's safe ceiling so no hold clears both.
+export const JUMP_VY = 600;
+export const GRAVITY = 20; // velocity units per tick
+export const HELD_GRAVITY = 6;
+export const BOOST_TICKS = 30;
+export const COYOTE_TICKS = 9;
+export const BUFFER_TICKS = 12;
+export const SPEED_START = 300;
+export const SPEED_STEP = 15; // per 100 m
+export const SPEED_MAX = 720;
+export const PRESS_SLACK = 7; // guaranteed press window is recommended press +/- 7 ticks
+
+const BAND_Q = 100 * UNITS_PER_METRE * Q;
+const METRE_Q = UNITS_PER_METRE * Q;
+
+// Collision geometry in world units above the track; widths are collision widths.
+// press: recommended press ticks before the centre tick T. hold: guaranteed boosted-tick window.
+export const OBSTACLES = {
+  S: { name: "Switchbox", w: 28, top: 26, press: 30, rec: 8, hold: [0, 18], cue: "tap" },
+  W: { name: "Heat sink", w: 56, top: 32, press: 30, rec: 8, hold: [0, 18], cue: "tap" },
+  H: { name: "Signal tower", w: 28, top: 131, press: 48, rec: 30, hold: [27, Infinity], cue: "hold" },
+  G: { name: "Broken rail", before: 37, after: 37, press: 48, rec: 30, hold: [27, Infinity], cue: "hold" },
+  A: { name: "Low bridge", w: 28, top: 26, beam: { w: 64, bottom: 168, top: 186 }, press: 30, rec: 8, hold: [0, 18], cue: "short" },
+};
+export const INTRO = "SWHGA";
+export const PATTERNS = ["SWHG", "HASW", "WGSA", "AHGS", "GHWA", "WAHG", "HGAH", "AGWH"];
+export const CHUNK_OFFSETS = [0, 12, 0, 24];
+export const FIRST_TICK = 240;
+export const INTRO_GAP = 174;
+
+export function speedAt(xQ) {
+  return Math.min(SPEED_MAX, SPEED_START + SPEED_STEP * Math.floor(xQ / BAND_Q));
+}
+
+// Horizontal travel never depends on input or seed, so one cache serves every course and run.
+const travelCache = [0];
+export function travel(tick) {
+  if (!Number.isSafeInteger(tick) || tick < 0) throw new RangeError("Invalid tick");
+  while (travelCache.length <= tick) {
+    const x = travelCache[travelCache.length - 1];
+    travelCache.push(x + speedAt(x));
+  }
+  return travelCache[tick];
+}
+
+export const distanceTenths = (xQ) => Math.floor(xQ / (METRE_Q / 10));
+export const metresOf = (xQ) => Math.floor(xQ / METRE_Q);
+export const formatTenths = (t) => `${Math.floor(t / 10)}.${t % 10}`;
+
+export function makeRandom(seed) {
+  let s = seed >>> 0;
+  return () => {
+    s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+    return s;
+  };
+}
+
+export const introExtra = (seed, i) => 6 * ((seed >>> (i * 2)) & 3);
+
+// metres is sampled at the centre of the chunk's first obstacle.
+export function nextPattern(random, metres) {
+  return PATTERNS[random() >>> (metres < 500 ? 30 : 29)];
+}
+
+export function gapTicks(metres) {
+  if (metres < 200) return 174;
+  if (metres < 500) return 144;
+  if (metres < 1000) return 126;
+  return 120;
+}
+
+// Height (position units) and vertical velocity after n airborne ticks of a jump with `hold` boosted ticks.
+export function jumpAt(hold, n) {
+  let y = 0, vy = JUMP_VY;
+  for (let a = 0; a < n; a++) {
+    vy -= a < hold && a < BOOST_TICKS ? HELD_GRAVITY : GRAVITY;
+    y += vy;
+  }
+  return { y, vy };
+}
+
+function makeObstacle(i, type, T) {
+  const def = OBSTACLES[type];
+  const o = {
+    i, type, T,
+    xQ: travel(T),
+    cueQ: travel(T - def.press),
+    label: i < INTRO.length ? def.cue : null,
+    spark: null,
+  };
+  if (type === "G") {
+    o.g0 = travel(T - def.before); // boundary positions are supported (inclusive)
+    o.g1 = travel(T + def.after);
+    o.left = o.g0;
+    o.right = o.g1;
+  } else {
+    const half = (def.beam ? Math.max(def.w, def.beam.w) : def.w) / 2;
+    o.left = o.xQ - half * Q;
+    o.right = o.xQ + half * Q;
+  }
+  if (type === "H" || type === "G" || type === "A") {
+    o.spark = { xQ: o.xQ, yQ: jumpAt(def.rec, def.press).y + CHAMBER_Y * Q };
+  }
+  return o;
+}
+
+// Endless deterministic course. course.at(i) generates on demand; nothing reads input or the clock.
+export function makeCourse(seed) {
+  seed >>>= 0;
+  const random = makeRandom(seed);
+  const list = [];
+  let T = FIRST_TICK;
+  let chunk = "";
+  let pos = 0;
+  function push(type, nextGap) {
+    list.push(makeObstacle(list.length, type, T));
+    T += nextGap;
+  }
+  function more() {
+    const i = list.length;
+    if (i < INTRO.length) {
+      push(INTRO[i], INTRO_GAP + introExtra(seed, i));
+      return;
+    }
+    if (pos === 0) chunk = nextPattern(random, metresOf(travel(T)));
+    const type = chunk[pos];
+    const gap = gapTicks(metresOf(travel(T))) + CHUNK_OFFSETS[pos];
+    pos = (pos + 1) % 4;
+    push(type, gap);
+  }
+  return {
+    seed,
+    at(i) {
+      while (list.length <= i) more();
+      return list[i];
+    },
+    get length() { return list.length; },
+  };
+}
+
+// ---------- simulation ----------
+
+export function newRun(seed) {
+  return {
+    seed: seed >>> 0,
+    course: makeCourse(seed),
+    tick: 0,
+    xQ: 0, yQ: 0, vy: 0,
+    grounded: true, airTicks: 0, held: false, boost: false, boostTicks: 0,
+    coyote: 0, buffer: 0,
+    dead: false, crashTick: -1, cause: null, causeType: null, causeObstacle: -1,
+    next: 0, clear: Infinity,
+    sparks: 0, sparkTaken: -1,
+    jumps: 0, buffered: 0, presses: 0,
+    milestone: 0,
+    events: [],
+  };
+}
+
+function emit(s, type, extra) {
+  if (s.events) s.events.push(extra ? { type, tick: s.tick, ...extra } : { type, tick: s.tick });
+}
+
+function launch(s) {
+  s.grounded = false;
+  s.vy = JUMP_VY;
+  s.airTicks = 0;
+  s.coyote = 0;
+  s.buffer = 0;
+  s.boost = s.held;
+  s.boostTicks = 0;
+  s.jumps++;
+  emit(s, "jump");
+}
+
+function unsupported(s, xQ) {
+  const c = s.course;
+  for (let k = Math.max(0, s.next - 1); k <= s.next + 1; k++) {
+    const o = c.at(k);
+    if (o.type === "G" && xQ > o.g0 && xQ < o.g1) return o;
+  }
+  return null;
+}
+
+function crash(s, cause, o) {
+  s.dead = true;
+  s.crashTick = s.tick; // 0-based index of the step that crashed = steps completed before it
+  s.cause = cause;
+  s.causeType = o ? o.type : null;
+  s.causeObstacle = o ? o.i : -1;
+  emit(s, "crash", { cause });
+}
+
+// Strict overlap: exact edge contact is safe.
+function overlapX(s, o, w) {
+  return Math.abs(s.xQ - o.xQ) < (HIT_W / 2 + w / 2) * Q;
+}
+function overlapY(s, bottom, top) {
+  return s.yQ < top * Q && s.yQ + HIT_H * Q > bottom * Q;
+}
+
+function solidCause(s, o, roof) {
+  if (s.grounded) return "ground";
+  if (roof) return "roof";
+  if (o.type === "H" && s.boostTicks < OBSTACLES.H.hold[0]) return "tower";
+  return s.vy < 0 ? "late" : "early";
+}
+
+function testSolid(s, o) {
+  const def = OBSTACLES[o.type];
+  let hit = false, roof = false, clear = Infinity;
+  if (overlapX(s, o, def.w)) {
+    if (overlapY(s, -1, def.top)) hit = true;
+    else clear = s.yQ - def.top * Q;
+  }
+  if (def.beam && overlapX(s, o, def.beam.w)) {
+    if (overlapY(s, def.beam.bottom, def.beam.top)) { hit = true; roof = true; }
+    else clear = Math.min(clear, def.beam.bottom * Q - (s.yQ + HIT_H * Q));
+  }
+  if (hit) { crash(s, solidCause(s, o, roof), o); return; }
+  if (clear < s.clear) s.clear = clear;
+}
+
+// One fixed 1/120 s step. downs: edges assigned to this tick in timestamp order (true = press).
+const NONE = [];
+export function step(s, downs = NONE) {
+  if (s.dead) return;
+  // 1. input edges
+  let press = false;
+  for (let k = 0; k < downs.length; k++) {
+    if (downs[k]) {
+      if (!s.held) { s.held = true; press = true; s.presses++; }
+    } else if (s.held) {
+      s.held = false;
+      s.boost = false; // releasing ends this jump's boost for good
+    }
+  }
+  // 2. start a jump
+  if (press) {
+    if (s.grounded) launch(s);
+    else s.buffer = BUFFER_TICKS;
+  } else if (s.buffer > 0) {
+    if (s.grounded) { s.buffered++; launch(s); }
+    else s.buffer--;
+  }
+  // 3. horizontal
+  s.xQ += speedAt(s.xQ);
+  // 4. vertical
+  if (!s.grounded) {
+    const boosting = s.boost && s.held && s.airTicks < BOOST_TICKS;
+    if (boosting) s.boostTicks++;
+    s.vy -= boosting ? HELD_GRAVITY : GRAVITY;
+    s.yQ += s.vy;
+    s.airTicks++;
+  }
+  // 5 and 7. support, landing, gaps
+  const c = s.course;
+  if (!s.grounded) {
+    if (s.yQ <= 0 && s.vy < 0) {
+      const gap = unsupported(s, s.xQ);
+      if (gap) { s.yQ = 0; crash(s, "gap-short", gap); }
+      else {
+        s.yQ = 0; s.vy = 0; s.grounded = true; s.coyote = 0;
+        let close = false;
+        for (let k = Math.max(0, s.next - 1); k <= s.next; k++) {
+          const o = c.at(k);
+          if (o.type === "G" && s.xQ >= o.g1 && s.xQ - o.g1 < 8 * Q) close = true;
+        }
+        emit(s, "land", close ? { close: true } : null);
+        if (close) emit(s, "close", { gap: true });
+      }
+    }
+  } else {
+    const gap = unsupported(s, s.xQ);
+    if (gap) {
+      if (s.coyote === 0) s.coyote = COYOTE_TICKS + 1;
+      s.coyote--;
+      if (s.coyote === 0) crash(s, "gap-walk", gap);
+    } else s.coyote = 0;
+  }
+  if (s.dead) { s.tick++; return; }
+  // 6. solids
+  for (let k = s.next; k <= s.next + 1; k++) {
+    const o = c.at(k);
+    if (o.type !== "G") testSolid(s, o);
+    if (s.dead) { s.tick++; return; }
+  }
+  // 8. sparks, passing and near misses
+  const o = c.at(s.next);
+  if (o.spark && s.sparkTaken < o.i) {
+    const dx = s.xQ - o.spark.xQ, dy = s.yQ + CHAMBER_Y * Q - o.spark.yQ;
+    if (dx * dx + dy * dy <= (12 * Q) ** 2) { s.sparkTaken = o.i; s.sparks++; emit(s, "spark"); }
+  }
+  if (s.xQ - (HIT_W / 2) * Q > o.right) {
+    if (o.type !== "G" && s.clear < 5 * Q) emit(s, "close", { obstacle: o.i });
+    s.next++;
+    s.clear = Infinity;
+  }
+  // 9. milestones
+  const m = Math.floor(s.xQ / (500 * METRE_Q));
+  if (m > s.milestone) { s.milestone = m; emit(s, "milestone", { metres: m * 500 }); }
+  // 10.
+  s.tick++;
+}
+
+// Step a whole run from sorted edges [{ tick, down }]; stops at a crash or maxTicks.
+export function runEdges(seed, edges, maxTicks = 120 * 60 * 20) {
+  const s = newRun(seed);
+  s.events = null;
+  const sorted = [...edges].sort((a, b) => a.tick - b.tick);
+  const downs = [];
+  let e = 0;
+  while (!s.dead && s.tick < maxTicks) {
+    downs.length = 0;
+    while (e < sorted.length && sorted[e].tick < s.tick) e++; // edges for ticks already simulated are dropped
+    while (e < sorted.length && sorted[e].tick === s.tick) downs.push(!!sorted[e++].down);
+    step(s, downs);
+    if (!s.dead && e >= sorted.length && s.grounded && s.tick > (sorted.length ? sorted[sorted.length - 1].tick : 0) + 2000) break;
+  }
+  return result(s);
+}
+
+export function result(s) {
+  return {
+    crashTick: s.dead ? s.crashTick : null,
+    score: distanceTenths(s.xQ),
+    metres: distanceTenths(s.xQ) / 10,
+    cause: s.cause,
+    causeType: s.causeType,
+    sparks: s.sparks,
+    jumps: s.jumps,
+    buffered: s.buffered,
+  };
+}
+
+export const CAUSE_COPY = {
+  ground: "Jump before the rail mark.",
+  tower: "Hold a little longer.",
+  roof: "A shorter tap gets under it.",
+  "gap-short": "Hold through the gap.",
+  "gap-walk": "Jump from the lit edge.",
+  late: "Try jumping a little later.",
+  early: "Jump a touch earlier.",
+  interrupted: "Run interrupted.",
+};
+
+export function crashCopy(cause, type) {
+  return {
+    what: type ? OBSTACLES[type].name : "Run interrupted",
+    tip: CAUSE_COPY[cause] || "",
+  };
+}
+
+// ---------- clock ----------
+
+// Ticks from monotonic time, excluding paused intervals. Input edges use the same origin.
+export function makeClock(startMs) {
+  let paused = 0, pausedAt = null;
+  return {
+    pause(ms) { if (pausedAt === null) pausedAt = ms; },
+    resume(ms) { if (pausedAt !== null) { paused += ms - pausedAt; pausedAt = null; } },
+    get paused() { return pausedAt !== null; },
+    get pausedMs() { return paused; },
+    target(ms) { return Math.max(0, Math.floor(((pausedAt ?? ms) - startMs - paused) * HZ / 1000)); },
+    inputTick(eventMs) { return inputTick(eventMs, startMs + paused); },
+  };
+}
+
+export function inputTick(eventMs, t0) {
+  return Math.max(0, Math.floor((eventMs - t0) * HZ / 1000));
+}
+
+// ---------- match ----------
+
+export const MAX_PLAYERS = 8;
+export const MAX_ROUNDS = 10;
+export const DEFAULT_ROUNDS = 3;
+
+export function roundSeed(seed, roundIndex) {
+  return (seed + Math.imul(roundIndex, 0x9e3779b9)) >>> 0;
+}
+
+export function roundOrder(names, played) {
+  const start = played % names.length;
+  return [...names.slice(start), ...names.slice(0, start)];
+}
+
+// Best first; equal scores share a rank number.
+export function rankRuns(runs) {
+  const sorted = [...runs].sort((a, b) => b.score - a.score);
+  let rank = 0;
+  return sorted.map((r, i) => {
+    if (i === 0 || r.score !== sorted[i - 1].score) rank = i + 1;
+    return { ...r, rank };
+  });
+}
+
+export function roundWinners(runs) {
+  if (!runs.length) return [];
+  const best = Math.max(...runs.map((r) => r.score));
+  return runs.filter((r) => r.score === best).map((r) => r.name);
+}
+
+// Every round winner gets a point; exact ties share it (no tiebreak).
+export function recordRunRound(match, runs) {
+  const scores = new Map(Object.entries(match.scores));
+  for (const r of runs) if (!scores.has(r.name)) scores.set(r.name, 0);
+  const last = {};
+  for (const name of roundWinners(runs)) {
+    scores.set(name, scores.get(name) + 1);
+    last[name] = 1;
+  }
+  return { ...match, played: match.played + 1, scores: Object.fromEntries(scores), last };
+}
+
+export function matchTable(match) {
+  const table = Object.entries(match.scores).map(([name, points]) => ({ name, points }))
+    .sort((a, b) => b.points - a.points || a.name.localeCompare(b.name));
+  const top = table.length ? table[0].points : 0;
+  return { table, leaders: table.filter((r) => r.points === top).map((r) => r.name) };
+}
+
+export function newEnvelope(seed, names, rounds) {
+  return {
+    version: RUN_VERSION,
+    seed: seed >>> 0,
+    names: [...names],
+    match: { rounds, played: 0, scores: Object.fromEntries(names.map((n) => [n, 0])), hands: {} },
+    roundSeed: seed >>> 0,
+    order: [...names],
+    runs: [],
+    history: [],
+    phase: "handoff",
+    activeIndex: 0,
+    active: null,
+    pauses: 0,
+  };
+}
+
+// Commit one attempt. The attempt id (seed, round, seat) makes it idempotent: a reload or a
+// replayed callback cannot add a second run, and the last run scores the round in the same envelope.
+export function commitRun(env, run) {
+  const round = env.match.played;
+  const id = `${env.seed}:${round}:${env.activeIndex}`;
+  if (env.runs.some((r) => r.id === id)) return env;
+  if (env.order[env.activeIndex] !== run.name) return env;
+  const runs = [...env.runs, { ...run, id }];
+  let next = { ...env, runs, active: null, phase: "ticket" };
+  if (runs.length === env.order.length) {
+    const match = recordRunRound(env.match, runs);
+    next = {
+      ...next,
+      match,
+      history: [...env.history, { round, seed: env.roundSeed, runs }],
+    };
+  }
+  return next;
+}
+
+export function advance(env) {
+  if (env.phase !== "ticket") return env;
+  if (env.runs.length < env.order.length) return { ...env, activeIndex: env.activeIndex + 1, phase: "handoff" };
+  return { ...env, phase: env.match.played >= env.match.rounds ? "champion" : "results" };
+}
+
+export function nextRound(env) {
+  if (env.phase !== "results") return env;
+  const played = env.match.played;
+  return {
+    ...env,
+    roundSeed: roundSeed(env.seed, played),
+    order: roundOrder(env.names, played),
+    runs: [],
+    activeIndex: 0,
+    phase: "handoff",
+    active: null,
+  };
+}
+
+// A reload mid-run records an interrupted attempt at the last saved checkpoint.
+export function recoverEnvelope(env) {
+  if (!env || env.phase !== "run" || !env.active) return env;
+  const name = env.order[env.activeIndex];
+  const score = Math.max(0, Math.floor(env.active.checkpoint || 0));
+  return commitRun({ ...env, phase: "run" }, { name, score, cause: "interrupted", causeType: null, sparks: env.active.sparks || 0, pauses: env.active.pauses || 0, interrupted: true });
+}
+
+const PHASES = new Set(["handoff", "run", "ticket", "results", "champion"]);
+const isName = (n) => typeof n === "string" && n.length > 0 && n.length <= 20;
+const isRun = (r) => r && isName(r.name) && Number.isSafeInteger(r.score) && r.score >= 0 && typeof r.id === "string";
+
+export function validEnvelope(e) {
+  try {
+    if (!e || typeof e !== "object" || e.version !== RUN_VERSION) return false;
+    if (!Number.isInteger(e.seed) || e.seed < 0 || e.seed > 0xffffffff) return false;
+    if (!Number.isInteger(e.roundSeed) || e.roundSeed < 0 || e.roundSeed > 0xffffffff) return false;
+    if (!Array.isArray(e.names) || e.names.length < 1 || e.names.length > MAX_PLAYERS || !e.names.every(isName)) return false;
+    if (new Set(e.names).size !== e.names.length) return false;
+    const m = e.match;
+    if (!m || !Number.isInteger(m.rounds) || m.rounds < 1 || m.rounds > MAX_ROUNDS) return false;
+    if (!Number.isInteger(m.played) || m.played < 0 || m.played > m.rounds) return false;
+    if (!m.scores || typeof m.scores !== "object" || Array.isArray(m.scores)) return false;
+    for (const [k, v] of Object.entries(m.scores)) if (!e.names.includes(k) || !Number.isInteger(v) || v < 0) return false;
+    if (!Array.isArray(e.order) || e.order.length !== e.names.length || !e.order.every((n) => e.names.includes(n))) return false;
+    if (!Array.isArray(e.runs) || e.runs.length > e.order.length || !e.runs.every(isRun)) return false;
+    if (!Array.isArray(e.history)) return false;
+    if (!PHASES.has(e.phase)) return false;
+    if (!Number.isInteger(e.activeIndex) || e.activeIndex < 0 || e.activeIndex >= e.order.length) return false;
+    if (e.phase === "champion" && m.played < m.rounds) return false;
+    if (e.phase === "run" && (!e.active || typeof e.active !== "object")) return false;
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+// ---------- share links ----------
+
+export function encodeChallenge(seed) {
+  return `#v=${RUN_VERSION}&s=${(seed >>> 0).toString(16).padStart(8, "0")}`;
+}
+
+export function decodeChallenge(hash) {
+  const m = /^#v=(\d{1,4})&s=([0-9a-f]{8})$/.exec(hash);
+  if (!m) return null;
+  if (m[1] !== String(RUN_VERSION)) return null;
+  return { version: RUN_VERSION, seed: Number.parseInt(m[2], 16) >>> 0 };
+}
+
+// ---------- names ----------
+
+export function cleanName(raw) {
+  return String(raw ?? "").replace(/\s+/g, " ").trim().slice(0, 20);
+}

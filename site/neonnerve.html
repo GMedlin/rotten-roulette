@@ -16,22 +16,178 @@
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@500;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="fx.css">
+<link rel="stylesheet" href="neonnerve.css">
 </head>
-<body>
+<body class="nn">
 <main id="app">
   <header class="masthead">
     <a class="home" href="./" aria-label="Back to the arcade">Arcade</a>
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <defs>
+        <linearGradient id="nn-sun-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe395"/><stop offset=".55" stop-color="#ff7a5c"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
+        <clipPath id="nn-sun-c"><circle cx="32" cy="30" r="20"/></clipPath>
+      </defs>
+      <circle cx="32" cy="30" r="20" fill="url(#nn-sun-g)"/>
+      <g clip-path="url(#nn-sun-c)" fill="#14110f"><rect x="8" y="33" width="48" height="2"/><rect x="8" y="38" width="48" height="3"/><rect x="8" y="44" width="48" height="4"/></g>
+      <g stroke="#8fe4ff" stroke-width="1.6" fill="none"><path d="M4 50h56"/><path d="M32 50 18 62M32 50 46 62M32 50v12M32 50 6 60M32 50 58 60"/><path d="M10 55h44"/></g>
+    </svg>
     <div>
       <h1>Neon Nerve</h1>
     </div>
     <button id="mute" class="fx-mute" type="button" aria-pressed="true">Sound on</button>
   </header>
 
+  <p id="storage-note" class="nn-note" hidden>This match won't survive a reload.</p>
 
-  <section class="panel">
-    <p>Coming soon: one tap to jump, the same neon course for the whole crew, longest run wins.</p>
+  <!-- Shared course from a link -->
+  <section id="link" class="panel nn-panel" hidden>
+    <p class="label">A course came in</p>
+    <h2 class="nn-big">Same track on every phone</h2>
+    <p class="nn-copy">Someone sent you this exact course. Run it, then compare distances when you're done.</p>
+    <button id="link-solo" class="big" type="button">Run solo</button>
+    <button id="link-crew" class="ghost wide" type="button">Pass the phone</button>
+    <a id="link-back" class="ghost wide nn-linkback" href="neonnerve.html" hidden>Back to your match</a>
   </section>
+
+  <section id="badlink" class="panel nn-panel" hidden>
+    <h2 class="nn-big">Wrong version</h2>
+    <p class="nn-copy">This course needs a different game version.</p>
+    <a class="big nn-a" href="neonnerve.html">Start a new course</a>
+  </section>
+
+  <!-- Setup -->
+  <section id="setup" class="panel nn-panel" hidden>
+    <canvas id="preview" class="nn-preview" aria-hidden="true"></canvas>
+    <p class="nn-howto"><strong>Tap</strong> to jump. <strong>Hold</strong> to go higher. Beat the gold flag.</p>
+
+    <div class="field">
+      <span class="label">The crew</span>
+      <ul id="crew" class="nn-crew"></ul>
+      <form id="add-form" class="stepper add">
+        <input id="add-name" type="text" maxlength="20" placeholder="Add a name" autocomplete="off" autocapitalize="words" enterkeyhint="done" aria-label="Player name">
+        <button class="ghost small" type="submit">Add</button>
+      </form>
+      <p id="crew-error" class="error" hidden></p>
+    </div>
+
+    <div class="field" id="rounds-field">
+      <span class="label">Rounds</span>
+      <div class="stepper rounds">
+        <button id="r-minus" class="ghost small" type="button" aria-label="Fewer rounds">-</button>
+        <input id="rounds" type="text" inputmode="numeric" value="3" readonly aria-label="Rounds">
+        <button id="r-plus" class="ghost small" type="button" aria-label="More rounds">+</button>
+      </div>
+    </div>
+
+    <p class="nn-copy">One run each. Same track. Farthest wins the round.</p>
+    <button id="start" class="big" type="button">Hit the streets</button>
+    <button id="share-setup" class="ghost wide" type="button">Share this course</button>
+  </section>
+
+  <!-- Handoff -->
+  <section id="handoff" class="panel nn-panel nn-handoff" hidden>
+    <p id="h-round" class="label center"></p>
+    <h2 id="h-name" class="nn-player"></h2>
+    <p class="nn-up">You're up</p>
+    <div class="nn-target">
+      <p id="h-mark"></p>
+      <p id="h-dist" class="nn-mark"></p>
+    </div>
+    <ul class="nn-legend">
+      <li><span class="cue tap" aria-hidden="true"></span> Tap to jump</li>
+      <li><span class="cue hold" aria-hidden="true"></span> Hold to go higher</li>
+      <li><span class="cue short" aria-hidden="true"></span> Quick tap under low roofs</li>
+    </ul>
+    <button id="ready" class="big" type="button">I'm ready</button>
+  </section>
+
+  <!-- Run -->
+  <section id="play" hidden>
+    <div class="nn-hud">
+      <div class="nn-hud-who">
+        <strong id="hud-name"></strong>
+        <span id="hud-round"></span>
+      </div>
+      <div id="hud-flag" class="nn-hud-flag"></div>
+      <button id="pause" class="ghost small nn-pause" type="button">Pause</button>
+    </div>
+    <div id="surface" class="nn-surface">
+      <div id="shaker" class="nn-shaker"><canvas id="stage" class="nn-stage" role="img" aria-label="Neon Nerve course"></canvas></div>
+      <div class="nn-callouts" aria-hidden="true">
+        <div id="count" class="nn-count" hidden></div>
+        <div id="stinger" class="nn-stinger" hidden><b id="st-m"></b><span id="st-c"></span></div>
+        <div id="close" class="nn-close" hidden>CLOSE!</div>
+        <div id="newlead" class="nn-newlead" hidden>NEW LEAD</div>
+      </div>
+      <div id="paused" class="nn-overlay" hidden>
+        <p class="nn-big" id="paused-title">Paused</p>
+        <p id="paused-why" class="nn-copy"></p>
+        <button id="resume" class="big" type="button">Resume</button>
+      </div>
+      <div id="ticket" class="nn-overlay nn-ticket-wrap" hidden>
+        <div class="nn-ticket" role="status">
+          <p class="nn-out">The light's out</p>
+          <h2 id="t-name" class="nn-player"></h2>
+          <p id="t-dist" class="nn-dist"></p>
+          <p id="t-rank" class="nn-rank"></p>
+          <p id="t-vs" class="nn-vs"></p>
+          <p id="t-what" class="nn-what"></p>
+          <p id="t-tip" class="nn-tip"></p>
+          <p id="t-extra" class="nn-extra"></p>
+          <button id="t-next" class="big" type="button"></button>
+          <button id="t-share" class="ghost wide" type="button">Share course</button>
+        </div>
+      </div>
+    </div>
+    <div id="thumb" class="nn-thumb"><span id="thumb-text">Tap or hold here</span></div>
+    <p id="live" class="nn-sr" aria-live="polite"></p>
+  </section>
+
+  <!-- Round results -->
+  <section id="results" class="panel nn-panel" hidden>
+    <p id="r-round" class="label center"></p>
+    <h2 id="r-head" class="nn-win"></h2>
+    <p id="r-dist" class="nn-mark center"></p>
+    <ol id="r-list" class="nn-runs"></ol>
+    <p id="r-margin" class="nn-margin"></p>
+    <div id="r-match" class="match-card">
+      <p class="label">Match score</p>
+      <ol id="r-board" class="scoreboard"></ol>
+    </div>
+    <button id="r-next" class="big" type="button"></button>
+    <button id="r-share" class="ghost wide" type="button">Share course</button>
+  </section>
+
+  <!-- Champion -->
+  <section id="champion" class="panel nn-panel nn-champ" hidden>
+    <p id="c-label" class="label center"></p>
+    <canvas id="emblem" class="nn-emblem" aria-hidden="true"></canvas>
+    <h2 id="c-names" class="nn-champ-names"></h2>
+    <p id="c-points" class="nn-mark center"></p>
+    <ol id="c-list" class="nn-runs"></ol>
+    <div id="c-match" class="match-card">
+      <p class="label">Match score</p>
+      <ol id="c-board" class="scoreboard"></ol>
+    </div>
+    <p class="label">Longest run</p>
+    <p id="c-longest" class="nn-longest"></p>
+    <button id="again" class="big" type="button">Run it back</button>
+    <div class="row">
+      <button id="c-share" class="ghost" type="button">Share last course</button>
+      <button id="c-setup" class="ghost" type="button">Setup</button>
+    </div>
+  </section>
+
+  <div id="share-box" class="panel nn-sharebox" hidden>
+    <p class="label">Copy this link</p>
+    <input id="share-url" type="text" readonly aria-label="Course link">
+    <p class="nn-copy">Same track on every phone. Compare distances when you're done.</p>
+    <button id="share-close" class="ghost wide" type="button">Done</button>
+  </div>
+  <p id="toast" class="toast" hidden></p>
+
+  <p class="foot">No accounts, nothing uploaded. Names and scores stay on this phone.</p>
 </main>
-<script type="module">import { mountMuteToggle } from "./fx.js"; mountMuteToggle(document.getElementById("mute"));</script>
+<script type="module" src="neonnerve.js"></script>
 </body>
 </html>

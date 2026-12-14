@@ -1,0 +1,452 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import * as N from "../site/neonnerve-game.js";
+
+const { OBSTACLES, PRESS_SLACK, BOOST_TICKS } = N;
+const BOUNDARY_SEEDS = [0, 1, 0x7fffffff, 0x80000000, 0xffffffff];
+const MAX_HOLD = BOOST_TICKS + 10; // a hold past the boost window behaves like a full hold
+
+// Press and release edges for one jump; a 0-tick hold is a same-tick press and release.
+const jumpEdges = (press, hold) => [{ tick: press, down: true }, { tick: press + hold, down: false }];
+
+// Step the production sim with edges until `until` ticks or a crash.
+function simulate(seed, edges, until) {
+  const s = N.newRun(seed);
+  s.events = null;
+  const byTick = new Map();
+  for (const e of edges) {
+    if (!byTick.has(e.tick)) byTick.set(e.tick, []);
+    byTick.get(e.tick).push(e.down);
+  }
+  const none = [];
+  while (!s.dead && s.tick < until) N.step(s, byTick.get(s.tick) || none);
+  return s;
+}
+
+// One isolated jump against obstacle i of a course.
+function isolated(seed, i, offset, hold) {
+  const c = N.makeCourse(seed);
+  const o = c.at(i);
+  const press = o.T - OBSTACLES[o.type].press + offset;
+  const earlier = [];
+  for (let k = 0; k < i; k++) {
+    const p = c.at(k);
+    earlier.push(...jumpEdges(p.T - OBSTACLES[p.type].press, OBSTACLES[p.type].rec));
+  }
+  return simulate(seed, [...earlier, ...jumpEdges(press, hold)], o.T + 80); // the next hazard starts at T + 83 at the earliest
+}
+
+const holdRange = (type) => {
+  const [a, b] = OBSTACLES[type].hold;
+  return [a, Math.min(b, MAX_HOLD)];
+};
+
+// ---------- determinism ----------
+
+test("same seed generates the same 2,000 obstacles, in any chunk size", () => {
+  const a = N.makeCourse(0x72cb8000), b = N.makeCourse(0x72cb8000);
+  b.at(7); b.at(500); b.at(1999);
+  for (let i = 0; i < 2000; i++) assert.deepEqual(a.at(i), b.at(i));
+});
+
+test("different seeds give different courses", () => {
+  const sig = (seed) => { const c = N.makeCourse(seed); return Array.from({ length: 60 }, (_, i) => c.at(i).type + c.at(i).T).join(); };
+  const seen = new Set([...BOUNDARY_SEEDS, 0x72cb8000, 12345, 999999].map(sig));
+  assert.ok(seen.size >= 7);
+});
+
+test("same seed and edges give the same crash tick, cause, distance and sparks", () => {
+  const edges = [...jumpEdges(212, 8), ...jumpEdges(385, 3), ...jumpEdges(545, 30), ...jumpEdges(700, 12)];
+  const a = N.runEdges(0x72cb8000, edges), b = N.runEdges(0x72cb8000, edges);
+  assert.deepEqual(a, b);
+  assert.notEqual(a.crashTick, null);
+});
+
+test("frame schedule cannot change the simulation (render at 30, 60, 90, 120 Hz or irregularly)", () => {
+  const seed = 0x0badf00d;
+  const c = N.makeCourse(seed);
+  const edges = [];
+  for (let i = 0; i < 20; i++) { const o = c.at(i); edges.push(...jumpEdges(o.T - OBSTACLES[o.type].press, OBSTACLES[o.type].rec)); }
+  const until = c.at(19).T + 100;
+  const ref = simulate(seed, edges, until);
+  for (const frameTicks of [[4], [2], [1, 2], [1], [1, 7, 3, 11, 2]]) {
+    const s = N.newRun(seed); s.events = null;
+    let f = 0;
+    while (!s.dead && s.tick < until) {
+      const target = Math.min(until, s.tick + frameTicks[f++ % frameTicks.length]);
+      while (!s.dead && s.tick < target) {
+        const d = edges.filter((e) => e.tick === s.tick).map((e) => e.down);
+        N.step(s, d);
+      }
+    }
+    assert.equal(s.xQ, ref.xQ); assert.equal(s.yQ, ref.yQ); assert.equal(s.sparks, ref.sparks); assert.equal(s.dead, ref.dead);
+  }
+});
+
+// ---------- golden physics ----------
+
+function trajectory(hold) {
+  const edges = hold === 0 ? [{ tick: 0, down: true }, { tick: 0, down: false }] : jumpEdges(0, hold);
+  const s = N.newRun(0); s.events = null;
+  let peak = 0;
+  do {
+    N.step(s, edges.filter((e) => e.tick === s.tick).map((e) => e.down));
+    peak = Math.max(peak, s.yQ);
+  } while (!s.grounded);
+  return { peak, air: s.tick };
+}
+
+test("golden jumps", () => {
+  assert.deepEqual(trajectory(0), { peak: 8700, air: 59 });
+  assert.deepEqual(trajectory(12), { peak: 13440, air: 75 });
+  assert.deepEqual(trajectory(18), { peak: 15582, air: 82 });
+  assert.deepEqual(trajectory(27), { peak: 18510, air: 92 });
+  assert.deepEqual(trajectory(30), { peak: 19410, air: 95 });
+  assert.deepEqual(trajectory(55), trajectory(30), "holding past the boost window changes nothing");
+});
+
+test("releasing ends the boost; a second press mid-air cannot restart it", () => {
+  const s = N.newRun(0); s.events = null;
+  const edges = [...jumpEdges(0, 6), { tick: 10, down: true }, { tick: 40, down: false }];
+  let peak = 0;
+  do { N.step(s, edges.filter((e) => e.tick === s.tick).map((e) => e.down)); peak = Math.max(peak, s.yQ); } while (!s.grounded);
+  assert.equal(peak, trajectory(6).peak);
+});
+
+test("golden travel and speed", () => {
+  assert.equal(N.travel(240), 72000);
+  const cross = (m) => { let t = 0; while (N.travel(t) < m * 12 * 120) t++; return t; };
+  assert.equal(cross(500), 2191);
+  assert.equal(cross(1000), 3974);
+  assert.equal(cross(1200), 4604);
+  assert.equal(cross(2800), 8547);
+  assert.equal(N.speedAt(N.travel(8547)), 720);
+  assert.equal(N.speedAt(N.travel(30000)), 720);
+});
+
+test("no input crashes into the first switchbox at step 230 (0-based), 48.1 m", () => {
+  const r = N.runEdges(0x72cb8000, []);
+  assert.equal(r.crashTick, 230);
+  assert.equal(r.score, 481);
+  assert.equal(r.cause, "ground");
+  assert.equal(r.causeType, "S");
+});
+
+// ---------- golden course ----------
+
+test("golden course, seed 0x72cb8000 (intro variation zero)", () => {
+  const c = N.makeCourse(0x72cb8000);
+  const got = Array.from({ length: 9 }, (_, i) => [c.at(i).type, c.at(i).T, c.at(i).xQ]);
+  assert.deepEqual(got, [
+    ["S", 240, 72000], ["W", 414, 124200], ["H", 588, 178020], ["G", 762, 232830], ["A", 936, 287640],
+    ["W", 1110, 345030], ["G", 1254, 392550], ["S", 1410, 444570], ["A", 1554, 494250],
+  ]);
+  assert.equal(got.slice(5).map((g) => g[0]).join(""), "WGSA", "first generated chunk");
+});
+
+test("golden course, seed 0x72cb82e7 pins introExtra", () => {
+  assert.deepEqual([0, 1, 2, 3, 4].map((i) => N.introExtra(0x72cb82e7, i)), [18, 6, 12, 18, 12]);
+  const c = N.makeCourse(0x72cb82e7);
+  assert.deepEqual(Array.from({ length: 6 }, (_, i) => [c.at(i).type, c.at(i).T]),
+    [["S", 240], ["W", 432], ["H", 612], ["G", 798], ["A", 990], ["A", 1176]]);
+});
+
+test("spacing: chunk offsets apply, minimum centre gap is 120 ticks, no overlapping hazards", () => {
+  for (const seed of BOUNDARY_SEEDS) {
+    const c = N.makeCourse(seed);
+    for (let i = 1; i < 600; i++) {
+      const a = c.at(i - 1), b = c.at(i);
+      assert.ok(b.T - a.T >= 120, `seed ${seed} obstacle ${i}`);
+      assert.ok(b.left > a.right, "hazards never overlap");
+    }
+  }
+});
+
+// ---------- guaranteed windows ----------
+
+test("isolated windows: every press offset and hold in the guaranteed window clears, across speed bands", () => {
+  // Sample encounters from every speed band up to the cap on several seeds.
+  let checked = 0;
+  for (const seed of [0x72cb8000, 7, 0xdeadbeef]) {
+    const c = N.makeCourse(seed);
+    for (let i = 0; c.at(i).T < 9500; i += 3) {
+      const o = c.at(i);
+      const [h0, h1] = holdRange(o.type);
+      for (let off = -PRESS_SLACK; off <= PRESS_SLACK; off++) {
+        for (let h = h0; h <= h1; h++) {
+          const s = isolated(seed, i, off, h);
+          assert.ok(!s.dead, `seed ${seed} #${i} ${o.type} T${o.T} off ${off} hold ${h}: ${s.cause}`);
+          checked++;
+        }
+      }
+    }
+  }
+  assert.ok(checked > 10000);
+});
+
+test("tap/hold band: no hold clears both the bridge and the tower at the same press offset", () => {
+  // Hazards at the same speed, same centre tick; vary press offset widely and every hold.
+  const seed = 0x72cb8000;
+  const c = N.makeCourse(seed);
+  const find = (type, from) => { for (let i = from; ; i++) if (c.at(i).type === type) return i; };
+  for (const from of [0, 40, 120]) {
+    const h = find("H", from), a = find("A", from);
+    for (let lead = 20; lead <= 70; lead++) {
+      for (let hold = 0; hold <= MAX_HOLD; hold++) {
+        const tower = isolated(seed, h, OBSTACLES.H.press - lead, hold);
+        const bridge = isolated(seed, a, OBSTACLES.A.press - lead, hold);
+        assert.ok(tower.dead || bridge.dead, `lead ${lead} hold ${hold} clears both`);
+      }
+    }
+  }
+  // The bands themselves: bridge takes at least 0-18 ticks (150 ms); the tower needs more than that.
+  assert.ok(OBSTACLES.A.hold[1] >= 18);
+  assert.ok(OBSTACLES.H.hold[0] > OBSTACLES.A.hold[1]);
+});
+
+test("gap boundary is supported: press T-55 with a 27-tick hold lands exactly on the far edge and survives", () => {
+  const c = N.makeCourse(0x72cb8000);
+  const g = c.at(3);
+  assert.equal(g.type, "G");
+  const s = isolated(0x72cb8000, 3, -PRESS_SLACK, 27);
+  assert.ok(!s.dead);
+  // The landing step is T + 36 (0-based), which completes tick T + 37: exactly the far boundary.
+  const t = N.newRun(0x72cb8000);
+  const edges = [];
+  for (let k = 0; k < 3; k++) { const p = c.at(k); edges.push(...jumpEdges(p.T - OBSTACLES[p.type].press, OBSTACLES[p.type].rec)); }
+  edges.push(...jumpEdges(g.T - 55, 27));
+  let landedAt = null;
+  const byTick = (k) => edges.filter((e) => e.tick === k).map((e) => e.down);
+  while (t.tick < g.T + 60) {
+    const air = !t.grounded;
+    N.step(t, byTick(t.tick));
+    if (air && t.grounded && t.tick - 1 > g.T - 55) { landedAt = { tick: t.tick - 1, xQ: t.xQ }; break; }
+  }
+  assert.deepEqual(landedAt, { tick: g.T + 36, xQ: g.g1 });
+  // One tick less hold lands one tick short, inside the gap.
+  assert.equal(isolated(0x72cb8000, 3, -PRESS_SLACK, 26).cause, "gap-short");
+});
+
+// ---------- negative controls ----------
+
+test("negative controls fail as they should", () => {
+  const seed = 0x72cb8000;
+  // No input into a switchbox.
+  assert.equal(N.runEdges(seed, []).cause, "ground");
+  // A minimum tap at a tower, anywhere in the press window.
+  for (let off = -PRESS_SLACK; off <= PRESS_SLACK; off++) assert.equal(isolated(seed, 2, off, 0).cause, "tower");
+  // A hold past the bridge window under the bridge.
+  for (const h of [19, 24, 30, 40]) assert.equal(isolated(seed, 4, 0, h).cause, "roof");
+  // An early landing inside the broken rail.
+  assert.equal(isolated(seed, 3, 0, 8).cause, "gap-short");
+});
+
+test("negative control: an exclusive gap boundary would kill the boundary landing", () => {
+  // Same jump as the boundary golden; nudging the far edge one unit further makes it a crash,
+  // so the golden proves the inclusive rule rather than slack.
+  const c = N.makeCourse(0x72cb8000);
+  const g = c.at(3);
+  const s = N.newRun(0x72cb8000); s.events = null;
+  s.course = { seed: c.seed, at: (i) => (i === 3 ? { ...g, g1: g.g1 + 1, right: g.right + 1 } : c.at(i)) };
+  const edges = [];
+  for (let k = 0; k < 3; k++) { const p = c.at(k); edges.push(...jumpEdges(p.T - OBSTACLES[p.type].press, OBSTACLES[p.type].rec)); }
+  edges.push(...jumpEdges(g.T - 55, 27));
+  while (!s.dead && s.tick < g.T + 60) N.step(s, edges.filter((e) => e.tick === s.tick).map((e) => e.down));
+  assert.equal(s.cause, "gap-short");
+});
+
+test("coyote time: last eligible press survives, one tick later crashes", () => {
+  const seed = 0x72cb8000;
+  const c = N.makeCourse(seed);
+  const g = c.at(3);
+  const before = [];
+  for (let k = 0; k < 3; k++) { const p = c.at(k); before.push(...jumpEdges(p.T - OBSTACLES[p.type].press, OBSTACLES[p.type].rec)); }
+  // First tick the walking runner is over the gap.
+  const s = simulate(seed, before, g.T - 60);
+  let k0 = s.tick;
+  const probe = simulate(seed, before, g.T - 60);
+  while (!(probe.xQ > g.g0)) { N.step(probe, []); }
+  k0 = probe.tick - 1;
+  const ok = simulate(seed, [...before, ...jumpEdges(k0 + 9, 30)], g.T + 120);
+  assert.ok(!ok.dead || ok.cause !== "gap-walk", "press on the 9th coyote tick launches");
+  const late = simulate(seed, [...before, ...jumpEdges(k0 + 10, 30)], g.T + 120);
+  assert.equal(late.cause, "gap-walk");
+  assert.equal(late.crashTick, k0 + 9);
+});
+
+test("jump buffer: a press within 12 ticks of landing jumps on the tick after landing", () => {
+  const air = trajectory(0).air; // lands during step air-1
+  const s = simulate(0x72cb8000, [{ tick: 0, down: true }, { tick: 0, down: false }, { tick: air - 12, down: true }, { tick: air - 12, down: false }], air + 2);
+  assert.equal(s.buffered, 1);
+  const t = simulate(0x72cb8000, [{ tick: 0, down: true }, { tick: 0, down: false }, { tick: air - 14, down: true }, { tick: air - 14, down: false }], air + 2);
+  assert.equal(t.buffered, 0);
+});
+
+// ---------- generated courses: the clearability contract ----------
+
+test("1,000 seeds x 500 encounters x 7 input schedules: 0 deaths, 0 buffered jumps", () => {
+  const SCHEDULES = [
+    () => [0, null],
+    () => [-PRESS_SLACK, "min"],
+    () => [-PRESS_SLACK, "max"],
+    () => [PRESS_SLACK, "min"],
+    () => [PRESS_SLACK, "max"],
+    (i, r) => [(r() % (2 * PRESS_SLACK + 1)) - PRESS_SLACK, "rand"],
+    (i) => (i % 2 ? [PRESS_SLACK, "min"] : [-PRESS_SLACK, "max"]),
+  ];
+  const ENC = 500;
+  let deaths = 0, buffered = 0, sparksMissed = 0, runs = 0;
+  const downs = [true], ups = [false], both = [true, false], none = [];
+  for (let seed = 1; seed <= 1000; seed++) {
+    const c = N.makeCourse(seed * 2654435761);
+    for (let k = 0; k < SCHEDULES.length; k++) {
+      const r = N.makeRandom(seed * 31 + k);
+      const pressAt = new Int32Array(ENC), relAt = new Int32Array(ENC);
+      let sparkable = 0;
+      for (let i = 0; i < ENC; i++) {
+        const o = c.at(i), def = OBSTACLES[o.type];
+        const [off, which] = SCHEDULES[k](i, r);
+        const [h0, h1] = [def.hold[0], Math.min(def.hold[1], MAX_HOLD)];
+        const hold = which === null ? def.rec : which === "min" ? h0 : which === "max" ? h1 : h0 + (r() % (h1 - h0 + 1));
+        pressAt[i] = o.T - def.press + off;
+        relAt[i] = pressAt[i] + hold;
+        if (k === 0 && o.spark) sparkable++;
+      }
+      const s = N.newRun(c.seed);
+      s.course = c;
+      s.events = null;
+      const until = c.at(ENC - 1).T + 80;
+      let p = 0, q = 0;
+      while (!s.dead && s.tick < until) {
+        const t = s.tick;
+        const d = p < ENC && pressAt[p] === t, u = q < ENC && relAt[q] === t;
+        if (d) p++;
+        if (u) q++;
+        N.step(s, d && u ? both : d ? downs : u ? ups : none);
+      }
+      runs++;
+      if (s.dead) { deaths++; if (deaths < 4) console.log("death", seed, k, s.cause, s.causeType, s.causeObstacle); }
+      buffered += s.buffered;
+      if (k === 0 && s.sparks !== sparkable) sparksMissed++;
+    }
+  }
+  assert.equal(runs, 7000);
+  assert.equal(deaths, 0);
+  assert.equal(buffered, 0);
+  assert.equal(sparksMissed, 0, "every recommended spark is collectible");
+});
+
+// ---------- clock and pause ----------
+
+test("pause: input ticks after a pause use startMs + pausedMs, matching the sim target", () => {
+  const clock = N.makeClock(1000);
+  assert.equal(clock.target(2000), 120);
+  clock.pause(2000);
+  assert.equal(clock.target(7000), 120, "the course does not advance while paused");
+  clock.resume(7000);
+  assert.equal(clock.target(7500), 180);
+  assert.equal(clock.inputTick(7500), 180, "a tap after resume lands on the tick the player sees");
+  assert.equal(N.inputTick(7500, 1000 + clock.pausedMs), 180);
+  assert.equal(N.inputTick(500, 1000), 0, "events before the start clamp to tick 0");
+});
+
+// ---------- match ----------
+
+const run = (name, score) => ({ name, score });
+
+test("scores compare as integer tenths; ties share the point and share a rank", () => {
+  const m = N.recordRunRound({ rounds: 3, played: 0, scores: {}, hands: {} }, [run("A", 6043), run("B", 6043), run("C", 4157)]);
+  assert.deepEqual(m.scores, { A: 1, B: 1, C: 0 });
+  assert.deepEqual(N.rankRuns([run("C", 1), run("A", 5), run("B", 5)]).map((r) => [r.name, r.rank]), [["A", 1], ["B", 1], ["C", 3]]);
+  const t = N.matchTable({ scores: { A: 2, B: 2, C: 0 } });
+  assert.deepEqual(t.leaders, ["A", "B"]);
+});
+
+test("starting seat rotates each round", () => {
+  assert.deepEqual(N.roundOrder(["a", "b", "c"], 0), ["a", "b", "c"]);
+  assert.deepEqual(N.roundOrder(["a", "b", "c"], 1), ["b", "c", "a"]);
+  assert.deepEqual(N.roundOrder(["a", "b", "c"], 4), ["b", "c", "a"]);
+  assert.equal(N.roundSeed(0x72cb8000, 0), 0x72cb8000);
+  assert.notEqual(N.roundSeed(0x72cb8000, 1), 0x72cb8000);
+});
+
+test("envelope: one attempt per seat, last run scores once, reload cannot score twice", () => {
+  let e = N.newEnvelope(0x72cb8000, ["Garett", "Riley"], 2);
+  assert.ok(N.validEnvelope(e));
+  e = N.commitRun(e, run("Garett", 5354));
+  assert.equal(N.commitRun(e, run("Garett", 9999)), e, "same seat cannot submit twice");
+  e = N.advance(e);
+  assert.equal(e.phase, "handoff");
+  assert.equal(e.order[e.activeIndex], "Riley");
+  e = N.commitRun(e, run("Riley", 6043));
+  assert.deepEqual(e.match.scores, { Garett: 0, Riley: 1 });
+  const reloaded = JSON.parse(JSON.stringify(e));
+  assert.ok(N.validEnvelope(reloaded));
+  assert.deepEqual(N.commitRun(reloaded, run("Riley", 7000)).match.scores, { Garett: 0, Riley: 1 }, "a second commit after reload awards nothing");
+  e = N.advance(e);
+  assert.equal(e.phase, "results");
+  e = N.nextRound(e);
+  assert.deepEqual(e.order, ["Riley", "Garett"]);
+  assert.equal(e.roundSeed, N.roundSeed(0x72cb8000, 1));
+  e = N.advance(N.commitRun(e, run("Riley", 100)));
+  e = N.advance(N.commitRun(e, run("Garett", 100)));
+  assert.equal(e.phase, "champion");
+  assert.deepEqual(e.match.scores, { Garett: 1, Riley: 2 });
+});
+
+test("an active run interrupted by a reload records its checkpoint once", () => {
+  let e = N.newEnvelope(5, ["Solo"], 1);
+  e = { ...e, phase: "run", active: { checkpoint: 1234, sparks: 2, pauses: 0 } };
+  assert.ok(N.validEnvelope(e));
+  const r = N.recoverEnvelope(e);
+  assert.equal(r.runs.length, 1);
+  assert.equal(r.runs[0].score, 1234);
+  assert.equal(r.runs[0].interrupted, true);
+  assert.equal(N.recoverEnvelope(r), r, "recovering a committed envelope is a no-op");
+});
+
+test("corrupt, obsolete and hostile saved state is rejected safely", () => {
+  const good = N.newEnvelope(1, ["A", "B"], 3);
+  for (const bad of [null, 7, "x", [], { ...good, version: 0 }, { ...good, names: [] }, { ...good, names: ["A", "A"] },
+    { ...good, phase: "nope" }, { ...good, seed: -1 }, { ...good, match: { ...good.match, rounds: 99 } },
+    { ...good, match: { ...good.match, scores: { Z: 1 } } }, { ...good, runs: [{ name: "A", score: "9", id: "x" }] },
+    { ...good, activeIndex: 5 }, { ...good, phase: "run", active: null }]) {
+    assert.equal(N.validEnvelope(bad), false, JSON.stringify(bad));
+  }
+  const proto = N.newEnvelope(1, ["__proto__", "constructor", "toString"], 1);
+  assert.ok(N.validEnvelope(JSON.parse(JSON.stringify(proto))));
+  const m = N.recordRunRound(proto.match, [run("__proto__", 5), run("constructor", 3), run("toString", 1)]);
+  assert.equal(m.scores.__proto__, 1);
+  assert.equal(Object.getPrototypeOf(m.scores), Object.prototype);
+  assert.equal(m.scores.constructor, 0);
+});
+
+test("names are trimmed to 20 characters", () => {
+  assert.equal(N.cleanName("   Riley    Q   "), "Riley Q");
+  assert.equal(N.cleanName("x".repeat(40)).length, 20);
+});
+
+// ---------- share links ----------
+
+test("links round-trip every boundary seed and 10,000 generated seeds", () => {
+  const r = N.makeRandom(42);
+  for (const seed of [...BOUNDARY_SEEDS, ...Array.from({ length: 10000 }, r)]) {
+    const h = N.encodeChallenge(seed);
+    assert.match(h, /^#v=1&s=[0-9a-f]{8}$/);
+    assert.equal(N.decodeChallenge(h).seed, seed >>> 0);
+  }
+});
+
+test("links reject bad versions and malformed seeds", () => {
+  for (const h of ["", "#", "#v=2&s=72cb8000", "#v=1", "#s=72cb8000", "#v=1&s=72cb800", "#v=1&s=72cb80000",
+    "#v=1&s=72CB8000", "#v=1&s=-2cb8000", "#v=1&s=72cb8000&s=00000000", "#v=1&v=1&s=72cb8000", "#v=1&s=zzzzzzzz",
+    "#v=99999&s=72cb8000"]) {
+    assert.equal(N.decodeChallenge(h), null, h);
+  }
+});
+
+test("a decoded link generates the exact golden course on a clean client", () => {
+  const { seed } = N.decodeChallenge("#v=1&s=72cb8000");
+  const c = N.makeCourse(seed);
+  assert.deepEqual([c.at(0).T, c.at(5).type, c.at(8).xQ], [240, "W", 494250]);
+});
