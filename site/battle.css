@@ -167,6 +167,14 @@ body.is-playing .masthead h1 { font-size: 32px; }
 .tok-rim { position: absolute; inset: -4px; border-radius: 30%; border: 3px solid var(--rim); opacity: .9; pointer-events: none; animation: fx-flash calc(240ms / var(--fx-speed, 1)) linear both; --flash-alpha: .9; }
 .tok.down .tok-art .emblem { opacity: .35; }
 .tok.gone .tok-art { opacity: 0; }
+.tok-name {
+  position: absolute; left: 50%; top: calc(100% + 9px); transform: translateX(-50%);
+  max-width: 44vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font: 400 17px/1 var(--display); letter-spacing: .5px; color: var(--cream);
+  text-shadow: var(--shadow-text); pointer-events: none;
+}
+.tok-name.lost { color: var(--muted); opacity: .6; text-decoration: line-through; text-decoration-color: var(--danger); }
+.tok-name.won { color: var(--gold-hi); }
 .stage .vs { position: absolute; left: 50%; bottom: 54px; transform: translateX(-50%); font: 400 30px/1 var(--display); color: var(--red); opacity: .8; }
 .fx-layer { position: absolute; inset: 0; pointer-events: none; z-index: var(--z-particles); }
 .fxa { position: absolute; pointer-events: none; }
@@ -195,7 +203,6 @@ body.is-playing .masthead h1 { font-size: 32px; }
 .ko-slam.side-0 { left: 0; }
 .ko-slam.side-1 { left: 50%; }
 .ko-slam.side-mid { left: 25%; }
-.ko-slam.name { font-size: 30px; top: 12%; overflow-wrap: anywhere; padding: 0 6px; }
 .stage .fx-number { font-size: 34px; }
 .stage .fx-number.crit { font-size: 46px; }
 

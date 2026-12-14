@@ -245,6 +245,11 @@ export class Arena {
     art.style.setProperty("--tint", emblemSpec(f).tint);
     this.tok[side].classList.remove("down", "gone");
     this.tok[side].dataset.base = side === 0 ? "solid" : "double";
+    // Nameplate sits outside .tok-move, so it stays put through lunges and the KO shatter.
+    let plate = this.tok[side].querySelector(".tok-name");
+    if (!plate) plate = this.tok[side].appendChild(Object.assign(document.createElement("span"), { className: "tok-name" }));
+    plate.className = "tok-name";
+    plate.textContent = f.name;
   }
 
   async entrance(sides = [0, 1]) {
@@ -501,7 +506,8 @@ export class Arena {
     function at0(cc) { return { left: `${cc.px - cc.w / 2}px`, top: `${cc.py - cc.h / 2}px`, width: `${cc.w}px`, height: `${cc.h}px` }; }
   }
 
-  // KO or TIME: slam the word into the loser's half, then the winner's name over the winner.
+  // KO or TIME: the word slams into the loser's half and stays; both nameplates stay,
+  // the loser's dimmed and the winner's lit gold.
   async ending(bout, winnerName) {
     const loser = 1 - bout.winner;
     const slam = this.stage.querySelector(".ko-slam");
@@ -518,16 +524,22 @@ export class Arena {
     slam.hidden = false;
     anim(slam, [{ opacity: 0, transform: "scale(1.8)" }, { opacity: 1, transform: "scale(.96)" }, { transform: "none" }], 180, { easing: "cubic-bezier(.2,.9,.25,1.25)" });
     this.rim(bout.winner, "#ffe395");
-    await wait(bout.ko ? 480 : 420);
-    slam.className = `ko-slam name side-${bout.winner}`;
-    slam.textContent = `${winnerName} wins`;
-    await wait(bout.ko ? 140 : 180);
+    this.tok[loser].querySelector(".tok-name")?.classList.add("lost");
+    const plate = this.tok[bout.winner].querySelector(".tok-name");
+    if (plate) { plate.classList.add("won"); plate.textContent = `${winnerName} wins`; }
+    await wait(bout.ko ? 620 : 600);
   }
 
   clearEnding() {
     const slam = this.stage.querySelector(".ko-slam");
     slam.hidden = true;
     slam.textContent = "";
+    // The winner stays on in a crew battle: their plate goes back to just the name.
+    for (const t of this.tok) {
+      const plate = t.querySelector(".tok-name");
+      if (plate?.classList.contains("won")) plate.textContent = plate.textContent.replace(/ wins$/, "");
+      plate?.classList.remove("won", "lost");
+    }
     this.stage.classList.remove("dim");
     this.stage.querySelector(".sig-banner").hidden = true;
   }
