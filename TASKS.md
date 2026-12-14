@@ -52,7 +52,7 @@ Open: games before 1990 stay thin (60), since the aggregators began in the late 
 
 ## Flashy stream C (worktree session flashy-dfs)
 
-Status: Cap Clash built on branch `flashy-dfs` (salary-cap builder, pass-one-phone hand-off, chip pot settled at lock, 16-checkpoint broadcast with Skip and 2x, final horn, box scores, slate and replay links).
+Status: Cap Clash live 2026-12-13 at https://gmedlin.github.io/rotten-roulette/capclash.html (main 6670ba6 plus fix c5267f6; deployed green in run for b781441) (salary-cap builder, pass-one-phone hand-off, chip pot settled at lock, 16-checkpoint broadcast with Skip and 2x, final horn, box scores, slate and replay links).
 Checked: `node --test tests/*.test.mjs` green (11 Cap Clash tests: fillable slates, mispricing bounds, lineup rules, night determinism, golden nights, payouts, settle-once, link tamper); agent-browser at 390px: 3-player slate and builds, reload after lock (no double pay), tip-off at 1x, 2x and Skip, tap-to-skip, 4-player 60/30/10 settlement under reduced motion, box scores pause, replay link (no pay), stale and tampered links; no console errors, scrollWidth 390 (and 320 at 320px).
 Open: FP per game is hidden in the builder (plan's rule) though the design doc showed it with a Value sort; say the word to show it.
 
