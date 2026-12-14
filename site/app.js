@@ -1,3 +1,4 @@
+import { onTap, wireSuggest } from "./suggest.js";
 import {
   buildIndex, portfolio, searchNames, fold, randomCategory, suggestTarget, handReady, standings,
   ruleText, headline, encodeRound, decodeRound, MAX_PICKS,
@@ -177,10 +178,7 @@ function renderSuggest() {
     const li = el("li", "hit");
     li.append(el("span", "hit-name", hit.name),
       el("span", "hit-kind", hit.kind === "genre" ? "Genre" : `${hit.kind === "actor" ? "Actor" : "Director"} · ${hit.films} films`));
-    // pointerdown only keeps the input focused; the pick happens on click, which a
-    // scroll or a touch that dismisses the keyboard never fires.
-    li.addEventListener("pointerdown", (ev) => ev.preventDefault());
-    li.addEventListener("click", () => chooseName(hit));
+    onTap(li, () => chooseName(hit));
     list.append(li);
   }
   list.hidden = false;
@@ -445,7 +443,7 @@ function wire() {
   $("roll-cat").addEventListener("click", rollCategory);
   $("name").addEventListener("input", renderSuggest);
   $("name").addEventListener("focus", renderSuggest);
-  $("name").addEventListener("blur", () => setTimeout(hideSuggest, 150));
+  wireSuggest($("name"), $("suggest"), hideSuggest);
   $("name").addEventListener("keydown", (ev) => {
     if (ev.key !== "Enter") return;
     const [first] = searchNames(state.index, $("name").value.trim(), 1);

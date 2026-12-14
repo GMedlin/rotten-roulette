@@ -321,6 +321,12 @@ input::placeholder { color: #6f6352; }
   border: 1px solid var(--gold);
   border-radius: 10px;
   box-shadow: 0 10px 30px rgba(0,0,0,.6);
+  /* Its own scroll area, short enough to sit above a phone keyboard. */
+  max-height: min(40vh, 340px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
 }
 .suggest .hit { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 11px 10px; border-radius: 8px; cursor: pointer; }
 .suggest .hit:active, .suggest .hit:hover { background: var(--line); }

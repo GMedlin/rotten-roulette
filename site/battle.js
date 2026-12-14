@@ -1,3 +1,4 @@
+import { onTap, wireSuggest } from "./suggest.js";
 import {
   buildRoster, fight, odds, maxHp, edge, dealPool, snakeSeat, draftOrder, firstRound, playRound, stageName,
   recordRound, newMatch, matchOver, matchTable, validMatch, search, callouts, eventLine, pct, defaultSquad,
@@ -214,15 +215,12 @@ function wireSearch(side) {
     for (const f of hits) {
       const h = el("div", "hit");
       h.append(el("span", "hit-name", f.name), el("span", "hit-kind", f.from));
-      // pointerdown only keeps the input focused; the pick happens on click, which a
-      // scroll or a touch that dismisses the keyboard never fires.
-      h.addEventListener("pointerdown", (e) => e.preventDefault());
-      h.addEventListener("click", () => choose(f));
+      onTap(h, () => choose(f));
       list.append(h);
     }
     list.hidden = false;
   });
-  input.addEventListener("blur", () => setTimeout(close, 150));
+  wireSuggest(input, list, close);
   input.addEventListener("keydown", (e) => {
     if (e.key !== "Enter") return;
     const [top] = search(state.roster.list, input.value);
