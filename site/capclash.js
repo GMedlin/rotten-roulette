@@ -734,7 +734,8 @@ async function init() {
   $("seasons").textContent = state.data.seasons;
   $("built").textContent = state.data.built;
 
-  const q = location.search.slice(1);
+  // Only a query with a seed is a game link; anything else (a cache-buster, a tracking tag) is ignored.
+  const q = new URLSearchParams(location.search).has("s") ? location.search.slice(1) : "";
   const link = q ? decodeLink(q) : null;
   if (q && !link) stale("That link is broken. Here's a fresh slate instead.");
   else if (link && (link.version !== NIGHT_VERSION || link.built !== state.data.built)) {
