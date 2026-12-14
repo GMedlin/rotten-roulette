@@ -501,7 +501,7 @@ export class Arena {
     function at0(cc) { return { left: `${cc.px - cc.w / 2}px`, top: `${cc.py - cc.h / 2}px`, width: `${cc.w}px`, height: `${cc.h}px` }; }
   }
 
-  // KO or TIME: slam the word into the loser's half, then the winner's name.
+  // KO or TIME: slam the word into the loser's half, then the winner's name over the winner.
   async ending(bout, winnerName) {
     const loser = 1 - bout.winner;
     const slam = this.stage.querySelector(".ko-slam");
@@ -519,8 +519,8 @@ export class Arena {
     anim(slam, [{ opacity: 0, transform: "scale(1.8)" }, { opacity: 1, transform: "scale(.96)" }, { transform: "none" }], 180, { easing: "cubic-bezier(.2,.9,.25,1.25)" });
     this.rim(bout.winner, "#ffe395");
     await wait(bout.ko ? 480 : 420);
-    slam.classList.add("name");
-    slam.textContent = winnerName;
+    slam.className = `ko-slam name side-${bout.winner}`;
+    slam.textContent = `${winnerName} wins`;
     await wait(bout.ko ? 140 : 180);
   }
 
