@@ -322,7 +322,7 @@ input::placeholder { color: #6f6352; }
   border-radius: 10px;
   box-shadow: 0 10px 30px rgba(0,0,0,.6);
   /* Its own scroll area, short enough to sit above a phone keyboard. */
-  max-height: min(40vh, 340px);
+  max-height: min(40vh, 340px); /* suggest.js fitSuggest() resizes it to the visible space */
   overflow-y: auto;
   overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;

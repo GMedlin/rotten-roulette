@@ -1,9 +1,9 @@
-import { onTap, wireSuggest } from "./suggest.js";
+import { onTap, wireSuggest, fitSuggest } from "./suggest.js";
 import {
   buildRoster, fight, odds, maxHp, edge, dealPool, snakeSeat, draftOrder, firstRound, playRound, stageName,
   recordRound, newMatch, matchOver, matchTable, validMatch, search, callouts, eventLine, pct, defaultSquad,
   encodeQuick, decodeQuick, encodeResults, decodeResults, STATS, STAT_NAMES, MIN_PLAYERS, MAX_PLAYERS,
-  MAX_SQUAD, MAX_ROUNDS, FAMOUS, famous,
+  MAX_SQUAD, MAX_ROUNDS, FAMOUS, famous, fold,
 } from "./battle-game.js";
 import { wait, skip, endSkip, isSkipping, getSpeed, setSpeed, reducedMotion, sound, shake, confetti } from "./fx.js";
 import { createWallets } from "./chips.js";
@@ -209,7 +209,10 @@ function wireSearch(side) {
   input.addEventListener("input", () => {
     const q = input.value.trim();
     if (!q) return close();
-    const hits = search(state.roster.list, q).slice(0, 8);
+    const all = search(state.roster.list, q);
+    // Typed a full name that nothing longer starts with: pick it, no tap needed.
+    if (all.length === 1 && fold(all[0].name) === fold(q)) { choose(all[0]); input.blur(); return; }
+    const hits = all.slice(0, 8);
     list.replaceChildren();
     if (!hits.length) list.append(el("div", "none", "No one by that name."));
     for (const f of hits) {
@@ -219,6 +222,7 @@ function wireSearch(side) {
       list.append(h);
     }
     list.hidden = false;
+    fitSuggest(list);
   });
   wireSuggest(input, list, close);
   input.addEventListener("keydown", (e) => {

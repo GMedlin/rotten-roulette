@@ -196,7 +196,7 @@ test("results link round-trips odd names and rejects bad squads", () => {
 
 test("search and text", () => {
   assert.deepEqual(search(L, "mas chi").map((f) => f.id), ["master_chief"]);
-  assert.ok(search(L, "street").length >= 5);
+  assert.equal(search(L, "street fighter").length, 0, "series names do not match");
   const [a, b] = [roster.byId.get("simon_belmont"), roster.byId.get("dracula")];
   assert.ok(callouts(a, b).some((l) => l.includes(a.strength)));
   assert.match(eventLine({ by: 0, kind: "sig", dmg: 30 }, a, b), /Holy Water/);
@@ -210,5 +210,6 @@ test("search puts the character you typed ahead of the rest of their series", ()
     if (id) assert.equal(top.id, id, q);
     else assert.equal(top.name.toLowerCase().startsWith(q.toLowerCase()), true, `${q} -> ${top.name}`);
   }
-  assert.ok(search(L, "Zelda").findIndex((f) => /epona/i.test(f.name)) > 0, "Epona still findable by series, just not first");
+  assert.ok(search(L, "Zelda").every((f) => /zelda/i.test(f.name)), "character names only");
+  assert.ok(!search(L, "Mario").some((f) => f.id === "bowser"), "Bowser is not a Mario match");
 });

@@ -1,4 +1,4 @@
-import { onTap, wireSuggest } from "./suggest.js";
+import { onTap, wireSuggest, fitSuggest } from "./suggest.js";
 import {
   buildIndex, portfolio, searchNames, fold, randomCategory, suggestTarget, handReady, standings,
   ruleText, headline, encodeRound, decodeRound, MAX_PICKS,
@@ -182,6 +182,7 @@ function renderSuggest() {
     list.append(li);
   }
   list.hidden = false;
+  fitSuggest(list);
 }
 
 function rollTarget() {

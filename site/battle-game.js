@@ -253,22 +253,18 @@ export function validMatch(m) {
 
 export const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
-// Every typed word must start a word of the name or the series. Ranked so the character you
-// typed beats the rest of their series: exact name, then name prefix, then a match on the name
-// alone, then series-only matches; best-known first within each tier.
+// Character names only: every typed word must start a word of the name ("mas chi" finds
+// Master Chief). Exact name first, then names that start with the query, best-known next.
 export function search(list, query) {
   const q = fold(query).trim().replace(/\s+/g, " ");
   const words = q.split(" ").filter(Boolean);
   if (!words.length) return [];
-  const split = (s) => fold(s).split(/[\s.\-'*:]+/);
   const tier = (f) => {
     const name = fold(f.name);
-    if (name === q) return 4;
-    if (name.startsWith(q)) return 3;
-    const parts = split(f.name);
-    if (words.every((w) => parts.some((p) => p.startsWith(w)))) return 2;
-    const all = split(`${f.name} ${f.from}`);
-    return words.every((w) => all.some((p) => p.startsWith(w))) ? 1 : 0;
+    if (name === q) return 3;
+    if (name.startsWith(q)) return 2;
+    const parts = name.split(/[\s.\-'*:]+/);
+    return words.every((w) => parts.some((p) => p.startsWith(w))) ? 1 : 0;
   };
   return list
     .map((f) => ({ f, t: tier(f) }))

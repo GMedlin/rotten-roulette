@@ -1,4 +1,4 @@
-import { onTap, wireSuggest } from "./suggest.js";
+import { onTap, wireSuggest, fitSuggest } from "./suggest.js";
 import {
   loadGames, buildIndex, catalog, searchNames, randomCategory, suggestTarget, handReady, standings,
   ruleText, headline, encodeRound, decodeRound, fold, KIND_NAME, MAX_PICKS,
@@ -179,6 +179,7 @@ function renderSuggest() {
     list.append(li);
   }
   list.hidden = false;
+  fitSuggest(list);
 }
 
 function addPlayer() {
