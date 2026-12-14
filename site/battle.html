@@ -95,6 +95,15 @@
         <p id="rounds-note" class="sub"></p>
       </div>
 
+      <div class="field">
+        <span class="label">Extras</span>
+        <div class="chips">
+          <button id="bet-toggle" class="chip" aria-pressed="false">Play-chip bets</button>
+          <button id="voice-toggle" class="chip" aria-pressed="false">Announcer voice</button>
+        </div>
+        <p class="sub">Bets use play chips: no cash value. The voice reads the big moments aloud.</p>
+      </div>
+
       <p id="rule-preview" class="rule-preview"></p>
       <button id="start" class="big" disabled>Loading the roster...</button>
     </div>
@@ -135,46 +144,87 @@
       <summary class="label">The bracket</summary>
       <ol id="d-bracket" class="bracket"></ol>
     </details>
+    <div id="pack" class="pack fx-stage" hidden>
+      <div class="pack-head"><span class="label">Crew battle</span><span id="pack-count" class="label"></span></div>
+      <div class="packet" aria-hidden="true"><span class="seam"></span><b>CM</b><i>Arcade</i><i>Pack</i></div>
+      <div id="pack-cards" class="pack-cards"></div>
+      <button id="pack-skip" class="ghost wide">Skip opening</button>
+    </div>
     <ol id="d-squads" class="squads"></ol>
     <ul id="d-pool" class="pool"></ul>
   </section>
 
   <!-- Fight -->
   <section id="fight" hidden>
-    <div class="ticket">
-      <span id="f-label" class="label"></span>
+    <div class="ticket bcast">
+      <div class="bcast-row"><span id="f-label" class="label"></span><span id="f-bout" class="label"></span></div>
       <h2 id="f-title"></h2>
     </div>
-    <div class="arena">
-      <div class="corner" id="c0">
-        <span class="c-team"></span>
-        <strong class="c-name"></strong>
-        <div class="hpbar"><i></i></div>
-        <span class="c-hp"></span>
-        <span class="c-left"></span>
+
+    <!-- Play-chip intermission: before each crew battle, never on a replay or a quick fight -->
+    <div id="bets" class="bets panel" hidden>
+      <span class="label">Bets before the battle</span>
+      <div class="bet-sides">
+        <div class="bet-side" id="bs0"><strong class="bs-name"></strong><span class="bs-odds"></span></div>
+        <div class="bet-side" id="bs1"><strong class="bs-name"></strong><span class="bs-odds"></span></div>
       </div>
-      <span class="vs">VS</span>
-      <div class="corner" id="c1">
-        <span class="c-team"></span>
-        <strong class="c-name"></strong>
-        <div class="hpbar"><i></i></div>
-        <span class="c-hp"></span>
-        <span class="c-left"></span>
+      <ol id="bet-rows" class="bet-rows"></ol>
+      <button id="bets-lock" class="big">No bets · Fight</button>
+      <p class="sub wallet-note">Play chips have no cash value. Win share is a simulation estimate, not a promise.</p>
+    </div>
+
+    <div id="ring">
+      <div class="hud">
+        <div class="corner" id="c0">
+          <span class="c-team"></span>
+          <strong class="c-name"></strong>
+          <div class="hpbar" role="meter" aria-valuemin="0"><span class="hp-ghost"></span><i class="hp-fill"></i></div>
+          <span class="c-hp"></span>
+          <span class="c-left"></span>
+        </div>
+        <div class="corner" id="c1">
+          <span class="c-team"></span>
+          <strong class="c-name"></strong>
+          <div class="hpbar" role="meter" aria-valuemin="0"><span class="hp-ghost"></span><i class="hp-fill"></i></div>
+          <span class="c-hp"></span>
+          <span class="c-left"></span>
+        </div>
       </div>
+      <div id="stage" class="stage fx-stage">
+        <div class="stage-art">
+          <div class="floor" aria-hidden="true"></div>
+          <div class="tok" id="t0"><div class="tok-move"><div class="tok-art"></div></div></div>
+          <span class="vs" aria-hidden="true">VS</span>
+          <div class="tok" id="t1"><div class="tok-move"><div class="tok-art"></div></div></div>
+        </div>
+        <div class="fx-layer" aria-hidden="true"></div>
+        <div class="sig-banner" hidden></div>
+        <div class="ko-slam" hidden></div>
+      </div>
+      <div class="caption" aria-live="polite">
+        <div class="cap-head"><span id="cap-ex"></span><span id="cap-kind"></span></div>
+        <p id="cap-line"></p>
+      </div>
+      <p id="f-odds" class="odds" hidden></p>
+      <p id="bet-result" class="bet-result" hidden></p>
+      <div id="f-controls" class="controls">
+        <button id="skip" class="ghost">Skip to KO</button>
+        <button id="sim-rest" class="ghost">Sim the rest</button>
+        <button id="speed" class="ghost speed" aria-label="Playback speed">1x</button>
+      </div>
+      <button id="next" class="big" hidden></button>
+      <details class="log-wrap">
+        <summary class="label">Fight log</summary>
+        <ol id="f-log" class="log"></ol>
+      </details>
     </div>
-    <ol id="f-log" class="log"></ol>
-    <p id="f-odds" class="odds" hidden></p>
-    <div id="f-controls" class="row two">
-      <button id="skip" class="ghost">Skip to the KO</button>
-      <button id="sim-rest" class="ghost">Sim the rest</button>
-    </div>
-    <button id="next" class="big" hidden></button>
     <div id="verdict" class="verdict" hidden>
       <span class="label" id="w-label"></span>
       <h2 id="w-name"></h2>
       <p id="w-line"></p>
       <ol id="w-recap" class="recap"></ol>
       <ol id="w-board" class="scoreboard" hidden></ol>
+      <ol id="w-chips" class="wallet-list" hidden></ol>
       <div class="row two">
         <button id="again" class="ghost">New round</button>
         <button id="send" class="ghost">Send the results</button>
@@ -183,7 +233,7 @@
     </div>
   </section>
 
-  <footer class="foot">Fan-made. Character names belong to their owners; not affiliated with any game publisher. <span id="roster-note"></span><br><strong class="ver">Battle Sim version 2</strong></footer>
+  <footer class="foot">Fan-made. Character names belong to their owners; not affiliated with any game publisher. Emblems are abstract and original. Play chips have no cash value. <span id="roster-note"></span><br><strong class="ver">Battle Sim version 2</strong></footer>
 </main>
 
 <div id="toast" class="toast" hidden></div>
