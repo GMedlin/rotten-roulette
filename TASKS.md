@@ -3,9 +3,8 @@
 ## Now
 
 Goal: Flashy update and Neon Nerve (Garett, 2026-12-13). Plans `docs/briefs/flashy-v1.md`, `docs/briefs/runner-build.md`; history `_archive/now-history.md`.
-Next action: Verify the Neon Nerve merge from session `neonnerve`, then send Garett the link.
-Verify steps: read its commits, `node --test tests/*.test.mjs`, play neonnerve.html headless at 390x844 and 390x430 (two players, crash, results, share link), replay the home screen and seven game pages at 390px, ask Garett to judge tap/hold feel on his phone.
-Live 2026-12-13: streams A, B, C; arcade home screen (Movies at `movies.html`, one 52px top bar); name-only Battle Sim search (works on Garett's phone).
+Next action: Garett plays https://gmedlin.github.io/rotten-roulette/neonnerve.html on his phone and judges the tap/hold feel (jump height band, timing); tune `neonnerve-game.js` from his answer and bump the tests' golden runs.
+Live 2026-12-13: Neon Nerve (`6e062c9`, verified: 127 tests, two-player run with crash, results and share link at 390x844, link run at 390x430, home and seven pages live with no console errors); streams A, B, C; arcade home screen (Movies at `movies.html`, one 52px top bar); name-only Battle Sim search (works on Garett's phone).
 Waiting: crew game night feedback on Battle Sim version 2, NBA Salaries and NBA Fantasy (Garett). NBA row parked; to resume add `Registry: rotten-roulette/version-1`.
 Hub name: **Code Monkey Arcade**; page titles "<game> - Code Monkey Arcade", home-screen label "Code Monkey".
 
