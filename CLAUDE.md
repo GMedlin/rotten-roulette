@@ -29,6 +29,7 @@ Static site, no server, no accounts, nothing stored. Hosted on GitHub Pages from
 
 Rules:
 
+- `main` is the live site and is protected: work on a branch, open a pull request, and merge once the `test` check passes. Check changes under `site/` with the `verify` skill first.
 - No dependencies, no build step for the site.
 - Share links carry the exact film ids, so a challenge survives vetoes and dataset rebuilds as long as the ids exist.
 - Do not use Rotten Tomatoes logos or branding; the footer states it is not affiliated.
