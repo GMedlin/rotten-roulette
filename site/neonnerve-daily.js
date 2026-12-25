@@ -2,7 +2,7 @@
 // agree on the day, the course and what counts as a finished run. Plus the page's API client.
 import { RUN_VERSION, HZ, runEdges, cleanName } from "./neonnerve-game.js";
 
-export const API_URL = ""; // the deployed Worker; empty keeps the Daily Run hidden
+export const API_URL = "https://neonnerve-board.code-monkey-arcade.workers.dev"; // worker/; empty hides the Daily Run
 export const MAX_TICKS = 10 * 60 * HZ; // longest run the board takes
 export const MAX_EDGES = 5000;
 const DAY_MS = 86400000;
