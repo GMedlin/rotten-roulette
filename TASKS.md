@@ -4,9 +4,10 @@
 
 Registry: rotten-roulette/version-1
 Goal: Neon Nerve crew leaderboard (Garett, 2026-12-24): a Daily Run on one shared course, scores checked by replaying the taps, on a Cloudflare Worker with a database. Earlier plans `docs/briefs/flashy-v1.md`, `docs/briefs/runner-build.md`; history `_archive/now-history.md`.
-Next action: Garett and the crew play the first version 3 Daily Run on 2026-12-26 (four new obstacles, two featured a day; the all-time list starts over that day); tune difficulty from what they say.
-Waiting: crew feedback on the first version 3 Daily Run
+Next action: tune Neon Nerve version 3 (four new obstacles, two featured a day, live in the Daily Run since 2026-12-25) from what Garett and the crew say.
+Waiting: crew feedback on the new obstacles
 Until: 2026-12-26
+Old-course scores from 2026-12-25 are kept in the database under day `0-old-2026-12-25`, off both lists.
 Feedback (Garett, 2026-12-25): reshuffling the same obstacles still felt the same; the crew should join by typing the code in the shortcut they already have, not a new link.
 Live 2026-12-25: Neon Nerve screens reworked after Fable and Codex reviews (Daily Run and Pass the phone tabs, one named runner, clearer board) and version 2 courses.
 Live 2026-12-25: Daily Run and crew board (PR #7, #8; server setup and upkeep commands in `docs/briefs/leaderboard.md`); share buttons send the score (PR #6). Not checked on a real iPhone. The Worker has no rate limit.

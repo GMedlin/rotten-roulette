@@ -1710,7 +1710,7 @@ $("daily-start").addEventListener("click", () => {
 const TABS = { today: "Today", best: "All time" };
 function boardCaption() {
   if (boardTab === "today") return "Each runner's best on today's course.";
-  return boards.day >= D.NEW_DAY ? "Each runner's longest Daily Run since December 26, when the courses got harder." : "Each runner's longest Daily Run on any day.";
+  return boards.day >= D.NEW_DAY ? "Each runner's longest Daily Run since December 25, when the courses got harder." : "Each runner's longest Daily Run on any day.";
 }
 function paintBoards() {
   const box = $("daily-board");

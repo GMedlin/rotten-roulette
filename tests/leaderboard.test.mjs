@@ -147,27 +147,27 @@ test("the client keeps a run it may retry and drops one the server refused", asy
 
 test("new courses start with their day, and the all-time list starts over with them", async () => {
   const call = server();
-  const before = Date.parse("2026-12-26T05:00:00Z"), after = Date.parse("2026-12-26T07:00:00Z"); // 11 pm and 1 am Central
-  assert.deepEqual([D.courseVersion("2026-12-25"), D.courseVersion("2026-12-26")], [1, 3]);
-  assert.equal((await call("POST", "/runs", { body: runBody("Ann", 9, "2026-12-25"), now: before })).status, 200);
-  assert.deepEqual(pairs((await call("GET", "/board", { now: before })).out.best), [["Ann", scoreOf(9, "2026-12-25")]]);
+  const before = Date.parse("2026-12-25T05:00:00Z"), after = Date.parse("2026-12-25T07:00:00Z"); // 11 pm and 1 am Central
+  assert.deepEqual([D.courseVersion("2026-12-24"), D.courseVersion("2026-12-25")], [1, 3]);
+  assert.equal((await call("POST", "/runs", { body: runBody("Ann", 9, "2026-12-24"), now: before })).status, 200);
+  assert.deepEqual(pairs((await call("GET", "/board", { now: before })).out.best), [["Ann", scoreOf(9, "2026-12-24")]]);
   // A run from the old day can still arrive after midnight; it stays off the new all-time list.
-  assert.equal((await call("POST", "/runs", { body: runBody("Ben", 9, "2026-12-25"), now: after })).status, 200);
-  assert.equal((await call("POST", "/runs", { body: runBody("Cy", 3, "2026-12-26"), now: after })).status, 200);
-  assert.equal((await call("POST", "/runs", { body: { ...runBody("Cy", 3, "2026-12-26"), version: 1 }, now: after })).out.error, "game version");
-  assert.deepEqual(pairs((await call("GET", "/board", { now: after })).out.best), [["Cy", scoreOf(3, "2026-12-26")]]);
+  assert.equal((await call("POST", "/runs", { body: runBody("Ben", 9, "2026-12-24"), now: after })).status, 200);
+  assert.equal((await call("POST", "/runs", { body: runBody("Cy", 3, "2026-12-25"), now: after })).status, 200);
+  assert.equal((await call("POST", "/runs", { body: { ...runBody("Cy", 3, "2026-12-25"), version: 1 }, now: after })).out.error, "game version");
+  assert.deepEqual(pairs((await call("GET", "/board", { now: after })).out.best), [["Cy", scoreOf(3, "2026-12-25")]]);
 });
 
 test("the featured pair changes every day, for years", () => {
   const seeds = new Set();
   let before = "";
   for (let i = 0; i < 2000; i++) {
-    const seed = D.dailySeed(D.dayKey(Date.parse("2026-12-26T18:00:00Z") + i * 86400000));
+    const seed = D.dailySeed(D.dayKey(Date.parse("2026-12-25T18:00:00Z") + i * 86400000));
     const pair = N.guestsOf(seed);
     assert.notEqual(pair, before, `day ${i}`);
     before = pair;
     seeds.add(seed);
   }
   assert.equal(seeds.size, 2000);
-  assert.equal(D.dailySeed("2026-12-25"), 4124672967, "today's course stays as it was");
+  assert.equal(D.dailySeed("2026-12-24"), 4107895348, "older days keep their course");
 });
