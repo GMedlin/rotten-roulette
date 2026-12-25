@@ -29,4 +29,4 @@ Changing the physics or the course generator changes old replays: add a version,
 
 ## Joining
 
-A home-screen shortcut keeps its own storage, separate from Safari, so an invite link opened in Safari does not reach it. Neon Nerve therefore opens on the Daily Run tab with the crew code box until a phone has joined; a joined phone shows the code there to read out.
+A home-screen shortcut keeps its own storage, separate from Safari, so an invite link opened in Safari does not reach it. Neon Nerve therefore opens on the Daily Run tab with the crew code box until a phone has joined; a joined phone has a Show crew code button there, hidden by default so screenshots of the board do not carry the code.

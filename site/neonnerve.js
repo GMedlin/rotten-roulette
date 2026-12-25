@@ -1210,7 +1210,7 @@ function showSetup() {
     const guests = D.courseVersion(day) >= 3 ? [...N.guestsOf(D.dailySeed(day))].map((t) => N.OBSTACLES[t].many) : [];
     $("daily-new").hidden = !guests.length;
     $("daily-new").textContent = `Today: ${guests.join(" and ")}`;
-    $("crew-code").textContent = store.get(CODE_KEY) || "";
+    showCode(false);
     renderRunners();
     refreshBoard();
     return;
@@ -1222,6 +1222,14 @@ function showSetup() {
   paintRounds();
   paintPreview();
 }
+// Out of sight until asked for, so a screenshot of the board does not give the code away.
+function showCode(on) {
+  $("crew-code").textContent = on ? store.get(CODE_KEY) || "" : "";
+  $("code-line").hidden = !on;
+  $("show-code").textContent = on ? "Hide crew code" : "Show crew code";
+}
+$("show-code").addEventListener("click", () => showCode($("code-line").hidden));
+
 let setupTab = "daily"; // first, so a phone that has not joined sees the code box
 function openTab(tab) { setupTab = tab; showSetup(); }
 $("tab-daily").addEventListener("click", () => openTab("daily"));
