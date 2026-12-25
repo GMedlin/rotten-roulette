@@ -53,7 +53,7 @@ const PAD_Q = 30 * Q;
 export const LEAD = { S: 37, W: 37, A: 37, B: 37, R: 37, H: 55, G: 55, K: 14, P: 52 };
 export const LAND = { S: 59, W: 59, A: 59, B: 59, R: 122, H: 54, G: 54, K: 14, P: 50 };
 export const minGap = (a, b) => Math.max(84, LAND[a] + 6 + LEAD[b]);
-const GUESTS = ["KB", "KR", "BR", "BP", "RP"]; // live wires with spring pads would leave too little to press
+export const GUESTS = ["KB", "KR", "BR", "BP", "RP"]; // live wires with spring pads would leave too little to press
 const COMBOS = ["HGH", "GAG", "HAH", "HKH", "GKG", "HK", "GK", "KH", "HBH", "BG", "GB", "BHB", "RH", "RG", "HR", "GR", "PH", "PG", "HP", "GP"];
 
 function picker(seed) {

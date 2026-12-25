@@ -157,3 +157,17 @@ test("new courses start with their day, and the all-time list starts over with t
   assert.equal((await call("POST", "/runs", { body: { ...runBody("Cy", 3, "2026-12-26"), version: 1 }, now: after })).out.error, "game version");
   assert.deepEqual(pairs((await call("GET", "/board", { now: after })).out.best), [["Cy", scoreOf(3, "2026-12-26")]]);
 });
+
+test("the featured pair changes every day, for years", () => {
+  const seeds = new Set();
+  let before = "";
+  for (let i = 0; i < 2000; i++) {
+    const seed = D.dailySeed(D.dayKey(Date.parse("2026-12-26T18:00:00Z") + i * 86400000));
+    const pair = N.guestsOf(seed);
+    assert.notEqual(pair, before, `day ${i}`);
+    before = pair;
+    seeds.add(seed);
+  }
+  assert.equal(seeds.size, 2000);
+  assert.equal(D.dailySeed("2026-12-25"), 4124672967, "today's course stays as it was");
+});
