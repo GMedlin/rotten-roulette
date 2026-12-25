@@ -153,6 +153,7 @@
 .nn-daily { margin: 0 0 18px; padding: 0 0 18px; border-bottom: 1px solid var(--line-strong); }
 .nn-board { margin: 0 0 14px; }
 .nn-board .chips { justify-content: center; }
+.nn-setupback { margin: 0 0 16px; }
 .nn-code { margin-top: 12px; }
 .nn-boardnote { text-align: center; margin: 12px 0 0; }
 

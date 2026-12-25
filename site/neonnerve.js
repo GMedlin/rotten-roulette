@@ -1055,6 +1055,7 @@ function showSetup() {
   renderCrew();
   paintRounds();
   paintPreview();
+  $("setup-back").hidden = mode === "link" || !load(KEY);
   $("daily").hidden = !api || mode === "link";
   $("code-form").hidden = !apiUrl || !!api || mode === "link";
   if (!$("daily").hidden) refreshBoard();
@@ -1430,6 +1431,18 @@ $("again").addEventListener("click", () => {
   showHandoff();
 });
 $("c-share").addEventListener("click", () => { const last = env.history[env.history.length - 1]; share(last.seed, last.runs); });
+// Setup from the middle of a match: the match stays saved, with a way back to it.
+function leaveToSetup() {
+  if (mode === "daily") store.del(DAILY_KEY); // finished runs are already on the board or waiting to send
+  if (mode === "link") history.replaceState(null, "", location.pathname);
+  mode = "match";
+  env = null;
+  showSetup();
+}
+$("h-setup").addEventListener("click", leaveToSetup);
+$("r-setup").addEventListener("click", leaveToSetup);
+$("setup-back").addEventListener("click", () => { resumeSaved(load(KEY)); route(); });
+
 $("c-setup").addEventListener("click", () => {
   store.del(envKey());
   env = null;
@@ -1622,11 +1635,23 @@ function load(key) {
   return e;
 }
 
+function resumeSaved(saved) {
+  if (!saved) return;
+  env = saved.phase === "run" ? N.recoverEnvelope(saved) : saved;
+  saveEnv();
+}
+
+// An invite opened over a page that is already here only changes the hash.
+addEventListener("hashchange", () => { if (location.hash.startsWith("#crew=")) location.reload(); });
+
 function boot() {
   const invite = location.hash.startsWith("#crew=") ? location.hash.slice(6) : "";
   if (CODE_SHAPE.test(invite)) {
     store.set(CODE_KEY, invite);
     history.replaceState(null, "", location.pathname);
+    useCode(invite);
+    showSetup(); // where the Daily Run is, even with a match in progress
+    return;
   }
   useCode(store.get(CODE_KEY));
   const hash = location.hash;
@@ -1637,8 +1662,7 @@ function boot() {
     linkSeed = ch.seed;
     const saved = load(LINK_KEY);
     if (saved && saved.seed === linkSeed) {
-      env = saved.phase === "run" ? N.recoverEnvelope(saved) : saved;
-      saveEnv();
+      resumeSaved(saved);
       route();
       return;
     }
@@ -1647,14 +1671,10 @@ function boot() {
     return;
   }
   // Finish an open Daily Run first, if its course is still today's or yesterday's.
-  const daily = invite ? null : load(DAILY_KEY);
+  const daily = load(DAILY_KEY);
   const midDaily = api && daily && D.dayOfSeed(daily.seed, Date.now());
   if (midDaily) mode = "daily";
-  const saved = midDaily ? daily : load(KEY);
-  if (saved) {
-    env = saved.phase === "run" ? N.recoverEnvelope(saved) : saved;
-    saveEnv();
-  }
+  resumeSaved(midDaily ? daily : load(KEY));
   route();
 }
 

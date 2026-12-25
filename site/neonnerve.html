@@ -57,6 +57,7 @@
 
   <!-- Setup -->
   <section id="setup" class="panel nn-panel" hidden>
+    <button id="setup-back" class="ghost wide nn-setupback" type="button" hidden>Back to your match</button>
     <div id="daily" class="nn-daily" hidden>
       <p class="label">Daily Run</p>
       <p class="nn-copy">One course for the whole crew, new at midnight. Run it as often as you like; your best counts.</p>
@@ -110,6 +111,7 @@
       <li><span class="cue short" aria-hidden="true"></span> Quick tap under low roofs</li>
     </ul>
     <button id="ready" class="big" type="button">I'm ready</button>
+    <button id="h-setup" class="ghost wide" type="button">Setup</button>
   </section>
 
   <!-- Run -->
@@ -167,7 +169,10 @@
       <ol id="r-board" class="scoreboard"></ol>
     </div>
     <button id="r-next" class="big" type="button"></button>
-    <button id="r-share" class="ghost wide" type="button">Share the scores</button>
+    <div class="row">
+      <button id="r-share" class="ghost" type="button">Share the scores</button>
+      <button id="r-setup" class="ghost" type="button">Setup</button>
+    </div>
   </section>
 
   <!-- Champion -->
