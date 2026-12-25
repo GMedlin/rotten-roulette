@@ -173,7 +173,7 @@ test("golden course, version 2", () => {
 
 test("golden course, version 3", () => {
   const c = N.makeCourse(0x72cb8000);
-  assert.deepEqual(Array.from({ length: 40 }, (_, i) => c.at(i).type).join("") + c.at(39).T, "WGBARBBRGHAHRABRBRHBHSRHAHBGBGKHPHGRGKGR5631");
+  assert.deepEqual(Array.from({ length: 40 }, (_, i) => c.at(i).type).join("") + c.at(39).T, "RGBSABBRRBRABRBRGKPKHBHGBHKPHGRGKGRHGRBG5618");
 });
 
 test("version 2 spacing: every gap keeps its floor, the intro is roomy and shows each obstacle", () => {
@@ -214,7 +214,7 @@ test("version 3: every gap keeps its floor, and both featured obstacles come in 
 const firstOf = (type) => {
   for (let seed = 1; ; seed++) {
     const c = N.makeCourse(seed);
-    for (let i = 1; i < 5; i++) if (c.at(i).type === type) return { seed, i, o: c.at(i) };
+    for (let i = 0; i < 5; i++) if (c.at(i).type === type) return { seed, i, o: c.at(i) };
   }
 };
 const played = (type, ...own) => {

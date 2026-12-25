@@ -62,14 +62,14 @@ function picker(seed) {
   const random = makeRandom(h ^ (h >>> 16));
   return (list) => list[Math.floor((random() >>> 8) * list.length / 16777216)];
 }
-// The two new obstacles a course is built around; the other two turn up from 1,000 m.
+// The two new obstacles a course is built around; the other two turn up from 500 m.
 export const guestsOf = (seed) => picker(seed)(GUESTS);
 
 function* sequenceV3(seed, metresNow) {
   const pick = picker(seed);
   const guests = pick(GUESTS);
-  const intro = pick("SW") + pick("HG") + guests[pick([0, 1])] + "A";
-  const start = intro + (intro.includes(guests[0]) ? guests[1] : guests[0]);
+  const first = pick([0, 1]);
+  const start = guests[first] + pick("HG") + guests[1 - first] + pick("SW") + "A"; // open on something new
   let last = "";
   for (const type of start) {
     yield { type, gap: last ? Math.max(INTRO_GAP, minGap(last, type)) + pick([0, 6, 12, 18]) : 0 };
@@ -80,11 +80,11 @@ function* sequenceV3(seed, metresNow) {
   const others = [..."KBRP"].filter((t) => !guests.includes(t)).join("");
   for (;;) {
     const m = metresNow();
-    const allowed = "SWHGA" + guests + (m >= 1000 ? others : "");
+    const allowed = "SWHGA" + guests + (m >= 500 ? others : "");
     let set;
     if (m >= 350 && pick(m < 1000 ? [1, 0] : [1, 1, 0])) set = pick(COMBOS.filter((c) => c[0] !== last && [...c].every((t) => allowed.includes(t))));
     else {
-      const pool = pick(m < 500 ? [1, 0] : [1, 0, 0]) ? guests : m >= 1000 && pick([1, 0, 0, 0]) ? others : band(MIX, m);
+      const pool = pick(m < 500 ? [1, 1, 0] : [1, 0]) ? guests : m >= 500 && pick([1, 0]) ? others : band(MIX, m);
       do set = pick(pool); while (set === last && (set === before || "KP".includes(set)));
     }
     const ease = band(EASE, m) + pick(m < 1000 ? [0, 6, 12, 24] : [0, 0, 6, 12]) + rest;
