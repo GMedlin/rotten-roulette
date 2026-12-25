@@ -17,6 +17,7 @@ function goodRun(day, n) {
   const edges = [];
   for (let i = 0; i < n; i++) {
     const o = course.at(i), d = N.OBSTACLES[o.type];
+    if (d.press === null) continue;
     edges.push({ tick: o.T - d.press, down: true }, { tick: o.T - d.press + d.rec, down: false });
   }
   return edges;
@@ -147,7 +148,7 @@ test("the client keeps a run it may retry and drops one the server refused", asy
 test("new courses start with their day, and the all-time list starts over with them", async () => {
   const call = server();
   const before = Date.parse("2026-12-26T05:00:00Z"), after = Date.parse("2026-12-26T07:00:00Z"); // 11 pm and 1 am Central
-  assert.deepEqual([D.courseVersion("2026-12-25"), D.courseVersion("2026-12-26")], [1, 2]);
+  assert.deepEqual([D.courseVersion("2026-12-25"), D.courseVersion("2026-12-26")], [1, 3]);
   assert.equal((await call("POST", "/runs", { body: runBody("Ann", 9, "2026-12-25"), now: before })).status, 200);
   assert.deepEqual(pairs((await call("GET", "/board", { now: before })).out.best), [["Ann", scoreOf(9, "2026-12-25")]]);
   // A run from the old day can still arrive after midnight; it stays off the new all-time list.

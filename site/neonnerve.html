@@ -66,12 +66,13 @@
     <div id="daily" hidden>
       <p class="nn-copy center">One course for the crew, new at midnight Central. Run it all you like; your best counts.</p>
       <div id="daily-join" hidden>
-        <p class="nn-copy center">Enter the crew code to run and see the board.</p>
+        <p class="nn-copy center"><strong>Type the crew code once</strong> to run and see the board.</p>
         <form id="code-form" class="stepper add nn-code">
           <input id="code" type="text" maxlength="64" placeholder="Crew code" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="Crew code">
           <button class="ghost small" type="submit">Join</button>
         </form>
       </div>
+      <p id="daily-new" class="nn-new" hidden></p>
       <div id="daily-run">
         <div class="field">
           <span class="label">Who's running?</span>
@@ -84,6 +85,7 @@
         </div>
         <button id="daily-start" class="big" type="button"></button>
         <div id="daily-board" class="nn-board"></div>
+        <p class="nn-copy center nn-codeline">Crew code for friends: <strong id="crew-code"></strong><br>They type it on this screen.</p>
       </div>
     </div>
 
@@ -127,6 +129,7 @@
       <li><span class="cue hold" aria-hidden="true"></span> Hold to go higher</li>
       <li><span class="cue short" aria-hidden="true"></span> Quick tap under low roofs</li>
     </ul>
+    <ul id="h-new" class="nn-legend nn-newlist" hidden></ul>
     <button id="ready" class="big" type="button">I'm ready</button>
     <button id="h-setup" class="ghost wide" type="button"></button>
   </section>

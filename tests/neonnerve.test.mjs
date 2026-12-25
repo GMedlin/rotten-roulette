@@ -32,9 +32,10 @@ function isolated(seed, i, offset, hold, version = 1) {
   const earlier = [];
   for (let k = 0; k < i; k++) {
     const p = c.at(k);
+    if (OBSTACLES[p.type].press === null) continue;
     earlier.push(...jumpEdges(p.T - OBSTACLES[p.type].press, OBSTACLES[p.type].rec));
   }
-  return simulate(seed, [...earlier, ...jumpEdges(press, hold)], Math.min(o.T + 80, c.at(i + 1).T - 40), version); // stop before the next hazard
+  return simulate(seed, [...earlier, ...jumpEdges(press, hold)], Math.min(o.T + (o.type === "R" ? 115 : 80), c.at(i + 1).T - 40), version); // stop before the next hazard
 }
 
 const holdRange = (type) => {
@@ -166,13 +167,18 @@ test("spacing: chunk offsets apply, minimum centre gap is 120 ticks, no overlapp
 });
 
 test("golden course, version 2", () => {
-  const c = N.makeCourse(0x72cb8000);
+  const c = N.makeCourse(0x72cb8000, 2);
   assert.deepEqual(Array.from({ length: 40 }, (_, i) => c.at(i).type).join("") + c.at(39).T, "WSHAGHGAHHGWHSWWHHAAWSHAGGHGAGGHAGAGAAHH5556");
+});
+
+test("golden course, version 3", () => {
+  const c = N.makeCourse(0x72cb8000);
+  assert.deepEqual(Array.from({ length: 40 }, (_, i) => c.at(i).type).join("") + c.at(39).T, "WGBARBBRGHAHRABRBRHBHSRHAHBGBGKHPHGRGKGR5631");
 });
 
 test("version 2 spacing: every gap keeps its floor, the intro is roomy and shows each obstacle", () => {
   for (let seed = 1; seed <= 300; seed++) {
-    const c = N.makeCourse(seed * 2654435761);
+    const c = N.makeCourse(seed * 2654435761, 2);
     const intro = [0, 1, 2, 3, 4].map((i) => c.at(i));
     assert.equal(intro.map((o) => o.type).sort().join(""), "AGHSW");
     assert.match(intro[0].type + intro[1].type, /^(SW|WS)$/);
@@ -185,12 +191,73 @@ test("version 2 spacing: every gap keeps its floor, the intro is roomy and shows
   }
 });
 
-test("version 2 days do not feel alike: over 60 days nearly every opening is new", () => {
+test("version 3: every gap keeps its floor, and both featured obstacles come in the first five", () => {
+  const all = new Set();
+  for (let seed = 1; seed <= 300; seed++) {
+    const c = N.makeCourse(seed * 2654435761);
+    const types = Array.from({ length: 500 }, (_, i) => c.at(i).type).join("");
+    const guests = N.guestsOf(seed * 2654435761);
+    all.add(guests);
+    for (const g of guests) assert.ok(types.slice(0, 5).includes(g), `${guests} missing from ${types.slice(0, 5)}`);
+    assert.ok(!/KK|PP|(.)\1\1/.test(types), "no long repeats");
+    for (let i = 1; i < 500; i++) {
+      const a = c.at(i - 1), b = c.at(i);
+      assert.ok(b.T - a.T >= (i < 5 ? N.INTRO_GAP : N.minGap(a.type, b.type)), `seed ${seed} obstacle ${i}`);
+      assert.ok(b.left > a.right, "hazards never overlap");
+    }
+    assert.ok([..."HGAKBRP"].every((t) => types.includes(t)), "every obstacle turns up in a long run");
+  }
+  assert.equal(all.size, 5);
+});
+
+// The first obstacle of a type in a course, reached with the right moves before it.
+const firstOf = (type) => {
+  for (let seed = 1; ; seed++) {
+    const c = N.makeCourse(seed);
+    for (let i = 1; i < 5; i++) if (c.at(i).type === type) return { seed, i, o: c.at(i) };
+  }
+};
+const played = (type, ...own) => {
+  const { seed, i, o } = firstOf(type);
+  const c = N.makeCourse(seed), edges = [];
+  for (let k = 0; k < i; k++) {
+    const p = c.at(k), d = OBSTACLES[p.type];
+    if (d.press !== null) edges.push(...jumpEdges(p.T - d.press, d.rec));
+  }
+  for (const [lead, hold] of own) edges.push(...jumpEdges(o.T - lead, hold));
+  return simulate(seed, edges, c.at(i + 1).T - 60, 3);
+};
+test("live wire: running under is safe, jumping into it is not", () => {
+  assert.ok(!played("K").dead);
+  assert.equal(played("K", [20, 8]).cause, "wire");
+});
+test("hover bike: rides in, so it must be jumped, and an old-timing late tap fails", () => {
+  assert.equal(played("B").causeType, "B");
+  assert.ok(!played("B", [30, 8]).dead);
+  assert.equal(played("B", [8, 8]).causeType, "B");
+});
+test("rooftop: a tap lands on top and runs off the end; running into the wall ends the run", () => {
+  assert.equal(played("R").causeType, "R");
+  const s = played("R", [30, 8]);
+  assert.ok(!s.dead && s.grounded && s.yQ === 0);
+  const { o } = firstOf("R");
+  const { seed, i } = firstOf("R");
+  const c = N.makeCourse(seed), edges = [];
+  for (let k = 0; k <= i; k++) { const p = c.at(k), d = OBSTACLES[p.type]; if (d.press !== null) edges.push(...jumpEdges(p.T - d.press, d.rec)); }
+  const top = simulate(seed, edges, o.T + 70, 3);
+  assert.ok(top.grounded && top.yQ === OBSTACLES.R.top * N.Q, "standing on the roof");
+});
+test("spring pad: launches a runner who leaves it alone; a jump over the pad falls short", () => {
+  assert.ok(!played("P").dead);
+  assert.equal(played("P", [70, 8]).cause, "gap-short");
+});
+
+test("days do not feel alike: over 60 days nearly every opening is new", () => {
   const seen = (n) => new Set(Array.from({ length: 60 }, (_, d) => {
     const c = N.makeCourse(dailySeed(dayKey(Date.UTC(2026, 11, 26, 18) + d * 86400000)));
     return Array.from({ length: n }, (_, i) => c.at(i).type).join("");
   })).size;
-  assert.equal(seen(5), 12);
+  assert.ok(seen(5) >= 25, `${seen(5)} different first five`);
   assert.ok(seen(9) >= 55, `${seen(9)} different first nine obstacles`);
 });
 
@@ -203,6 +270,7 @@ for (const version of N.VERSIONS) test(`version ${version} isolated windows: eve
     const c = N.makeCourse(seed, version);
     for (let i = 0; c.at(i).T < 9500; i += 3) {
       const o = c.at(i);
+      if (OBSTACLES[o.type].press === null) continue;
       const [h0, h1] = holdRange(o.type);
       for (let off = -PRESS_SLACK; off <= PRESS_SLACK; off++) {
         for (let h = h0; h <= h1; h++) {
@@ -316,8 +384,8 @@ test("jump buffer: a press within 12 ticks of landing jumps on the tick after la
 
 // ---------- generated courses: the clearability contract ----------
 
-// Version 1 is frozen, so a sample of it is enough.
-for (const [version, seeds] of [[1, 100], [2, 1000]]) test(`version ${version}: ${seeds} seeds x 500 encounters x 7 input schedules: 0 deaths, 0 buffered jumps`, () => {
+// Versions 1 and 2 are frozen, so a sample of each is enough.
+for (const [version, seeds] of [[1, 100], [2, 100], [3, 500]]) test(`version ${version}: ${seeds} seeds x 500 encounters x 7 input schedules: 0 deaths, 0 buffered jumps`, () => {
   const SCHEDULES = [
     () => [0, null],
     () => [-PRESS_SLACK, "min"],
@@ -338,6 +406,11 @@ for (const [version, seeds] of [[1, 100], [2, 1000]]) test(`version ${version}: 
       let sparkable = 0;
       for (let i = 0; i < ENC; i++) {
         const o = c.at(i), def = OBSTACLES[o.type];
+        if (def.press === null) { // the right move is no press at all
+          pressAt[i] = relAt[i] = -1;
+          if (k === 0 && o.spark) sparkable++;
+          continue;
+        }
         const [off, which] = SCHEDULES[k](i, r);
         const [h0, h1] = [def.hold[0], Math.min(def.hold[1], MAX_HOLD)];
         const hold = which === null ? def.rec : which === "min" ? h0 : which === "max" ? h1 : h0 + (r() % (h1 - h0 + 1));
@@ -348,10 +421,12 @@ for (const [version, seeds] of [[1, 100], [2, 1000]]) test(`version ${version}: 
       const s = N.newRun(c.seed, version);
       s.course = c;
       s.events = null;
-      const until = c.at(ENC - 1).T + 80;
+      const until = Math.min(c.at(ENC - 1).T + 80, c.at(ENC).T - 56); // stop before the first obstacle nobody plays
       let p = 0, q = 0;
       while (!s.dead && s.tick < until) {
         const t = s.tick;
+        while (p < ENC && pressAt[p] === -1) p++;
+        while (q < ENC && relAt[q] === -1) q++;
         const d = p < ENC && pressAt[p] === t, u = q < ENC && relAt[q] === t;
         if (d) p++;
         if (u) q++;
@@ -465,14 +540,14 @@ test("links round-trip every boundary seed and 10,000 generated seeds", () => {
   const r = N.makeRandom(42);
   for (const seed of [...BOUNDARY_SEEDS, ...Array.from({ length: 10000 }, r)]) {
     const h = N.encodeChallenge(seed);
-    assert.match(h, /^#v=2&s=[0-9a-f]{8}$/);
-    assert.deepEqual(N.decodeChallenge(h), { version: 2, seed: seed >>> 0 });
+    assert.match(h, /^#v=3&s=[0-9a-f]{8}$/);
+    assert.deepEqual(N.decodeChallenge(h), { version: 3, seed: seed >>> 0 });
     assert.deepEqual(N.decodeChallenge(N.encodeChallenge(seed, 1)), { version: 1, seed: seed >>> 0 });
   }
 });
 
 test("links reject bad versions and malformed seeds", () => {
-  for (const h of ["", "#", "#v=0&s=72cb8000", "#v=3&s=72cb8000", "#v=1", "#s=72cb8000", "#v=1&s=72cb800", "#v=1&s=72cb80000",
+  for (const h of ["", "#", "#v=0&s=72cb8000", "#v=4&s=72cb8000", "#v=1", "#s=72cb8000", "#v=1&s=72cb800", "#v=1&s=72cb80000",
     "#v=1&s=72CB8000", "#v=1&s=-2cb8000", "#v=1&s=72cb8000&s=00000000", "#v=1&v=1&s=72cb8000", "#v=1&s=zzzzzzzz",
     "#v=99999&s=72cb8000"]) {
     assert.equal(N.decodeChallenge(h), null, h);

@@ -58,12 +58,22 @@ const deco = (seed) => { const r = N.makeRandom(seed); return () => r() / 429496
 
 // ---------- painters (run once per stage size, never per frame) ----------
 
-function paintSky(g, L) {
+// One look per district: the sky and far skyline change every 500 m, starting somewhere new each day.
+const LOOKS = [
+  { sky: ["#090923", "#38135d", "#d44288", "#ff9464"], sun: ["#fff0a8", "#ffad62", "#ff407f"], halo: "#ff9065", glow: "#ffb08a", floor: ["#2b0f4a", "#160d36"], bloom: "#c16cff", far: ["#361953", "#3f1d60", "#2d1548"], haze: "#ff7aa0", grid: "#ac52ff" },
+  { sky: ["#03121f", "#06364a", "#138f86", "#b8f28a"], sun: ["#f6ffc2", "#8df58c", "#12b5a0"], halo: "#7dffb0", glow: "#c8ff9a", floor: ["#06323c", "#051d2a"], bloom: "#3affc8", far: ["#0b3a48", "#0e4655", "#092f3c"], haze: "#5fe0b0", grid: "#20d6a4" },
+  { sky: ["#050a24", "#102a6b", "#3f7fe0", "#c4ecff"], sun: ["#ffffff", "#d3f0ff", "#7fb4ff"], halo: "#a8d8ff", glow: "#d8f2ff", floor: ["#10245c", "#0a1538"], bloom: "#6cb0ff", far: ["#1a2f6b", "#20397c", "#15285c"], haze: "#8fc4ff", grid: "#4d8dff" },
+  { sky: ["#140508", "#4a0a14", "#c22525", "#ffb03a"], sun: ["#ffe9a0", "#ff8a2a", "#e01f2d"], halo: "#ff5a2a", glow: "#ffb050", floor: ["#3d0b14", "#1e0710"], bloom: "#ff5a3c", far: ["#42101a", "#501420", "#360c15"], haze: "#ff6a3a", grid: "#ff4d3d" },
+  { sky: ["#07060f", "#1a1430", "#4b3a78", "#a58ad8"], sun: ["#ffffff", "#e6dcff", "#b9a4f0"], halo: "#cbb8ff", glow: "#bfa8f0", floor: ["#1c1636", "#100c22"], bloom: "#9a80e0", far: ["#241b40", "#2b214c", "#1d1635"], haze: "#8f78c8", grid: "#7d62c8" },
+];
+const DISTRICT_Q = 500 * 12 * QU;
+
+function paintSky(g, L, C = LOOKS[0]) {
   const sky = g.createLinearGradient(0, 0, 0, L.horizon);
-  sky.addColorStop(0, "#090923");
-  sky.addColorStop(0.5, "#38135d");
-  sky.addColorStop(0.83, "#d44288");
-  sky.addColorStop(1, "#ff9464");
+  sky.addColorStop(0, C.sky[0]);
+  sky.addColorStop(0.5, C.sky[1]);
+  sky.addColorStop(0.83, C.sky[2]);
+  sky.addColorStop(1, C.sky[3]);
   g.fillStyle = sky;
   g.fillRect(0, 0, L.W, L.horizon);
 
@@ -81,8 +91,8 @@ function paintSky(g, L) {
   // Sun, halo and bands.
   const { sunX: x, sunY: y, sunR: rr } = L;
   const halo = g.createRadialGradient(x, y, rr * 0.6, x, y, rr * 1.9);
-  halo.addColorStop(0, "#ff90656b");
-  halo.addColorStop(1, "#ff407f00");
+  halo.addColorStop(0, `${C.halo}6b`);
+  halo.addColorStop(1, `${C.halo}00`);
   g.fillStyle = halo;
   g.fillRect(x - 2 * rr, y - 2 * rr, 4 * rr, 4 * rr);
   g.save();
@@ -90,9 +100,9 @@ function paintSky(g, L) {
   g.arc(x, y, rr, 0, Math.PI * 2);
   g.clip();
   const sun = g.createLinearGradient(0, y - rr, 0, y + rr);
-  sun.addColorStop(0, "#fff0a8");
-  sun.addColorStop(0.42, "#ffad62");
-  sun.addColorStop(1, "#ff407f");
+  sun.addColorStop(0, C.sun[0]);
+  sun.addColorStop(0.42, C.sun[1]);
+  sun.addColorStop(1, C.sun[2]);
   g.fillStyle = sun;
   const split = y - 0.15 * rr;
   g.fillRect(x - rr, y - rr, 2 * rr, split - (y - rr));
@@ -105,21 +115,21 @@ function paintSky(g, L) {
 
   // Horizon glow.
   const hg = g.createLinearGradient(0, L.horizon - 34 * L.sky, 0, L.horizon);
-  hg.addColorStop(0, "#ff946400");
-  hg.addColorStop(1, "#ffb08a88");
+  hg.addColorStop(0, `${C.glow}00`);
+  hg.addColorStop(1, `${C.glow}88`);
   g.fillStyle = hg;
   g.fillRect(0, L.horizon - 34 * L.sky, L.W, 34 * L.sky);
 
   // Floor: a sheet of dark purple glass.
   const fl = g.createLinearGradient(0, L.horizon, 0, L.H);
-  fl.addColorStop(0, "#2b0f4a");
-  fl.addColorStop(0.35, "#160d36");
+  fl.addColorStop(0, C.floor[0]);
+  fl.addColorStop(0.35, C.floor[1]);
   fl.addColorStop(1, "#06051a");
   g.fillStyle = fl;
   g.fillRect(0, L.horizon, L.W, L.H - L.horizon);
   const bloom = g.createLinearGradient(0, L.horizon, 0, L.horizon + 46 * L.sky);
-  bloom.addColorStop(0, "#c16cff55");
-  bloom.addColorStop(1, "#c16cff00");
+  bloom.addColorStop(0, `${C.bloom}55`);
+  bloom.addColorStop(1, `${C.bloom}00`);
   g.fillStyle = bloom;
   g.fillRect(0, L.horizon, L.W, 46 * L.sky);
 
@@ -130,17 +140,17 @@ function paintSky(g, L) {
     const yy = L.horizon + 3 + depth * 0.62 * t * t + i * 1.2;
     const w = rr * (1.05 - t * 0.7) * (0.75 + 0.25 * Math.sin(i * 2.3));
     g.globalAlpha = 0.34 * (1 - t);
-    g.fillStyle = i < 5 ? "#ffad62" : "#ff407f";
+    g.fillStyle = i < 5 ? C.sun[1] : C.sun[2];
     g.fillRect(x - w / 2, yy, w, 1.4 + t * 2);
   }
   g.globalAlpha = 1;
 }
 
 // Far skyline: flat violet silhouettes, no windows, atmospheric haze at the base.
-function paintFar(g, L) {
+function paintFar(g, L, C = LOOKS[0]) {
   const s = L.sky, base = 100 * s;
   const r = deco(0xfa12);
-  const shades = ["#361953", "#3f1d60", "#2d1548"];
+  const shades = C.far;
   let x = 0;
   while (x < 960) {
     const w = (12 + r() * 30) * Math.max(0.7, s);
@@ -156,8 +166,8 @@ function paintFar(g, L) {
     x += w - 1;
   }
   const haze = g.createLinearGradient(0, base - 46 * s, 0, base);
-  haze.addColorStop(0, "#d4428800");
-  haze.addColorStop(1, "#ff7aa06b");
+  haze.addColorStop(0, `${C.haze}00`);
+  haze.addColorStop(1, `${C.haze}6b`);
   g.fillStyle = haze;
   g.fillRect(0, base - 46 * s, 960, 46 * s);
 }
@@ -340,6 +350,28 @@ function buildSprites(k) {
       g.stroke(); g.restore();
       g.fillStyle = "#ff637d"; g.fillRect(3, h - 3, w - 6, 2);
     }),
+    wire: mk(48, 20, (g, w, h) => {
+      hazard(g, [[4, 0], [w - 4, 0], [w, 5], [w - 6, h], [6, h], [0, 5]], { fill: "#5a4312" });
+      g.strokeStyle = "#ffe395"; g.lineWidth = 2; g.lineJoin = "round"; g.beginPath();
+      g.moveTo(9, 6); g.lineTo(17, 13); g.lineTo(21, 5); g.lineTo(28, 14); g.lineTo(32, 6); g.lineTo(39, 12); g.stroke();
+      for (const x of [10, 24, 38]) glowDisc(g, x, h, 8, "#ffe395aa");
+    }),
+    B: mk(66, 46, (g, w, h) => {
+      hazard(g, [[27, 24], [20, 12], [23, 2], [32, 0], [37, 6], [36, 12], [45, 24]]); // the rider, up to the collision height
+      g.fillStyle = "#fff6e1"; g.fillRect(22, 5, 8, 3);
+      g.translate(0, 12); h -= 12;
+      glowDisc(g, 6, 17, 16, "#fff6e199");
+      hazard(g, [[2, 17], [14, 9], [24, 9], [30, 2], [38, 2], [40, 11], [58, 8], [w, 14], [56, 24], [12, 24]]);
+      g.fillStyle = "#fff6e1"; g.fillRect(3, 15, 7, 4);
+      g.fillStyle = "#54f5ed"; g.fillRect(12, h - 7, 14, 3); g.fillRect(40, h - 7, 14, 3);
+      glowDisc(g, 19, h - 5, 9, "#54f5ed88"); glowDisc(g, 47, h - 5, 9, "#54f5ed88");
+    }),
+    pad: mk(34, 14, (g, w, h) => {
+      g.strokeStyle = "#54f5ed"; g.lineWidth = 2; g.beginPath();
+      g.moveTo(5, h); g.lineTo(w - 5, h - 5); g.moveTo(w - 5, h); g.lineTo(5, h - 5); g.stroke();
+      g.shadowColor = "#54f5ed"; g.shadowBlur = 10;
+      g.fillStyle = "#c8fffb"; g.fillRect(0, 2, w, 5);
+    }),
     flag: mk(30, 20, (g) => {
       g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(14, 2, 30, 9); g.quadraticCurveTo(14, 15, 0, 20); g.closePath();
       g.fillStyle = "#e8b33d"; g.fill();
@@ -350,8 +382,11 @@ function buildSprites(k) {
 }
 
 function buildScene(L, k) {
-  const sky = surface(L.W, L.H, k); paintSky(sky.g, L);
-  const far = surface(960, 100 * L.sky + 30, k); far.g.translate(0, 30); paintFar(far.g, L);
+  const looks = (L === MAIN ? LOOKS : LOOKS.slice(0, 1)).map((C) => {
+    const sky = surface(L.W, L.H, k); paintSky(sky.g, L, C);
+    const far = surface(960, 100 * L.sky + 30, k); far.g.translate(0, 30); paintFar(far.g, L, C);
+    return { sky: sky.c, far: far.c, grid: C.grid };
+  });
   const mid = surface(960, 140 * L.sky + 40, k); mid.g.translate(0, 40); paintMid(mid.g, L);
   const under = surface(4, 60, k);
   const ug = under.g.createLinearGradient(0, 0, 0, 60);
@@ -363,8 +398,7 @@ function buildScene(L, k) {
   glow.g.fillStyle = gg; glow.g.fillRect(0, 0, 4, 18);
   return {
     L, k,
-    sky: sky.c,
-    far: far.c, farH: 100 * L.sky + 30, farPad: 30,
+    looks, farH: 100 * L.sky + 30, farPad: 30,
     mid: mid.c, midH: 140 * L.sky + 40, midPad: 40,
     under: under.c, glow: glow.c,
     atlas: buildAtlas(k),
@@ -380,7 +414,7 @@ function strip(g, img, offset, y, h, k) {
   g.drawImage(img, 960 - o, y, 960, h);
 }
 
-function drawGrid(g, L, travelU, beat) {
+function drawGrid(g, L, travelU, beat, color) {
   const depth = L.H - L.horizon;
   const t = travelU * 0.32 * (reduced ? 0.25 : 1);
   const phase = (t % 72) / 72;
@@ -391,7 +425,7 @@ function drawGrid(g, L, travelU, beat) {
     g.moveTo(L.sunX, L.horizon);
     g.lineTo(L.sunX + (i - phase) * 72, L.H + 60);
   }
-  g.strokeStyle = "#ac52ff"; g.globalAlpha = 0.36; g.lineWidth = 1.25; g.stroke();
+  g.strokeStyle = color; g.globalAlpha = 0.36; g.lineWidth = 1.25; g.stroke();
   const rp = (t % 96) / 96;
   g.beginPath();
   for (let i = 0; i < 15; i++) {
@@ -400,7 +434,7 @@ function drawGrid(g, L, travelU, beat) {
     g.moveTo(0, y); g.lineTo(L.W, y);
   }
   g.globalAlpha = 0.34 + (reduced ? 0 : 0.1 * beat);
-  g.strokeStyle = "#c16cff"; g.lineWidth = 1.35; g.stroke();
+  g.lineWidth = 1.35; g.stroke();
   g.restore();
 }
 
@@ -422,7 +456,7 @@ function segments(gaps) {
 function drawTrack(g, S, cam, obs) {
   const gy = S.L.ground;
   const gaps = [];
-  for (const o of obs) if (o.type === "G") gaps.push([RX + (o.g0 / QU - cam) - 6, RX + (o.g1 / QU - cam) + 6]);
+  for (const o of obs) if (o.g0 !== undefined) gaps.push([RX + (o.g0 / QU - cam) - 6, RX + (o.g1 / QU - cam) + 6]);
   const segs = segments(gaps);
   const inSeg = (x) => segs.some(([a, b]) => x >= a && x <= b);
   // supports
@@ -460,8 +494,9 @@ function drawTrack(g, S, cam, obs) {
   }
 }
 
-// Words only on the first tap, first hold and first short of a course.
+// Words only on the first tap, first hold and first short of a course, and on its featured obstacles.
 function firstOfCue(o) {
+  if (N.OBSTACLES[o.type].say) return true;
   for (let i = 0; i < o.i; i++) if (run.s.course.at(i).label === o.label) return false;
   return true;
 }
@@ -474,24 +509,59 @@ function drawCues(g, S, cam, obs) {
     if (cue === "tap") { g.fillStyle = "#fff6e1"; g.fillRect(sx - 8, gy + 14, 16, 3); }
     else if (cue === "hold") {
       g.fillStyle = "#54f5ed"; g.fillRect(sx - 15, gy + 14, 12, 3); g.fillRect(sx - 1, gy + 14, 16, 3); g.fillRect(sx - 4, gy + 15, 5, 1);
+    } else if (cue === "stay") {
+      g.strokeStyle = "#ffe395"; g.lineWidth = 3; g.beginPath();
+      g.moveTo(sx - 5, gy + 11); g.lineTo(sx + 5, gy + 21); g.moveTo(sx + 5, gy + 11); g.lineTo(sx - 5, gy + 21); g.stroke();
+    } else if (cue === "launch") {
+      g.strokeStyle = "#54f5ed"; g.lineWidth = 3; g.beginPath();
+      for (const y of [14, 21]) { g.moveTo(sx - 7, gy + y + 5); g.lineTo(sx, gy + y - 2); g.lineTo(sx + 7, gy + y + 5); }
+      g.stroke();
     } else { g.fillStyle = "#fff6e1"; g.fillRect(sx - 9, gy + 14, 13, 3); g.fillRect(sx + 3, gy + 14, 3, 8); }
     if (o.label && firstOfCue(o)) {
       g.font = "400 15px 'Bebas Neue', Impact, sans-serif";
       g.textAlign = "center";
       g.fillStyle = cue === "hold" ? "#8ff7f1" : "#fff6e1";
-      g.fillText(cue === "tap" ? "TAP" : cue === "hold" ? "HOLD" : "SHORT", sx, gy + 44);
+      g.fillText(N.OBSTACLES[o.type].say ?? (cue === "tap" ? "TAP" : cue === "hold" ? "HOLD" : "SHORT"), sx, gy + 44);
     }
   }
 }
 
-function drawObstacles(g, S, cam, obs, sparkTaken) {
+// A roof to land on: lit cyan on top like the track, coral on the wall that ends a run.
+function drawRoof(g, a, b, gy) {
+  if (b < -20 || a > W + 20) return;
+  const y = gy - N.OBSTACLES.R.top;
+  g.fillStyle = "#1b1442"; g.fillRect(a, y, b - a, gy - y);
+  g.fillStyle = "#ffbb82";
+  for (let x = a + 14; x < b - 12; x += 22) g.fillRect(x, y + 18, 9, 11);
+  g.fillStyle = "#54f5ed"; g.fillRect(a, y + 2, b - a, 4);
+  g.fillStyle = "#f4fbff"; g.fillRect(a, y, b - a, 2.5);
+  g.fillStyle = "#ff637d"; g.fillRect(a, y + 6, 4, gy - y - 6);
+}
+
+function drawObstacles(g, S, cam, obs, sparkTaken, tick) {
   const gy = S.L.ground;
   const sp = S.sp;
   const put = (s, cx, bottom) => g.drawImage(s.c, cx - s.w / 2 - PAD, bottom - s.h - PAD, s.w + 2 * PAD, s.h + 2 * PAD);
   for (const o of obs) {
     if (o.type === "G") continue;
-    const sx = RX + o.xQ / QU - cam;
+    if (o.type === "P") { put(sp.pad, RX + o.padQ / QU - cam + 15, gy); continue; }
+    if (o.type === "R") { drawRoof(g, RX + o.left / QU - cam, RX + o.right / QU - cam, gy); continue; }
+    const sx = RX + (o.type === "B" ? N.bikeQ(o, tick) : o.xQ) / QU - cam;
     if (sx < -60 || sx > W + 60) continue;
+    if (o.type === "K") {
+      const y = gy - N.OBSTACLES.K.bottom + 4;
+      g.strokeStyle = "#ffe39577"; g.lineWidth = 1.6; g.beginPath();
+      for (const dx of [-16, 0, 16]) { g.moveTo(sx + dx, 0); g.lineTo(sx + dx, y - 18); }
+      g.stroke();
+      if (!reduced) {
+        const f = (tick >> 3) % 3;
+        g.strokeStyle = "#fff6e1"; g.beginPath(); g.moveTo(sx + (f - 1) * 16, y - 150);
+        for (let i = 1; i <= 6; i++) g.lineTo(sx + (f - 1) * 16 + (i % 2 ? 5 : -5), y - 150 + i * 22);
+        g.stroke();
+      }
+      put(sp.wire, sx, y);
+      continue;
+    }
     if (o.type === "A") {
       const beamB = N.OBSTACLES.A.beam.bottom - 4;
       g.strokeStyle = "#ff637d55"; g.lineWidth = 1.2; g.beginPath();
@@ -528,7 +598,7 @@ const run = {
   pointer: null, keyHeld: false, ignorePointer: false,
   lastFrame: 0, manualPauses: 0, pauses: 0,
   closeAt: -1e9, calloutAt: -1e9, jumps: 0,
-  ignoreUntil: 0, camOffset: 0,
+  ignoreUntil: 0, camOffset: 0, look: 0,
 };
 let raf = 0;
 
@@ -567,6 +637,12 @@ function emitParts(list) {
   }
 }
 
+// Ticks into the run, with the fraction since the last step, for things that move on their own.
+function travelTick(now) {
+  const s = run.s;
+  return run.phase === "running" && !s.dead ? s.tick + Math.min(1, Math.max(0, (now - run.clock.start - run.clock.pausedMs) * 0.12 - s.tick)) : s.tick;
+}
+
 function camAt(now) {
   const s = run.s;
   if (!s) return 0;
@@ -587,11 +663,20 @@ function render(now, dtMs) {
   const cam = camAt(now);
   const travelU = cam;
   const dec = reduced ? 0.25 : 1;
-  g.drawImage(S.sky, 0, 0, L.W, L.H);
-  strip(g, S.far, travelU * 0.045 * dec, L.horizon - S.farH, S.farH, S.k);
+  // District looks cross-fade over the last 40 m before each 500 m mark.
+  const at = Math.max(0, cam) * QU / DISTRICT_Q, from = Math.floor(at);
+  const look = (n) => S.looks[(run.look + n) % S.looks.length];
+  const fade = Math.max(0, (at - from - 0.92) / 0.08);
+  for (const [n, alpha] of [[from, 1], [from + 1, fade]]) {
+    if (!alpha) continue;
+    g.globalAlpha = alpha;
+    g.drawImage(look(n).sky, 0, 0, L.W, L.H);
+    strip(g, look(n).far, travelU * 0.045 * dec, L.horizon - S.farH, S.farH, S.k);
+  }
+  g.globalAlpha = 1;
   strip(g, S.mid, travelU * 0.16 * dec, L.horizon - S.midH, S.midH, S.k);
   const beat = reduced || run.phase !== "running" ? 0 : Math.exp(-((s.tick % 60) / 60) * 7);
-  drawGrid(g, L, travelU, beat);
+  drawGrid(g, L, travelU, beat, look(fade > 0.5 ? from + 1 : from).grid);
 
   // speed lines past 400 m, upper and lower edges only
   if (!reduced && run.phase === "running" && s.xQ > 400 * 12 * QU) {
@@ -655,7 +740,7 @@ function render(now, dtMs) {
   }
 
   drawRunner(g, S, now, s);
-  drawObstacles(g, S, cam, obs, s.sparkTaken);
+  drawObstacles(g, S, cam, obs, s.sparkTaken, travelTick(now));
 
   // particles
   for (const p of run.parts) {
@@ -774,10 +859,12 @@ function present(now) {
       run.jumpAt = now; run.jumps++;
       if (run.jumps === 3) $("thumb").classList.add("quiet");
       want("flip", PRIORITY.jump);
+    } else if (ev.type === "spring") {
+      want("lock", PRIORITY.milestone);
     } else if (ev.type === "land") {
       run.landAt = now;
       emitParts(Array.from({ length: 6 }, (_, i) => ({
-        kind: "fleck", wx: s.xQ / QU - 6 - i * 2, wy: 2, vx: -(50 + Math.random() * 90), vy: 20 + Math.random() * 40,
+        kind: "fleck", wx: s.xQ / QU - 6 - i * 2, wy: s.yQ / QU + 2, vx: -(50 + Math.random() * 90), vy: 20 + Math.random() * 40,
         g: 200, life: 180, color: "#54f5ed", size: 2,
       })));
       want("hit", PRIORITY.land);
@@ -1118,6 +1205,11 @@ function showSetup() {
     $("daily-join").hidden = !!api;
     $("daily-run").hidden = !api;
     addingRunner = false;
+    const day = D.dayKey(Date.now());
+    const guests = D.courseVersion(day) >= 3 ? [...N.guestsOf(D.dailySeed(day))].map((t) => N.OBSTACLES[t].many) : [];
+    $("daily-new").hidden = !guests.length;
+    $("daily-new").textContent = `Today: ${guests.join(" and ")}`;
+    $("crew-code").textContent = store.get(CODE_KEY) || "";
     renderRunners();
     refreshBoard();
     return;
@@ -1129,7 +1221,7 @@ function showSetup() {
   paintRounds();
   paintPreview();
 }
-let setupTab = "match";
+let setupTab = "daily"; // first, so a phone that has not joined sees the code box
 function openTab(tab) { setupTab = tab; showSetup(); }
 $("tab-daily").addEventListener("click", () => openTab("daily"));
 $("tab-match").addEventListener("click", () => openTab("match"));
@@ -1164,10 +1256,10 @@ function paintPreview() {
   const g = c.getContext("2d");
   const ky = c.height / L.H;
   g.setTransform(k, 0, 0, ky, 0, 0);
-  g.drawImage(S.sky, 0, 0, L.W, L.H);
-  strip(g, S.far, 140, L.horizon - S.farH, S.farH, k);
+  g.drawImage(S.looks[0].sky, 0, 0, L.W, L.H);
+  strip(g, S.looks[0].far, 140, L.horizon - S.farH, S.farH, k);
   strip(g, S.mid, 380, L.horizon - S.midH, S.midH, k);
-  drawGrid(g, L, 0, 0);
+  drawGrid(g, L, 0, 0, S.looks[0].grid);
   const gy = L.ground;
   g.drawImage(S.glow, 0, gy - 18, W, 18);
   g.fillStyle = "#1b1442"; g.fillRect(0, gy + 8, W, 17);
@@ -1217,6 +1309,9 @@ function showHandoff() {
     $("h-mark").textContent = daily ? "Farthest run today leads the crew board." : "Set the mark.";
     $("h-dist").hidden = true;
   }
+  const news = env.version >= 3 ? [...N.guestsOf(env.roundSeed)] : [];
+  $("h-new").hidden = !news.length;
+  $("h-new").innerHTML = news.map((t) => `<li><b>Watch</b> ${N.OBSTACLES[t].how}</li>`).join("");
   $("ready").disabled = false;
 }
 
@@ -1225,6 +1320,8 @@ $("ready").addEventListener("click", () => { $("ready").disabled = true; startRu
 function resetRun() {
   run.s = N.newRun(env.roundSeed, env.version);
   run.clock = null;
+  const day = mode === "daily" && D.dayOfSeed(env.roundSeed, Date.now());
+  run.look = (day ? Date.parse(day) / 86400000 : env.roundSeed) % LOOKS.length; // never yesterday's
   run.edges = []; run.lastEdgeTick = 0; run.taps = [];
   run.leader = mode === "daily" ? dailyLeader() : leaderOf(env.runs);
   run.passed = false;
@@ -1579,7 +1676,7 @@ function useCode(code) {
 // For the Home Screen copy of the arcade, which can't see a code saved by an invite link in Safari.
 $("code-form").addEventListener("submit", (e) => {
   e.preventDefault();
-  const code = $("code").value.trim();
+  const code = $("code").value.trim().toLowerCase();
   if (!CODE_SHAPE.test(code)) { toast("That doesn't look like a crew code"); return; }
   store.set(CODE_KEY, code);
   useCode(code);
@@ -1604,7 +1701,7 @@ $("daily-start").addEventListener("click", () => {
 const TABS = { today: "Today", best: "All time" };
 function boardCaption() {
   if (boardTab === "today") return "Each runner's best on today's course.";
-  return boards.day >= D.V2_DAY ? "Each runner's longest Daily Run since December 26, when the courses got harder." : "Each runner's longest Daily Run on any day.";
+  return boards.day >= D.NEW_DAY ? "Each runner's longest Daily Run since December 26, when the courses got harder." : "Each runner's longest Daily Run on any day.";
 }
 function paintBoards() {
   const box = $("daily-board");
@@ -1775,9 +1872,7 @@ function boot() {
     show("link");
     return;
   }
-  if (api) return openTab("daily"); // an open match is one tap away at the top
-  resumeSaved(load(KEY));
-  route();
+  openTab("daily"); // an open match is one tap away at the top
 }
 
 // Debug hook for headless checks: steps the pure sim from the current seed.
@@ -1797,6 +1892,7 @@ window.__nn = {
     const add = [];
     for (let i = s.next; i < s.next + n; i++) {
       const o = s.course.at(i), d = N.OBSTACLES[o.type];
+      if (d.press === null) continue;
       const p = o.T - d.press;
       if (p < s.tick) continue;
       add.push({ tick: p, down: true }, { tick: p + d.rec, down: false });
