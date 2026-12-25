@@ -6,13 +6,14 @@ import * as N from "../site/neonnerve-game.js";
 import * as D from "../site/neonnerve-daily.js";
 import { handle } from "../worker/src/index.js";
 
-const NOW = Date.parse("2026-12-25T18:00:00Z");
-const DAY = "2026-12-25";
+const NOW = Date.parse("2027-01-10T18:00:00Z");
+const DAY = "2027-01-10";
+const scoreOf = (n, day = DAY) => N.runEdges(D.dailySeed(day), goodRun(day, n), undefined, D.courseVersion(day)).score;
 const CODE = "test-code";
 
 // Clear the first n obstacles with the recommended jumps, then run into the next one.
 function goodRun(day, n) {
-  const course = N.makeCourse(D.dailySeed(day));
+  const course = N.makeCourse(D.dailySeed(day), D.courseVersion(day));
   const edges = [];
   for (let i = 0; i < n; i++) {
     const o = course.at(i), d = N.OBSTACLES[o.type];
@@ -20,7 +21,7 @@ function goodRun(day, n) {
   }
   return edges;
 }
-const runBody = (name, n, day = DAY) => ({ version: N.RUN_VERSION, day, name, edges: D.packEdges(goodRun(day, n)) });
+const runBody = (name, n, day = DAY) => ({ version: D.courseVersion(day), day, name, edges: D.packEdges(goodRun(day, n)) });
 
 // The D1 calls the Worker makes, over real SQLite.
 function fakeD1() {
@@ -59,8 +60,8 @@ test("each day has its own fixed course", () => {
   const days = Array.from({ length: 366 }, (_, i) => D.dayKey(NOW + i * 86400000));
   assert.equal(new Set(days.map(D.dailySeed)).size, 366);
   assert.equal(D.dayOfSeed(D.dailySeed(DAY), NOW), DAY);
-  assert.equal(D.dayOfSeed(D.dailySeed("2026-12-24"), NOW), "2026-12-24");
-  assert.equal(D.dayOfSeed(D.dailySeed("2026-12-23"), NOW), null);
+  assert.equal(D.dayOfSeed(D.dailySeed("2027-01-09"), NOW), "2027-01-09");
+  assert.equal(D.dayOfSeed(D.dailySeed("2027-01-08"), NOW), null);
 });
 
 test("taps survive packing, and malformed ones are refused", () => {
@@ -73,7 +74,7 @@ test("taps survive packing, and malformed ones are refused", () => {
 
 test("the server scores the replay and ignores a claimed score", async () => {
   const call = server();
-  const expected = N.runEdges(D.dailySeed(DAY), goodRun(DAY, 6)).score;
+  const expected = scoreOf(6);
   const r = await call("POST", "/runs", { body: { ...runBody("Ann", 6), score: 99999999 } });
   assert.equal(r.status, 200);
   assert.equal(r.out.score, expected);
@@ -82,15 +83,15 @@ test("the server scores the replay and ignores a claimed score", async () => {
 
 test("the best run counts, names ignore case, and lists are sorted", async () => {
   const call = server();
-  const at = (n, day = DAY) => N.runEdges(D.dailySeed(day), goodRun(day, n)).score;
+  const at = scoreOf;
   await call("POST", "/runs", { body: runBody("Ann", 6) });
   await call("POST", "/runs", { body: runBody("ann", 2) });
   await call("POST", "/runs", { body: runBody("Ben", 9) });
-  await call("POST", "/runs", { body: runBody("Ann", 14, "2026-12-24") });
+  await call("POST", "/runs", { body: runBody("Ann", 14, "2027-01-09") });
   const { out } = await call("GET", "/board");
   assert.deepEqual(pairs(out.today), [["Ben", at(9)], ["Ann", at(6)]]);
-  assert.deepEqual(pairs(out.best), [["Ann", at(14, "2026-12-24")], ["Ben", at(9)]]);
-  assert.equal(out.best[0].day, "2026-12-24");
+  assert.deepEqual(pairs(out.best), [["Ann", at(14, "2027-01-09")], ["Ben", at(9)]]);
+  assert.equal(out.best[0].day, "2027-01-09");
 });
 
 test("closed days, wrong versions, empty names and unfinished runs are refused", async () => {
@@ -99,8 +100,8 @@ test("closed days, wrong versions, empty names and unfinished runs are refused",
     const r = await call("POST", "/runs", { body });
     assert.deepEqual([r.status, r.out.error], [422, error]);
   };
-  await refuse(runBody("Ann", 3, "2026-12-23"), "day closed");
-  await refuse(runBody("Ann", 3, "2026-12-26"), "day closed");
+  await refuse(runBody("Ann", 3, "2027-01-08"), "day closed");
+  await refuse(runBody("Ann", 3, "2027-01-11"), "day closed");
   await refuse({ ...runBody("Ann", 3), version: 0 }, "game version");
   await refuse({ ...runBody("Ann", 3), name: "   " }, "name");
   await refuse({ ...runBody("Ann", 3), edges: "nope" }, "bad taps");
@@ -141,4 +142,17 @@ test("the client keeps a run it may retry and drops one the server refused", asy
   const final = async (status) => D.isFinal(await api(status).submit({}).catch((e) => e));
   assert.deepEqual(await Promise.all([422, 409, 401, 429, 500].map(final)), [true, true, false, false, false]);
   assert.equal(D.isFinal(new TypeError("offline")), false);
+});
+
+test("new courses start with their day, and the all-time list starts over with them", async () => {
+  const call = server();
+  const before = Date.parse("2026-12-26T05:00:00Z"), after = Date.parse("2026-12-26T07:00:00Z"); // 11 pm and 1 am Central
+  assert.deepEqual([D.courseVersion("2026-12-25"), D.courseVersion("2026-12-26")], [1, 2]);
+  assert.equal((await call("POST", "/runs", { body: runBody("Ann", 9, "2026-12-25"), now: before })).status, 200);
+  assert.deepEqual(pairs((await call("GET", "/board", { now: before })).out.best), [["Ann", scoreOf(9, "2026-12-25")]]);
+  // A run from the old day can still arrive after midnight; it stays off the new all-time list.
+  assert.equal((await call("POST", "/runs", { body: runBody("Ben", 9, "2026-12-25"), now: after })).status, 200);
+  assert.equal((await call("POST", "/runs", { body: runBody("Cy", 3, "2026-12-26"), now: after })).status, 200);
+  assert.equal((await call("POST", "/runs", { body: { ...runBody("Cy", 3, "2026-12-26"), version: 1 }, now: after })).out.error, "game version");
+  assert.deepEqual(pairs((await call("GET", "/board", { now: after })).out.best), [["Cy", scoreOf(3, "2026-12-26")]]);
 });

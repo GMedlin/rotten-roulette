@@ -3,7 +3,8 @@
 // Design: docs/briefs/runner-design.md; build brief docs/briefs/runner-build.md wins where they differ.
 // Bump RUN_VERSION whenever a change could alter the outcome of an existing challenge.
 
-export const RUN_VERSION = 1;
+export const RUN_VERSION = 2; // course generator; version 1 still plays for older links and saved matches
+export const VERSIONS = [1, 2];
 export const HZ = 120;
 export const Q = 120; // position units per world unit (u)
 export const UNITS_PER_METRE = 12;
@@ -37,6 +38,47 @@ export const OBSTACLES = {
   G: { name: "Broken rail", before: 37, after: 37, press: 48, rec: 30, hold: [27, Infinity], cue: "hold" },
   A: { name: "Low bridge", w: 28, top: 26, beam: { w: 64, bottom: 168, top: 186 }, press: 30, rec: 8, hold: [0, 18], cue: "short" },
 };
+// ---------- version 2 courses ----------
+
+// Least ticks between obstacle centres, by the later one. A hold needs its press sooner, so it needs
+// more room; both leave 6 ticks on the ground when both presses are 7 ticks off in the worst direction.
+export const FLOOR = { S: 102, W: 102, A: 102, H: 120, G: 120 };
+const INTRO_ENDS = ["HGA", "HAG", "GHA", "GAH", "AHG", "AGH"];
+const MIX = [[500, "SSWWWHHHHGGGGAAA"], [1200, "SWWHHHHHGGGGAAAA"], [Infinity, "WHHHHHHGGGGGAAAA"]];
+const EASE = [[400, 24], [700, 12], [Infinity, 0]];
+export const SET_PIECES = ["HA", "AH", "GA", "SHA", "HAH", "ASA", "GAG", "HGH"];
+const band = (table, metres) => table.find(([to]) => metres < to)[1];
+
+// Towers and broken rails end the most runs, so their share grows with distance.
+// Yields each obstacle's type and its gap from the one before. The intro is roomy and has one of
+// everything; then a weighted draw, broken up from 600 m by tight set pieces with a breather after.
+function* sequence(seed, metresNow) {
+  const random = makeRandom(seed);
+  const pick = (list) => list[Math.floor((random() >>> 8) * list.length / 16777216)];
+  const intro = pick(["SW", "WS"]) + pick(INTRO_ENDS);
+  for (const [i, type] of [...intro].entries()) yield { type, gap: i ? INTRO_GAP + pick([0, 6, 12, 18]) : 0 };
+  let last = intro.slice(-2);
+  let rest = 0;
+  for (;;) {
+    const m = metresNow();
+    const roomy = () => band(EASE, m) + pick(m < 1500 ? [0, 6, 12, 24] : [0, 0, 6, 12]) + rest;
+    if (m >= 600 && pick(m < 1500 ? [1, 0, 0, 0] : [1, 0])) {
+      const set = pick(SET_PIECES);
+      for (const [i, type] of [...set].entries()) yield { type, gap: FLOOR[type] + (i ? 0 : roomy()) };
+      last = (last + set).slice(-2);
+      rest = 24;
+      continue;
+    }
+    let type;
+    do type = pick(band(MIX, m)); while (last === type + type);
+    yield { type, gap: FLOOR[type] + roomy() };
+    last = last[1] + type;
+    rest = 0;
+  }
+}
+
+// ---------- version 1 courses (frozen) ----------
+
 export const INTRO = "SWHGA";
 export const PATTERNS = ["SWHG", "HASW", "WGSA", "AHGS", "GHWA", "WAHG", "HGAH", "AGWH"];
 export const CHUNK_OFFSETS = [0, 12, 0, 24];
@@ -94,13 +136,15 @@ export function jumpAt(hold, n) {
   return { y, vy };
 }
 
+const INTRO_LENGTH = 5;
+
 function makeObstacle(i, type, T) {
   const def = OBSTACLES[type];
   const o = {
     i, type, T,
     xQ: travel(T),
     cueQ: travel(T - def.press),
-    label: i < INTRO.length ? def.cue : null,
+    label: i < INTRO_LENGTH ? def.cue : null,
     spark: null,
   };
   if (type === "G") {
@@ -120,7 +164,30 @@ function makeObstacle(i, type, T) {
 }
 
 // Endless deterministic course. course.at(i) generates on demand; nothing reads input or the clock.
-export function makeCourse(seed) {
+export function makeCourse(seed, version = RUN_VERSION) {
+  return version === 1 ? makeCourseV1(seed) : makeCourseV2(seed);
+}
+
+function makeCourseV2(seed) {
+  seed >>>= 0;
+  const list = [];
+  let T = FIRST_TICK;
+  const next = sequence(seed, () => metresOf(travel(T)));
+  return {
+    seed,
+    at(i) {
+      while (list.length <= i) {
+        const { type, gap } = next.next().value;
+        T += gap;
+        list.push(makeObstacle(list.length, type, T));
+      }
+      return list[i];
+    },
+    get length() { return list.length; },
+  };
+}
+
+function makeCourseV1(seed) {
   seed >>>= 0;
   const random = makeRandom(seed);
   const list = [];
@@ -155,10 +222,10 @@ export function makeCourse(seed) {
 
 // ---------- simulation ----------
 
-export function newRun(seed) {
+export function newRun(seed, version = RUN_VERSION) {
   return {
     seed: seed >>> 0,
-    course: makeCourse(seed),
+    course: makeCourse(seed, version),
     tick: 0,
     xQ: 0, yQ: 0, vy: 0,
     grounded: true, airTicks: 0, held: false, boost: false, boostTicks: 0,
@@ -319,8 +386,8 @@ export function step(s, downs = NONE) {
 }
 
 // Step a whole run from sorted edges [{ tick, down }]; stops at a crash or maxTicks.
-export function runEdges(seed, edges, maxTicks = 120 * 60 * 20) {
-  const s = newRun(seed);
+export function runEdges(seed, edges, maxTicks = 120 * 60 * 20, version = RUN_VERSION) {
+  const s = newRun(seed, version);
   s.events = null;
   const sorted = [...edges].sort((a, b) => a.tick - b.tick);
   const downs = [];
@@ -435,9 +502,9 @@ export function matchTable(match) {
   return { table, leaders: table.filter((r) => r.points === top).map((r) => r.name) };
 }
 
-export function newEnvelope(seed, names, rounds) {
+export function newEnvelope(seed, names, rounds, version = RUN_VERSION) {
   return {
-    version: RUN_VERSION,
+    version,
     seed: seed >>> 0,
     names: [...names],
     match: { rounds, played: 0, scores: Object.fromEntries(names.map((n) => [n, 0])), hands: {} },
@@ -506,7 +573,7 @@ const isRun = (r) => r && isName(r.name) && Number.isSafeInteger(r.score) && r.s
 
 export function validEnvelope(e) {
   try {
-    if (!e || typeof e !== "object" || e.version !== RUN_VERSION) return false;
+    if (!e || typeof e !== "object" || !VERSIONS.includes(e.version)) return false;
     if (!Number.isInteger(e.seed) || e.seed < 0 || e.seed > 0xffffffff) return false;
     if (!Number.isInteger(e.roundSeed) || e.roundSeed < 0 || e.roundSeed > 0xffffffff) return false;
     if (!Array.isArray(e.names) || e.names.length < 1 || e.names.length > MAX_PLAYERS || !e.names.every(isName)) return false;
@@ -531,15 +598,16 @@ export function validEnvelope(e) {
 
 // ---------- share links ----------
 
-export function encodeChallenge(seed) {
-  return `#v=${RUN_VERSION}&s=${(seed >>> 0).toString(16).padStart(8, "0")}`;
+export function encodeChallenge(seed, version = RUN_VERSION) {
+  return `#v=${version}&s=${(seed >>> 0).toString(16).padStart(8, "0")}`;
 }
 
 export function decodeChallenge(hash) {
   const m = /^#v=(\d{1,4})&s=([0-9a-f]{8})$/.exec(hash);
   if (!m) return null;
-  if (m[1] !== String(RUN_VERSION)) return null;
-  return { version: RUN_VERSION, seed: Number.parseInt(m[2], 16) >>> 0 };
+  const version = VERSIONS.find((v) => String(v) === m[1]);
+  if (!version) return null;
+  return { version, seed: Number.parseInt(m[2], 16) >>> 0 };
 }
 
 // The message that goes with a course link: the scores when there are some, best first.

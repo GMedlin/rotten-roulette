@@ -1,6 +1,6 @@
 // Daily Run rules shared by the page and the leaderboard Worker (worker/src/index.js), so both
 // agree on the day, the course and what counts as a finished run. Plus the page's API client.
-import { RUN_VERSION, HZ, runEdges, cleanName } from "./neonnerve-game.js";
+import { HZ, runEdges, cleanName } from "./neonnerve-game.js";
 
 export const API_URL = "https://neonnerve-board.code-monkey-arcade.workers.dev"; // worker/; empty hides the Daily Run
 export const MAX_TICKS = 10 * 60 * HZ; // longest run the board takes
@@ -18,6 +18,10 @@ export function dailySeed(day) {
   for (const ch of `neonnerve:${day}`) h = Math.imul(h ^ ch.charCodeAt(0), 0x01000193);
   return h >>> 0;
 }
+
+// Version 2 courses start on this day; the all-time list counts from it too (worker/src/index.js).
+export const V2_DAY = "2026-12-26";
+export const courseVersion = (day) => (day >= V2_DAY ? 2 : 1);
 
 // The open day a course belongs to: today, or yesterday for a run that crossed midnight.
 export function dayOfSeed(seed, nowMs) {
@@ -54,14 +58,15 @@ export function unpackEdges(packed) {
 export function checkRun(body, nowMs) {
   const bad = (error) => ({ error });
   if (!body || typeof body !== "object") return bad("bad run");
-  if (body.version !== RUN_VERSION) return bad("game version");
   const today = dayKey(nowMs);
   if (body.day !== today && body.day !== previousDay(today)) return bad("day closed");
+  const version = courseVersion(body.day);
+  if (body.version !== version) return bad("game version");
   const name = typeof body.name === "string" ? cleanName(body.name) : "";
   if (!name) return bad("name");
   const edges = unpackEdges(body.edges);
   if (!edges) return bad("bad taps");
-  const r = runEdges(dailySeed(body.day), edges, MAX_TICKS);
+  const r = runEdges(dailySeed(body.day), edges, MAX_TICKS, version);
   if (r.crashTick === null) return bad("unfinished run");
   return { day: body.day, name, score: r.score };
 }

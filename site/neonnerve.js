@@ -7,7 +7,7 @@ import { foldName } from "./chips.js";
 
 const KEY = "rr.neonnerve.match";
 const LINK_KEY = "rr.neonnerve.link";
-const DAILY_KEY = "rr.neonnerve.daily";
+const RUNNER_KEY = "rr.neonnerve.runner"; // who the Daily Run is credited to
 const CODE_KEY = "rr.neonnerve.code";
 const UNSENT_KEY = "rr.neonnerve.unsent";
 const PLAYERS_KEY = "rr.players";
@@ -460,7 +460,11 @@ function drawTrack(g, S, cam, obs) {
   }
 }
 
-const SHOWN_LABEL = new Set([0, 2, 4]); // first tap, first hold, first short
+// Words only on the first tap, first hold and first short of a course.
+function firstOfCue(o) {
+  for (let i = 0; i < o.i; i++) if (run.s.course.at(i).label === o.label) return false;
+  return true;
+}
 function drawCues(g, S, cam, obs) {
   const gy = S.L.ground;
   for (const o of obs) {
@@ -471,7 +475,7 @@ function drawCues(g, S, cam, obs) {
     else if (cue === "hold") {
       g.fillStyle = "#54f5ed"; g.fillRect(sx - 15, gy + 14, 12, 3); g.fillRect(sx - 1, gy + 14, 16, 3); g.fillRect(sx - 4, gy + 15, 5, 1);
     } else { g.fillStyle = "#fff6e1"; g.fillRect(sx - 9, gy + 14, 13, 3); g.fillRect(sx + 3, gy + 14, 3, 8); }
-    if (o.label && SHOWN_LABEL.has(o.i)) {
+    if (o.label && firstOfCue(o)) {
       g.font = "400 15px 'Bebas Neue', Impact, sans-serif";
       g.textAlign = "center";
       g.fillStyle = cue === "hold" ? "#8ff7f1" : "#fff6e1";
@@ -987,11 +991,13 @@ let mode = "match";
 let env = null;
 let setupSeed = newSeed();
 let linkSeed = null;
+let linkVersion = N.RUN_VERSION;
 let crew = loadPlayers();
 let rounds = N.DEFAULT_ROUNDS;
 
-const envKey = () => ({ link: LINK_KEY, daily: DAILY_KEY }[mode] ?? KEY);
-function saveEnv() { if (env) store.set(envKey(), env); }
+// A Daily Run is never saved: it can be run again any time, and a finished one is already on its way to the board.
+const envKey = () => (mode === "link" ? LINK_KEY : KEY);
+function saveEnv() { if (env && mode !== "daily") store.set(envKey(), env); }
 
 function route() {
   if (!env) return showSetup();
@@ -1008,7 +1014,7 @@ function renderCrew() {
   ul.innerHTML = "";
   if (!crew.length) {
     const li = document.createElement("li");
-    li.className = "nn-empty"; li.textContent = "Add at least one runner";
+    li.className = "nn-empty"; li.textContent = "Add at least one player";
     ul.append(li);
   }
   crew.forEach((name, i) => {
@@ -1021,23 +1027,69 @@ function renderCrew() {
     ul.append(li);
   });
   $("start").disabled = crew.length === 0;
-  $("daily-start").disabled = crew.length === 0;
-  $("daily-need").hidden = crew.length > 0;
   $("add-name").disabled = crew.length >= N.MAX_PLAYERS;
 }
+
+function addPlayer(name, err) {
+  err.hidden = true;
+  if (crew.length >= N.MAX_PLAYERS) { err.textContent = "Eight names max. Remove one under Pass the phone."; err.hidden = false; return false; }
+  crew.push(name);
+  store.set(PLAYERS_KEY, crew);
+  return true;
+}
+const inCrew = (name) => crew.find((c) => foldName(c) === foldName(name));
 
 $("add-form").addEventListener("submit", (e) => {
   e.preventDefault();
   const name = N.cleanName($("add-name").value);
   const err = $("crew-error");
-  err.hidden = true;
   if (!name) return;
-  if (crew.some((c) => foldName(c) === foldName(name))) { err.textContent = `${name} is already in the crew.`; err.hidden = false; return; }
-  if (crew.length >= N.MAX_PLAYERS) { err.textContent = "Eight runners max."; err.hidden = false; return; }
-  crew.push(name);
-  store.set(PLAYERS_KEY, crew);
+  if (inCrew(name)) { err.textContent = `${name} is already on the list.`; err.hidden = false; return; }
+  if (!addPlayer(name, err)) return;
   $("add-name").value = "";
   renderCrew();
+});
+
+// Who the Daily Run is credited to. With several names on the phone and none picked yet, it asks.
+let addingRunner = false;
+function runner() {
+  const saved = store.get(RUNNER_KEY);
+  return (typeof saved === "string" && inCrew(saved)) || (crew.length === 1 ? crew[0] : "");
+}
+function pickRunner(name) {
+  store.set(RUNNER_KEY, name);
+  addingRunner = false;
+  renderRunners();
+  paintBoards();
+}
+function renderRunners() {
+  const me = runner();
+  const box = $("runners");
+  box.replaceChildren();
+  const chip = (text, on, act) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = text;
+    b.className = on ? "chip on" : "chip";
+    b.setAttribute("aria-pressed", String(on));
+    b.addEventListener("click", act);
+    box.append(b);
+  };
+  for (const name of crew) chip(name, name === me && !addingRunner, () => pickRunner(name));
+  if (crew.length) chip("Someone else", addingRunner, () => { addingRunner = true; renderRunners(); $("runner-name").focus(); });
+  $("runner-form").hidden = crew.length > 0 && !addingRunner;
+  $("runner-error").hidden = true;
+  const ready = me && !addingRunner;
+  $("daily-start").disabled = !ready;
+  $("daily-start").textContent = ready ? `Run as ${me}` : crew.length && !addingRunner ? "Pick your name" : "Add your name";
+}
+$("runner-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const name = N.cleanName($("runner-name").value);
+  if (!name) return;
+  if (!inCrew(name) && !addPlayer(name, $("runner-error"))) return;
+  $("runner-name").value = "";
+  document.activeElement?.blur();
+  pickRunner(inCrew(name));
 });
 
 function paintRounds() {
@@ -1050,26 +1102,52 @@ $("r-plus").addEventListener("click", () => { rounds = Math.min(N.MAX_ROUNDS, ro
 
 function showSetup() {
   show("setup");
-  $("rounds-field").hidden = mode === "link";
-  $("start").textContent = "Hit the streets";
+  const link = mode === "link";
+  const daily = !link && setupTab === "daily";
+  const open = link ? null : unfinished();
+  $("setup-back").hidden = !open;
+  if (open) $("setup-back").textContent = open.match.rounds > 1 ? `Resume match, round ${Math.min(open.match.played + (open.phase === "results" ? 0 : 1), open.match.rounds)} of ${open.match.rounds}` : "Resume match";
+  $("modes").hidden = link;
+  for (const [id, on] of [["tab-daily", daily], ["tab-match", !daily]]) {
+    $(id).classList.toggle("on", on);
+    $(id).setAttribute("aria-pressed", String(on));
+  }
+  $("daily").hidden = !daily;
+  $("match").hidden = daily;
+  if (daily) {
+    $("daily-join").hidden = !!api;
+    $("daily-run").hidden = !api;
+    addingRunner = false;
+    renderRunners();
+    refreshBoard();
+    return;
+  }
+  $("rounds-field").hidden = link;
+  $("start").textContent = open ? "Start a new match" : "Start match";
+  $("start-note").hidden = !open;
   renderCrew();
   paintRounds();
   paintPreview();
-  $("setup-back").hidden = mode === "link" || !load(KEY);
-  $("daily").hidden = !api || mode === "link";
-  $("code-form").hidden = !apiUrl || !!api || mode === "link";
-  if (!$("daily").hidden) refreshBoard();
+}
+let setupTab = "match";
+function openTab(tab) { setupTab = tab; showSetup(); }
+$("tab-daily").addEventListener("click", () => openTab("daily"));
+$("tab-match").addEventListener("click", () => openTab("match"));
+
+function unfinished() {
+  const e = load(KEY);
+  return e && e.phase !== "champion" ? e : null;
 }
 
 $("start").addEventListener("click", () => {
   if (!crew.length) return;
   const seed = mode === "link" ? linkSeed : setupSeed;
-  env = N.newEnvelope(seed, crew.slice(0, N.MAX_PLAYERS), mode === "link" ? 1 : rounds);
+  env = N.newEnvelope(seed, crew.slice(0, N.MAX_PLAYERS), mode === "link" ? 1 : rounds, mode === "link" ? linkVersion : N.RUN_VERSION);
   saveEnv();
   sound.play("lock");
   showHandoff();
 });
-$("share-setup").addEventListener("click", () => share(mode === "link" ? linkSeed : setupSeed));
+$("share-setup").addEventListener("click", () => (mode === "link" ? share(linkSeed, [], linkVersion) : share(setupSeed)));
 
 let previewDone = false;
 function paintPreview() {
@@ -1126,15 +1204,17 @@ function roundLabel() {
 function showHandoff() {
   show("handoff");
   const name = env.order[env.activeIndex];
-  $("h-round").textContent = roundLabel();
+  const daily = mode === "daily";
+  $("h-round").textContent = daily ? "Daily Run" : roundLabel();
   $("h-name").textContent = name;
-  const lead = leaderOf(env.runs);
+  $("h-setup").textContent = daily ? "Back" : "Daily Run and setup";
+  const lead = daily ? dailyLeader() : leaderOf(env.runs);
   if (lead) {
-    $("h-mark").textContent = `${lead.name} set the mark.`;
+    $("h-mark").textContent = !daily ? `${lead.name} set the mark.` : foldName(lead.name) === foldName(name) ? "You lead today with" : `Today's best is ${lead.name}'s`;
     $("h-dist").textContent = `${fmt(lead.score)} M`;
     $("h-dist").hidden = false;
   } else {
-    $("h-mark").textContent = "Set the mark.";
+    $("h-mark").textContent = daily ? "Farthest run today leads the crew board." : "Set the mark.";
     $("h-dist").hidden = true;
   }
   $("ready").disabled = false;
@@ -1143,10 +1223,10 @@ function showHandoff() {
 $("ready").addEventListener("click", () => { $("ready").disabled = true; startRun(); });
 
 function resetRun() {
-  run.s = N.newRun(env.roundSeed);
+  run.s = N.newRun(env.roundSeed, env.version);
   run.clock = null;
   run.edges = []; run.lastEdgeTick = 0; run.taps = [];
-  run.leader = leaderOf(env.runs);
+  run.leader = mode === "daily" ? dailyLeader() : leaderOf(env.runs);
   run.passed = false;
   run.trail = []; run.parts = []; run.lines = [];
   run.crash = null; run.camOffset = 0;
@@ -1161,10 +1241,11 @@ function paintHud() {
   const name = env.order[env.activeIndex];
   $("hud-name").textContent = name;
   $("hud-name").setAttribute("aria-label", name);
-  $("hud-round").textContent = env.match.rounds > 1 ? `Round ${env.match.played + 1} / ${env.match.rounds}` : env.order.length > 1 ? "One round" : "Solo";
+  const daily = mode === "daily";
+  $("hud-round").textContent = daily ? "Daily Run" : env.match.rounds > 1 ? `Round ${env.match.played + 1} / ${env.match.rounds}` : env.order.length > 1 ? "One round" : "Solo";
   const f = $("hud-flag");
   f.classList.remove("passed");
-  f.innerHTML = run.leader ? `${esc(run.leader.name.toUpperCase())} ${fmt(run.leader.score)} M<small>the gold flag</small>` : "SET THE MARK<small>first runner</small>";
+  f.innerHTML = run.leader ? `${esc(run.leader.name.toUpperCase())} ${fmt(run.leader.score)} M<small>${daily ? "best today" : "the gold flag"}</small>` : daily ? "" : "SET THE MARK<small>first runner</small>";
   $("pause").disabled = false;
 }
 
@@ -1278,7 +1359,8 @@ function fillTicket() {
   if (me.pauses) extra.push(`${me.pauses} pause${me.pauses === 1 ? "" : "s"}`);
   $("t-extra").textContent = extra.join("  ·  ");
   const next = env.order[env.activeIndex + 1];
-  $("t-next").textContent = !done && next ? `Pass to ${next}` : multi ? "See the round" : "See your result";
+  $("t-board-go").hidden = mode !== "daily";
+  $("t-next").textContent = mode === "daily" ? "Try again" : !done && next ? `Pass to ${next}` : multi ? "See the round" : "See your result";
   $("live").textContent = `${me.name}: ${fmt(me.score)} metres. ${$("t-rank").textContent}`;
 }
 
@@ -1286,7 +1368,7 @@ function showTicket() {
   fillTicket();
   const t = $("ticket");
   t.hidden = false;
-  const btns = [$("t-next"), $("t-share")];
+  const btns = [$("t-next"), $("t-share"), $("t-board-go")];
   btns.forEach((b) => { b.disabled = true; });
   setTimeout(() => btns.forEach((b) => { b.disabled = false; }), Math.max(0, run.ignoreUntil - performance.now()));
 }
@@ -1315,21 +1397,28 @@ function showTicketStatic() {
 
 $("t-next").addEventListener("click", () => {
   if (performance.now() < run.ignoreUntil) return;
+  if (mode === "daily") { startDaily(env.names[0]); startRun(); return; } // today's course, even if midnight has passed
   env = N.advance(env);
   saveEnv();
   route();
 });
-$("t-share").addEventListener("click", () => share(env.roundSeed, env.runs.slice(-1)));
+$("t-share").addEventListener("click", () => share(env.roundSeed, env.runs.slice(-1), env.version));
+$("t-board-go").addEventListener("click", leaveToSetup);
 
 // ---------- results ----------
 
-function runsList(ol, runs) {
+function runsList(ol, runs, me = "") {
   ol.innerHTML = "";
   for (const r of N.rankRuns(runs)) {
     const li = document.createElement("li");
     if (r.rank === 1) li.className = "top";
     li.innerHTML = `<span class="rk">${r.rank}</span><span class="nm"></span><span class="ds">${fmt(r.score)} <small>m</small></span>`;
     li.querySelector(".nm").textContent = r.name;
+    if (me && foldName(r.name) === foldName(me)) {
+      li.classList.add("me");
+      const you = document.createElement("small"); you.textContent = "You";
+      li.querySelector(".nm").append(" ", you);
+    }
     ol.append(li);
   }
 }
@@ -1374,7 +1463,7 @@ function showResults() {
   if (last.runs.length > 1) sound.play("lock");
 }
 $("r-next").addEventListener("click", () => { env = N.nextRound(env); saveEnv(); showHandoff(); });
-$("r-share").addEventListener("click", () => { const last = env.history[env.history.length - 1]; share(last.seed, last.runs); });
+$("r-share").addEventListener("click", () => { const last = env.history[env.history.length - 1]; share(last.seed, last.runs, env.version); });
 
 function showChampion() {
   show("champion");
@@ -1398,8 +1487,6 @@ function showChampion() {
   if (matchMode) board($("c-board"), env.match.last || {});
   let best = null;
   for (const h of env.history) for (const r of h.runs) if (!best || r.score > best.score) best = r;
-  $("c-daily-wrap").hidden = mode !== "daily";
-  if (mode === "daily") { paintBoards(); refreshBoard(); }
   const lp = $("c-longest");
   lp.textContent = best ? best.name : "";
   if (best) { const b = document.createElement("b"); b.textContent = `${fmt(best.score)} m`; lp.append(b); }
@@ -1424,20 +1511,18 @@ function paintEmblem() {
 }
 
 $("again").addEventListener("click", () => {
-  if (mode === "daily") return startDaily(env.names); // today's course, even if midnight has passed
-  const seed = mode === "link" ? linkSeed : newSeed();
-  env = N.newEnvelope(seed, env.names, env.match.rounds);
+  const link = mode === "link";
+  env = N.newEnvelope(link ? linkSeed : newSeed(), env.names, env.match.rounds, link ? linkVersion : N.RUN_VERSION);
   saveEnv();
   showHandoff();
 });
-$("c-share").addEventListener("click", () => { const last = env.history[env.history.length - 1]; share(last.seed, last.runs); });
+$("c-share").addEventListener("click", () => { const last = env.history[env.history.length - 1]; share(last.seed, last.runs, env.version); });
 // Setup from the middle of a match: the match stays saved, with a way back to it.
 function leaveToSetup() {
-  if (mode === "daily") store.del(DAILY_KEY); // finished runs are already on the board or waiting to send
   if (mode === "link") history.replaceState(null, "", location.pathname);
   mode = "match";
   env = null;
-  showSetup();
+  openTab("daily");
 }
 $("h-setup").addEventListener("click", leaveToSetup);
 $("r-setup").addEventListener("click", leaveToSetup);
@@ -1449,7 +1534,7 @@ $("c-setup").addEventListener("click", () => {
   if (mode === "link") history.replaceState(null, "", location.pathname);
   mode = "match";
   setupSeed = newSeed();
-  showSetup();
+  openTab("match");
 });
 
 // ---------- share ----------
@@ -1461,8 +1546,8 @@ function toast(text) {
   t._t = setTimeout(() => { t.hidden = true; }, 1800);
 }
 
-async function share(seed, runs = []) {
-  const url = `${location.origin}${location.pathname}${N.encodeChallenge(seed)}`;
+async function share(seed, runs = [], version = N.RUN_VERSION) {
+  const url = `${location.origin}${location.pathname}${N.encodeChallenge(seed, version)}`;
   const text = N.shareText(runs);
   if (navigator.share) {
     try { await navigator.share({ title: "Neon Nerve", text, url }); return; }
@@ -1483,6 +1568,7 @@ let api = null;
 let boards = null;
 let boardTab = "today";
 let boardNote = "";
+let boardFailed = false;
 let boardLine = "";
 
 function useCode(code) {
@@ -1497,28 +1583,41 @@ $("code-form").addEventListener("submit", (e) => {
   if (!CODE_SHAPE.test(code)) { toast("That doesn't look like a crew code"); return; }
   store.set(CODE_KEY, code);
   useCode(code);
-  showSetup();
+  openTab("daily");
 });
 
-function startDaily(names) {
+function startDaily(name) {
+  const day = D.dayKey(Date.now());
   mode = "daily";
-  env = N.newEnvelope(D.dailySeed(D.dayKey(Date.now())), names, 1);
-  saveEnv();
-  showHandoff();
+  boardLine = "";
+  env = N.newEnvelope(D.dailySeed(day), [name], 1, D.courseVersion(day));
 }
+// The run to beat: the crew's best today, if the board on hand is for this course.
+const dailyLeader = () => (boards && D.dailySeed(boards.day) === env.seed ? leaderOf(boards.today) : null);
 $("daily-start").addEventListener("click", () => {
-  if (!crew.length) return;
+  if (!runner()) return;
   sound.play("lock");
-  startDaily(crew.slice(0, N.MAX_PLAYERS));
+  startDaily(runner());
+  showHandoff();
 });
 
+const TABS = { today: "Today", best: "All time" };
+function boardCaption() {
+  if (boardTab === "today") return "Each runner's best on today's course.";
+  return boards.day >= D.V2_DAY ? "Each runner's longest Daily Run since December 26, when the courses got harder." : "Each runner's longest Daily Run on any day.";
+}
 function paintBoards() {
-  for (const id of ["daily-board", "c-daily"]) {
-    const box = $(id);
-    box.replaceChildren();
+  const box = $("daily-board");
+  box.replaceChildren();
+  const line = (text) => {
+    const p = document.createElement("p");
+    p.className = "nn-copy nn-boardnote"; p.textContent = text;
+    box.append(p);
+  };
+  if (boards) {
     const tabs = document.createElement("div");
     tabs.className = "chips";
-    for (const [key, label] of [["today", "Today"], ["best", "All time"]]) {
+    for (const [key, label] of Object.entries(TABS)) {
       const b = document.createElement("button");
       b.type = "button"; b.textContent = label;
       b.className = key === boardTab ? "chip on" : "chip";
@@ -1527,19 +1626,21 @@ function paintBoards() {
       tabs.append(b);
     }
     box.append(tabs);
-    const rows = boards?.[boardTab] ?? [];
+    const rows = boards[boardTab];
+    line(rows.length ? boardCaption() : boardTab === "today" ? "No runs yet today. Go first." : "No runs yet.");
     if (rows.length) {
       const ol = document.createElement("ol");
       ol.className = "nn-runs";
-      runsList(ol, rows);
+      runsList(ol, rows, runner());
       box.append(ol);
     }
-    const note = boardNote || (boards && !rows.length ? "No runs yet. Set the mark." : "");
-    if (note) {
-      const p = document.createElement("p");
-      p.className = "nn-copy nn-boardnote"; p.textContent = note;
-      box.append(p);
-    }
+  }
+  if (boardNote) line(boardNote);
+  if (boardFailed) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "ghost wide"; b.textContent = "Try the board again";
+    b.addEventListener("click", refreshBoard);
+    box.append(b);
   }
 }
 
@@ -1548,11 +1649,13 @@ function paintBoardLine() {
   $("t-board").textContent = boardLine;
 }
 
-const boardError = (e) => (e.status === 401 ? "That crew code isn't right. Ask for a new invite link." : "Can't reach the crew board right now.");
+const boardError = (e) => (e.status === 401 ? "That crew code isn't right. Ask for a new invite link." : "Can't reach the crew board. You can still run; your score goes up when you're back online.");
 
 async function refreshBoard() {
   if (!api) return;
-  if (!boards) boardNote = "Loading the crew board...";
+  boardTab = "today";
+  boardFailed = false;
+  boardNote = boards ? "" : "Loading the crew board...";
   paintBoards();
   try {
     await sendUnsent();
@@ -1560,7 +1663,8 @@ async function refreshBoard() {
     boardNote = "";
   } catch (e) {
     boardNote = boardError(e);
-    if (e.status === 401) $("code-form").hidden = false;
+    boardFailed = e.status !== 401;
+    if (e.status === 401) $("daily-join").hidden = false;
   }
   paintBoards();
 }
@@ -1590,7 +1694,7 @@ async function postRun(name, seed, taps) {
   const day = D.dayOfSeed(seed, Date.now());
   if (!api || !day) return;
   const id = `${Date.now()}-${newSeed()}`;
-  store.set(UNSENT_KEY, [...loadUnsent(), { id, version: N.RUN_VERSION, day, name, edges: D.packEdges(taps) }].slice(-20));
+  store.set(UNSENT_KEY, [...loadUnsent(), { id, version: env.version, day, name, edges: D.packEdges(taps) }].slice(-20));
   boardLine = "Sending to the crew board...";
   paintBoardLine();
   try {
@@ -1599,7 +1703,7 @@ async function postRun(name, seed, taps) {
     if (out?.id !== id) boardLine = "On the crew board";
     else if (out.error) boardLine = "The crew board didn't take this run.";
     else {
-      boards = { today: out.today, best: out.best };
+      boards = out;
       boardNote = "";
       const mine = N.rankRuns(out.today).find((r) => foldName(r.name) === foldName(name));
       boardLine = !mine ? "On the crew board" : mine.score > out.score
@@ -1616,7 +1720,7 @@ async function postRun(name, seed, taps) {
 
 $("link-solo").addEventListener("click", () => {
   const name = crew[0] || "You";
-  env = N.newEnvelope(linkSeed, [name], 1);
+  env = N.newEnvelope(linkSeed, [name], 1, linkVersion);
   saveEnv();
   showHandoff();
 });
@@ -1650,7 +1754,7 @@ function boot() {
     store.set(CODE_KEY, invite);
     history.replaceState(null, "", location.pathname);
     useCode(invite);
-    showSetup(); // where the Daily Run is, even with a match in progress
+    openTab("daily"); // even with a match in progress
     return;
   }
   useCode(store.get(CODE_KEY));
@@ -1660,8 +1764,9 @@ function boot() {
     if (!ch) { show("badlink"); return; }
     mode = "link";
     linkSeed = ch.seed;
+    linkVersion = ch.version;
     const saved = load(LINK_KEY);
-    if (saved && saved.seed === linkSeed) {
+    if (saved && saved.seed === linkSeed && saved.version === linkVersion) {
       resumeSaved(saved);
       route();
       return;
@@ -1670,11 +1775,8 @@ function boot() {
     show("link");
     return;
   }
-  // Finish an open Daily Run first, if its course is still today's or yesterday's.
-  const daily = load(DAILY_KEY);
-  const midDaily = api && daily && D.dayOfSeed(daily.seed, Date.now());
-  if (midDaily) mode = "daily";
-  resumeSaved(midDaily ? daily : load(KEY));
+  if (api) return openTab("daily"); // an open match is one tap away at the top
+  resumeSaved(load(KEY));
   route();
 }
 
@@ -1682,7 +1784,7 @@ function boot() {
 window.__nn = {
   runEdges(edges) {
     const seed = env ? env.roundSeed : mode === "link" ? linkSeed : setupSeed;
-    const r = N.runEdges(seed, edges);
+    const r = N.runEdges(seed, edges, undefined, env?.version);
     return { crashTick: r.crashTick, metres: r.metres };
   },
   get seed() { return env ? env.roundSeed : mode === "link" ? linkSeed : setupSeed; },
