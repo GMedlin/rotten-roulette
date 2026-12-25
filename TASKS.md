@@ -2,11 +2,13 @@
 
 ## Now
 
-Goal: Flashy update and Neon Nerve (Garett, 2026-12-13). Plans `docs/briefs/flashy-v1.md`, `docs/briefs/runner-build.md`; history `_archive/now-history.md`.
-Next action: Garett judges Neon Nerve's tap/hold feel on his phone; tune `neonnerve-game.js` from his answer.
+Registry: rotten-roulette/version-1
+Goal: Neon Nerve crew leaderboard (Garett, 2026-12-24): a Daily Run on one shared course, scores checked by replaying the taps, on a Cloudflare Worker with a database. Earlier plans `docs/briefs/flashy-v1.md`, `docs/briefs/runner-build.md`; history `_archive/now-history.md`.
+Next action: Write the leaderboard brief `docs/briefs/leaderboard.md`, then build and test the Worker and the Daily Run screen locally; deploying needs Garett's one-time Cloudflare sign-in.
+Feedback (Garett, 2026-12-24): Neon Nerve's tap and hold feel great, no tuning; the crew is enjoying it and was sending score screenshots. NBA Salaries and NBA Fantasy have been fine.
 Live 2026-12-13: Neon Nerve (`6e062c9`, verified: 127 tests, two-player run with crash, results and share link at 390x844, link run at 390x430, home and seven pages live with no console errors); streams A, B, C; arcade home screen (Movies at `movies.html`, one 52px top bar); name-only Battle Sim search (works on Garett's phone).
 Live 2026-12-24: the reveal bar reaches the target marker on an exact hit in Movies, Video Games, NBA Salaries and NBA Fantasy (PR #3, `9e13f24`; exact-200 Movies round replayed on the live page). `tests/pages.test.mjs` checks every page's viewport tag and title (PR #2, `2b787ea`).
-Waiting: crew game night feedback on Battle Sim version 2, NBA Salaries and NBA Fantasy (Garett). NBA row parked; to resume add `Registry: rotten-roulette/version-1`.
+Open: crew feedback on Battle Sim version 2.
 Hub name: **Code Monkey Arcade**; page titles "<game> - Code Monkey Arcade", home-screen label "Code Monkey".
 
 ## NBA Salary variant (worktree session nba-salary)

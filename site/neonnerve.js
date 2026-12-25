@@ -1306,7 +1306,7 @@ $("t-next").addEventListener("click", () => {
   saveEnv();
   route();
 });
-$("t-share").addEventListener("click", () => share(env.roundSeed));
+$("t-share").addEventListener("click", () => share(env.roundSeed, env.runs.slice(-1)));
 
 // ---------- results ----------
 
@@ -1361,7 +1361,7 @@ function showResults() {
   if (last.runs.length > 1) sound.play("lock");
 }
 $("r-next").addEventListener("click", () => { env = N.nextRound(env); saveEnv(); showHandoff(); });
-$("r-share").addEventListener("click", () => { const last = env.history[env.history.length - 1]; share(last.seed); });
+$("r-share").addEventListener("click", () => { const last = env.history[env.history.length - 1]; share(last.seed, last.runs); });
 
 function showChampion() {
   show("champion");
@@ -1414,7 +1414,7 @@ $("again").addEventListener("click", () => {
   saveEnv();
   showHandoff();
 });
-$("c-share").addEventListener("click", () => share(env.history[env.history.length - 1].seed));
+$("c-share").addEventListener("click", () => { const last = env.history[env.history.length - 1]; share(last.seed, last.runs); });
 $("c-setup").addEventListener("click", () => {
   store.del(envKey());
   env = null;
@@ -1432,15 +1432,15 @@ function toast(text) {
   t._t = setTimeout(() => { t.hidden = true; }, 1800);
 }
 
-async function share(seed) {
+async function share(seed, runs = []) {
   const url = `${location.origin}${location.pathname}${N.encodeChallenge(seed)}`;
-  const text = "Same track on every phone. Compare distances when you're done.";
+  const text = N.shareText(runs);
   if (navigator.share) {
     try { await navigator.share({ title: "Neon Nerve", text, url }); return; }
     catch (e) { if (e && e.name === "AbortError") return; }
   }
-  try { await navigator.clipboard.writeText(url); toast("Course link copied"); return; } catch { /* fall through */ }
-  $("share-url").value = url;
+  try { await navigator.clipboard.writeText(`${text} ${url}`); toast(runs.length ? "Score and link copied" : "Course link copied"); return; } catch { /* fall through */ }
+  $("share-url").value = `${text} ${url}`;
   $("share-box").hidden = false;
   $("share-url").select();
 }

@@ -450,3 +450,11 @@ test("a decoded link generates the exact golden course on a clean client", () =>
   const c = N.makeCourse(seed);
   assert.deepEqual([c.at(0).T, c.at(5).type, c.at(8).xQ], [240, "W", 494250]);
 });
+
+test("the share message carries the scores, best first", () => {
+  const ann = { name: "Ann", score: 8123 }, ben = { name: "Ben", score: 9040 };
+  assert.match(N.shareText([]), /same track on every phone/);
+  assert.equal(N.shareText([ann]), "Ann ran 812.3 m in Neon Nerve. Same track, your turn.");
+  assert.equal(N.shareText([{ name: "You", score: 8123 }]), "I ran 812.3 m in Neon Nerve. Same track, your turn.");
+  assert.equal(N.shareText([ann, ben]), "Neon Nerve: Ben 904.0 m, Ann 812.3 m. Same track, your turn.");
+});
