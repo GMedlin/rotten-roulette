@@ -4,12 +4,12 @@
 
 export const KEY = "rr.chips";
 export const START = 1000;
-export const FLOOR = 500; // a broke wallet is topped up to this once per calendar day
+export const FLOOR = 500; // a broke wallet is topped up to this once per calendar day, on the phone's own clock
 const LEDGER = 50;
 const SETTLED = 200;
 
 export const foldName = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").trim().toLowerCase();
-const day = (ms) => new Date(ms).toISOString().slice(0, 10);
+const day = (ms) => new Date(ms).toDateString(); // local, so the day turns at the player's midnight
 
 export function createWallets({ storage, now = () => Date.now() } = {}) {
   function load() {
@@ -27,15 +27,13 @@ export function createWallets({ storage, now = () => Date.now() } = {}) {
   function wallet(name) {
     const k = foldName(name);
     if (!k) throw new Error("wallet needs a name");
-    const today = day(now());
     let w = data.w[k];
-    if (!w) w = data.w[k] = { bal: START, day: today, log: [{ t: now(), d: START, memo: "Welcome chips" }] };
-    if (w.day !== today) {
-      w.day = today;
-      if (w.bal < FLOOR) {
-        w.log.unshift({ t: now(), d: FLOOR - w.bal, memo: "Daily top-up" });
-        w.bal = FLOOR;
-      }
+    if (!w) w = data.w[k] = { bal: START, log: [{ t: now(), d: START, memo: "Welcome chips" }] };
+    // Every change is logged, so the newest entry says which day the wallet went under the floor.
+    // (Older wallets also hold a UTC `day`; it is ignored.)
+    if (w.bal < FLOOR && day(w.log[0].t) !== day(now())) {
+      w.log.unshift({ t: now(), d: FLOOR - w.bal, memo: "Daily top-up" });
+      w.bal = FLOOR;
     }
     w.log = w.log.slice(0, LEDGER);
     return w;
