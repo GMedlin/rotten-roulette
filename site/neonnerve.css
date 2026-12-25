@@ -147,14 +147,17 @@
 .nn-extra { color: var(--gold); font-size: 13px; margin-bottom: 12px !important; }
 .nn-ticket .big { margin-top: 0; }
 
-.nn-boardline { color: var(--cyan); font-weight: 800; font-size: 14px; margin-bottom: 12px !important; }
+.nn-boardline { color: var(--cyan); font-weight: 800; font-size: 16px; margin-bottom: 12px !important; }
 
 /* Daily Run and crew board */
-.nn-daily { margin: 0 0 18px; padding: 0 0 18px; border-bottom: 1px solid var(--line-strong); }
-.nn-board { margin: 0 0 14px; }
+.nn-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin: 0 0 16px; padding: 4px; border: 1px solid var(--line-strong); border-radius: 14px; background: var(--well); }
+.nn-modes button { min-height: 44px; border: 0; border-radius: 10px; background: none; color: var(--muted); font: 400 20px/1 var(--display); letter-spacing: .5px; }
+.nn-modes button.on { background: var(--panel-2); color: var(--gold-hi); box-shadow: 0 0 0 1px var(--gold); }
+.nn-runners { margin-bottom: 10px; }
+.nn-startnote { margin: 10px 0 0; }
+.nn-board { margin: 18px 0 0; }
 .nn-board .chips { justify-content: center; }
-.nn-setupback { margin: 0 0 16px; }
-.nn-code { margin-top: 12px; }
+.nn-panel .nn-setupback { margin: 0 0 16px; }
 .nn-boardnote { text-align: center; margin: 12px 0 0; }
 
 /* Results and champion */
@@ -166,6 +169,8 @@
 }
 .nn-runs li.top { border-color: var(--gold); background: linear-gradient(90deg, #3a2a12, var(--panel-2)); }
 .nn-runs .rk { font: 400 22px/1 var(--display); color: var(--muted); }
+.nn-runs li.me { outline: 2px solid var(--nn-turq); outline-offset: -1px; }
+.nn-runs .nm small { margin-left: 4px; color: var(--nn-turq); font-size: 12px; }
 .nn-runs li.top .rk { color: var(--gold); }
 .nn-runs .nm { font-weight: 800; overflow-wrap: anywhere; }
 .nn-runs .ds { font: 400 24px/1 var(--display); color: var(--cream); }

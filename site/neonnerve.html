@@ -43,7 +43,7 @@
   <section id="link" class="panel nn-panel" hidden>
     <p class="label">A course came in</p>
     <h2 class="nn-big">Same track on every phone</h2>
-    <p class="nn-copy">Someone sent you this exact course. Run it, then compare distances when you're done.</p>
+    <p class="nn-copy">Someone sent you this exact course. Run it, then compare distances. It's just for fun and doesn't count on the crew board.</p>
     <button id="link-solo" class="big" type="button">Run solo</button>
     <button id="link-crew" class="ghost wide" type="button">Pass the phone</button>
     <a id="link-back" class="ghost wide nn-linkback" href="neonnerve.html" hidden>Back to your match</a>
@@ -57,43 +57,60 @@
 
   <!-- Setup -->
   <section id="setup" class="panel nn-panel" hidden>
-    <button id="setup-back" class="ghost wide nn-setupback" type="button" hidden>Back to your match</button>
-    <div id="daily" class="nn-daily" hidden>
-      <p class="label">Daily Run</p>
-      <p class="nn-copy">One course for the whole crew, new at midnight. Run it as often as you like; your best counts.</p>
-      <div id="daily-board" class="nn-board"></div>
-      <button id="daily-start" class="big" type="button">Run today's course</button>
-      <p id="daily-need" class="nn-copy center" hidden>Add your name below first.</p>
-    </div>
-    <canvas id="preview" class="nn-preview" aria-hidden="true"></canvas>
-    <p class="nn-howto"><strong>Tap</strong> to jump. <strong>Hold</strong> to go higher.<br>Beat the gold flag.</p>
-
-    <div class="field">
-      <span class="label">The crew</span>
-      <ul id="crew" class="nn-crew"></ul>
-      <form id="add-form" class="stepper add">
-        <input id="add-name" type="text" maxlength="20" placeholder="Add a name" autocomplete="off" autocapitalize="words" enterkeyhint="done" aria-label="Player name">
-        <button class="ghost small" type="submit">Add</button>
-      </form>
-      <p id="crew-error" class="error" hidden></p>
+    <button id="setup-back" class="ghost wide nn-setupback" type="button" hidden></button>
+    <div id="modes" class="nn-modes" hidden>
+      <button id="tab-daily" type="button">Daily Run</button>
+      <button id="tab-match" type="button">Pass the phone</button>
     </div>
 
-    <div class="field" id="rounds-field">
-      <span class="label">Rounds</span>
-      <div class="stepper rounds">
-        <button id="r-minus" class="ghost small" type="button" aria-label="Fewer rounds">-</button>
-        <input id="rounds" type="text" inputmode="numeric" value="3" readonly aria-label="Rounds">
-        <button id="r-plus" class="ghost small" type="button" aria-label="More rounds">+</button>
+    <div id="daily" hidden>
+      <p class="nn-copy center">One course for the crew, new at midnight Central. Run it all you like; your best counts.</p>
+      <div id="daily-join" hidden>
+        <p class="nn-copy center">Enter the crew code to run and see the board.</p>
+        <form id="code-form" class="stepper add nn-code">
+          <input id="code" type="text" maxlength="64" placeholder="Crew code" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="Crew code">
+          <button class="ghost small" type="submit">Join</button>
+        </form>
+      </div>
+      <div id="daily-run">
+        <div class="field">
+          <span class="label">Who's running?</span>
+          <div id="runners" class="chips nn-runners"></div>
+          <form id="runner-form" class="stepper add" hidden>
+            <input id="runner-name" type="text" maxlength="20" placeholder="Your name on the board" autocomplete="off" autocapitalize="words" enterkeyhint="done" aria-label="Your name on the board">
+            <button class="ghost small" type="submit">Add</button>
+          </form>
+          <p id="runner-error" class="error" hidden></p>
+        </div>
+        <button id="daily-start" class="big" type="button"></button>
+        <div id="daily-board" class="nn-board"></div>
       </div>
     </div>
 
-    <p class="nn-copy center">One run each. Same track. Farthest wins.</p>
-    <button id="start" class="big" type="button">Hit the streets</button>
-    <button id="share-setup" class="ghost wide" type="button">Share this course</button>
-    <form id="code-form" class="stepper add nn-code" hidden>
-      <input id="code" type="text" maxlength="64" placeholder="Crew code" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="Crew code">
-      <button class="ghost small" type="submit">Join board</button>
-    </form>
+    <div id="match">
+      <canvas id="preview" class="nn-preview" aria-hidden="true"></canvas>
+      <p class="nn-howto">One phone, one run each, same track. <strong>Farthest wins.</strong></p>
+      <div class="field">
+        <span class="label">Players on this phone</span>
+        <ul id="crew" class="nn-crew"></ul>
+        <form id="add-form" class="stepper add">
+          <input id="add-name" type="text" maxlength="20" placeholder="Add a name" autocomplete="off" autocapitalize="words" enterkeyhint="done" aria-label="Player name">
+          <button class="ghost small" type="submit">Add</button>
+        </form>
+        <p id="crew-error" class="error" hidden></p>
+      </div>
+      <div class="field" id="rounds-field">
+        <span class="label">Rounds</span>
+        <div class="stepper rounds">
+          <button id="r-minus" class="ghost small" type="button" aria-label="Fewer rounds">-</button>
+          <input id="rounds" type="text" inputmode="numeric" value="3" readonly aria-label="Rounds">
+          <button id="r-plus" class="ghost small" type="button" aria-label="More rounds">+</button>
+        </div>
+      </div>
+      <button id="start" class="big" type="button"></button>
+      <p id="start-note" class="nn-copy center nn-startnote" hidden>This replaces the match in progress.</p>
+      <button id="share-setup" class="ghost wide" type="button">Share this course</button>
+    </div>
   </section>
 
   <!-- Handoff -->
@@ -111,7 +128,7 @@
       <li><span class="cue short" aria-hidden="true"></span> Quick tap under low roofs</li>
     </ul>
     <button id="ready" class="big" type="button">I'm ready</button>
-    <button id="h-setup" class="ghost wide" type="button">Setup</button>
+    <button id="h-setup" class="ghost wide" type="button"></button>
   </section>
 
   <!-- Run -->
@@ -149,6 +166,7 @@
           <p id="t-extra" class="nn-extra"></p>
           <p id="t-board" class="nn-boardline" hidden></p>
           <button id="t-next" class="big" type="button"></button>
+          <button id="t-board-go" class="ghost wide" type="button" hidden>See the crew board</button>
           <button id="t-share" class="ghost wide" type="button">Share my score</button>
         </div>
       </div>
@@ -169,10 +187,8 @@
       <ol id="r-board" class="scoreboard"></ol>
     </div>
     <button id="r-next" class="big" type="button"></button>
-    <div class="row">
-      <button id="r-share" class="ghost" type="button">Share the scores</button>
-      <button id="r-setup" class="ghost" type="button">Setup</button>
-    </div>
+    <button id="r-share" class="ghost wide" type="button">Share the scores</button>
+    <button id="r-setup" class="ghost wide" type="button">Daily Run and setup</button>
   </section>
 
   <!-- Champion -->
@@ -185,10 +201,6 @@
     <div id="c-match" class="match-card">
       <p class="label">Match score</p>
       <ol id="c-board" class="scoreboard"></ol>
-    </div>
-    <div id="c-daily-wrap" hidden>
-      <p class="label">Crew board</p>
-      <div id="c-daily" class="nn-board"></div>
     </div>
     <p class="label">Longest run</p>
     <p id="c-longest" class="nn-longest"></p>

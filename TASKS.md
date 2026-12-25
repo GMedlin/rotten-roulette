@@ -4,7 +4,8 @@
 
 Registry: rotten-roulette/version-1
 Goal: Neon Nerve crew leaderboard (Garett, 2026-12-24): a Daily Run on one shared course, scores checked by replaying the taps, on a Cloudflare Worker with a database. Earlier plans `docs/briefs/flashy-v1.md`, `docs/briefs/runner-build.md`; history `_archive/now-history.md`.
-Next action: Garett sends the crew the invite link and tries a Daily Run on his iPhone; fix what he or the crew reports.
+Next action: Garett and the crew play the first version 2 Daily Run on 2026-12-26 (harder, more varied courses; the all-time list starts over that day); tune difficulty from what they say.
+Live 2026-12-25: Neon Nerve screens reworked after Fable and Codex reviews (Daily Run and Pass the phone tabs, one named runner, clearer board) and version 2 courses.
 Live 2026-12-25: Daily Run and crew board (PR #7, #8; server setup and upkeep commands in `docs/briefs/leaderboard.md`); share buttons send the score (PR #6). Not checked on a real iPhone. The Worker has no rate limit.
 Feedback (Garett, 2026-12-24): Neon Nerve's tap and hold feel great, no tuning; the crew is enjoying it and was sending score screenshots. NBA Salaries and NBA Fantasy have been fine.
 Live 2026-12-13: Neon Nerve (`6e062c9`, verified: 127 tests, two-player run with crash, results and share link at 390x844, link run at 390x430, home and seven pages live with no console errors); streams A, B, C; arcade home screen (Movies at `movies.html`, one 52px top bar); name-only Battle Sim search (works on Garett's phone).
