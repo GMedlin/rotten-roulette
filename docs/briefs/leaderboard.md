@@ -20,8 +20,9 @@ Garett, 2026-12-24: "a shared crew leaderboard on Cloudflare would be great". Th
 
 Changing the physics changes old replays: bump `RUN_VERSION`, then redeploy the Worker with the site.
 
-## Going live
+## Live setup (2026-12-25)
 
-1. Garett signs in once: `npx wrangler login`.
-2. Create the database, put its id in `worker/wrangler.jsonc`, apply the migration, set `CREW_CODE`, deploy.
-3. Put the Worker's address in `API_URL`, merge, and play one Daily Run on the live page.
+- Worker `neonnerve-board` at https://neonnerve-board.code-monkey-arcade.workers.dev, database `neonnerve-board` (D1), in Garett's Cloudflare account.
+- Redeploy from `worker/`: `npx wrangler deploy`. New migration: `npx wrangler d1 migrations apply neonnerve-board --remote`.
+- Change the crew code: `npx wrangler secret put CREW_CODE` (6 to 64 letters, digits, `-` or `_`), then send the crew a new invite link. The old code stops working at once.
+- Remove a player or a bad run: `npx wrangler d1 execute neonnerve-board --remote --command "DELETE FROM runs WHERE name_key = '<name in lower case>'"`.
