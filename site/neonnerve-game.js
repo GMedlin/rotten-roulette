@@ -3,8 +3,8 @@
 // Design: docs/briefs/runner-design.md; build brief docs/briefs/runner-build.md wins where they differ.
 // Bump RUN_VERSION whenever a change could alter the outcome of an existing challenge.
 
-export const RUN_VERSION = 2; // course generator; version 1 still plays for older links and saved matches
-export const VERSIONS = [1, 2];
+export const RUN_VERSION = 3; // course generator; versions 1 and 2 still play for older links and saved matches
+export const VERSIONS = [1, 2, 3];
 export const HZ = 120;
 export const Q = 120; // position units per world unit (u)
 export const UNITS_PER_METRE = 12;
@@ -37,8 +37,67 @@ export const OBSTACLES = {
   H: { name: "Signal tower", w: 28, top: 131, press: 48, rec: 30, hold: [27, Infinity], cue: "hold" },
   G: { name: "Broken rail", before: 37, after: 37, press: 48, rec: 30, hold: [27, Infinity], cue: "hold" },
   A: { name: "Low bridge", w: 28, top: 26, beam: { w: 64, bottom: 168, top: 186 }, press: 30, rec: 8, hold: [0, 18], cue: "short" },
+  // Version 3. press null: the right move is not to press.
+  K: { name: "Live wire", w: 40, bottom: 56, press: null, cue: "stay", say: "DON'T JUMP", many: "live wires", how: "Stay down under live wires" },
+  B: { name: "Hover bike", w: 56, top: 42, speed: 150, press: 30, rec: 8, hold: [0, 18], cue: "tap", say: "TAP", many: "hover bikes", how: "Hover bikes come at you: tap" },
+  R: { name: "Rooftop", top: 62, long: 90, press: 30, rec: 8, hold: [0, 18], cue: "tap", say: "TAP ONTO IT", many: "rooftops", how: "Tap to land on rooftops" },
+  P: { name: "Spring pad", pad: 50, before: 40, after: 40, press: null, cue: "launch", say: "DON'T JUMP", many: "spring pads", how: "Don't jump, spring pads launch you" },
 };
-// ---------- version 2 courses ----------
+export const SPRING_VY = 1000; // 100 ticks of flight: off the pad at T - 50, down at T + 50
+const PAD_Q = 30 * Q;
+
+// ---------- version 3 courses ----------
+
+// Around an obstacle's centre tick: the runner must be down LEAD ticks before it, and is down again
+// LAND ticks after it, both with presses 7 ticks off in the worst direction. 6 more ticks on the ground between.
+export const LEAD = { S: 37, W: 37, A: 37, B: 37, R: 37, H: 55, G: 55, K: 14, P: 52 };
+export const LAND = { S: 59, W: 59, A: 59, B: 59, R: 122, H: 54, G: 54, K: 14, P: 50 };
+export const minGap = (a, b) => Math.max(84, LAND[a] + 6 + LEAD[b]);
+const GUESTS = ["KB", "KR", "BR", "BP", "RP"]; // live wires with spring pads would leave too little to press
+const COMBOS = ["HGH", "GAG", "HAH", "HKH", "GKG", "HK", "GK", "KH", "HBH", "BG", "GB", "BHB", "RH", "RG", "HR", "GR", "PH", "PG", "HP", "GP"];
+
+function picker(seed) {
+  let h = Math.imul(seed ^ (seed >>> 16), 0x45d9f3b); // neighbouring seeds must not start alike
+  h = Math.imul(h ^ (h >>> 16), 0x45d9f3b);
+  const random = makeRandom(h ^ (h >>> 16));
+  return (list) => list[Math.floor((random() >>> 8) * list.length / 16777216)];
+}
+// The two new obstacles a course is built around; the other two turn up from 1,000 m.
+export const guestsOf = (seed) => picker(seed)(GUESTS);
+
+function* sequenceV3(seed, metresNow) {
+  const pick = picker(seed);
+  const guests = pick(GUESTS);
+  const intro = pick("SW") + pick("HG") + guests[pick([0, 1])] + "A";
+  const start = intro + (intro.includes(guests[0]) ? guests[1] : guests[0]);
+  let last = "";
+  for (const type of start) {
+    yield { type, gap: last ? Math.max(INTRO_GAP, minGap(last, type)) + pick([0, 6, 12, 18]) : 0 };
+    last = type;
+  }
+  let before = "";
+  let rest = 0;
+  const others = [..."KBRP"].filter((t) => !guests.includes(t)).join("");
+  for (;;) {
+    const m = metresNow();
+    const allowed = "SWHGA" + guests + (m >= 1000 ? others : "");
+    let set;
+    if (m >= 350 && pick(m < 1000 ? [1, 0] : [1, 1, 0])) set = pick(COMBOS.filter((c) => c[0] !== last && [...c].every((t) => allowed.includes(t))));
+    else {
+      const pool = pick(m < 500 ? [1, 0] : [1, 0, 0]) ? guests : m >= 1000 && pick([1, 0, 0, 0]) ? others : band(MIX, m);
+      do set = pick(pool); while (set === last && (set === before || "KP".includes(set)));
+    }
+    const ease = band(EASE, m) + pick(m < 1000 ? [0, 6, 12, 24] : [0, 0, 6, 12]) + rest;
+    for (const [i, type] of [...set].entries()) {
+      yield { type, gap: minGap(last, type) + (i ? 0 : ease) };
+      before = last;
+      last = type;
+    }
+    rest = set.length > 1 ? 12 : 0;
+  }
+}
+
+// ---------- version 2 courses (frozen) ----------
 
 // Least ticks between obstacle centres, by the later one. A hold needs its press sooner, so it needs
 // more room; both leave 6 ticks on the ground when both presses are 7 ticks off in the worst direction.
@@ -143,15 +202,19 @@ function makeObstacle(i, type, T) {
   const o = {
     i, type, T,
     xQ: travel(T),
-    cueQ: travel(T - def.press),
+    cueQ: travel(T - (def.press ?? def.pad ?? 30)),
     label: i < INTRO_LENGTH ? def.cue : null,
     spark: null,
   };
-  if (type === "G") {
+  if (type === "G" || type === "P") {
     o.g0 = travel(T - def.before); // boundary positions are supported (inclusive)
     o.g1 = travel(T + def.after);
     o.left = o.g0;
     o.right = o.g1;
+    if (type === "P") o.padQ = o.cueQ;
+  } else if (type === "R") { // xQ is the front edge
+    o.left = o.xQ;
+    o.right = travel(T + def.long);
   } else {
     const half = (def.beam ? Math.max(def.w, def.beam.w) : def.w) / 2;
     o.left = o.xQ - half * Q;
@@ -160,15 +223,16 @@ function makeObstacle(i, type, T) {
   if (type === "H" || type === "G" || type === "A") {
     o.spark = { xQ: o.xQ, yQ: jumpAt(def.rec, def.press).y + CHAMBER_Y * Q };
   }
+  if (type === "P") o.spark = { xQ: o.xQ, yQ: (SPRING_VY * 50 - GRAVITY * 1275) + CHAMBER_Y * Q };
   return o;
 }
 
 // Endless deterministic course. course.at(i) generates on demand; nothing reads input or the clock.
 export function makeCourse(seed, version = RUN_VERSION) {
-  return version === 1 ? makeCourseV1(seed) : makeCourseV2(seed);
+  return version === 1 ? makeCourseV1(seed) : fromSequence(seed, version === 2 ? sequence : sequenceV3);
 }
 
-function makeCourseV2(seed) {
+function fromSequence(seed, sequence) {
   seed >>>= 0;
   const list = [];
   let T = FIRST_TICK;
@@ -259,9 +323,18 @@ function unsupported(s, xQ) {
   const c = s.course;
   for (let k = Math.max(0, s.next - 1); k <= s.next + 1; k++) {
     const o = c.at(k);
-    if (o.type === "G" && xQ > o.g0 && xQ < o.g1) return o;
+    if (o.g0 !== undefined && xQ > o.g0 && xQ < o.g1) return o;
   }
   return null;
+}
+
+// Height of the ground under the runner: a rooftop holds until the whole body is past its end.
+function floorAt(s) {
+  for (let k = Math.max(0, s.next - 1); k <= s.next + 1; k++) {
+    const o = s.course.at(k);
+    if (o.type === "R" && s.xQ + (HIT_W / 2) * Q > o.left && s.xQ - (HIT_W / 2) * Q < o.right) return OBSTACLES.R.top * Q;
+  }
+  return 0;
 }
 
 function crash(s, cause, o) {
@@ -274,12 +347,14 @@ function crash(s, cause, o) {
 }
 
 // Strict overlap: exact edge contact is safe.
-function overlapX(s, o, w) {
-  return Math.abs(s.xQ - o.xQ) < (HIT_W / 2 + w / 2) * Q;
+function overlapX(s, xQ, w) {
+  return Math.abs(s.xQ - xQ) < (HIT_W / 2 + w / 2) * Q;
 }
 function overlapY(s, bottom, top) {
   return s.yQ < top * Q && s.yQ + HIT_H * Q > bottom * Q;
 }
+
+export const bikeQ = (o, tick) => o.xQ + (o.T - tick) * OBSTACLES.B.speed;
 
 function solidCause(s, o, roof) {
   if (s.grounded) return "ground";
@@ -290,12 +365,22 @@ function solidCause(s, o, roof) {
 
 function testSolid(s, o) {
   const def = OBSTACLES[o.type];
+  if (o.type === "K") {
+    if (overlapX(s, o.xQ, def.w) && s.yQ + HIT_H * Q > def.bottom * Q) crash(s, "wire", o);
+    return;
+  }
+  if (o.type === "R") {
+    if (s.yQ < def.top * Q && floorAt(s)) crash(s, s.grounded ? "ground" : s.vy < 0 ? "late" : "early", o);
+    return;
+  }
+  // A hover bike rides towards the runner and is at xQ on the centre tick.
+  const xQ = o.type === "B" ? bikeQ(o, s.tick + 1) : o.xQ;
   let hit = false, roof = false, clear = Infinity;
-  if (overlapX(s, o, def.w)) {
+  if (overlapX(s, xQ, def.w)) {
     if (overlapY(s, -1, def.top)) hit = true;
     else clear = s.yQ - def.top * Q;
   }
-  if (def.beam && overlapX(s, o, def.beam.w)) {
+  if (def.beam && overlapX(s, xQ, def.beam.w)) {
     if (overlapY(s, def.beam.bottom, def.beam.top)) { hit = true; roof = true; }
     else clear = Math.min(clear, def.beam.bottom * Q - (s.yQ + HIT_H * Q));
   }
@@ -328,6 +413,9 @@ export function step(s, downs = NONE) {
   // 3. horizontal
   s.xQ += speedAt(s.xQ);
   // 4. vertical
+  const wasQ = s.yQ;
+  const floor = floorAt(s);
+  if (s.grounded && s.yQ > floor) { s.grounded = false; s.vy = 0; s.boost = false; s.airTicks = BOOST_TICKS; } // off the end of a roof
   if (!s.grounded) {
     const boosting = s.boost && s.held && s.airTicks < BOOST_TICKS;
     if (boosting) s.boostTicks++;
@@ -338,11 +426,11 @@ export function step(s, downs = NONE) {
   // 5 and 7. support, landing, gaps
   const c = s.course;
   if (!s.grounded) {
-    if (s.yQ <= 0 && s.vy < 0) {
-      const gap = unsupported(s, s.xQ);
+    if (s.yQ <= floor && wasQ >= floor && s.vy < 0) {
+      const gap = !floor && unsupported(s, s.xQ);
       if (gap) { s.yQ = 0; crash(s, "gap-short", gap); }
       else {
-        s.yQ = 0; s.vy = 0; s.grounded = true; s.coyote = 0;
+        s.yQ = floor; s.vy = 0; s.grounded = true; s.coyote = 0;
         let close = false;
         for (let k = Math.max(0, s.next - 1); k <= s.next; k++) {
           const o = c.at(k);
@@ -361,10 +449,16 @@ export function step(s, downs = NONE) {
     } else s.coyote = 0;
   }
   if (s.dead) { s.tick++; return; }
+  const p = c.at(s.next);
+  if (p.type === "P" && s.grounded && s.xQ >= p.padQ && s.xQ < p.padQ + PAD_Q) {
+    launch(s);
+    s.vy = SPRING_VY; s.boost = false; s.airTicks = BOOST_TICKS;
+    emit(s, "spring");
+  }
   // 6. solids
   for (let k = s.next; k <= s.next + 1; k++) {
     const o = c.at(k);
-    if (o.type !== "G") testSolid(s, o);
+    if (o.g0 === undefined) testSolid(s, o);
     if (s.dead) { s.tick++; return; }
   }
   // 8. sparks, passing and near misses
@@ -423,13 +517,16 @@ export const CAUSE_COPY = {
   "gap-walk": "Jump from the lit edge.",
   late: "Try jumping a little later.",
   early: "Jump a touch earlier.",
+  wire: "Stay on the ground under it.",
   interrupted: "Run interrupted.",
 };
+
+const TIPS = { B: "It rides at you. Tap on the rail mark.", R: "Tap on the rail mark to land on top.", P: "Don't jump. The pad launches you over." };
 
 export function crashCopy(cause, type) {
   return {
     what: type ? OBSTACLES[type].name : "Run interrupted",
-    tip: CAUSE_COPY[cause] || "",
+    tip: TIPS[type] || CAUSE_COPY[cause] || "",
   };
 }
 

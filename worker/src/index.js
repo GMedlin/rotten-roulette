@@ -1,5 +1,5 @@
 // Neon Nerve crew leaderboard. Brief: docs/briefs/leaderboard.md
-import { checkRun, dayKey, V2_DAY } from "../../site/neonnerve-daily.js";
+import { checkRun, dayKey, NEW_DAY } from "../../site/neonnerve-daily.js";
 
 const ORIGINS = ["https://gmedlin.github.io", "http://127.0.0.1:8765"];
 const MAX_BODY = 64 * 1024;
@@ -17,7 +17,7 @@ async function board(db, day) {
     db.prepare("SELECT name, score FROM runs WHERE day = ? ORDER BY score DESC, created_at LIMIT 20").bind(day),
     // SQLite takes name and day from the row that holds the MAX.
     db.prepare("SELECT name, day, MAX(score) AS score FROM runs WHERE day >= ? GROUP BY name_key ORDER BY score DESC LIMIT 20")
-      .bind(day >= V2_DAY ? V2_DAY : ""), // older courses were easier, so their distances don't compare
+      .bind(day >= NEW_DAY ? NEW_DAY : ""), // older courses were easier, so their distances don't compare
   ]);
   return { day, today: today.results, best: best.results };
 }
