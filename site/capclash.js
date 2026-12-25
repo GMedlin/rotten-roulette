@@ -750,8 +750,10 @@ async function init() {
     state.deep = DEEP_ERAS.includes(link.era);
     $("from-link").hidden = false;
   }
-  const saved = !link ? store.get(NIGHT_KEY) : null;
-  if (saved && saved.v === NIGHT_VERSION && saved.built === state.data.built && Array.isArray(saved.entries)) {
+  // Spinning puts the slate's own link in the address bar, so a reload after lock arrives with that link.
+  const saved = store.get(NIGHT_KEY);
+  const ours = !link || (!link.lines.length && link.seed === saved?.seed && link.era === saved.era);
+  if (saved && ours && saved.v === NIGHT_VERSION && saved.built === state.data.built && Array.isArray(saved.entries)) {
     try { if (resumeNight(saved)) return; } catch { store.del(NIGHT_KEY); }
   }
   renderSetup();
