@@ -542,6 +542,16 @@ export function decodeChallenge(hash) {
   return { version: RUN_VERSION, seed: Number.parseInt(m[2], 16) >>> 0 };
 }
 
+// The message that goes with a course link: the scores when there are some, best first.
+export function shareText(runs = []) {
+  if (!runs.length) return "Neon Nerve: same track on every phone. Compare distances when you're done.";
+  const ranked = rankRuns(runs);
+  const m = (r) => `${formatTenths(r.score)} m`;
+  if (ranked.length > 1) return `Neon Nerve: ${ranked.map((r) => `${r.name} ${m(r)}`).join(", ")}. Same track, your turn.`;
+  const who = ranked[0].name === "You" ? "I" : ranked[0].name;
+  return `${who} ran ${m(ranked[0])} in Neon Nerve. Same track, your turn.`;
+}
+
 // ---------- names ----------
 
 export function cleanName(raw) {
