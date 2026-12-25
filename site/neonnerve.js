@@ -4,6 +4,7 @@ import * as N from "./neonnerve-game.js";
 import * as D from "./neonnerve-daily.js";
 import { sound, mountMuteToggle, shake, confetti, reducedMotion, wait } from "./fx.js";
 import { foldName } from "./chips.js";
+import { refreshIfStale } from "./fresh.js";
 
 const KEY = "rr.neonnerve.match";
 const LINK_KEY = "rr.neonnerve.link";
@@ -1844,6 +1845,12 @@ function resumeSaved(saved) {
 
 // An invite opened over a page that is already here only changes the hash.
 addEventListener("hashchange", () => { if (location.hash.startsWith("#crew=")) location.reload(); });
+
+// A home-screen copy can sit open for days; look again when it comes back to the setup screen.
+document.addEventListener("visibilitychange", () => {
+  const idle = () => !$("setup").hidden && !(document.activeElement instanceof HTMLInputElement);
+  if (!document.hidden && idle()) refreshIfStale(idle);
+});
 
 function boot() {
   const invite = location.hash.startsWith("#crew=") ? location.hash.slice(6) : "";
