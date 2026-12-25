@@ -1,5 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { meterState, countMs, tickTimes, bustIndex, fanLayout } from "../site/reveal.js";
 
 test("meter puts the target line at 80% and the overflow in the last 20%", () => {
@@ -18,6 +19,12 @@ test("meter puts the target line at 80% and the overflow in the last 20%", () =>
   assert.equal(over.over, 25);
   assert.equal(meterState(1000, 250).overFill, 1); // past the track stays full, exact +N kept
   assert.equal(meterState(1000, 250).over, 750);
+});
+
+test("the fill spans the whole track, so its 0.8 scale lands on the target line", () => {
+  const css = readFileSync(new URL("../site/style.css", import.meta.url), "utf8");
+  assert.match(css, /\.rv-under \{ left: 0; width: 100%;/);
+  assert.match(css, /\.rv-over \{ left: 80%; width: 20%;/);
 });
 
 test("meter with no target draws nothing", () => {

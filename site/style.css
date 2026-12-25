@@ -437,7 +437,7 @@ input::placeholder { color: #6f6352; }
   transform-origin: left center;
   transform: scaleX(0);
 }
-.rv-under { left: 0; width: 80%; background: var(--cream); border-radius: var(--r-small) 0 0 var(--r-small); }
+.rv-under { left: 0; width: 100%; background: var(--cream); border-radius: var(--r-small) 0 0 var(--r-small); }
 .rv-under.hot { background: var(--gold); }
 .rv-over { left: 80%; width: 20%; background: var(--live); }
 .rv-binding .rv-over { background: var(--danger); }
