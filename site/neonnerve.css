@@ -147,6 +147,15 @@
 .nn-extra { color: var(--gold); font-size: 13px; margin-bottom: 12px !important; }
 .nn-ticket .big { margin-top: 0; }
 
+.nn-boardline { color: var(--cyan); font-weight: 800; font-size: 14px; margin-bottom: 12px !important; }
+
+/* Daily Run and crew board */
+.nn-daily { margin: 0 0 18px; padding: 0 0 18px; border-bottom: 1px solid var(--line-strong); }
+.nn-board { margin: 0 0 14px; }
+.nn-board .chips { justify-content: center; }
+.nn-code { margin-top: 12px; }
+.nn-boardnote { text-align: center; margin: 12px 0 0; }
+
 /* Results and champion */
 .nn-win { font: 400 44px/1 var(--display); text-align: center; color: var(--gold-hi); letter-spacing: 1px; overflow-wrap: anywhere; margin-top: 6px !important; }
 .nn-runs { list-style: none; padding: 0; margin: 14px 0 6px; display: grid; gap: 6px; }

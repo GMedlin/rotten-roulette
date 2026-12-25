@@ -1,11 +1,15 @@
 // Neon Nerve UI: canvas renderer, input capture, screens, persistence.
 // The simulation lives in neonnerve-game.js; this file only feeds it timestamped edges and draws it.
 import * as N from "./neonnerve-game.js";
+import * as D from "./neonnerve-daily.js";
 import { sound, mountMuteToggle, shake, confetti, reducedMotion, wait } from "./fx.js";
 import { foldName } from "./chips.js";
 
 const KEY = "rr.neonnerve.match";
 const LINK_KEY = "rr.neonnerve.link";
+const DAILY_KEY = "rr.neonnerve.daily";
+const CODE_KEY = "rr.neonnerve.code";
+const UNSENT_KEY = "rr.neonnerve.unsent";
 const PLAYERS_KEY = "rr.players";
 const $ = (id) => document.getElementById(id);
 
@@ -741,6 +745,7 @@ function advanceTo(now) {
     downs.length = 0;
     while (run.edges.length && run.edges[0].tick <= s.tick) downs.push(run.edges.shift().down);
     const wasGrounded = s.grounded;
+    for (const down of downs) run.taps.push({ tick: s.tick, down });
     N.step(s, downs);
     if (wasGrounded && !s.grounded) run.holdFrom = now;
     if (s.tick % 2 === 0) {
@@ -985,7 +990,7 @@ let linkSeed = null;
 let crew = loadPlayers();
 let rounds = N.DEFAULT_ROUNDS;
 
-const envKey = () => (mode === "link" ? LINK_KEY : KEY);
+const envKey = () => ({ link: LINK_KEY, daily: DAILY_KEY }[mode] ?? KEY);
 function saveEnv() { if (env) store.set(envKey(), env); }
 
 function route() {
@@ -1016,6 +1021,8 @@ function renderCrew() {
     ul.append(li);
   });
   $("start").disabled = crew.length === 0;
+  $("daily-start").disabled = crew.length === 0;
+  $("daily-need").hidden = crew.length > 0;
   $("add-name").disabled = crew.length >= N.MAX_PLAYERS;
 }
 
@@ -1048,6 +1055,9 @@ function showSetup() {
   renderCrew();
   paintRounds();
   paintPreview();
+  $("daily").hidden = !api || mode === "link";
+  $("code-form").hidden = !apiUrl || !!api || mode === "link";
+  if (!$("daily").hidden) refreshBoard();
 }
 
 $("start").addEventListener("click", () => {
@@ -1134,7 +1144,7 @@ $("ready").addEventListener("click", () => { $("ready").disabled = true; startRu
 function resetRun() {
   run.s = N.newRun(env.roundSeed);
   run.clock = null;
-  run.edges = []; run.lastEdgeTick = 0;
+  run.edges = []; run.lastEdgeTick = 0; run.taps = [];
   run.leader = leaderOf(env.runs);
   run.passed = false;
   run.trail = []; run.parts = []; run.lines = [];
@@ -1223,6 +1233,7 @@ function onCrash(now) {
   env = N.commitRun(env, { name, score: r.score, cause: r.cause, causeType: r.causeType, sparks: r.sparks, pauses: run.pauses });
   saveEnv();
   window.__nn.last = { crashTick: r.crashTick, metres: r.metres, seed: s.seed };
+  if (mode === "daily") postRun(name, s.seed, run.taps);
   (async () => {
     await wait(280);
     showTicket();
@@ -1261,6 +1272,7 @@ function fillTicket() {
   const copy = N.crashCopy(me.cause, me.causeType);
   $("t-what").textContent = me.interrupted ? "Run interrupted" : copy.what;
   $("t-tip").textContent = me.interrupted ? "The page reloaded mid-run, so the last saved distance counts." : copy.tip;
+  paintBoardLine();
   const extra = [`◇ ${me.sparks || 0} spark${me.sparks === 1 ? "" : "s"}`];
   if (me.pauses) extra.push(`${me.pauses} pause${me.pauses === 1 ? "" : "s"}`);
   $("t-extra").textContent = extra.join("  ·  ");
@@ -1385,6 +1397,8 @@ function showChampion() {
   if (matchMode) board($("c-board"), env.match.last || {});
   let best = null;
   for (const h of env.history) for (const r of h.runs) if (!best || r.score > best.score) best = r;
+  $("c-daily-wrap").hidden = mode !== "daily";
+  if (mode === "daily") { paintBoards(); refreshBoard(); }
   const lp = $("c-longest");
   lp.textContent = best ? best.name : "";
   if (best) { const b = document.createElement("b"); b.textContent = `${fmt(best.score)} m`; lp.append(b); }
@@ -1409,6 +1423,7 @@ function paintEmblem() {
 }
 
 $("again").addEventListener("click", () => {
+  if (mode === "daily") return startDaily(env.names); // today's course, even if midnight has passed
   const seed = mode === "link" ? linkSeed : newSeed();
   env = N.newEnvelope(seed, env.names, env.match.rounds);
   saveEnv();
@@ -1418,7 +1433,8 @@ $("c-share").addEventListener("click", () => { const last = env.history[env.hist
 $("c-setup").addEventListener("click", () => {
   store.del(envKey());
   env = null;
-  if (mode === "link") { mode = "match"; history.replaceState(null, "", location.pathname); }
+  if (mode === "link") history.replaceState(null, "", location.pathname);
+  mode = "match";
   setupSeed = newSeed();
   showSetup();
 });
@@ -1446,6 +1462,143 @@ async function share(seed, runs = []) {
 }
 $("share-close").addEventListener("click", () => { $("share-box").hidden = true; });
 
+// ---------- daily run and crew board ----------
+
+const apiUrl = location.hostname === "127.0.0.1" ? "http://127.0.0.1:8787" : D.API_URL;
+const CODE_SHAPE = /^[\w-]{6,64}$/;
+let api = null;
+let boards = null;
+let boardTab = "today";
+let boardNote = "";
+let boardLine = "";
+
+function useCode(code) {
+  api = apiUrl && code ? D.makeApi(apiUrl, code) : null;
+  if (api) $("foot").textContent = "Daily Run names and taps go to the crew board. Everything else stays on this phone.";
+}
+
+// For the Home Screen copy of the arcade, which can't see a code saved by an invite link in Safari.
+$("code-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const code = $("code").value.trim();
+  if (!CODE_SHAPE.test(code)) { toast("That doesn't look like a crew code"); return; }
+  store.set(CODE_KEY, code);
+  useCode(code);
+  showSetup();
+});
+
+function startDaily(names) {
+  mode = "daily";
+  env = N.newEnvelope(D.dailySeed(D.dayKey(Date.now())), names, 1);
+  saveEnv();
+  showHandoff();
+}
+$("daily-start").addEventListener("click", () => {
+  if (!crew.length) return;
+  sound.play("lock");
+  startDaily(crew.slice(0, N.MAX_PLAYERS));
+});
+
+function paintBoards() {
+  for (const id of ["daily-board", "c-daily"]) {
+    const box = $(id);
+    box.replaceChildren();
+    const tabs = document.createElement("div");
+    tabs.className = "chips";
+    for (const [key, label] of [["today", "Today"], ["best", "All time"]]) {
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = label;
+      b.className = key === boardTab ? "chip on" : "chip";
+      b.setAttribute("aria-pressed", String(key === boardTab));
+      b.addEventListener("click", () => { boardTab = key; paintBoards(); });
+      tabs.append(b);
+    }
+    box.append(tabs);
+    const rows = boards?.[boardTab] ?? [];
+    if (rows.length) {
+      const ol = document.createElement("ol");
+      ol.className = "nn-runs";
+      runsList(ol, rows);
+      box.append(ol);
+    }
+    const note = boardNote || (boards && !rows.length ? "No runs yet. Set the mark." : "");
+    if (note) {
+      const p = document.createElement("p");
+      p.className = "nn-copy nn-boardnote"; p.textContent = note;
+      box.append(p);
+    }
+  }
+}
+
+function paintBoardLine() {
+  $("t-board").hidden = mode !== "daily" || !boardLine;
+  $("t-board").textContent = boardLine;
+}
+
+const boardError = (e) => (e.status === 401 ? "That crew code isn't right. Ask for a new invite link." : "Can't reach the crew board right now.");
+
+async function refreshBoard() {
+  if (!api) return;
+  if (!boards) boardNote = "Loading the crew board...";
+  paintBoards();
+  try {
+    await sendUnsent();
+    boards = await api.board();
+    boardNote = "";
+  } catch (e) {
+    boardNote = boardError(e);
+    if (e.status === 401) $("code-form").hidden = false;
+  }
+  paintBoards();
+}
+
+const loadUnsent = () => { const u = store.get(UNSENT_KEY); return Array.isArray(u) ? u : []; };
+
+// Runs wait in storage until the server has answered, so a dead signal loses nothing.
+// One send at a time: two passes over the same list could drop a run saved in between.
+let sending = null;
+function sendUnsent() {
+  sending ??= (async () => {
+    let last = null;
+    for (let next = loadUnsent()[0]; next; next = loadUnsent()[0]) {
+      try { last = { ...(await api.submit(next)), id: next.id }; }
+      catch (e) {
+        if (!D.isFinal(e)) throw e;
+        last = { error: e.message, id: next.id };
+      }
+      store.set(UNSENT_KEY, loadUnsent().filter((r) => r.id !== next.id));
+    }
+    return last;
+  })().finally(() => { sending = null; });
+  return sending;
+}
+
+async function postRun(name, seed, taps) {
+  const day = D.dayOfSeed(seed, Date.now());
+  if (!api || !day) return;
+  const id = `${Date.now()}-${newSeed()}`;
+  store.set(UNSENT_KEY, [...loadUnsent(), { id, version: N.RUN_VERSION, day, name, edges: D.packEdges(taps) }].slice(-20));
+  boardLine = "Sending to the crew board...";
+  paintBoardLine();
+  try {
+    let out = await sendUnsent();
+    if (out?.id !== id && loadUnsent().some((r) => r.id === id)) out = await sendUnsent();
+    if (out?.id !== id) boardLine = "On the crew board";
+    else if (out.error) boardLine = "The crew board didn't take this run.";
+    else {
+      boards = { today: out.today, best: out.best };
+      boardNote = "";
+      const mine = N.rankRuns(out.today).find((r) => foldName(r.name) === foldName(name));
+      boardLine = !mine ? "On the crew board" : mine.score > out.score
+        ? `Your best today is still ${fmt(mine.score)} m`
+        : `Crew board: ${ordinal(mine.rank).toLowerCase()} today`;
+    }
+  } catch (e) {
+    boardLine = e.status === 401 ? boardError(e) : "No signal. This run goes up next time you're online.";
+  }
+  paintBoardLine();
+}
+
 // ---------- link flow ----------
 
 $("link-solo").addEventListener("click", () => {
@@ -1470,6 +1623,12 @@ function load(key) {
 }
 
 function boot() {
+  const invite = location.hash.startsWith("#crew=") ? location.hash.slice(6) : "";
+  if (CODE_SHAPE.test(invite)) {
+    store.set(CODE_KEY, invite);
+    history.replaceState(null, "", location.pathname);
+  }
+  useCode(store.get(CODE_KEY));
   const hash = location.hash;
   if (hash && hash !== "#") {
     const ch = N.decodeChallenge(hash);
@@ -1487,7 +1646,11 @@ function boot() {
     show("link");
     return;
   }
-  const saved = load(KEY);
+  // Finish an open Daily Run first, if its course is still today's or yesterday's.
+  const daily = invite ? null : load(DAILY_KEY);
+  const midDaily = api && daily && D.dayOfSeed(daily.seed, Date.now());
+  if (midDaily) mode = "daily";
+  const saved = midDaily ? daily : load(KEY);
   if (saved) {
     env = saved.phase === "run" ? N.recoverEnvelope(saved) : saved;
     saveEnv();

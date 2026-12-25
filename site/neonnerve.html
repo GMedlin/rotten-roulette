@@ -57,6 +57,13 @@
 
   <!-- Setup -->
   <section id="setup" class="panel nn-panel" hidden>
+    <div id="daily" class="nn-daily" hidden>
+      <p class="label">Daily Run</p>
+      <p class="nn-copy">One course for the whole crew, new at midnight. Run it as often as you like; your best counts.</p>
+      <div id="daily-board" class="nn-board"></div>
+      <button id="daily-start" class="big" type="button">Run today's course</button>
+      <p id="daily-need" class="nn-copy center" hidden>Add your name below first.</p>
+    </div>
     <canvas id="preview" class="nn-preview" aria-hidden="true"></canvas>
     <p class="nn-howto"><strong>Tap</strong> to jump. <strong>Hold</strong> to go higher.<br>Beat the gold flag.</p>
 
@@ -82,6 +89,10 @@
     <p class="nn-copy center">One run each. Same track. Farthest wins.</p>
     <button id="start" class="big" type="button">Hit the streets</button>
     <button id="share-setup" class="ghost wide" type="button">Share this course</button>
+    <form id="code-form" class="stepper add nn-code" hidden>
+      <input id="code" type="text" maxlength="64" placeholder="Crew code" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="Crew code">
+      <button class="ghost small" type="submit">Join board</button>
+    </form>
   </section>
 
   <!-- Handoff -->
@@ -134,6 +145,7 @@
           <p id="t-what" class="nn-what"></p>
           <p id="t-tip" class="nn-tip"></p>
           <p id="t-extra" class="nn-extra"></p>
+          <p id="t-board" class="nn-boardline" hidden></p>
           <button id="t-next" class="big" type="button"></button>
           <button id="t-share" class="ghost wide" type="button">Share my score</button>
         </div>
@@ -169,6 +181,10 @@
       <p class="label">Match score</p>
       <ol id="c-board" class="scoreboard"></ol>
     </div>
+    <div id="c-daily-wrap" hidden>
+      <p class="label">Crew board</p>
+      <div id="c-daily" class="nn-board"></div>
+    </div>
     <p class="label">Longest run</p>
     <p id="c-longest" class="nn-longest"></p>
     <button id="again" class="big" type="button">Run it back</button>
@@ -185,7 +201,7 @@
   </div>
   <p id="toast" class="toast" hidden></p>
 
-  <p class="foot">No accounts, nothing uploaded. Scores stay on this phone.</p>
+  <p id="foot" class="foot">No accounts, nothing uploaded. Scores stay on this phone.</p>
 </main>
 <script type="module" src="taps.js"></script>
 <script type="module" src="neonnerve.js"></script>
