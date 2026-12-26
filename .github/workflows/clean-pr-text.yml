@@ -7,7 +7,7 @@ name: Clean PR text
 # pull_request_target runs this file from main with a token that can edit pull
 # requests. Never check out or run a pull request's code here.
 on:
-  pull_request:
+  pull_request_target:
     types: [opened, edited, reopened, ready_for_review]
   # When this file changes on main, or on demand, clean every pull request.
   push:
