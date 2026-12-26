@@ -6,7 +6,8 @@ Registry: rotten-roulette/version-1
 Goal: Neon Nerve crew leaderboard (Garett, 2026-12-24): a Daily Run on one shared course, scores checked by replaying the taps, on a Cloudflare Worker with a database. Earlier plans `docs/briefs/flashy-v1.md`, `docs/briefs/runner-build.md`; history `_archive/now-history.md`.
 Next action: tune Neon Nerve version 3 (four new obstacles, two featured a day, live in the Daily Run since 2026-12-25) from what Garett and the crew say.
 Waiting: crew feedback on the new obstacles
-Until: 2026-12-26
+Until: 2026-12-30
+Checked 2026-12-26 (7am CT): no feedback recorded; two players have a version 3 score, both from 2026-12-25 (4,821.2 m and 6,206.2 m). All five featured pairs will have had a day by the end of 2026-12-29. The database keeps only each player's best distance per day, not what they crashed into.
 Old-course scores from 2026-12-25 are kept in the database under day `0-old-2026-12-25`, off both lists.
 Feedback (Garett, 2026-12-25): reshuffling the same obstacles still felt the same; the crew should join by typing the code in the shortcut they already have, not a new link.
 Live 2026-12-25: Neon Nerve screens reworked after Fable and Codex reviews (Daily Run and Pass the phone tabs, one named runner, clearer board) and version 2 courses.
