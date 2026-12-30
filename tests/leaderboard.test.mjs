@@ -80,10 +80,10 @@ test("the best run counts, names ignore case, and lists are sorted", async () =>
   await call("POST", "/runs", { body: runBody("Ann", 6) });
   await call("POST", "/runs", { body: runBody("ann", 2) });
   await call("POST", "/runs", { body: runBody("Ben", 9) });
-  await call("POST", "/runs", { body: runBody("Ann", 14, "2027-01-09") });
+  await call("POST", "/runs", { body: runBody("Ann", 24, "2027-01-09") });
   const { out } = await call("GET", "/board");
   assert.deepEqual(pairs(out.today), [["Ben", at(9)], ["Ann", at(6)]]);
-  assert.deepEqual(pairs(out.best), [["Ann", at(14, "2027-01-09")], ["Ben", at(9)]]);
+  assert.deepEqual(pairs(out.best), [["Ann", at(24, "2027-01-09")], ["Ben", at(9)]]);
   assert.equal(out.best[0].day, "2027-01-09");
 });
 
@@ -140,7 +140,7 @@ test("the client keeps a run it may retry and drops one the server refused", asy
 test("new courses start with their day, and the all-time list starts over with them", async () => {
   const call = server();
   const before = Date.parse("2026-12-30T05:00:00Z"), after = Date.parse("2026-12-30T07:00:00Z"); // 11 pm and 1 am Central
-  assert.deepEqual(["2026-12-24", "2026-12-25", "2026-12-29", "2026-12-30"].map(D.courseVersion), [1, 3, 3, 4]);
+  assert.deepEqual(["2026-12-24", "2026-12-25", "2026-12-29", "2026-12-30", "2026-12-31"].map(D.courseVersion), [1, 3, 3, 4, 5]);
   assert.equal((await call("POST", "/runs", { body: runBody("Ann", 9, "2026-12-29"), now: before })).status, 200);
   assert.deepEqual(pairs((await call("GET", "/board", { now: before })).out.best), [["Ann", scoreOf(9, "2026-12-29")]]);
   // A run from the old day can still arrive after midnight; it stays off the new all-time list.

@@ -26,7 +26,7 @@ export function dailySeed(day) {
 
 // Courses with zones start on this day; the all-time list counts from it too (worker/src/index.js).
 export const NEW_DAY = "2026-12-30";
-export const courseVersion = (day) => (day >= NEW_DAY ? 4 : day >= "2026-12-25" ? 3 : 1);
+export const courseVersion = (day) => (day >= "2026-12-31" ? 5 : day >= NEW_DAY ? 4 : day >= "2026-12-25" ? 3 : 1);
 
 // The open day a course belongs to: today, or yesterday for a run that crossed midnight.
 export function dayOfSeed(seed, nowMs) {

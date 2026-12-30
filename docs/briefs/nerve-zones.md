@@ -21,3 +21,9 @@ The order of the first three zones steps through four openings and the featured 
 ## Checks
 
 A test bot plays whole courses with a phone player's limits: in the jetpack it sees only gates on screen, acts 100 ms late and changes its mind at most every 75 ms. A perfect bot must finish every course; the human-paced one must last two minutes on at least half of them (61% on 400 courses; its earliest loss came at 1,483 m). Old versions keep their golden courses. Order of release: Worker first, site second.
+
+## Version 5: gentler jetpack (2026-12-30)
+
+Garett after a phone run (1,272 m): "Jetpack is too hard." Version 4 set jetpack difficulty by distance, so on days when the jetpack comes third the first one was already tight. Version 5 counts jetpack zones flown instead, widens the ways through (208 to 154 units, was 156 to 112), spaces gates further apart, and slows thrust, fall and top speed by about a third. A test bot with a slow thumb (200 ms late) lost its first jetpack 56% of the time in version 4 and 1% in version 5. Daily Run from 2026-12-31; the all-time list still counts from 2026-12-30.
+
+Same report: fast taps made iOS zoom in or show the text selection bar. During a run the page now cancels touches everywhere except on buttons, and a press anywhere on the screen counts.
