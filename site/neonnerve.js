@@ -1066,7 +1066,6 @@ function edge(down, ts) {
   run.edges.push({ tick: t, down });
 }
 
-const surfaceEl = $("surface");
 const thumbEl = $("thumb");
 function onDown(e) {
   if (e.target.closest("button, a, input")) return;
@@ -1076,7 +1075,6 @@ function onDown(e) {
   e.preventDefault();
   run.pointer = e.pointerId;
   run.ignorePointer = run.phase !== "running"; // a finger held through the countdown is ignored until lifted
-  try { e.currentTarget.setPointerCapture(e.pointerId); } catch { /* not capturable */ }
   thumbEl.classList.add("down");
   if (!run.ignorePointer) edge(true, e.timeStamp);
 }
@@ -1087,12 +1085,18 @@ function onUp(e) {
   if (!run.ignorePointer) edge(false, e.timeStamp);
   run.ignorePointer = false;
 }
-for (const el of [surfaceEl, thumbEl]) {
-  el.addEventListener("pointerdown", onDown);
-  el.addEventListener("pointerup", onUp);
-  el.addEventListener("pointercancel", onUp);
-  el.addEventListener("lostpointercapture", onUp);
-  el.addEventListener("contextmenu", (e) => e.preventDefault());
+// The whole screen is the button, so a thumb that strays off the pad still counts.
+document.addEventListener("pointerdown", onDown);
+document.addEventListener("pointerup", onUp);
+document.addEventListener("pointercancel", onUp);
+// iOS reads fast taps as double-tap zoom or text selection (the Copy and Look Up bar), whatever the
+// pointer handlers do. Only cancelling the touch itself stops it, up to just after a crash.
+const inPlay = () => ["countdown", "running", "paused"].includes(run.phase) || (run.phase === "crashed" && performance.now() < run.ignoreUntil);
+for (const type of ["touchstart", "touchend", "touchmove", "gesturestart", "dblclick", "selectstart", "contextmenu"]) {
+  document.addEventListener(type, (e) => {
+    const at = e.target instanceof Element ? e.target : e.target?.parentElement;
+    if (inPlay() && !at?.closest("button, a, input") && e.cancelable) e.preventDefault();
+  }, { passive: false });
 }
 
 const JUMP_KEY = (e) => e.code === "Space" || e.key === " " || e.key === "ArrowUp";

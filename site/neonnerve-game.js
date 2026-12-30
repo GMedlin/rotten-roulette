@@ -3,8 +3,8 @@
 // Design: docs/briefs/runner-design.md; build brief docs/briefs/runner-build.md wins where they differ.
 // Bump RUN_VERSION whenever a change could alter the outcome of an existing challenge.
 
-export const RUN_VERSION = 4; // course generator; older versions still play for older links and saved matches
-export const VERSIONS = [1, 2, 3, 4];
+export const RUN_VERSION = 5; // course generator; older versions still play for older links and saved matches
+export const VERSIONS = [1, 2, 3, 4, 5];
 export const HZ = 120;
 export const Q = 120; // position units per world unit (u)
 export const UNITS_PER_METRE = 12;
@@ -112,7 +112,7 @@ function nextSet(pick, m, guests, last, before) {
 export const CEILING = 380;
 const TOP_Q = (CEILING - HIT_H) * Q; // feet height with the head on the ceiling
 export const SPEED_MAX_V4 = 570; // a jetpack gate must be on screen long enough to react to
-export const JET = { up: 18, down: 16, max: 540 };
+const JETS = { 4: { up: 18, down: 16, max: 540 }, 5: { up: 12, down: 10, max: 400 } }; // by version: thrust, fall, top speed
 export const FLIP_GRAVITY = 40;
 export const SPIKES = 44;
 export const ZONES = {
@@ -133,20 +133,21 @@ function opening(seed) {
 export const orderOf = (seed) => opening(seed).order;
 
 // Yields { zone, T } at each portal and { type, T, ... } for each obstacle, in order.
-function* sequenceV4(seed, metresAt) {
+function* sequenceV4(seed, metresAt, version) {
   const { pick, guests, order } = opening(seed);
   const parts = { run: runZone, jet: jetZone, flip: flipZone };
-  let T = 0, zone = "";
+  let T = 0, zone = "", flown = 0;
   for (let z = 0; ; z++) {
     zone = z < 3 ? ORDERS[order][z] : pick(Object.keys(ZONES).filter((k) => k !== zone));
     yield { zone, T };
     const from = T + (z ? ZONE_LEAD : FIRST_TICK);
-    T = yield* parts[zone](pick, from, from + ZONE_TICKS, metresAt, guests);
+    T = yield* parts[zone](pick, from, from + ZONE_TICKS, metresAt, { guests, version, flown });
+    if (zone === "jet") flown++;
   }
 }
 
 // Each zone returns the tick its portal out stands at.
-function* runZone(pick, T, end, metresAt, guests) {
+function* runZone(pick, T, end, metresAt, { guests }) {
   const first = pick([0, 1]);
   let last = "", before = "", rest = 24;
   for (let set = guests[first]; T < end; set = nextSet(pick, metresAt(T), guests, last, before)) {
@@ -162,37 +163,59 @@ function* runZone(pick, T, end, metresAt, guests) {
   return T + LAND[last] + 24;
 }
 
-const JET_GAP = [156, 138, 124, 112];
-const JET_WAIT = [[130, 145], [110, 120, 135], [102, 110, 124], [96, 104, 116]];
-function* jetZone(pick, T, end, metresAt) {
+// One entry per level. Version 5 (Garett: "jetpack is too hard") counts levels by jetpack zones flown, not
+// metres, so the first one is always the gentlest, wherever it falls in the run. Version 4 is frozen.
+const SHIFTS = [50, 80, 110, 130], TIGHT_SHIFTS = [50, 80, 100, 110], STEPS = [20, 30, 38], TIGHT_STEPS = [18, 24, 30];
+const SETS = ["gates", "cave", "bar"];
+const JET_ZONES = {
+  4: {
+    level: (metres) => band(LEVELS, metres), bar: 90,
+    levels: [
+      { gap: 156, wait: [130, 145], shifts: SHIFTS, steps: STEPS, sets: SETS },
+      { gap: 138, wait: [110, 120, 135], shifts: SHIFTS, steps: STEPS, sets: SETS },
+      { gap: 124, wait: [102, 110, 124], shifts: TIGHT_SHIFTS, steps: TIGHT_STEPS, sets: SETS },
+      { gap: 112, wait: [96, 104, 116], shifts: TIGHT_SHIFTS, steps: TIGHT_STEPS, sets: SETS },
+    ],
+  },
+  5: {
+    level: (metres, flown) => Math.min(3, flown), bar: 60,
+    levels: [
+      { gap: 208, wait: [165, 180], shifts: [30, 50, 70], steps: [12], sets: ["gates", "gates", "bar"] },
+      { gap: 188, wait: [150, 165], shifts: [40, 60, 80], steps: [12, 16], sets: SETS },
+      { gap: 170, wait: [135, 150], shifts: [40, 60, 90], steps: [14, 20], sets: SETS },
+      { gap: 154, wait: [125, 140], shifts: [50, 70, 100], steps: [16, 22], sets: SETS },
+    ],
+  },
+};
+function* jetZone(pick, T, end, metresAt, { version, flown }) {
+  const rules = JET_ZONES[version];
   let mid = CEILING / 2; // centre of the way through
   let near = true; // after a portal or a bar the runner can be anywhere, so the next gate stays near the middle
   for (let first = true; ; first = false) {
-    const level = band(LEVELS, metresAt(T));
-    const gap = JET_GAP[level];
+    const { gap, wait, shifts, steps, sets } = rules.levels[rules.level(metresAt(T), flown)];
     const lo = 34 + gap / 2, hi = CEILING - lo;
     const inside = (y) => Math.max(lo, Math.min(hi, Math.round(y)));
-    const set = pick(first ? ["gates"] : ["gates", "cave", "bar"]);
+    const set = pick(first ? ["gates"] : sets);
     if (set === "gates") {
       for (let i = 0; i < 3; i++) {
-        const shift = pick(near && !i ? [20, 40] : level < 2 ? [50, 80, 110, 130] : [50, 80, 100, 110]) * pick([1, -1]);
+        const shift = pick(near && !i ? [20, 40] : shifts) * pick([1, -1]);
         mid = inside(mid + shift) === mid ? inside(mid - shift) : inside(mid + shift);
         yield { type: "J", T, lo: mid - gap / 2, hi: mid + gap / 2 };
-        T += pick(JET_WAIT[level]);
+        T += pick(wait);
       }
     } else if (set === "cave") {
       let dir = mid > CEILING / 2 ? -1 : 1;
-      const step = pick(level < 2 ? [20, 30, 38] : [18, 24, 30]);
+      const step = pick(steps);
       for (let i = 0; i < 6; i++) {
         if (i) { T += 38; if (inside(mid + dir * step) !== mid + dir * step || !pick([0, 1, 1])) dir = -dir; mid = inside(mid + dir * step); }
         yield { type: "J", T, lo: mid - gap / 2, hi: mid + gap / 2, spark: mid };
       }
-      T += JET_WAIT[level][0];
+      T += wait[0];
     } else {
-      const under = 118 + pick([0, 16, 32]), thick = 90;
-      yield { type: "M", T, lo: under, hi: under + thick, spark: under / 2 };
+      const under = 118 + pick([0, 16, 32]);
+      yield { type: "M", T, lo: under, hi: under + rules.bar, spark: under / 2 };
       mid = CEILING / 2; // the way out is reachable from above and below
-      T += 130;
+      T += Math.max(130, wait[0]);
     }
     near = set === "bar";
     if (T >= end) return T - 60;
@@ -233,11 +256,11 @@ function zoneObstacle(i, d, travelTo) {
   return o;
 }
 
-function makeCourseV4(seed) {
+function makeCourseV4(seed, version) {
   seed >>>= 0;
   const list = [], zones = [], seen = new Set();
   const travelTo = (T) => travel(T, SPEED_MAX_V4);
-  const next = sequenceV4(seed, (T) => metresOf(travelTo(T)));
+  const next = sequenceV4(seed, (T) => metresOf(travelTo(T)), version);
   return {
     seed, zones,
     at(i) {
@@ -390,7 +413,7 @@ function makeObstacle(i, type, T, travelTo = travel) {
 
 // Endless deterministic course. course.at(i) generates on demand; nothing reads input or the clock.
 export function makeCourse(seed, version = RUN_VERSION) {
-  if (version === 4) return makeCourseV4(seed);
+  if (version >= 4) return makeCourseV4(seed, version);
   return version === 1 ? makeCourseV1(seed) : fromSequence(seed, version === 2 ? sequence : sequenceV3);
 }
 
@@ -454,7 +477,8 @@ export function newRun(seed, version = RUN_VERSION) {
   return {
     seed: seed >>> 0,
     course,
-    max: version === 4 ? SPEED_MAX_V4 : SPEED_MAX,
+    jet: JETS[version],
+    max: version >= 4 ? SPEED_MAX_V4 : SPEED_MAX,
     zone: 0, mode: course.zones?.[0].mode ?? "run", up: false, // up: gravity points at the ceiling
     tick: 0,
     xQ: 0, yQ: 0, vy: 0,
@@ -585,7 +609,7 @@ function flip(s) {
 // Vertical movement in a jetpack or gravity flip zone; floor and ceiling both hold the runner.
 function glide(s, press) {
   if (s.mode === "jet") {
-    s.vy = Math.max(-JET.max, Math.min(JET.max, s.vy + (s.held ? JET.up : -JET.down)));
+    s.vy = Math.max(-s.jet.max, Math.min(s.jet.max, s.vy + (s.held ? s.jet.up : -s.jet.down)));
   } else {
     if (press) { if (s.grounded) flip(s); else s.buffer = BUFFER_TICKS; }
     else if (s.buffer > 0) { if (s.grounded) flip(s); else s.buffer--; }

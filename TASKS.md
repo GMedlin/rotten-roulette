@@ -4,10 +4,11 @@
 
 Registry: rotten-roulette/version-1
 Goal: Neon Nerve crew leaderboard (Garett, 2026-12-24): a Daily Run on one shared course, scores checked by replaying the taps, on a Cloudflare Worker with a database. Earlier plans `docs/briefs/flashy-v1.md`, `docs/briefs/runner-build.md`; history `_archive/now-history.md`.
-Next action: tune Neon Nerve version 4 from how the zones play on a real phone.
-Waiting: Garett's and the crew's take on the zones
+Next action: tune Neon Nerve version 5 from Garett's next phone run: is the jetpack easy enough, and is iOS leaving taps alone?
+Waiting: Garett's and the crew's take on version 5
 Until: 2027-01-03
-Live 2026-12-30: version 4 (PR #21, `40b5cca`, Worker `e9840402`), brief `docs/briefs/nerve-zones.md`. Daily Run and all-time list start over from 2026-12-30. Not checked on a real phone. Likeliest to need tuning: `JET` and `JET_GAP` in `site/neonnerve-game.js`; changing them needs a new course version.
+Feedback (Garett, 2026-12-30, on his phone): the jetpack is too hard; fast taps make iOS zoom or show toolbar options; his score does show on the board. Version 5 answers both (`docs/briefs/nerve-zones.md`); Daily Run from 2026-12-31, other modes at once.
+Live 2026-12-30: version 4 (PR #21, `40b5cca`, Worker `e9840402`), brief `docs/briefs/nerve-zones.md`. Daily Run and all-time list start over from 2026-12-30. Jetpack tuning lives in `JETS` and `JET_ZONES` in `site/neonnerve-game.js`; changing them needs a new course version.
 Feedback (Garett, 2026-12-30): version 3 still feels samey. Measured: on all six days the median gap is 0.96-1.00 s and every obstacle is tap, hold or don't press on one speed curve, so new obstacles never change what the thumb does. Garett chose zones over a daily twist or forks in the road.
 Daily Run scores: two players (Garett, Adam) on 2026-12-25 to 12-27, none on 12-28 or 12-29; the server rules accept runs on all of those days.
 Old-course scores from 2026-12-25 are kept in the database under day `0-old-2026-12-25`, off both lists.

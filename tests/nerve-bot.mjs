@@ -4,6 +4,7 @@ import * as N from "../site/neonnerve-game.js";
 const VIEW_Q = (480 - N.RUNNER_X) * N.Q; // track visible ahead of the runner
 // late: ticks from deciding to the thumb moving. every: ticks between jetpack decisions.
 export const HUMAN = { late: 12, every: 9, view: VIEW_Q }; // 100 ms, 75 ms, what is on screen
+export const CASUAL = { late: 24, every: 15, view: VIEW_Q }; // 200 ms and slower corrections
 export const PERFECT = { late: 0, every: 2, view: Infinity };
 
 // Feet height to steer for: through the next gate on screen, leaning towards the one after.
@@ -56,11 +57,11 @@ export function playBot(seed, { version = N.RUN_VERSION, clear = Infinity, ticks
         let y = s.yQ, vy = s.vy, held = s.held;
         for (let k = 0; k < late; k++) {
           for (const down of at.get(s.tick + k) || []) held = down;
-          vy = Math.max(-N.JET.max, Math.min(N.JET.max, vy + (held ? N.JET.up : -N.JET.down)));
+          vy = Math.max(-s.jet.max, Math.min(s.jet.max, vy + (held ? s.jet.up : -s.jet.down)));
           y += vy;
         }
-        const need = Math.max(-N.JET.max, Math.min(N.JET.max, (feet - y) / (every + 9)));
-        hold = Math.abs(vy + N.JET.up * every - need) < Math.abs(vy - N.JET.down * every - need);
+        const need = Math.max(-s.jet.max, Math.min(s.jet.max, (feet - y) / (every + 9)));
+        hold = Math.abs(vy + s.jet.up * every - need) < Math.abs(vy - s.jet.down * every - need);
       }
       if (hold !== want) { want = hold; plan(s.tick + late, hold); }
     }
