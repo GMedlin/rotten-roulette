@@ -25,3 +25,9 @@ The crew has played the movie game and given feedback (Garett, 2026-12-03); vers
 After game night: Garett plays NBA Salaries and NBA Fantasy with the crew from the game switcher at https://gmedlin.github.io/rotten-roulette/ and brings back their feedback.
 NBA row parked 2026-12-09 (Garett's call). To resume after game night, add this line back: `Registry: rotten-roulette/version-1`
 
+## Moved 2026-12-30
+
+Daily Run scores: two players (Garett, Adam) on 2026-12-25 to 12-27, none on 12-28 or 12-29; the server rules accept runs on all of those days.
+Old-course scores from 2026-12-25 are kept in the database under day `0-old-2026-12-25`, off both lists.
+Feedback (Garett, 2026-12-25): reshuffling the same obstacles still felt the same; the crew should join by typing the code in the shortcut they already have, not a new link.
+Live 2026-12-25: Neon Nerve screens reworked after Fable and Codex reviews (Daily Run and Pass the phone tabs, one named runner, clearer board) and version 2 courses.
