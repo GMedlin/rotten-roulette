@@ -5,23 +5,15 @@ import { DatabaseSync } from "node:sqlite";
 import * as N from "../site/neonnerve-game.js";
 import * as D from "../site/neonnerve-daily.js";
 import { handle } from "../worker/src/index.js";
+import { playBot, PERFECT } from "./nerve-bot.mjs";
 
 const NOW = Date.parse("2027-01-10T18:00:00Z");
 const DAY = "2027-01-10";
 const scoreOf = (n, day = DAY) => N.runEdges(D.dailySeed(day), goodRun(day, n), undefined, D.courseVersion(day)).score;
 const CODE = "test-code";
 
-// Clear the first n obstacles with the recommended jumps, then run into the next one.
-function goodRun(day, n) {
-  const course = N.makeCourse(D.dailySeed(day), D.courseVersion(day));
-  const edges = [];
-  for (let i = 0; i < n; i++) {
-    const o = course.at(i), d = N.OBSTACLES[o.type];
-    if (d.press === null) continue;
-    edges.push({ tick: o.T - d.press, down: true }, { tick: o.T - d.press + d.rec, down: false });
-  }
-  return edges;
-}
+// Clear the first n obstacles the way a player would, then go hands-off until something hits.
+const goodRun = (day, n, ticks) => playBot(D.dailySeed(day), { version: D.courseVersion(day), clear: n, ticks, skill: { ...PERFECT, every: 9 } }).edges;
 const runBody = (name, n, day = DAY) => ({ version: D.courseVersion(day), day, name, edges: D.packEdges(goodRun(day, n)) });
 
 // The D1 calls the Worker makes, over real SQLite.
@@ -107,7 +99,7 @@ test("closed days, wrong versions, empty names and unfinished runs are refused",
   await refuse({ ...runBody("Ann", 3), name: "   " }, "name");
   await refuse({ ...runBody("Ann", 3), edges: "nope" }, "bad taps");
   await refuse(null, "bad run");
-  assert.equal(D.checkRun({ ...runBody("Ann", 0), edges: D.packEdges(goodRun(DAY, 4000).filter((e) => e.tick <= D.MAX_TICKS)) }, NOW).error, "unfinished run");
+  assert.equal(D.checkRun({ ...runBody("Ann", 0), edges: D.packEdges(goodRun(DAY, Infinity, D.MAX_TICKS)) }, NOW).error, "unfinished run");
   assert.equal((await call("POST", "/runs", { body: "{" })).status, 400);
   assert.equal((await call("POST", "/runs", { body: "x".repeat(70000) })).status, 413);
   assert.deepEqual((await call("GET", "/board")).out.today, []);
@@ -147,27 +139,32 @@ test("the client keeps a run it may retry and drops one the server refused", asy
 
 test("new courses start with their day, and the all-time list starts over with them", async () => {
   const call = server();
-  const before = Date.parse("2026-12-25T05:00:00Z"), after = Date.parse("2026-12-25T07:00:00Z"); // 11 pm and 1 am Central
-  assert.deepEqual([D.courseVersion("2026-12-24"), D.courseVersion("2026-12-25")], [1, 3]);
-  assert.equal((await call("POST", "/runs", { body: runBody("Ann", 9, "2026-12-24"), now: before })).status, 200);
-  assert.deepEqual(pairs((await call("GET", "/board", { now: before })).out.best), [["Ann", scoreOf(9, "2026-12-24")]]);
+  const before = Date.parse("2026-12-30T05:00:00Z"), after = Date.parse("2026-12-30T07:00:00Z"); // 11 pm and 1 am Central
+  assert.deepEqual(["2026-12-24", "2026-12-25", "2026-12-29", "2026-12-30"].map(D.courseVersion), [1, 3, 3, 4]);
+  assert.equal((await call("POST", "/runs", { body: runBody("Ann", 9, "2026-12-29"), now: before })).status, 200);
+  assert.deepEqual(pairs((await call("GET", "/board", { now: before })).out.best), [["Ann", scoreOf(9, "2026-12-29")]]);
   // A run from the old day can still arrive after midnight; it stays off the new all-time list.
-  assert.equal((await call("POST", "/runs", { body: runBody("Ben", 9, "2026-12-24"), now: after })).status, 200);
-  assert.equal((await call("POST", "/runs", { body: runBody("Cy", 3, "2026-12-25"), now: after })).status, 200);
-  assert.equal((await call("POST", "/runs", { body: { ...runBody("Cy", 3, "2026-12-25"), version: 1 }, now: after })).out.error, "game version");
-  assert.deepEqual(pairs((await call("GET", "/board", { now: after })).out.best), [["Cy", scoreOf(3, "2026-12-25")]]);
+  assert.equal((await call("POST", "/runs", { body: runBody("Ben", 9, "2026-12-29"), now: after })).status, 200);
+  assert.equal((await call("POST", "/runs", { body: runBody("Cy", 3, "2026-12-30"), now: after })).status, 200);
+  assert.equal((await call("POST", "/runs", { body: { ...runBody("Cy", 3, "2026-12-30"), version: 1 }, now: after })).out.error, "game version");
+  assert.deepEqual(pairs((await call("GET", "/board", { now: after })).out.best), [["Cy", scoreOf(3, "2026-12-30")]]);
 });
 
-test("the featured pair changes every day, for years", () => {
+test("the featured pair and the opening zone change every day, for years", () => {
   const seeds = new Set();
-  let before = "";
+  let before = "", opened = "";
   for (let i = 0; i < 2000; i++) {
     const seed = D.dailySeed(D.dayKey(Date.parse("2026-12-25T18:00:00Z") + i * 86400000));
     const pair = N.guestsOf(seed);
     assert.notEqual(pair, before, `day ${i}`);
     before = pair;
+    const opens = N.makeCourse(seed);
+    opens.at(0);
+    if (i > 5) assert.notEqual(opens.zones[0].mode, opened, `day ${i}`);
+    opened = opens.zones[0].mode;
     seeds.add(seed);
   }
   assert.equal(seeds.size, 2000);
   assert.equal(D.dailySeed("2026-12-24"), 4107895348, "older days keep their course");
+  assert.equal(D.dailySeed("2026-12-29"), 1703407959, "older days keep their course");
 });

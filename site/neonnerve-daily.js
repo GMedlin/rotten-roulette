@@ -1,6 +1,6 @@
 // Daily Run rules shared by the page and the leaderboard Worker (worker/src/index.js), so both
 // agree on the day, the course and what counts as a finished run. Plus the page's API client.
-import { GUESTS, guestsOf, HZ, runEdges, cleanName } from "./neonnerve-game.js";
+import { GUESTS, guestsOf, orderOf, ORDERS, HZ, runEdges, cleanName } from "./neonnerve-game.js";
 
 export const API_URL = "https://neonnerve-board.code-monkey-arcade.workers.dev"; // worker/; empty hides the Daily Run
 export const MAX_TICKS = 10 * 60 * HZ; // longest run the board takes
@@ -16,16 +16,17 @@ export const previousDay = (day) => new Date(Date.parse(`${day}T12:00:00Z`) - DA
 export function dailySeed(day) {
   let h = 0x811c9dc5; // FNV-1a
   for (const ch of `neonnerve:${day}`) h = Math.imul(h ^ ch.charCodeAt(0), 0x01000193);
-  if (day < NEW_DAY) return h >>> 0;
-  // Step to a seed that features the day's pair of obstacles, so no two days running feel alike.
-  const pair = GUESTS[(Date.parse(day) / DAY_MS) % GUESTS.length];
-  while (guestsOf(h >>> 0) !== pair) h = Math.imul(h ^ 0x5bd1, 0x01000193) + 1;
+  const version = courseVersion(day);
+  if (version < 3) return h >>> 0;
+  // Step to a seed with the day's pair of obstacles and order of zones, so no two days running feel alike.
+  const n = Date.parse(day) / DAY_MS, pair = GUESTS[n % GUESTS.length];
+  while (guestsOf(h >>> 0) !== pair || (version > 3 && orderOf(h >>> 0) !== n % ORDERS.length)) h = Math.imul(h ^ 0x5bd1, 0x01000193) + 1;
   return h >>> 0;
 }
 
-// Harder courses start on this day; the all-time list counts from it too (worker/src/index.js).
-export const NEW_DAY = "2026-12-25";
-export const courseVersion = (day) => (day >= NEW_DAY ? 3 : 1);
+// Courses with zones start on this day; the all-time list counts from it too (worker/src/index.js).
+export const NEW_DAY = "2026-12-30";
+export const courseVersion = (day) => (day >= NEW_DAY ? 4 : day >= "2026-12-25" ? 3 : 1);
 
 // The open day a course belongs to: today, or yesterday for a run that crossed midnight.
 export function dayOfSeed(seed, nowMs) {
