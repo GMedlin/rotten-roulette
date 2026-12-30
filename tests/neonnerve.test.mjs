@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import * as N from "../site/neonnerve-game.js";
 import { dailySeed, dayKey } from "../site/neonnerve-daily.js";
+import { playBot, PERFECT } from "./nerve-bot.mjs";
 
 const { OBSTACLES, PRESS_SLACK, BOOST_TICKS } = N;
 const BOUNDARY_SEEDS = [0, 1, 0x7fffffff, 0x80000000, 0xffffffff];
@@ -172,8 +173,13 @@ test("golden course, version 2", () => {
 });
 
 test("golden course, version 3", () => {
-  const c = N.makeCourse(0x72cb8000);
+  const c = N.makeCourse(0x72cb8000, 3);
   assert.deepEqual(Array.from({ length: 40 }, (_, i) => c.at(i).type).join("") + c.at(39).T, "RGBSABBRRBRABRBRGKPKHBHGBHKPHGRGKGRHGRBG5618");
+});
+
+test("golden course, version 4", () => {
+  const c = N.makeCourse(0x72cb8000);
+  assert.equal(Array.from({ length: 60 }, (_, i) => c.at(i).type).join("") + c.at(59).T + c.zones.map((z) => z.mode + z.T).join(""), "JJJJJJJJJJJJJJJJJJJJJFCFCFFCFCFCFCFCBRHGRBGPGHBHBGHRJJJJJJJJ6876jet0flip2020run4072jet6226");
 });
 
 test("version 2 spacing: every gap keeps its floor, the intro is roomy and shows each obstacle", () => {
@@ -194,7 +200,7 @@ test("version 2 spacing: every gap keeps its floor, the intro is roomy and shows
 test("version 3: every gap keeps its floor, and both featured obstacles come in the first five", () => {
   const all = new Set();
   for (let seed = 1; seed <= 300; seed++) {
-    const c = N.makeCourse(seed * 2654435761);
+    const c = N.makeCourse(seed * 2654435761, 3);
     const types = Array.from({ length: 500 }, (_, i) => c.at(i).type).join("");
     const guests = N.guestsOf(seed * 2654435761);
     all.add(guests);
@@ -213,13 +219,13 @@ test("version 3: every gap keeps its floor, and both featured obstacles come in 
 // The first obstacle of a type in a course, reached with the right moves before it.
 const firstOf = (type) => {
   for (let seed = 1; ; seed++) {
-    const c = N.makeCourse(seed);
+    const c = N.makeCourse(seed, 3);
     for (let i = 0; i < 5; i++) if (c.at(i).type === type) return { seed, i, o: c.at(i) };
   }
 };
 const played = (type, ...own) => {
   const { seed, i, o } = firstOf(type);
-  const c = N.makeCourse(seed), edges = [];
+  const c = N.makeCourse(seed, 3), edges = [];
   for (let k = 0; k < i; k++) {
     const p = c.at(k), d = OBSTACLES[p.type];
     if (d.press !== null) edges.push(...jumpEdges(p.T - d.press, d.rec));
@@ -242,7 +248,7 @@ test("rooftop: a tap lands on top and runs off the end; running into the wall en
   assert.ok(!s.dead && s.grounded && s.yQ === 0);
   const { o } = firstOf("R");
   const { seed, i } = firstOf("R");
-  const c = N.makeCourse(seed), edges = [];
+  const c = N.makeCourse(seed, 3), edges = [];
   for (let k = 0; k <= i; k++) { const p = c.at(k), d = OBSTACLES[p.type]; if (d.press !== null) edges.push(...jumpEdges(p.T - d.press, d.rec)); }
   const top = simulate(seed, edges, o.T + 70, 3);
   assert.ok(top.grounded && top.yQ === OBSTACLES.R.top * N.Q, "standing on the roof");
@@ -255,15 +261,96 @@ test("spring pad: launches a runner who leaves it alone; a jump over the pad fal
 test("days do not feel alike: over 60 days nearly every opening is new", () => {
   const seen = (n) => new Set(Array.from({ length: 60 }, (_, d) => {
     const c = N.makeCourse(dailySeed(dayKey(Date.UTC(2026, 11, 26, 18) + d * 86400000)));
-    return Array.from({ length: n }, (_, i) => c.at(i).type).join("");
+    return Array.from({ length: n }, (_, i) => c.at(i).type + c.at(i).T + c.at(i).boxes).join("");
   })).size;
   assert.ok(seen(5) >= 25, `${seen(5)} different first five`);
   assert.ok(seen(9) >= 55, `${seen(9)} different first nine obstacles`);
 });
 
+// ---------- version 4 zones ----------
+
+const seeds = (n) => Array.from({ length: n }, (_, i) => Math.imul(i + 1, 2654435761) >>> 0);
+const zoneSeed = (order) => seeds(200).find((seed) => N.orderOf(seed) === order);
+
+test("version 4: every course can be finished, and is fair to a player with human reactions", () => {
+  const TWO_MINUTES = 120 * 120;
+  for (const seed of seeds(150)) {
+    for (const off of [-PRESS_SLACK, 0, PRESS_SLACK]) {
+      const { s } = playBot(seed, { skill: PERFECT, off });
+      assert.ok(!s.dead, `seed ${seed} off ${off}: ${s.mode} ${s.causeType} ${s.cause} at ${s.crashTick}`);
+    }
+  }
+  const runs = seeds(150).map((seed) => playBot(seed, { ticks: TWO_MINUTES }).s);
+  const early = runs.filter((s) => s.dead && s.crashTick < 120 * 40);
+  assert.ok(early.length <= 3, `${early.length} of 150 human-paced runs ended inside 40 s`);
+  assert.ok(runs.filter((s) => !s.dead).length >= 75, "half last two minutes");
+});
+
+test("version 4: the first three zones are one of each, opening off foot, and none repeats back to back", () => {
+  for (const seed of seeds(300)) {
+    const c = N.makeCourse(seed);
+    c.at(300);
+    const modes = c.zones.map((z) => z.mode);
+    assert.notEqual(modes[0], "run");
+    assert.equal(new Set(modes.slice(0, 3)).size, 3);
+    for (let i = 1; i < modes.length; i++) assert.notEqual(modes[i], modes[i - 1]);
+    for (const [k, z] of c.zones.entries()) {
+      const last = c.zones[k + 1];
+      if (last) assert.ok(last.T - z.T > 1800 && last.T - z.T < 2700, `zone of ${last.T - z.T} ticks`);
+    }
+    for (let i = 0; i < 300; i++) {
+      const o = c.at(i), z = c.zones.findLast((x) => x.T <= o.T);
+      assert.equal("JM".includes(o.type) ? "jet" : "FC".includes(o.type) ? "flip" : "run", z.mode);
+      assert.ok(o.T - z.T >= N.ZONE_LEAD, "a clear stretch after every portal");
+      assert.ok(o.left > (i ? c.at(i - 1).right : 0), "hazards never overlap");
+    }
+  }
+});
+
+test("version 4: doing nothing, or holding on for ever, ends the run in the first zone", () => {
+  for (const seed of seeds(100)) {
+    for (const edges of [[], [{ tick: 0, down: true }]]) {
+      const r = N.runEdges(seed, edges);
+      assert.ok(r.crashTick !== null && r.crashTick < 1970, `seed ${seed} ${edges.length}`);
+    }
+  }
+});
+
+test("jetpack: holding rises to the ceiling, letting go falls back, and neither edge hurts", () => {
+  const s = N.newRun(zoneSeed(0));
+  assert.equal(s.mode, "jet");
+  N.step(s, [true]);
+  while (s.tick < 110) N.step(s);
+  assert.equal(s.yQ, (N.CEILING - N.HIT_H) * N.Q);
+  N.step(s, [false]);
+  while (s.tick < 215) N.step(s);
+  assert.ok(!s.dead && s.yQ === 0 && s.grounded);
+});
+
+test("gravity flip: a tap swaps sides, a tap in the air waits only 12 ticks", () => {
+  const top = (N.CEILING - N.HIT_H) * N.Q;
+  const after = (taps, tick) => {
+    const s = N.newRun(zoneSeed(1));
+    assert.equal(s.mode, "flip");
+    while (s.tick < tick) N.step(s, taps.includes(s.tick) ? [true, false] : []);
+    return s;
+  };
+  assert.equal(after([20], 80).yQ, top);
+  assert.equal(after([20, 80], 140).yQ, 0);
+  assert.equal(after([20, 30], 140).yQ, top, "too early to count");
+  assert.equal(after([20, 58], 140).yQ, 0, "kept until landing");
+});
+
+test("a run is the same in version 4 however its taps reach the sim", () => {
+  const { edges, s } = playBot(12345, { clear: 60 });
+  assert.ok(s.dead);
+  const r = N.runEdges(12345, edges);
+  assert.deepEqual([r.crashTick, r.score, r.cause], [s.crashTick, N.distanceTenths(s.xQ), s.cause]);
+});
+
 // ---------- guaranteed windows ----------
 
-for (const version of N.VERSIONS) test(`version ${version} isolated windows: every press offset and hold in the guaranteed window clears, across speed bands`, () => {
+for (const version of [1, 2, 3]) test(`version ${version} isolated windows: every press offset and hold in the guaranteed window clears, across speed bands`, () => {
   // Sample encounters from every speed band up to the cap on several seeds.
   let checked = 0;
   for (const seed of [0x72cb8000, 7, 0xdeadbeef]) {
@@ -540,14 +627,14 @@ test("links round-trip every boundary seed and 10,000 generated seeds", () => {
   const r = N.makeRandom(42);
   for (const seed of [...BOUNDARY_SEEDS, ...Array.from({ length: 10000 }, r)]) {
     const h = N.encodeChallenge(seed);
-    assert.match(h, /^#v=3&s=[0-9a-f]{8}$/);
-    assert.deepEqual(N.decodeChallenge(h), { version: 3, seed: seed >>> 0 });
+    assert.match(h, /^#v=4&s=[0-9a-f]{8}$/);
+    assert.deepEqual(N.decodeChallenge(h), { version: 4, seed: seed >>> 0 });
     assert.deepEqual(N.decodeChallenge(N.encodeChallenge(seed, 1)), { version: 1, seed: seed >>> 0 });
   }
 });
 
 test("links reject bad versions and malformed seeds", () => {
-  for (const h of ["", "#", "#v=0&s=72cb8000", "#v=4&s=72cb8000", "#v=1", "#s=72cb8000", "#v=1&s=72cb800", "#v=1&s=72cb80000",
+  for (const h of ["", "#", "#v=0&s=72cb8000", "#v=5&s=72cb8000", "#v=1", "#s=72cb8000", "#v=1&s=72cb800", "#v=1&s=72cb80000",
     "#v=1&s=72CB8000", "#v=1&s=-2cb8000", "#v=1&s=72cb8000&s=00000000", "#v=1&v=1&s=72cb8000", "#v=1&s=zzzzzzzz",
     "#v=99999&s=72cb8000"]) {
     assert.equal(N.decodeChallenge(h), null, h);

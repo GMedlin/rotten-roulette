@@ -3,8 +3,8 @@
 // Design: docs/briefs/runner-design.md; build brief docs/briefs/runner-build.md wins where they differ.
 // Bump RUN_VERSION whenever a change could alter the outcome of an existing challenge.
 
-export const RUN_VERSION = 3; // course generator; versions 1 and 2 still play for older links and saved matches
-export const VERSIONS = [1, 2, 3];
+export const RUN_VERSION = 4; // course generator; older versions still play for older links and saved matches
+export const VERSIONS = [1, 2, 3, 4];
 export const HZ = 120;
 export const Q = 120; // position units per world unit (u)
 export const UNITS_PER_METRE = 12;
@@ -42,6 +42,11 @@ export const OBSTACLES = {
   B: { name: "Hover bike", w: 56, top: 42, speed: 150, press: 30, rec: 8, hold: [0, 18], cue: "tap", say: "TAP", many: "hover bikes", how: "Hover bikes come at you: tap" },
   R: { name: "Rooftop", top: 62, long: 90, press: 30, rec: 8, hold: [0, 18], cue: "tap", say: "TAP ONTO IT", many: "rooftops", how: "Tap to land on rooftops" },
   P: { name: "Spring pad", pad: 50, before: 40, after: 40, press: null, cue: "launch", say: "DON'T JUMP", many: "spring pads", how: "Don't jump, spring pads launch you" },
+  // Version 4, jetpack and gravity flip zones. Solid boxes come with each one; see zoneObstacle.
+  J: { name: "Gate", w: 36, press: null },
+  M: { name: "Floating bar", w: 64, press: null },
+  F: { name: "Floor spikes", press: null },
+  C: { name: "Ceiling spikes", press: null },
 };
 export const SPRING_VY = 1000; // 100 ticks of flight: off the pad at T - 50, down at T + 50
 const PAD_Q = 30 * Q;
@@ -77,16 +82,9 @@ function* sequenceV3(seed, metresNow) {
   }
   let before = "";
   let rest = 0;
-  const others = [..."KBRP"].filter((t) => !guests.includes(t)).join("");
   for (;;) {
     const m = metresNow();
-    const allowed = "SWHGA" + guests + (m >= 500 ? others : "");
-    let set;
-    if (m >= 350 && pick(m < 1000 ? [1, 0] : [1, 1, 0])) set = pick(COMBOS.filter((c) => c[0] !== last && [...c].every((t) => allowed.includes(t))));
-    else {
-      const pool = pick(m < 500 ? [1, 1, 0] : [1, 0]) ? guests : m >= 500 && pick([1, 0]) ? others : band(MIX, m);
-      do set = pick(pool); while (set === last && (set === before || "KP".includes(set)));
-    }
+    const set = nextSet(pick, m, guests, last, before);
     const ease = band(EASE, m) + pick(m < 1000 ? [0, 6, 12, 24] : [0, 0, 6, 12]) + rest;
     for (const [i, type] of [...set].entries()) {
       yield { type, gap: minGap(last, type) + (i ? 0 : ease) };
@@ -95,6 +93,168 @@ function* sequenceV3(seed, metresNow) {
     }
     rest = set.length > 1 ? 12 : 0;
   }
+}
+
+// The next obstacle, or a tight run of two or three. Shared with version 4; its draws are frozen.
+function nextSet(pick, m, guests, last, before) {
+  const others = [..."KBRP"].filter((t) => !guests.includes(t)).join("");
+  const allowed = "SWHGA" + guests + (m >= 500 ? others : "");
+  if (m >= 350 && pick(m < 1000 ? [1, 0] : [1, 1, 0])) return pick(COMBOS.filter((c) => c[0] !== last && [...c].every((t) => allowed.includes(t))));
+  const pool = pick(m < 500 ? [1, 1, 0] : [1, 0]) ? guests : m >= 500 && pick([1, 0]) ? others : band(MIX, m);
+  let set;
+  do set = pick(pool); while (set === last && (set === before || "KP".includes(set)));
+  return set;
+}
+
+// ---------- version 4 courses: zones that change the controls ----------
+// Brief: docs/briefs/nerve-zones.md
+
+export const CEILING = 380;
+const TOP_Q = (CEILING - HIT_H) * Q; // feet height with the head on the ceiling
+export const SPEED_MAX_V4 = 570; // a jetpack gate must be on screen long enough to react to
+export const JET = { up: 18, down: 16, max: 540 };
+export const FLIP_GRAVITY = 40;
+export const SPIKES = 44;
+export const ZONES = {
+  run: { name: "ON FOOT", say: "TAP TO JUMP, HOLD TO GO HIGHER", thumb: "Tap or hold to jump", how: "Tap to jump, hold to jump higher" },
+  jet: { name: "JETPACK", say: "HOLD TO RISE, LET GO TO FALL", thumb: "Hold to rise", how: "Hold to rise, let go to fall" },
+  flip: { name: "GRAVITY FLIP", say: "TAP TO SWAP FLOOR AND CEILING", thumb: "Tap to flip", how: "Tap to swap floor and ceiling" },
+};
+export const ZONE_TICKS = 1800;
+export const ZONE_LEAD = 170; // clear ticks after a portal: a fall from the ceiling, then time to look
+export const ORDERS = [["jet", "run", "flip"], ["flip", "run", "jet"], ["jet", "flip", "run"], ["flip", "jet", "run"]];
+const LEVELS = [[400, 0], [1200, 1], [2500, 2], [Infinity, 3]];
+
+function opening(seed) {
+  const pick = picker(seed);
+  const guests = pick(GUESTS); // first draw, so guestsOf holds for version 4 too
+  return { pick, guests, order: pick([0, 1, 2, 3]) };
+}
+export const orderOf = (seed) => opening(seed).order;
+
+// Yields { zone, T } at each portal and { type, T, ... } for each obstacle, in order.
+function* sequenceV4(seed, metresAt) {
+  const { pick, guests, order } = opening(seed);
+  const parts = { run: runZone, jet: jetZone, flip: flipZone };
+  let T = 0, zone = "";
+  for (let z = 0; ; z++) {
+    zone = z < 3 ? ORDERS[order][z] : pick(Object.keys(ZONES).filter((k) => k !== zone));
+    yield { zone, T };
+    const from = T + (z ? ZONE_LEAD : FIRST_TICK);
+    T = yield* parts[zone](pick, from, from + ZONE_TICKS, metresAt, guests);
+  }
+}
+
+// Each zone returns the tick its portal out stands at.
+function* runZone(pick, T, end, metresAt, guests) {
+  const first = pick([0, 1]);
+  let last = "", before = "", rest = 24;
+  for (let set = guests[first]; T < end; set = nextSet(pick, metresAt(T), guests, last, before)) {
+    const ease = last ? band(EASE, metresAt(T)) + pick([0, 0, 6, 12]) + rest : 0;
+    for (const [i, type] of [...set].entries()) {
+      if (last) T += minGap(last, type) + (i ? 0 : ease);
+      yield { type, T };
+      before = last;
+      last = type;
+    }
+    rest = set.length > 1 ? 12 : 0;
+  }
+  return T + LAND[last] + 24;
+}
+
+const JET_GAP = [156, 138, 124, 112];
+const JET_WAIT = [[130, 145], [110, 120, 135], [102, 110, 124], [96, 104, 116]];
+function* jetZone(pick, T, end, metresAt) {
+  let mid = CEILING / 2; // centre of the way through
+  let near = true; // after a portal or a bar the runner can be anywhere, so the next gate stays near the middle
+  for (let first = true; ; first = false) {
+    const level = band(LEVELS, metresAt(T));
+    const gap = JET_GAP[level];
+    const lo = 34 + gap / 2, hi = CEILING - lo;
+    const inside = (y) => Math.max(lo, Math.min(hi, Math.round(y)));
+    const set = pick(first ? ["gates"] : ["gates", "cave", "bar"]);
+    if (set === "gates") {
+      for (let i = 0; i < 3; i++) {
+        const shift = pick(near && !i ? [20, 40] : level < 2 ? [50, 80, 110, 130] : [50, 80, 100, 110]) * pick([1, -1]);
+        mid = inside(mid + shift) === mid ? inside(mid - shift) : inside(mid + shift);
+        yield { type: "J", T, lo: mid - gap / 2, hi: mid + gap / 2 };
+        T += pick(JET_WAIT[level]);
+      }
+    } else if (set === "cave") {
+      let dir = mid > CEILING / 2 ? -1 : 1;
+      const step = pick(level < 2 ? [20, 30, 38] : [18, 24, 30]);
+      for (let i = 0; i < 6; i++) {
+        if (i) { T += 38; if (inside(mid + dir * step) !== mid + dir * step || !pick([0, 1, 1])) dir = -dir; mid = inside(mid + dir * step); }
+        yield { type: "J", T, lo: mid - gap / 2, hi: mid + gap / 2, spark: mid };
+      }
+      T += JET_WAIT[level][0];
+    } else {
+      const under = 118 + pick([0, 16, 32]), thick = 90;
+      yield { type: "M", T, lo: under, hi: under + thick, spark: under / 2 };
+      mid = CEILING / 2; // the way out is reachable from above and below
+      T += 130;
+    }
+    near = set === "bar";
+    if (T >= end) return T - 60;
+  }
+}
+
+const FLIP_GAP = [56, 44, 34, 27];
+function* flipZone(pick, T, end, metresAt) {
+  let side = "C", repeats = 0; // so the first strip is on the floor, where the runner is
+  for (;;) {
+    const gap = FLIP_GAP[band(LEVELS, metresAt(T))];
+    for (const long of pick([[48, 60, 48], [36, 36, 36, 36], [150], [72, 36, 36], [36, 110]])) {
+      if (repeats < 1 && T > FIRST_TICK && !pick([0, 1, 2, 3, 4])) repeats++; // same side again: leave it alone
+      else { side = side === "F" ? "C" : "F"; repeats = 0; }
+      yield { type: side, T, long };
+      T += long + gap + pick([0, 0, 8, 20]);
+    }
+    T += pick([0, 20]);
+    if (T >= end) return T;
+  }
+}
+
+function zoneObstacle(i, d, travelTo) {
+  const x = travelTo(d.T);
+  const o = { i, type: d.type, T: d.T, xQ: x, cueQ: x, label: null, spark: null };
+  if (d.long) {
+    o.long = d.long;
+    o.left = x;
+    o.right = travelTo(d.T + d.long);
+    o.boxes = [d.type === "F" ? [0, SPIKES] : [CEILING - SPIKES, CEILING]];
+  } else {
+    const half = OBSTACLES[d.type].w / 2 * Q;
+    o.left = x - half;
+    o.right = x + half;
+    o.boxes = d.type === "M" ? [[d.lo, d.hi]] : [[0, d.lo], [d.hi, CEILING]];
+    if (d.spark) o.spark = { xQ: x, yQ: (d.spark - HIT_H / 2 + CHAMBER_Y) * Q };
+  }
+  return o;
+}
+
+function makeCourseV4(seed) {
+  seed >>>= 0;
+  const list = [], zones = [], seen = new Set();
+  const travelTo = (T) => travel(T, SPEED_MAX_V4);
+  const next = sequenceV4(seed, (T) => metresOf(travelTo(T)));
+  return {
+    seed, zones,
+    at(i) {
+      while (list.length <= i) {
+        const d = next.next().value;
+        if (d.zone) { zones.push({ mode: d.zone, T: d.T, xQ: travelTo(d.T) }); continue; }
+        const def = OBSTACLES[d.type];
+        const o = def.cue ? makeObstacle(list.length, d.type, d.T, travelTo) : zoneObstacle(list.length, d, travelTo);
+        const word = def.say ? d.type : def.cue; // words only the first time each move comes up
+        o.label = def.cue && !seen.has(word) ? def.cue : null;
+        seen.add(word);
+        list.push(o);
+      }
+      return list[i];
+    },
+    get length() { return list.length; },
+  };
 }
 
 // ---------- version 2 courses (frozen) ----------
@@ -144,17 +304,18 @@ export const CHUNK_OFFSETS = [0, 12, 0, 24];
 export const FIRST_TICK = 240;
 export const INTRO_GAP = 174;
 
-export function speedAt(xQ) {
-  return Math.min(SPEED_MAX, SPEED_START + SPEED_STEP * Math.floor(xQ / BAND_Q));
+export function speedAt(xQ, max = SPEED_MAX) {
+  return Math.min(max, SPEED_START + SPEED_STEP * Math.floor(xQ / BAND_Q));
 }
 
-// Horizontal travel never depends on input or seed, so one cache serves every course and run.
-const travelCache = [0];
-export function travel(tick) {
+// Horizontal travel never depends on input or seed, so one cache per top speed serves every course and run.
+const travelCaches = { [SPEED_MAX]: [0], [SPEED_MAX_V4]: [0] };
+export function travel(tick, max = SPEED_MAX) {
+  const travelCache = travelCaches[max];
   if (!Number.isSafeInteger(tick) || tick < 0) throw new RangeError("Invalid tick");
   while (travelCache.length <= tick) {
     const x = travelCache[travelCache.length - 1];
-    travelCache.push(x + speedAt(x));
+    travelCache.push(x + speedAt(x, max));
   }
   return travelCache[tick];
 }
@@ -197,24 +358,24 @@ export function jumpAt(hold, n) {
 
 const INTRO_LENGTH = 5;
 
-function makeObstacle(i, type, T) {
+function makeObstacle(i, type, T, travelTo = travel) {
   const def = OBSTACLES[type];
   const o = {
     i, type, T,
-    xQ: travel(T),
-    cueQ: travel(T - (def.press ?? def.pad ?? 30)),
+    xQ: travelTo(T),
+    cueQ: travelTo(T - (def.press ?? def.pad ?? 30)),
     label: i < INTRO_LENGTH ? def.cue : null,
     spark: null,
   };
   if (type === "G" || type === "P") {
-    o.g0 = travel(T - def.before); // boundary positions are supported (inclusive)
-    o.g1 = travel(T + def.after);
+    o.g0 = travelTo(T - def.before); // boundary positions are supported (inclusive)
+    o.g1 = travelTo(T + def.after);
     o.left = o.g0;
     o.right = o.g1;
     if (type === "P") o.padQ = o.cueQ;
   } else if (type === "R") { // xQ is the front edge
     o.left = o.xQ;
-    o.right = travel(T + def.long);
+    o.right = travelTo(T + def.long);
   } else {
     const half = (def.beam ? Math.max(def.w, def.beam.w) : def.w) / 2;
     o.left = o.xQ - half * Q;
@@ -229,6 +390,7 @@ function makeObstacle(i, type, T) {
 
 // Endless deterministic course. course.at(i) generates on demand; nothing reads input or the clock.
 export function makeCourse(seed, version = RUN_VERSION) {
+  if (version === 4) return makeCourseV4(seed);
   return version === 1 ? makeCourseV1(seed) : fromSequence(seed, version === 2 ? sequence : sequenceV3);
 }
 
@@ -287,9 +449,13 @@ function makeCourseV1(seed) {
 // ---------- simulation ----------
 
 export function newRun(seed, version = RUN_VERSION) {
+  const course = makeCourse(seed, version);
+  course.at(0);
   return {
     seed: seed >>> 0,
-    course: makeCourse(seed, version),
+    course,
+    max: version === 4 ? SPEED_MAX_V4 : SPEED_MAX,
+    zone: 0, mode: course.zones?.[0].mode ?? "run", up: false, // up: gravity points at the ceiling
     tick: 0,
     xQ: 0, yQ: 0, vy: 0,
     grounded: true, airTicks: 0, held: false, boost: false, boostTicks: 0,
@@ -365,6 +531,14 @@ function solidCause(s, o, roof) {
 
 function testSolid(s, o) {
   const def = OBSTACLES[o.type];
+  if (o.boxes) {
+    if (s.xQ + (HIT_W / 2) * Q <= o.left || s.xQ - (HIT_W / 2) * Q >= o.right) return;
+    for (const [lo, hi] of o.boxes) {
+      if (overlapY(s, lo, hi)) return crash(s, o.type === "J" ? (lo ? "high" : "low") : "solid", o);
+      s.clear = Math.min(s.clear, Math.max(s.yQ - hi * Q, lo * Q - s.yQ - HIT_H * Q));
+    }
+    return;
+  }
   if (o.type === "K") {
     if (overlapX(s, o.xQ, def.w) && s.yQ + HIT_H * Q > def.bottom * Q) crash(s, "wire", o);
     return;
@@ -388,6 +562,43 @@ function testSolid(s, o) {
   if (clear < s.clear) s.clear = clear;
 }
 
+// Through a portal: the new zone's controls take over from wherever the runner is.
+function enterZone(s) {
+  s.zone++;
+  s.mode = s.course.zones[s.zone].mode;
+  s.up = false; s.boost = false; s.buffer = 0; s.coyote = 0;
+  s.grounded = s.yQ === 0;
+  s.airTicks = BOOST_TICKS; // no jump to boost
+  s.vy = Math.min(s.vy, 300);
+  emit(s, "zone", { mode: s.mode });
+}
+
+function flip(s) {
+  s.up = !s.up;
+  s.grounded = false;
+  s.vy = 0;
+  s.buffer = 0;
+  s.jumps++;
+  emit(s, "flip");
+}
+
+// Vertical movement in a jetpack or gravity flip zone; floor and ceiling both hold the runner.
+function glide(s, press) {
+  if (s.mode === "jet") {
+    s.vy = Math.max(-JET.max, Math.min(JET.max, s.vy + (s.held ? JET.up : -JET.down)));
+  } else {
+    if (press) { if (s.grounded) flip(s); else s.buffer = BUFFER_TICKS; }
+    else if (s.buffer > 0) { if (s.grounded) flip(s); else s.buffer--; }
+    if (!s.grounded) s.vy += s.up ? FLIP_GRAVITY : -FLIP_GRAVITY;
+  }
+  s.yQ += s.vy;
+  const was = s.grounded;
+  s.grounded = false;
+  if (s.yQ <= 0) { s.yQ = 0; s.vy = 0; s.grounded = !s.up; }
+  else if (s.yQ >= TOP_Q) { s.yQ = TOP_Q; s.vy = 0; s.grounded = s.up; }
+  if (s.grounded && !was) emit(s, "land");
+}
+
 // One fixed 1/120 s step. downs: edges assigned to this tick in timestamp order (true = press).
 const NONE = [];
 export function step(s, downs = NONE) {
@@ -402,8 +613,11 @@ export function step(s, downs = NONE) {
       s.boost = false; // releasing ends this jump's boost for good
     }
   }
+  const portal = s.course.zones?.[s.zone + 1];
+  if (portal && s.tick >= portal.T) enterZone(s);
+  const onFoot = s.mode === "run";
   // 2. start a jump
-  if (press) {
+  if (!onFoot) { /* see glide */ } else if (press) {
     if (s.grounded) launch(s);
     else s.buffer = BUFFER_TICKS;
   } else if (s.buffer > 0) {
@@ -411,12 +625,13 @@ export function step(s, downs = NONE) {
     else s.buffer--;
   }
   // 3. horizontal
-  s.xQ += speedAt(s.xQ);
+  s.xQ += speedAt(s.xQ, s.max);
   // 4. vertical
+  if (!onFoot) glide(s, press);
   const wasQ = s.yQ;
   const floor = floorAt(s);
-  if (s.grounded && s.yQ > floor) { s.grounded = false; s.vy = 0; s.boost = false; s.airTicks = BOOST_TICKS; } // off the end of a roof
-  if (!s.grounded) {
+  if (onFoot && s.grounded && s.yQ > floor) { s.grounded = false; s.vy = 0; s.boost = false; s.airTicks = BOOST_TICKS; } // off the end of a roof
+  if (onFoot && !s.grounded) {
     const boosting = s.boost && s.held && s.airTicks < BOOST_TICKS;
     if (boosting) s.boostTicks++;
     s.vy -= boosting ? HELD_GRAVITY : GRAVITY;
@@ -425,7 +640,7 @@ export function step(s, downs = NONE) {
   }
   // 5 and 7. support, landing, gaps
   const c = s.course;
-  if (!s.grounded) {
+  if (!onFoot) { /* no gaps to fall into */ } else if (!s.grounded) {
     if (s.yQ <= floor && wasQ >= floor && s.vy < 0) {
       const gap = !floor && unsupported(s, s.xQ);
       if (gap) { s.yQ = 0; crash(s, "gap-short", gap); }
@@ -518,10 +733,12 @@ export const CAUSE_COPY = {
   late: "Try jumping a little later.",
   early: "Jump a touch earlier.",
   wire: "Stay on the ground under it.",
+  low: "Hold sooner to rise.",
+  high: "Let go sooner to drop.",
   interrupted: "Run interrupted.",
 };
 
-const TIPS = { B: "It rides at you. Tap on the rail mark.", R: "Tap on the rail mark to land on top.", P: "Don't jump. The pad launches you over." };
+const TIPS = { B: "It rides at you. Tap on the rail mark.", R: "Tap on the rail mark to land on top.", P: "Don't jump. The pad launches you over.", M: "Go over it or under it.", F: "Tap to flip up before the spikes.", C: "Tap to flip down before the spikes." };
 
 export function crashCopy(cause, type) {
   return {

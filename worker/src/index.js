@@ -17,7 +17,7 @@ async function board(db, day) {
     db.prepare("SELECT name, score FROM runs WHERE day = ? ORDER BY score DESC, created_at LIMIT 20").bind(day),
     // SQLite takes name and day from the row that holds the MAX.
     db.prepare("SELECT name, day, MAX(score) AS score FROM runs WHERE day >= ? GROUP BY name_key ORDER BY score DESC LIMIT 20")
-      .bind(day >= NEW_DAY ? NEW_DAY : ""), // older courses were easier, so their distances don't compare
+      .bind(day >= NEW_DAY ? NEW_DAY : ""), // older courses differ, so their distances don't compare
   ]);
   return { day, today: today.results, best: best.results };
 }

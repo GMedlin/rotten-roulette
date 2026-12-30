@@ -504,6 +504,7 @@ function firstOfCue(o) {
 function drawCues(g, S, cam, obs) {
   const gy = S.L.ground;
   for (const o of obs) {
+    if (o.boxes) continue;
     const sx = RX + o.cueQ / QU - cam;
     if (sx < -30 || sx > W + 30) continue;
     const cue = N.OBSTACLES[o.type].cue;
@@ -527,6 +528,59 @@ function drawCues(g, S, cam, obs) {
   }
 }
 
+// ---------- zones (version 4) ----------
+
+// Portals with the track they open, in screen units. The zone after next may not exist yet; it is off screen.
+function zonesInView(s, cam) {
+  const zones = s.course.zones || [];
+  return zones.map((z, i) => ({ ...z, i, a: RX + z.xQ / QU - cam, b: zones[i + 1] ? RX + zones[i + 1].xQ / QU - cam : W + 200 }))
+    .filter((z) => z.b > -60 && z.a < W + 60);
+}
+
+const PORTAL = { run: "#ffd166", jet: "#54f5ed", flip: "#c69bff" };
+function drawZones(g, S, zones) {
+  const gy = S.L.ground, top = gy - N.CEILING;
+  for (const z of zones) {
+    if (z.mode !== "run") {
+      const a = Math.max(-20, z.a), b = Math.min(W + 20, z.b);
+      g.fillStyle = "#1b1442"; g.fillRect(a, top - 25, b - a, 17);
+      g.fillStyle = PORTAL[z.mode]; g.fillRect(a, top - 8, b - a, 5);
+      g.fillStyle = "#f4fbff"; g.fillRect(a, top - 3, b - a, 3);
+    }
+    if (!z.i || z.a < -60) continue;
+    const glow = g.createLinearGradient(z.a - 34, 0, z.a + 34, 0);
+    glow.addColorStop(0, `${PORTAL[z.mode]}00`); glow.addColorStop(0.5, `${PORTAL[z.mode]}99`); glow.addColorStop(1, `${PORTAL[z.mode]}00`);
+    g.fillStyle = glow; g.fillRect(z.a - 34, top - 25, 68, gy - top + 25);
+    g.fillStyle = "#fff6e1"; g.fillRect(z.a - 2, top - 25, 4, gy - top + 25);
+  }
+}
+
+// Everything solid in a jetpack or gravity flip zone: dark body, coral on the faces that end a run.
+function drawBoxes(g, o, a, b, gy) {
+  const at = (u) => gy - u;
+  if (o.long) {
+    const down = o.type === "C", base = at(down ? N.CEILING : 0), dir = down ? 1 : -1;
+    const n = Math.max(2, Math.round((b - a) / 22)), w = (b - a) / n;
+    const from = Math.max(0, Math.floor(-a / w) - 1), to = Math.min(n, Math.ceil((W - a) / w) + 1);
+    g.fillStyle = "#ff637d"; g.fillRect(Math.max(a, -20), down ? base : base - 8, Math.min(b, W + 20) - Math.max(a, -20), 8);
+    g.beginPath();
+    for (let i = from; i < to; i++) { g.moveTo(a + i * w, base + dir * 7); g.lineTo(a + (i + 0.5) * w, base + dir * N.SPIKES); g.lineTo(a + (i + 1) * w, base + dir * 7); }
+    g.fill();
+    g.strokeStyle = "#ffd3c4"; g.lineWidth = 1.4; g.stroke();
+    return;
+  }
+  for (const [lo, hi] of o.boxes) {
+    const y = at(hi), h = hi - lo;
+    g.fillStyle = "#221449"; g.fillRect(a, y, b - a, h);
+    g.fillStyle = "#ffbb8255";
+    for (let k = y + 14; k < y + h - 12; k += 18) g.fillRect(a + 8, k, b - a - 16, 5);
+    g.strokeStyle = "#ff637d"; g.lineWidth = 3; g.strokeRect(a + 1.5, y + 1.5, b - a - 3, h - 3);
+    g.fillStyle = "#ffd3c4"; // the lit lips of the way through
+    if (hi < N.CEILING) g.fillRect(a - 4, y, b - a + 8, 6);
+    if (lo > 0) g.fillRect(a - 4, y + h - 6, b - a + 8, 6);
+  }
+}
+
 // A roof to land on: lit cyan on top like the track, coral on the wall that ends a run.
 function drawRoof(g, a, b, gy) {
   if (b < -20 || a > W + 20) return;
@@ -546,6 +600,11 @@ function drawObstacles(g, S, cam, obs, sparkTaken, tick) {
   for (const o of obs) {
     if (o.type === "G") continue;
     if (o.type === "P") { put(sp.pad, RX + o.padQ / QU - cam + 15, gy); continue; }
+    if (o.boxes) {
+      const a = RX + o.left / QU - cam, b = RX + o.right / QU - cam;
+      if (b > -20 && a < W + 20) drawBoxes(g, o, a, b, gy);
+      continue;
+    }
     if (o.type === "R") { drawRoof(g, RX + o.left / QU - cam, RX + o.right / QU - cam, gy); continue; }
     const sx = RX + (o.type === "B" ? N.bikeQ(o, tick) : o.xQ) / QU - cam;
     if (sx < -60 || sx > W + 60) continue;
@@ -605,7 +664,7 @@ let raf = 0;
 
 function obstaclesInView(s, cam) {
   const out = [];
-  for (let i = Math.max(0, s.next - 2); i < s.next + 5; i++) {
+  for (let i = Math.max(0, s.next - 2); i < s.next + 9; i++) {
     const o = s.course.at(i);
     if (o.left / QU > cam + W + 80) break;
     out.push(o);
@@ -651,7 +710,7 @@ function camAt(now) {
   if (run.phase === "running" && run.clock && !s.dead) {
     const exact = (now - run.clock.start - run.clock.pausedMs) * 120 / 1000;
     const frac = Math.min(1, Math.max(0, exact - s.tick));
-    x += frac * N.speedAt(s.xQ) / QU;
+    x += frac * N.speedAt(s.xQ, s.max) / QU;
   }
   return x + run.camOffset;
 }
@@ -664,8 +723,15 @@ function render(now, dtMs) {
   const cam = camAt(now);
   const travelU = cam;
   const dec = reduced ? 0.25 : 1;
-  // District looks cross-fade over the last 40 m before each 500 m mark.
-  const at = Math.max(0, cam) * QU / DISTRICT_Q, from = Math.floor(at);
+  // District looks cross-fade over the last 40 m before each 500 m mark, or just past each portal.
+  const zones = zonesInView(s, cam);
+  let at = Math.max(0, cam) * QU / DISTRICT_Q;
+  if (s.course.zones) {
+    const here = s.course.zones.findLastIndex((z) => z.xQ <= Math.max(0, cam) * QU);
+    const past = cam - s.course.zones[here].xQ / QU;
+    at = here && past < 160 ? here - 1 + 0.92 + 0.08 * past / 160 : here;
+  }
+  const from = Math.floor(at);
   const look = (n) => S.looks[(run.look + n) % S.looks.length];
   const fade = Math.max(0, (at - from - 0.92) / 0.08);
   for (const [n, alpha] of [[from, 1], [from + 1, fade]]) {
@@ -681,7 +747,7 @@ function render(now, dtMs) {
 
   // speed lines past 400 m, upper and lower edges only
   if (!reduced && run.phase === "running" && s.xQ > 400 * 12 * QU) {
-    const sp = N.speedAt(s.xQ);
+    const sp = N.speedAt(s.xQ, s.max);
     const rate = (sp - 300) / 420;
     if (Math.random() < 0.05 + rate * 0.25 && run.lines.length < 6) {
       const top = Math.random() < 0.6;
@@ -715,11 +781,12 @@ function render(now, dtMs) {
     }
   }
   drawTrack(g, S, cam, obs);
+  drawZones(g, S, zones);
   drawCues(g, S, cam, obs);
 
   // light trail
   const gy = L.ground;
-  const chamberY = gy - s.yQ / QU - N.CHAMBER_Y;
+  const chamberY = gy - s.yQ / QU - chamberOf(s);
   if (reduced) {
     g.strokeStyle = "#fff6e1"; g.globalAlpha = 0.5; g.lineWidth = 2;
     g.beginPath(); g.moveTo(RX - 18, chamberY); g.lineTo(RX - 4, chamberY); g.stroke(); g.globalAlpha = 1;
@@ -782,6 +849,9 @@ function render(now, dtMs) {
   g.fillStyle = "#ffe395"; g.fillText("M", 15 + lw + 4, 52);
 }
 
+// Lantern height above the lowest point of the runner, who may be upside down.
+const chamberOf = (s) => (s.up ? N.HIT_H - N.CHAMBER_Y : N.CHAMBER_Y);
+
 function drawRunner(g, S, now, s) {
   const gy = S.L.ground;
   let y = gy - s.yQ / QU;
@@ -812,8 +882,9 @@ function drawRunner(g, S, now, s) {
   if (run.phase === "countdown" || run.phase === "idle") frame = 0;
   g.save();
   g.globalAlpha = alpha;
-  g.translate(RX, y);
-  g.scale(sx, sy);
+  g.translate(RX, s.up ? y - N.HIT_H : y);
+  g.scale(sx, s.up ? -sy : sy);
+  if (s.mode === "jet" && !c) drawJet(g, s, now);
   // the chamber brightens over the first 200 ms of a held jump
   if (!s.grounded && s.held && s.boost && !c) {
     const p = Math.min(1, (now - run.holdFrom) / 200);
@@ -822,6 +893,19 @@ function drawRunner(g, S, now, s) {
   // the atlas is k device pixels per unit, so its source rect is in pixels
   g.drawImage(S.atlas, frame * CELL * S.k, 0, CELL * S.k, CELL * S.k, -CX, -CY, CELL, CELL);
   g.restore();
+}
+
+// The pack on Wick's back, and its flame while the thumb is down.
+function drawJet(g, s, now) {
+  if (s.held && run.phase === "running") {
+    const len = 24 + (reduced ? 0 : 8 * Math.sin(now / 22));
+    glowDisc(g, -14, -4, 22, "#ffd16699");
+    for (const [w, h, col] of [[7, len, "#ff9f72"], [4, len * 0.62, "#fff6e1"]]) {
+      g.fillStyle = col; g.beginPath(); g.moveTo(-14 - w, -12); g.lineTo(-14 + w, -12); g.lineTo(-14, -12 + h); g.closePath(); g.fill();
+    }
+  }
+  g.fillStyle = "#54f5ed"; g.fillRect(-20, -36, 11, 24);
+  g.fillStyle = "#1b1442"; g.fillRect(-18, -33, 7, 12);
 }
 
 // ---------- simulation driving ----------
@@ -839,7 +923,7 @@ function advanceTo(now) {
     N.step(s, downs);
     if (wasGrounded && !s.grounded) run.holdFrom = now;
     if (s.tick % 2 === 0) {
-      run.trail.push([s.xQ / QU, s.yQ / QU + N.CHAMBER_Y]);
+      run.trail.push([s.xQ / QU, s.yQ / QU + chamberOf(s)]);
       if (run.trail.length > 14) run.trail.shift();
     }
     if (s.tick % 120 === 0) checkpoint = true;
@@ -860,6 +944,13 @@ function present(now) {
       run.jumpAt = now; run.jumps++;
       if (run.jumps === 3) $("thumb").classList.add("quiet");
       want("flip", PRIORITY.jump);
+    } else if (ev.type === "flip") {
+      run.jumpAt = now; run.jumps++;
+      if (run.jumps === 3) $("thumb").classList.add("quiet");
+      want("flip", PRIORITY.jump);
+    } else if (ev.type === "zone") {
+      announceZone(ev.mode);
+      want("lock", PRIORITY.flag);
     } else if (ev.type === "spring") {
       want("lock", PRIORITY.milestone);
     } else if (ev.type === "land") {
@@ -913,14 +1004,28 @@ function callout(id, ms) {
 
 const CAPTIONS = { 500: "STILL LIT", 1000: "FOUR FIGURES", 1500: "NO BRAKES", 2000: "WHO INVITED THIS GUY?" };
 function milestone(m) {
+  $("live").textContent = `${m} metres`;
+  if (performance.now() < run.zoneUntil) return; // the controls just changed: that message stays
+  stinger(`${m.toLocaleString()} M`, CAPTIONS[m] || "STILL GOING", 800);
+}
+function stinger(big, small, ms) {
   const el = $("stinger");
-  $("st-m").textContent = `${m.toLocaleString()} M`;
-  $("st-c").textContent = CAPTIONS[m] || "STILL GOING";
+  $("st-m").textContent = big;
+  $("st-c").textContent = small;
+  el.style.animationDuration = `${ms}ms`;
   run.calloutAt = performance.now();
   el.hidden = true; void el.offsetWidth; el.hidden = false;
   clearTimeout(el._t);
-  el._t = setTimeout(() => { el.hidden = true; }, 800);
-  $("live").textContent = `${m} metres`;
+  el._t = setTimeout(() => { el.hidden = true; }, ms);
+}
+function announceZone(mode) {
+  const z = N.ZONES[mode];
+  run.zoneUntil = performance.now() + 1600;
+  run.jumps = 0;
+  $("thumb").classList.remove("quiet");
+  $("thumb-text").textContent = z.thumb;
+  stinger(z.name, z.say, 1600);
+  $("live").textContent = `${z.name.toLowerCase()}: ${z.how}`;
 }
 
 function saveCheckpoint() {
@@ -1207,9 +1312,8 @@ function showSetup() {
     $("daily-run").hidden = !api;
     addingRunner = false;
     const day = D.dayKey(Date.now());
-    const guests = D.courseVersion(day) >= 3 ? [...N.guestsOf(D.dailySeed(day))].map((t) => N.OBSTACLES[t].many) : [];
-    $("daily-new").hidden = !guests.length;
-    $("daily-new").textContent = `Today: ${guests.join(" and ")}`;
+    $("daily-new").hidden = false;
+    $("daily-new").textContent = `Today opens with ${zonesOf(D.dailySeed(day))[0].name.toLowerCase()}`;
     showCode(false);
     renderRunners();
     refreshBoard();
@@ -1302,6 +1406,8 @@ function roundLabel() {
   return parts.join(" · ");
 }
 
+const zonesOf = (seed) => N.ORDERS[N.orderOf(seed)].map((k) => N.ZONES[k]);
+
 function showHandoff() {
   show("handoff");
   const name = env.order[env.activeIndex];
@@ -1318,9 +1424,11 @@ function showHandoff() {
     $("h-mark").textContent = daily ? "Farthest run today leads the crew board." : "Set the mark.";
     $("h-dist").hidden = true;
   }
+  const zoned = env.version >= 4;
   const news = env.version >= 3 ? [...N.guestsOf(env.roundSeed)] : [];
   $("h-new").hidden = !news.length;
-  $("h-new").innerHTML = news.map((t) => `<li><b>Watch</b> ${N.OBSTACLES[t].how}</li>`).join("");
+  $("h-cues").hidden = zoned; // the zone list says it all
+  $("h-new").innerHTML = zoned ? zonesOf(env.roundSeed).map((z) => `<li><b>${z.name}</b> ${z.how}</li>`).join("") : news.map((t) => `<li><b>Watch</b> ${N.OBSTACLES[t].how}</li>`).join("");
   $("ready").disabled = false;
 }
 
@@ -1338,7 +1446,8 @@ function resetRun() {
   run.crash = null; run.camOffset = 0;
   run.pointer = null; run.ignorePointer = false;
   run.manualPauses = 0; run.pauses = 0; run.jumps = 0;
-  run.closeAt = -1e9; run.calloutAt = -1e9;
+  run.closeAt = -1e9; run.calloutAt = -1e9; run.zoneUntil = 0;
+  $("thumb-text").textContent = env.version >= 4 ? N.ZONES[run.s.mode].thumb : "Tap or hold here";
   for (const id of ["count", "stinger", "close", "newlead", "paused", "ticket"]) $(id).hidden = true;
   thumbEl.classList.remove("quiet", "down");
 }
@@ -1386,7 +1495,8 @@ async function startRun() {
   run.phase = "running";
   run.lastFrame = 0;
   setTimeout(hideCount, 250);
-  $("live").textContent = "Go";
+  if (env.version >= 4) announceZone(run.s.mode);
+  if (env.version < 4) $("live").textContent = "Go";
 }
 
 // ---------- crash and ticket ----------
@@ -1710,7 +1820,7 @@ $("daily-start").addEventListener("click", () => {
 const TABS = { today: "Today", best: "All time" };
 function boardCaption() {
   if (boardTab === "today") return "Each runner's best on today's course.";
-  return boards.day >= D.NEW_DAY ? "Each runner's longest Daily Run since December 25, when the courses got harder." : "Each runner's longest Daily Run on any day.";
+  return boards.day >= D.NEW_DAY ? "Each runner's longest Daily Run since December 30, when the zones arrived." : "Each runner's longest Daily Run on any day.";
 }
 function paintBoards() {
   const box = $("daily-board");

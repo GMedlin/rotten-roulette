@@ -153,7 +153,7 @@
 .nn-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin: 0 0 16px; padding: 4px; border: 1px solid var(--line-strong); border-radius: 14px; background: var(--well); }
 .nn-modes button { min-height: 44px; border: 0; border-radius: 10px; background: none; color: var(--muted); font: 400 20px/1 var(--display); letter-spacing: .5px; }
 .nn-modes button.on { background: var(--panel-2); color: var(--gold-hi); box-shadow: 0 0 0 1px var(--gold); }
-.nn-new { margin: 0 0 14px; text-align: center; color: var(--nn-turq); font-weight: 800; }
+.nn-new { margin: 10px 0 14px; text-align: center; color: var(--nn-turq); font-weight: 800; }
 .nn-showcode { margin-top: 18px; }
 .nn-codeline { margin: 12px 0 0; }
 .nn-codeline strong { font-size: 20px; color: var(--cream); user-select: all; -webkit-user-select: all; }
